@@ -21,7 +21,7 @@ export default class Statistics {
     public loginCount = 1;
 
     // Class variables for calculating login time, etc.
-    public loginTime = this.getTime(); // Time when player logged in.
+    public loginTime = Date.now(); // Time when player logged in, in milliseconds.
 
     public constructor(private player: Player) {}
 
@@ -39,9 +39,11 @@ export default class Statistics {
         this.drops = data.drops || this.drops;
         this.steps = data.steps || this.steps;
 
+        this.player.collection.load(data.collection);
+
         this.creationTime = data.creationTime || this.creationTime;
-        this.totalTimePlayed = data.totalTimePlayed || this.totalTimePlayed;
-        this.averageTimePlayed = data.averageTimePlayed || this.averageTimePlayed;
+        this.totalTimePlayed = this.getValidTime(data.totalTimePlayed);
+        this.averageTimePlayed = this.getValidTime(data.averageTimePlayed);
         this.lastLogin = data.lastLogin || this.lastLogin;
         this.loginCount = data.loginCount + 1 || this.loginCount;
     }
@@ -124,6 +126,14 @@ export default class Statistics {
     }
 
     /**
+     * @returns The total time played including the current session, in milliseconds.
+     */
+
+    public getTimePlayed(): number {
+        return this.totalTimePlayed + Date.now() - this.loginTime;
+    }
+
+    /**
      * Calculates the average time played by the player. Think of this as adding
      * every amount of time the player has been logged in together and dividing
      * by the amount of logins. e.g. (login1Time + login2Time + login3Time) / 3
@@ -131,16 +141,25 @@ export default class Statistics {
      * NewAverage = (OldAverage * (LoginCount - 1) + NewTime) / LoginCount
      */
 
-    public calculateAverageTimePlayed(): void {
+    public getAverageTimePlayed(): number {
         let timePlayed = Date.now() - this.loginTime;
 
-        this.averageTimePlayed =
-            this.averageTimePlayed === 0
-                ? timePlayed
-                : Math.floor(
-                      (this.averageTimePlayed * (this.loginCount - 1) + timePlayed) /
-                          this.loginCount
-                  );
+        if (this.averageTimePlayed === 0) return timePlayed;
+
+        return Math.floor(
+            (this.averageTimePlayed * (this.loginCount - 1) + timePlayed) / this.loginCount
+        );
+    }
+
+    /**
+     * The time used to be added up in the wrong unit with every autosave,
+     * which left players with thousands of years. These start over.
+     * @param time The time that was stored in the database.
+     * @returns The time if it's plausible, otherwise 0.
+     */
+
+    private getValidTime(time = 0): number {
+        return time < 10 * 365 * 24 * 60 * 60 * 1000 ? time : 0;
     }
 
     /**
@@ -149,10 +168,8 @@ export default class Statistics {
      */
 
     public serialize(): StatisticsData {
-        // Serializing also gets treated as a logging out event, so we calculate stuff here.
+        // Players are saved over and over again, so the times from when they logged in stay as they are.
         this.lastLogin = this.getTime();
-        this.totalTimePlayed += Date.now() - this.loginTime; // add time played to total time played.
-        this.calculateAverageTimePlayed();
 
         return {
             pvpKills: this.pvpKills,
@@ -162,9 +179,10 @@ export default class Statistics {
             resources: this.resources,
             drops: this.drops,
             steps: this.steps,
+            collection: this.player.collection.serialize(),
             creationTime: this.creationTime,
-            totalTimePlayed: this.totalTimePlayed,
-            averageTimePlayed: this.averageTimePlayed,
+            totalTimePlayed: this.getTimePlayed(),
+            averageTimePlayed: this.getAverageTimePlayed(),
             lastLogin: this.lastLogin,
             loginCount: this.loginCount,
             cheater: this.player.isCheater()

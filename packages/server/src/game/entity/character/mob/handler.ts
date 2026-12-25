@@ -68,7 +68,11 @@ export default class Handler {
     protected handleHit(damage: number, attacker?: Character): void {
         if (!attacker) return;
 
-        if (attacker.isPlayer()) attacker.handleExperience(damage);
+        if (attacker.isPlayer()) {
+            (attacker as Player).collection.dealDamage(this.mob, damage);
+
+            attacker.handleExperience(damage);
+        }
 
         // This may get called simulatneously with the death callback, so we check here.
         if (this.mob.isDead()) return;

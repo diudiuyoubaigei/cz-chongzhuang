@@ -29,6 +29,7 @@ import type {
     DivinityPacketCallback,
     LampPacketCallback,
     SpellPacketCallback,
+    CollectionPacketCallback,
     HandshakePacketCallback,
     HealPacketCallback,
     InterfacePacketCallback,
@@ -101,6 +102,7 @@ export default class Messages {
     private divinityCallback?: DivinityPacketCallback;
     private lampCallback?: LampPacketCallback;
     private spellCallback?: SpellPacketCallback;
+    private collectionCallback?: CollectionPacketCallback;
     private pointerCallback?: PointerPacketCallback;
     private pvpCallback?: PVPPacketCallback;
     private poisonCallback?: PoisonPacketCallback;
@@ -168,6 +170,7 @@ export default class Messages {
         this.messages[Packets.Divinity] = () => this.divinityCallback;
         this.messages[Packets.Lamp] = () => this.lampCallback;
         this.messages[Packets.Spell] = () => this.spellCallback;
+        this.messages[Packets.Collection] = () => this.collectionCallback;
         this.messages[Packets.Pointer] = () => this.pointerCallback;
         this.messages[Packets.PVP] = () => this.pvpCallback;
         this.messages[Packets.Poison] = () => this.poisonCallback;
@@ -468,6 +471,10 @@ export default class Messages {
 
     public onDaily(callback: DailyPacketCallback): void {
         this.dailyCallback = callback;
+    }
+
+    public onCollection(callback: CollectionPacketCallback): void {
+        this.collectionCallback = callback;
     }
 
     public onSpell(callback: SpellPacketCallback): void {

@@ -23,6 +23,7 @@ import Divinity from '../menu/divinity';
 import Altar from '../menu/altar';
 import Lamp from '../menu/lamp';
 import Spells from '../menu/spells';
+import Collection from '../menu/collection';
 import Crafting from '../menu/crafting';
 import LootBag from '../menu/lootbag';
 import Welcome from '../menu/welcome';
@@ -60,6 +61,7 @@ export default class MenuController {
     private altar: Altar;
     private lamp: Lamp;
     private spells: Spells;
+    private collection: Collection;
     private lootBag: LootBag;
     private welcome: Welcome;
     private quest: Quest;
@@ -93,6 +95,7 @@ export default class MenuController {
         this.altar = new Altar(game);
         this.lamp = new Lamp(game);
         this.spells = new Spells(game);
+        this.collection = new Collection(game);
         this.lootBag = new LootBag(this.inventory);
         this.welcome = new Welcome(game);
         this.quest = new Quest(game.player);
@@ -122,7 +125,8 @@ export default class MenuController {
             divinity: this.divinity,
             altar: this.altar,
             lamp: this.lamp,
-            spells: this.spells
+            spells: this.spells,
+            collection: this.collection
         };
 
         this.inventory.onSelect(this.handleInventorySelect.bind(this));
@@ -347,6 +351,14 @@ export default class MenuController {
 
     public getAltar(): Altar {
         return this.altar;
+    }
+
+    /**
+     * @returns The record book of the player.
+     */
+
+    public getCollection(): Collection {
+        return this.collection;
     }
 
     /**

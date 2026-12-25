@@ -49,6 +49,8 @@ describe('parties', () => {
             send: (packet: { opcode: Opcodes.Party; data: PartyPacketData }) =>
                 player.packets.push([packet.opcode, packet.data]),
             world: { getExperiencePerHit: () => 2 },
+            collection: { addDrop: (_mob: unknown, key: string) => player.logged.push(key) },
+            logged: [] as string[],
             equipment: { getWeapon: () => ({ attackStyle: Modules.AttackStyle.Slash }) },
             skills: {
                 get: (skill: Modules.Skills) => ({
@@ -429,6 +431,12 @@ describe('parties', () => {
 
         it('take turns in the order in which the members joined', () => {
             assert.deepEqual(receivers(RoundRobin, 4), ['leader', 'second', 'third', 'leader']);
+
+            // The collection log knows whose drops these are.
+            assert.deepEqual(
+                [leader, second, third].map((player) => Reflect.get(player, 'logged').length),
+                [2, 1, 1]
+            );
 
             // Whoever isn't there gets skipped, and nobody loses their turn when someone leaves.
             second.x = 500;

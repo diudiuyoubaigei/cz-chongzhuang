@@ -264,9 +264,11 @@ export default class Mob extends Character {
         // No drops were calculated, so we stop here.
         if (drops.length === 0) return;
 
-        if (!player.party) return this.spawnDrops(drops, player.username);
+        let receiver = player.party?.getReceiver(player) || player;
 
-        let receiver = player.party.getReceiver(player);
+        for (let { key, count } of drops) receiver.collection.addDrop(this, key, count);
+
+        if (!player.party) return this.spawnDrops(drops, player.username);
 
         // The drops are for one member only.
         if (player.party.lootMode !== Modules.LootMode.FreeForAll)

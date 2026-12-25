@@ -148,6 +148,7 @@ export default class Handler {
         this.player.status.clear();
         this.player.loseHardcore();
         this.player.divinity.stop();
+        this.player.collection.die(attacker?.isMob() ? (attacker as Mob) : undefined);
 
         if (attacker) {
             attacker.clearTarget();
@@ -200,6 +201,8 @@ export default class Handler {
 
         this.player.lastCombatActivity = Date.now();
         this.player.addAttacker(attacker);
+
+        if (attacker.isMob()) this.player.collection.takeDamage(attacker as Mob, damage);
 
         // Prevent endless loops of thorn damage.
         if (isThorns) return;
@@ -407,6 +410,9 @@ export default class Handler {
      */
 
     private handleEquipment(): void {
+        for (let { key } of this.player.equipment.serialize().equipments)
+            this.player.collection.addItem(key);
+
         this.player.send(
             new EquipmentPacket(Opcodes.Equipment.Batch, {
                 data: this.player.equipment.serialize(true)
@@ -519,6 +525,8 @@ export default class Handler {
      */
 
     private handleInventory(): void {
+        this.player.inventory.forEachSlot(({ key }) => this.player.collection.addItem(key));
+
         // Send Batch packet to the client.
         this.player.send(
             new ContainerPacket(Opcodes.Container.Batch, {
@@ -533,6 +541,8 @@ export default class Handler {
      */
 
     private handleBank(): void {
+        this.player.bank.forEachSlot(({ key }) => this.player.collection.addItem(key));
+
         // Send Batch packet to the client.
         this.player.send(
             new ContainerPacket(Opcodes.Container.Batch, {
@@ -549,6 +559,8 @@ export default class Handler {
      */
 
     private handleInventoryAdd(slot: Slot): void {
+        this.player.collection.addItem(slot.key);
+
         this.player.send(
             new ContainerPacket(Opcodes.Container.Add, {
                 type: Modules.ContainerType.Inventory,
@@ -793,6 +805,7 @@ export default class Handler {
 
         // Add the mob kill to the player's statistics.
         this.player.statistics.addMobKill(character.key);
+        this.player.collection.kill(character as Mob);
 
         // The mob may be part of the daily quest.
         this.player.daily.kill(character.key);

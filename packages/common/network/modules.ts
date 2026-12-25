@@ -71,7 +71,8 @@ export enum Interfaces {
     Daily,
     Divinity,
     Altar,
-    Lamp
+    Lamp,
+    Collection
 }
 
 export enum AbilityType {

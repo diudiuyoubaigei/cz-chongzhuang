@@ -295,6 +295,11 @@ export default class InputController {
                 return;
             }
 
+            case 'l': {
+                this.game.menu.getCollection().toggle();
+                return;
+            }
+
             case 'b': {
                 this.game.menu.getSpells().toggle();
                 return;

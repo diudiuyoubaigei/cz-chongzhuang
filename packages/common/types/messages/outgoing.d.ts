@@ -35,6 +35,7 @@ export type { RespawnPacketData, RespawnPacketCallback } from '../../network/imp
 export type { TradePacketData, TradePacketCallback } from '../../network/impl/trade';
 export type { EnchantPacketData, EnchantPacketCallback } from '../../network/impl/enchant';
 export type { GuildPacketData, GuildPacketCallback } from '../../network/impl/guild';
+export type { CollectionPacketData, CollectionPacketCallback } from '../../network/impl/collection';
 export type { SpellPacketData, SpellPacketCallback } from '../../network/impl/spell';
 export type { LampPacketData, LampPacketCallback } from '../../network/impl/lamp';
 export type { DivinityPacketData, DivinityPacketCallback } from '../../network/impl/divinity';

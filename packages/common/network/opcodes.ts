@@ -269,3 +269,8 @@ export enum Divinity {
     Altar,
     Offer
 }
+
+export enum Collection {
+    List,
+    Entry
+}

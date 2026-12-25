@@ -68,7 +68,8 @@ enum Packets {
     Mode,
     Divinity,
     Lamp,
-    Spell
+    Spell,
+    Collection
 }
 
 export default Packets;

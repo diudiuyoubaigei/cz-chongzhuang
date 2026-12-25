@@ -10,6 +10,7 @@ import Equipments from './equipments';
 import Statistics from './statistics';
 import Daily from './daily';
 import Divinity from './divinity';
+import Collection from './collection';
 import Trade from './trade';
 import Incoming from './incoming';
 
@@ -107,6 +108,7 @@ export default class Player extends Character {
     public mana: Mana;
     public stamina: Stamina;
     public statistics: Statistics;
+    public collection: Collection = new Collection(this);
     public daily: Daily = new Daily(this);
     public divinity: Divinity = new Divinity(this);
     public friends: Friends;

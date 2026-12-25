@@ -85,6 +85,11 @@ export interface GuildPacket {
     username?: string;
 }
 
+export interface CollectionPacket {
+    opcode: Opcodes.Collection;
+    key?: string; // The monster that the player wants to know more about.
+}
+
 export interface SpellPacket {
     key: string;
 }

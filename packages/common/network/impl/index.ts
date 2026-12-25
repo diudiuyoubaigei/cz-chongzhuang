@@ -56,3 +56,4 @@ export { default as ModePacket } from './mode';
 export { default as DivinityPacket } from './divinity';
 export { default as LampPacket } from './lamp';
 export { default as SpellPacket } from './spell';
+export { default as CollectionPacket } from './collection';

@@ -39,6 +39,7 @@ import type {
     DivinityPacket,
     LampPacket,
     SpellPacket,
+    CollectionPacket,
     CraftingPacket,
     PetPacket,
     LootBagPacket
@@ -127,6 +128,9 @@ export default class Incoming {
                     }
                     case Packets.Guild: {
                         return this.handleGuild(message);
+                    }
+                    case Packets.Collection: {
+                        return this.handleCollection(message as CollectionPacket);
                     }
                     case Packets.Spell: {
                         return this.player.selectSpell((message as SpellPacket).key);
@@ -976,6 +980,23 @@ export default class Incoming {
 
             case Opcodes.LootBag.TakeAll: {
                 return lootBag.takeAll(this.player);
+            }
+        }
+    }
+
+    /**
+     * Handles the player looking at the collection log.
+     * @param data Contains the opcode and the key of a monster if it's about just one of them.
+     */
+
+    private handleCollection({ opcode, key }: CollectionPacket): void {
+        switch (opcode) {
+            case Opcodes.Collection.List: {
+                return this.player.collection.sendList();
+            }
+
+            case Opcodes.Collection.Entry: {
+                return this.player.collection.sendEntry(key!);
             }
         }
     }

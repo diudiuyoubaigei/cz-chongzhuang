@@ -205,114 +205,112 @@ export default class Messages {
 
         switch (reason) {
             case 'worldfull': {
-                this.app.sendError('The servers are currently full!');
+                this.app.sendError('服务器满员了！');
                 break;
             }
 
             case 'error': {
-                this.app.sendError('The server has responded with an error!');
+                this.app.sendError('服务器返回了错误！');
                 break;
             }
 
             case 'banned': {
-                this.app.sendError('Your account has been disabled!');
+                this.app.sendError('你的账号已被封禁！');
                 break;
             }
 
             case 'disabledregister': {
-                this.app.sendError('Registration is currently disabled.');
+                this.app.sendError('当前不开放注册。');
                 break;
             }
 
             case 'development': {
-                this.app.sendError('The game is currently in development mode.');
+                this.app.sendError('游戏正处于开发模式。');
                 break;
             }
 
             case 'disallowed': {
-                this.app.sendError('The server is currently not accepting connections!');
+                this.app.sendError('服务器暂时不接受连接！');
                 break;
             }
 
             case 'maintenance': {
-                this.app.sendError('Kaetram is currently under maintenance.');
+                this.app.sendError('游戏正在维护。');
                 break;
             }
 
             case 'userexists': {
-                this.app.sendError('The username you have entered already exists.');
+                this.app.sendError('这个用户名已被注册。');
                 break;
             }
 
             case 'emailexists': {
-                this.app.sendError('The email you have entered is not available.');
+                this.app.sendError('这个邮箱已被使用。');
                 break;
             }
 
             case 'invalidinput': {
-                this.app.sendError(
-                    'The input you have entered is invalid. Please do not use special characters.'
-                );
+                this.app.sendError('输入的内容无效。用户名只能用中文、字母、数字、空格和下划线。');
                 break;
             }
 
             case 'swappedworlds': {
-                this.app.sendError('You have recently swapped worlds, please wait 15 seconds.');
+                this.app.sendError('你刚切换过服务器，请等 15 秒。');
                 break;
             }
 
             case 'loggedin': {
-                this.app.sendError('The player is already logged in!');
+                this.app.sendError('这个账号已经在线了！');
                 break;
             }
 
             case 'invalidlogin': {
-                this.app.sendError('You have entered the wrong username or password.');
+                this.app.sendError('用户名或密码不对。');
                 break;
             }
 
             case 'toofast': {
-                this.app.sendError('You are trying to log in too fast from the same connection.');
+                this.app.sendError('登录太频繁了，请等几秒再试。');
                 break;
             }
 
             case 'timeout': {
-                this.app.sendError('You have been disconnected for being inactive for too long.');
+                this.app.sendError('你太久没有操作，已断开连接。');
                 break;
             }
 
             case 'updated': {
-                this.app.sendError('The game has been updated. Please clear your browser cache.');
+                this.app.sendError('游戏已更新，请刷新页面。');
                 break;
             }
 
             case 'cheating': {
-                this.app.sendError(`An error in client-server syncing has occurred.`);
+                this.app.sendError(`和服务器同步时出错了。`);
                 break;
             }
 
             case 'lost': {
-                this.app.sendError('The connection to the server has been lost.');
+                this.app.sendError('和服务器的连接断开了。');
                 break;
             }
 
             case 'toomany': {
-                this.app.sendError('Too many devices from your IP address are connected.');
+                this.app.sendError('你的网络下登录的设备太多了。');
                 break;
             }
 
             case 'ratelimit': {
-                this.app.sendError('You are sending packets too fast.');
+                this.app.sendError('操作太频繁了。');
                 break;
             }
 
             case 'invalidpassword': {
-                this.app.sendError('The password you have entered is invalid.');
+                this.app.sendError('密码格式无效。');
                 break;
             }
 
             default: {
-                this.app.sendError('An unknown error has occurred, please submit a bug report.');
+                this.app.sendError('发生未知错误，请反馈这个问题。');
                 break;
             }
         }

@@ -1,0 +1,97 @@
+{
+    "name": {
+        "name": "Scavenger"
+    },
+    "description": {
+        "en": "The local village girl needs your help to get out of her responsibilities.|Quick, there is a village girl who does not want to fulfill her duties towards her grandmother and you must go help her immediately. I think this quest involves scavenging for ingredients and stuff but I'm not particularly sure.",
+        "zh": "当地的村姑想甩掉自己的责任，需要你的帮助。|快，有个村姑不想照顾她奶奶，你得马上去帮她。我记得这个任务要到处搜集食材之类的，不过也不太确定。"
+    },
+    "rewards/0": {
+        "en": "Nothing in particular, but it'll be fun!",
+        "zh": "没什么特别的，不过会很好玩！"
+    },
+    "stages/0/text/0": {
+        "en": "Hey you, you look like someone particularly du-",
+        "zh": "嘿，你，你看起来特别傻——"
+    },
+    "stages/0/text/1": {
+        "en": "I mean, you look like someone who can help me.",
+        "zh": "我是说，你看起来像能帮上我的人。"
+    },
+    "stages/0/text/2": {
+        "en": "You see, my grandmother asked me to bring her some flowers",
+        "zh": "是这样，我奶奶叫我给她带点花，"
+    },
+    "stages/0/text/3": {
+        "en": "and blueberries, and some mushrooms, and some coal, and some logs",
+        "zh": "还有蓝莓、蘑菇、煤、原木，"
+    },
+    "stages/0/text/4": {
+        "en": "and some tomatoes, and some potatoes, and some string, and some strawberries",
+        "zh": "还有番茄、土豆、细绳、草莓……"
+    },
+    "stages/0/text/5": {
+        "en": "anyway, I won't have you bring all that.",
+        "zh": "总之，我不会让你全都带来的。"
+    },
+    "stages/0/text/6": {
+        "en": "Can you go check on my grandma first, she's probably in one of those houses",
+        "zh": "你能先去看看我奶奶吗？她大概在那几间屋子里，"
+    },
+    "stages/0/text/7": {
+        "en": "I'm not sure, try looking around.",
+        "zh": "我也不确定，你到处找找吧。"
+    },
+    "stages/0/completedText/0": {
+        "en": "Look through the houses for my grandma and see what she needs.",
+        "zh": "到那些屋子里找找我奶奶，看看她需要什么。"
+    },
+    "stages/1/text/0": {
+        "en": "Oh hello, please don't mind the random tent in my house.",
+        "zh": "哦，你好，别介意我屋里莫名其妙的帐篷。"
+    },
+    "stages/1/text/1": {
+        "en": "I've been waiting for my granddaughter to bring me some ingredients",
+        "zh": "我一直在等我孙女给我带食材来，"
+    },
+    "stages/1/text/2": {
+        "en": "but that was months ago. Do you think you can help me out?",
+        "zh": "可那都是几个月前的事了。你能帮帮我吗？"
+    },
+    "stages/1/text/3": {
+        "en": "I only ask that you bring me 2 tomatoes, 2 strawberries, and a piece of string.",
+        "zh": "我只要 2 个番茄、2 个草莓和一段细绳。"
+    },
+    "stages/1/text/4": {
+        "en": "I will grant you a reward if you do.",
+        "zh": "带来的话，我会给你奖励。"
+    },
+    "stages/1/text/5": {
+        "en": "You can find those ingredients throughout the world, just look around.",
+        "zh": "这些东西到处都有，四处找找就行。"
+    },
+    "stages/1/completedText/0": {
+        "en": "Please bring me 2 tomatoes, 2 strawberries, and a piece of string.",
+        "zh": "请给我带 2 个番茄、2 个草莓和一段细绳。"
+    },
+    "stages/2/hasItemText/0": {
+        "en": "Thank you so much young one. You're so helpful.",
+        "zh": "太感谢你了，年轻人，你真是帮了大忙。"
+    },
+    "stages/2/hasItemText/1": {
+        "en": "Unlike that granddaughter of mine.",
+        "zh": "不像我那个孙女。"
+    },
+    "stages/2/hasItemText/2": {
+        "en": "Here, take this gold as a reward for your troubles.",
+        "zh": "来，这些金币给你，辛苦了。"
+    },
+    "stages/2/popup/title": {
+        "en": "Quest completed!",
+        "zh": "任务完成！"
+    },
+    "stages/2/popup/text": {
+        "en": "@green@You have just finished @crimson@Scavenger@green@. You've been awarded @crimson@7500@green@ gold coins!",
+        "zh": "@green@你完成了任务@crimson@{Scavenger}@green@，获得了@crimson@7500@green@ 金币！"
+    }
+}

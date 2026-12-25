@@ -1,7 +1,6 @@
 ---
 import { Schema } from 'astro-seo-schema';
-import { GoogleAnalytics } from '@astrolib/analytics';
-import { t, dir, getLanguage } from '@kaetram/common/i18n';
+import { t, dir, getLanguage, locales } from '@kaetram/common/i18n';
 
 export interface Props {
     title?: string;
@@ -18,7 +17,7 @@ let name = t('game:NAME'),
     description = t('game:DESCRIPTION');
 ---
 
-<html dir={dir(currentLanguage)} lang={currentLanguage}>
+<html dir={dir(currentLanguage)} lang={locales[currentLanguage]}>
     <head>
         <meta charset="utf-8" />
         <meta
@@ -28,14 +27,12 @@ let name = t('game:NAME'),
 
         <title>{name}{title ? ` | ${title}` : ''}</title>
 
-        <GoogleAnalytics id="G-SLX5NNTBX4" partytown />
-
         <!-- Meta -->
         <meta name="application-name" content="Kaetram" />
         <meta name="description" content={description} />
-        <meta name="robots" content="index, follow" />
+        <meta name="robots" content="noindex, nofollow" />
         <meta name="image" content={site('icon.png')} />
-        <meta name="language" content="English" />
+        <meta name="language" content={currentLanguage} />
 
         <!-- Sitemap -->
         <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap-index.xml" />
@@ -49,7 +46,7 @@ let name = t('game:NAME'),
         <meta name="apple-mobile-web-app-title" content="Kaetram" />
 
         <!-- Open Graph Protocol -->
-        <meta property="og:locale" content="en_US" />
+        <meta property="og:locale" content={locales[currentLanguage].replace('-', '_')} />
         <meta property="og:url" content={site()} />
         <meta property="og:type" content="game" />
         <meta property="og:title" content="Kaetram" />
@@ -110,7 +107,7 @@ let name = t('game:NAME'),
                 url: site(),
                 image: site('icon.png'),
                 description,
-                inLanguage: ['English'],
+                inLanguage: [locales[currentLanguage]],
                 operatingSystem: 'ANY',
                 applicationCategory: 'https://schema.org/VideoGame',
                 author: {
@@ -133,7 +130,7 @@ let name = t('game:NAME'),
     </head>
     <body class="intro">
         <noscript>
-            <div id="alert">You must enable JavaScript to play Kaetram.</div>
+            <div id="alert">需要开启 JavaScript 才能玩 Kaetram。</div>
         </noscript>
 
         <slot />

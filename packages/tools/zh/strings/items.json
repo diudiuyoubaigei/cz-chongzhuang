@@ -1,0 +1,2241 @@
+{
+    "coppersword/name": {
+        "name": "Copper Sword"
+    },
+    "tinsword/name": {
+        "name": "Tin Sword"
+    },
+    "bronzesword/name": {
+        "name": "Bronze Sword"
+    },
+    "ironsword/name": {
+        "name": "Iron Sword"
+    },
+    "goldsword/name": {
+        "name": "Gold Sword"
+    },
+    "nisocsword/name": {
+        "name": "Nisoc Sword"
+    },
+    "cinnabarsword/name": {
+        "name": "Cinnabar Sword"
+    },
+    "pytharsword/name": {
+        "name": "Pythar Sword"
+    },
+    "ibosword/name": {
+        "name": "Ibo Sword"
+    },
+    "icesword/name": {
+        "name": "Ice Sword"
+    },
+    "nightsword/name": {
+        "name": "Night Sword"
+    },
+    "sentinelsword/name": {
+        "name": "Sentinel Sword"
+    },
+    "hellhoundfang/name": {
+        "name": "Hellhound Fang"
+    },
+    "bronzespear/name": {
+        "name": "Bronze Spear"
+    },
+    "ironspear/name": {
+        "name": "Iron Spear"
+    },
+    "goldspear/name": {
+        "name": "Gold Spear"
+    },
+    "cobaltspear/name": {
+        "name": "Cobalt Spear"
+    },
+    "bronzescythe/name": {
+        "name": "Bronze Scythe"
+    },
+    "ironscythe/name": {
+        "name": "Iron Scythe"
+    },
+    "goldscythe/name": {
+        "name": "Gold Scythe"
+    },
+    "cobaltscythe/name": {
+        "name": "Cobalt Scythe"
+    },
+    "bronzepickaxe/name": {
+        "name": "Bronze Pickaxe"
+    },
+    "ironpickaxe/name": {
+        "name": "Iron Pickaxe"
+    },
+    "goldpickaxe/name": {
+        "name": "Gold Pickaxe"
+    },
+    "cobaltpickaxe/name": {
+        "name": "Cobalt Pickaxe"
+    },
+    "bonepickaxe/name": {
+        "name": "Bone Pickaxe"
+    },
+    "cursedpickaxe/name": {
+        "name": "Cursed Pickaxe"
+    },
+    "cursedsapphirepickaxe/name": {
+        "name": "Cursed Sapphire Pickaxe"
+    },
+    "heavyberylpickaxe/name": {
+        "name": "Heavy Beryl Pickaxe"
+    },
+    "bronzeaxe/name": {
+        "name": "Bronze Axe"
+    },
+    "ironaxe/name": {
+        "name": "Iron Axe"
+    },
+    "cobaltaxe/name": {
+        "name": "Cobalt Axe"
+    },
+    "goldaxe/name": {
+        "name": "Gold Axe"
+    },
+    "adamantitesworth/name": {
+        "name": "Adamantite's Worth"
+    },
+    "adeptsrapier/name": {
+        "name": "Adept's Rapier"
+    },
+    "alchemistalimony/name": {
+        "name": "Alchemist's Alimony"
+    },
+    "ancientshovel/name": {
+        "name": "Ancient Shovel"
+    },
+    "angelicblade/name": {
+        "name": "Angelic Blade"
+    },
+    "berserkerssanity/name": {
+        "name": "Berserker's Sanity"
+    },
+    "bident/name": {
+        "name": "Bident"
+    },
+    "bladeofdarkness/name": {
+        "name": "Blade of Darkness"
+    },
+    "bluelightsaber/name": {
+        "name": "Blue Lightsaber"
+    },
+    "bonebonker/name": {
+        "name": "Bone Bonker"
+    },
+    "brutishblade/name": {
+        "name": "Brutish Blade"
+    },
+    "club/name": {
+        "name": "Club"
+    },
+    "dragonscale/name": {
+        "name": "Dragon Scale"
+    },
+    "etherialblade/name": {
+        "name": "Etherial Blade"
+    },
+    "executionershammer/name": {
+        "name": "Executioner's Squeaky Hammer"
+    },
+    "eyesword/name": {
+        "name": "Eye Sword"
+    },
+    "firesword/name": {
+        "name": "Firesword"
+    },
+    "golemsmace/name": {
+        "name": "Golem's Mace"
+    },
+    "goldgolemsmace/name": {
+        "name": "Gold Golem's Mace"
+    },
+    "greenlightsaber/name": {
+        "name": "Green Lightsaber"
+    },
+    "hellsword/name": {
+        "name": "Hell Sword"
+    },
+    "moongreataxe/name": {
+        "name": "Moon Greataxe"
+    },
+    "oldonesblade/name": {
+        "name": "Old One's Blade"
+    },
+    "peddlepounder/name": {
+        "name": "Peddle Pounder"
+    },
+    "pinklightsaber/name": {
+        "name": "Pink Lightsaber"
+    },
+    "redlightsaber/name": {
+        "name": "Red Lightsaber"
+    },
+    "royalrapier/name": {
+        "name": "Royal Rapier"
+    },
+    "scimitar/name": {
+        "name": "Scimitar"
+    },
+    "smithshammer/name": {
+        "name": "Smith's Hammer"
+    },
+    "sunrisegreataxe/name": {
+        "name": "Sunrise Greataxe"
+    },
+    "swashbuckler/name": {
+        "name": "Swash Buckler"
+    },
+    "swordofliberty/name": {
+        "name": "Sword of Liberty"
+    },
+    "sycophant/name": {
+        "name": "Sycophant"
+    },
+    "timelessglaive/name": {
+        "name": "Timeless Glaive"
+    },
+    "twilightgreataxe/name": {
+        "name": "Twilight Greataxe"
+    },
+    "zweipiercer/name": {
+        "name": "Zwei Piercer"
+    },
+    "bronzebattleaxe/name": {
+        "name": "Bronze Battle Axe"
+    },
+    "ironbattleaxe/name": {
+        "name": "Iron Battle Axe"
+    },
+    "goldbattleaxe/name": {
+        "name": "Gold Battle Axe"
+    },
+    "cobaltbattleaxe/name": {
+        "name": "Cobalt Battle Axe"
+    },
+    "cursedbattleaxe/name": {
+        "name": "Cursed Battle Axe"
+    },
+    "fishingpole/name": {
+        "name": "Fishing Pole"
+    },
+    "leatherhelmet/name": {
+        "name": "Leather Helmet"
+    },
+    "copperhelmet/name": {
+        "name": "Copper Helmet"
+    },
+    "tinhelmet/name": {
+        "name": "Tin Helmet"
+    },
+    "bronzehelmet/name": {
+        "name": "Bronze Helmet"
+    },
+    "ironhelmet/name": {
+        "name": "Iron Helmet"
+    },
+    "goldhelmet/name": {
+        "name": "Gold Helmet"
+    },
+    "cobalthelmet/name": {
+        "name": "Cobalt Helmet"
+    },
+    "nighthelm/name": {
+        "name": "Night Helm"
+    },
+    "moonhelm/name": {
+        "name": "Moon Helm"
+    },
+    "redmoonhelm/name": {
+        "name": "Red Moon Helm"
+    },
+    "demonichelm/name": {
+        "name": "Demonic Helm"
+    },
+    "wolfhelmet/name": {
+        "name": "Wolf Helmet"
+    },
+    "helmofliberty/name": {
+        "name": "Helm of Liberty"
+    },
+    "helmofhaste/name": {
+        "name": "Helm of Haste"
+    },
+    "sapphirehelm/name": {
+        "name": "Sapphire Helm"
+    },
+    "amethysthelm/name": {
+        "name": "Amethyst Helm"
+    },
+    "midnightamethysthelm/name": {
+        "name": "Midnight Amethyst Helm"
+    },
+    "rubyhelm/name": {
+        "name": "Ruby Helm"
+    },
+    "magmahelm/name": {
+        "name": "Magma Helm"
+    },
+    "hellkeeperhelm/name": {
+        "name": "Hellkeeper Helm"
+    },
+    "sentinelhelm/name": {
+        "name": "Sentinel Helm"
+    },
+    "mushroomhat/name": {
+        "name": "Mushroom Hat"
+    },
+    "wizardhatblue/name": {
+        "name": "Blue Wizard Hat"
+    },
+    "wizardhatblack/name": {
+        "name": "Black Wizard Hat"
+    },
+    "wizardhatcrimson/name": {
+        "name": "Crimson Wizard Hat"
+    },
+    "wizardhatdarkblue/name": {
+        "name": "Dark Blue Wizard Hat"
+    },
+    "wizardhatgreen/name": {
+        "name": "Green Wizard Hat"
+    },
+    "wizardhatpink/name": {
+        "name": "Pink Wizard Hat"
+    },
+    "wizardhatpurple/name": {
+        "name": "Purple Wizard Hat"
+    },
+    "wizardhatred/name": {
+        "name": "Red Wizard Hat"
+    },
+    "wizardhatturquoise/name": {
+        "name": "Turquoise Wizard Hat"
+    },
+    "wizardhatwhite/name": {
+        "name": "White Wizard Hat"
+    },
+    "wizardhatyellow/name": {
+        "name": "Yellow Wizard Hat"
+    },
+    "pilgrimhat/name": {
+        "name": "Pilgrim Hat"
+    },
+    "pilgrimhatpink/name": {
+        "name": "Pink Pilgrim Hat"
+    },
+    "witchhat/name": {
+        "name": "Witch Hat"
+    },
+    "witchhatblue/name": {
+        "name": "Blue Witch Hat"
+    },
+    "darkmagehood/name": {
+        "name": "Dark Mage Hood"
+    },
+    "darkmagehoodblue/name": {
+        "name": "Dark Mage Hood"
+    },
+    "darkmagehoodgreen/name": {
+        "name": "Dark Mage Hood"
+    },
+    "darkmagehoodgold/name": {
+        "name": "Dark Mage Hood"
+    },
+    "crystalhood/name": {
+        "name": "Crystal Hood"
+    },
+    "demoniccrystalhood/name": {
+        "name": "Demonic Crystal Hood"
+    },
+    "naturecrystalhood/name": {
+        "name": "Nature Crystal Hood"
+    },
+    "sunshinecrystalhood/name": {
+        "name": "Sunshine Crystal Hood"
+    },
+    "fishbowl/name": {
+        "name": "Fishbowl"
+    },
+    "froghelm/name": {
+        "name": "Frog Helm"
+    },
+    "bearhelm/name": {
+        "name": "Bear Helm"
+    },
+    "skeletonhelm/name": {
+        "name": "Dark Skeleton Helm"
+    },
+    "darkskeletonhelm/name": {
+        "name": "Dark Skeleton Helm"
+    },
+    "flamehelmet/name": {
+        "name": "Flame Helmet"
+    },
+    "flameblackhelmet/name": {
+        "name": "Black Flame Helmet"
+    },
+    "flamebluehelmet/name": {
+        "name": "Blue Flame Helmet"
+    },
+    "flamecursehelmet/name": {
+        "name": "Cursed Flame Helmet"
+    },
+    "jesterhat/name": {
+        "name": "Jester Hat"
+    },
+    "refinedsapphirehelmet/name": {
+        "name": "Refined Sapphire Helmet"
+    },
+    "scholarshat/name": {
+        "name": "Sholar's Hat"
+    },
+    "scholarshatblack/name": {
+        "name": "Black Sholar's Hat"
+    },
+    "scholarshatgreen/name": {
+        "name": "Green Sholar's Hat"
+    },
+    "scholarshatred/name": {
+        "name": "Red Sholar's Hat"
+    },
+    "scholarshatyellow/name": {
+        "name": "Yellow Sholar's Hat"
+    },
+    "slimehelmet/name": {
+        "name": "Slime Helmet"
+    },
+    "slimekinghelmet/name": {
+        "name": "Slime King Helmet"
+    },
+    "slimekingrarehelmet/name": {
+        "name": "Rare Slime King Helmet"
+    },
+    "slimepurplehelmet/name": {
+        "name": "Purple Slime Helmet"
+    },
+    "slimeredhelmet/name": {
+        "name": "Red Slime Helmet"
+    },
+    "slimetealhelmet/name": {
+        "name": "Teal Slime Helmet"
+    },
+    "knighthelmet/name": {
+        "name": "Knight Helmet"
+    },
+    "paladinhelmet/name": {
+        "name": "Paladin Helmet"
+    },
+    "samuraihelmet/name": {
+        "name": "Samurai Helmet"
+    },
+    "conquerorhelmet/name": {
+        "name": "Conqueror Helmet"
+    },
+    "scarabhelmet/name": {
+        "name": "Scarab Helmet"
+    },
+    "minitaurshelmet/name": {
+        "name": "Minitaur's Helmet"
+    },
+    "elfhelmet/name": {
+        "name": "Elf Helmet"
+    },
+    "elfhelmetgrown/name": {
+        "name": "Grown Elf Helmet"
+    },
+    "oldmanmask/name": {
+        "name": "Old Man's Face"
+    },
+    "artistcrown/name": {
+        "name": "Artist Helmet"
+    },
+    "toyhat/name": {
+        "name": "Toy Hat"
+    },
+    "toyhatprogrammer/name": {
+        "name": "Toy Hat Programmer"
+    },
+    "toyhatwhite/name": {
+        "name": "White Toy Hat"
+    },
+    "leatherchest/name": {
+        "name": "Leather Chestpiece"
+    },
+    "mysticchest/name": {
+        "name": "Mystic Chestpiece"
+    },
+    "bluemysticchest/name": {
+        "name": "Blue Mystic Chestpiece"
+    },
+    "greenmysticchest/name": {
+        "name": "Green Mystic Chestpiece"
+    },
+    "copperchestplate/name": {
+        "name": "Copper Chestplate"
+    },
+    "tinchestplate/name": {
+        "name": "Tin Chestplate"
+    },
+    "bronzechestplate/name": {
+        "name": "Bronze Chestplate"
+    },
+    "ironchestplate/name": {
+        "name": "Iron Chestplate"
+    },
+    "goldchestplate/name": {
+        "name": "Gold Chestplate"
+    },
+    "cobaltchestplate/name": {
+        "name": "Cobalt Chestplate"
+    },
+    "nightchestplate/name": {
+        "name": "Night Chestplate"
+    },
+    "sapphirechestplate/name": {
+        "name": "Sapphire Chestplate"
+    },
+    "refinedsapphirechestplate/name": {
+        "name": "Refined Sapphire Chestplate"
+    },
+    "amethystchestplate/name": {
+        "name": "Amethyst Chestplate"
+    },
+    "midnightamethystchestplate/name": {
+        "name": "Midnight Amethyst Chestplate"
+    },
+    "rubychestplate/name": {
+        "name": "Ruby Chestplate"
+    },
+    "hellkeeperchestplate/name": {
+        "name": "Hellkeeper Chestplate"
+    },
+    "sentinelchestplate/name": {
+        "name": "Sentinel Chestplate"
+    },
+    "paladinchestplate/name": {
+        "name": "Paladin Chestplate"
+    },
+    "samuraichestplate/name": {
+        "name": "Samurai Chestplate"
+    },
+    "knightchestplate/name": {
+        "name": "Knight Chestplate"
+    },
+    "minitaurschest/name": {
+        "name": "Minitaur's Chest"
+    },
+    "scarabchest/name": {
+        "name": "Scarab's Chest"
+    },
+    "conquerorchestplate/name": {
+        "name": "Conqueror Chestplate"
+    },
+    "leatherleggings/name": {
+        "name": "Leather Leggings"
+    },
+    "copperlegplates/name": {
+        "name": "Copper Legplates"
+    },
+    "tinlegplates/name": {
+        "name": "Tin Legplates"
+    },
+    "bronzelegplates/name": {
+        "name": "Bronze Legplates"
+    },
+    "ironlegplates/name": {
+        "name": "Iron Legplates"
+    },
+    "goldlegplates/name": {
+        "name": "Gold Legplates"
+    },
+    "cobaltlegplates/name": {
+        "name": "Cobalt Legplates"
+    },
+    "nightlegplates/name": {
+        "name": "Night Legplates"
+    },
+    "sapphirelegplates/name": {
+        "name": "Sapphire Legplates"
+    },
+    "amethystlegplates/name": {
+        "name": "Amethyst Legplates"
+    },
+    "midnightamethystlegplates/name": {
+        "name": "Midnight Amethyst Legplates"
+    },
+    "rubylegplates/name": {
+        "name": "Ruby Legplates"
+    },
+    "hellkeeperlegplates/name": {
+        "name": "Hellkeeper Legplates"
+    },
+    "sentinellegplates/name": {
+        "name": "Sentinel Legplates"
+    },
+    "paladinlegplates/name": {
+        "name": "Paladin Legplates"
+    },
+    "samurailegplates/name": {
+        "name": "Samurai Legplates"
+    },
+    "knightlegplates/name": {
+        "name": "Knight Legplates"
+    },
+    "refinedsapphirelegplates/name": {
+        "name": "Refined Sapphire Legplates"
+    },
+    "wings/name": {
+        "name": "Wings"
+    },
+    "wingsdark/name": {
+        "name": "Dark Wings"
+    },
+    "bronzeboots/name": {
+        "name": "Bronze Boots"
+    },
+    "ironboots/name": {
+        "name": "Iron Boots"
+    },
+    "goldboots/name": {
+        "name": "Golden Boots"
+    },
+    "leatherboots/name": {
+        "name": "Leather Boots"
+    },
+    "steelboots/name": {
+        "name": "Steel Boots"
+    },
+    "swiftboots/name": {
+        "name": "Swift Boots"
+    },
+    "lavaboots/name": {
+        "name": "Lava Boots"
+    },
+    "magmaboots/name": {
+        "name": "Magma Boots"
+    },
+    "nightboots/name": {
+        "name": "Night Boots"
+    },
+    "sapphireboots/name": {
+        "name": "Sapphire Boots"
+    },
+    "refinedsapphireboots/name": {
+        "name": "Refined Sapphire Boots"
+    },
+    "amethystboots/name": {
+        "name": "Amethyst Boots"
+    },
+    "midnightamethystboots/name": {
+        "name": "Midnight Amethyst Boots"
+    },
+    "rubyboots/name": {
+        "name": "Ruby Boots"
+    },
+    "hellkeeperboots/name": {
+        "name": "Hellkeeper Boots"
+    },
+    "sentinelboots/name": {
+        "name": "Sentinel Boots"
+    },
+    "bronzering/name": {
+        "name": "Bronze Ring"
+    },
+    "ironring/name": {
+        "name": "Iron Ring"
+    },
+    "ringbronzeberyl/name": {
+        "name": "Beryl Gold Ring"
+    },
+    "ringbronzeemerald/name": {
+        "name": "Emerald Bronze Ring"
+    },
+    "ringbronzepythar/name": {
+        "name": "Pythar Bronze Ring"
+    },
+    "ringbronzeruby/name": {
+        "name": "Ruby Bronze Ring"
+    },
+    "ringbronzesapphire/name": {
+        "name": "Sapphire Bronze Ring"
+    },
+    "ringsilverberyl/name": {
+        "name": "Beryl Silver Ring"
+    },
+    "ringsilveremerald/name": {
+        "name": "Emerald Silver Ring"
+    },
+    "ringsilverpythar/name": {
+        "name": "Pythar Silver Ring"
+    },
+    "ringsilverruby/name": {
+        "name": "Ruby Silver Ring"
+    },
+    "ringsilversapphire/name": {
+        "name": "Sapphire Silver Ring"
+    },
+    "ringgoldberyl/name": {
+        "name": "Beryl Gold Ring"
+    },
+    "ringgoldemerald/name": {
+        "name": "Emerald Gold Ring"
+    },
+    "ringgoldpythar/name": {
+        "name": "Pythar Gold Ring"
+    },
+    "ringgoldruby/name": {
+        "name": "Ruby Gold Ring"
+    },
+    "ringgoldsapphire/name": {
+        "name": "Sapphire Gold Ring"
+    },
+    "pendantbronzeberyl/name": {
+        "name": "Beryl Gold Pendant"
+    },
+    "pendantbronzeemerald/name": {
+        "name": "Emerald Bronze Pendant"
+    },
+    "pendantbronzepythar/name": {
+        "name": "Pythar Bronze Pendant"
+    },
+    "pendantbronzeruby/name": {
+        "name": "Ruby Bronze Pendant"
+    },
+    "pendantbronzesapphire/name": {
+        "name": "Sapphire Bronze Pendant"
+    },
+    "pendantsilverberyl/name": {
+        "name": "Beryl Silver Pendant"
+    },
+    "pendantsilveremerald/name": {
+        "name": "Emerald Silver Pendant"
+    },
+    "pendantsilverpythar/name": {
+        "name": "Pythar Silver Pendant"
+    },
+    "pendantsilverruby/name": {
+        "name": "Ruby Silver Pendant"
+    },
+    "pendantsilversapphire/name": {
+        "name": "Sapphire Silver Pendant"
+    },
+    "pendantgoldberyl/name": {
+        "name": "Beryl Gold Pendant"
+    },
+    "pendantgoldemerald/name": {
+        "name": "Emerald Gold Pendant"
+    },
+    "pendantgoldpythar/name": {
+        "name": "Pythar Gold Pendant"
+    },
+    "pendantgoldruby/name": {
+        "name": "Ruby Gold Pendant"
+    },
+    "pendantgoldsapphire/name": {
+        "name": "Sapphire Gold Pendant"
+    },
+    "braceletbronzeberyl/name": {
+        "name": "Beryl Bronze Bracelet"
+    },
+    "braceletbronzeemerald/name": {
+        "name": "Emerald Bronze Bracelet"
+    },
+    "braceletbronzepythar/name": {
+        "name": "Pythar Bronze Bracelet"
+    },
+    "braceletbronzeruby/name": {
+        "name": "Ruby Bronze Bracelet"
+    },
+    "braceletbronzesapphire/name": {
+        "name": "Sapphire Bronze Bracelet"
+    },
+    "braceletsilverberyl/name": {
+        "name": "Beryl Silver Bracelet"
+    },
+    "braceletsilveremerald/name": {
+        "name": "Emerald Silver Bracelet"
+    },
+    "braceletsilverpythar/name": {
+        "name": "Pythar Silver Bracelet"
+    },
+    "braceletsilverruby/name": {
+        "name": "Ruby Silver Bracelet"
+    },
+    "braceletsilversapphire/name": {
+        "name": "Sapphire Silver Bracelet"
+    },
+    "braceletgoldberyl/name": {
+        "name": "Beryl Gold Bracelet"
+    },
+    "braceletgoldemerald/name": {
+        "name": "Emerald Gold Bracelet"
+    },
+    "braceletgoldpythar/name": {
+        "name": "Pythar Gold Bracelet"
+    },
+    "braceletgoldruby/name": {
+        "name": "Ruby Gold Bracelet"
+    },
+    "braceletgoldsapphire/name": {
+        "name": "Sapphire Gold Bracelet"
+    },
+    "woodenbow/name": {
+        "name": "Wooden Bow"
+    },
+    "bowbamboo/name": {
+        "name": "Bamboo Bow"
+    },
+    "bowdeuteranom/name": {
+        "name": "Deuteranom Bow"
+    },
+    "boweggplant/name": {
+        "name": "Wooden Bow"
+    },
+    "bowfleshflinger/name": {
+        "name": "Flesh Flinger Bow"
+    },
+    "bowiceicemaybe/name": {
+        "name": "Ice Ice Maybe"
+    },
+    "bowillmuscal/name": {
+        "name": "Ill Muscal Bow"
+    },
+    "bowkelpysburden/name": {
+        "name": "Kelpy's Burden"
+    },
+    "bowmagiccool/name": {
+        "name": "Cool Magic Bow"
+    },
+    "bowmagichot/name": {
+        "name": "Hot Magic Bow"
+    },
+    "bowmoon/name": {
+        "name": "Moon Bow"
+    },
+    "bowocean/name": {
+        "name": "Ocean Bow"
+    },
+    "bowpine/name": {
+        "name": "Pine Bow"
+    },
+    "bowsky/name": {
+        "name": "Sky Bow"
+    },
+    "bowsun/name": {
+        "name": "Sun Bow"
+    },
+    "bowswineslayer/name": {
+        "name": "Swine Slayer Bow"
+    },
+    "bowwillowtwine/name": {
+        "name": "Willow Twine Bow"
+    },
+    "magichamberge/name": {
+        "name": "Magic Hamberge"
+    },
+    "aquastaff/name": {
+        "name": "Aqua Staff"
+    },
+    "lightningstaff/name": {
+        "name": "Lightning Staff"
+    },
+    "naturestaff/name": {
+        "name": "Nature Staff"
+    },
+    "firestaff/name": {
+        "name": "Fire Staff"
+    },
+    "cursestaff/name": {
+        "name": "Ice Staff"
+    },
+    "bluemoonstaff/name": {
+        "name": "Bluemoon Staff"
+    },
+    "demonicstaff/name": {
+        "name": "Demonic Staff"
+    },
+    "sunshinestaff/name": {
+        "name": "Sunshine Staff"
+    },
+    "witchsstaffancient/name": {
+        "name": "Ancient Witch's Staff"
+    },
+    "witchsstaffblood/name": {
+        "name": "Witch's Staff of Blood"
+    },
+    "witchsstaffdemonic/name": {
+        "name": "Demonic Witch's Staff"
+    },
+    "witchsstaffmoon/name": {
+        "name": "Witch's Staff of the Moon"
+    },
+    "witchsstaffsunshine/name": {
+        "name": "Witch's Staff of Sunshine"
+    },
+    "bloodmoonstaff/name": {
+        "name": "Bloodmoon Staff"
+    },
+    "ancientstaff/name": {
+        "name": "Ancient Staff"
+    },
+    "coppershield/name": {
+        "name": "Copper Shield"
+    },
+    "tinshield/name": {
+        "name": "Tin Shield"
+    },
+    "woodenshield/name": {
+        "name": "Wooden Shield"
+    },
+    "ironshield/name": {
+        "name": "Iron Shield"
+    },
+    "ironroundshield/name": {
+        "name": "Iron Round Shield"
+    },
+    "cobaltshield/name": {
+        "name": "Cobalt Shield"
+    },
+    "goldshield/name": {
+        "name": "Gold Shield"
+    },
+    "shieldofliberty/name": {
+        "name": "Shield of Liberty"
+    },
+    "shieldofglory/name": {
+        "name": "Shield of Glory"
+    },
+    "lantern/name": {
+        "name": "Lantern"
+    },
+    "lantern2/name": {
+        "name": "Lantern 2"
+    },
+    "lanternarcan/name": {
+        "name": "Arcan Lantern"
+    },
+    "cellobello/name": {
+        "name": "Cello Bello"
+    },
+    "lolipop/name": {
+        "name": "Lolipop"
+    },
+    "spoon/name": {
+        "name": "Spoon"
+    },
+    "danbo/name": {
+        "name": "Danbo"
+    },
+    "danboblue/name": {
+        "name": "Danbo"
+    },
+    "danbogreen/name": {
+        "name": "Danbo"
+    },
+    "danbored/name": {
+        "name": "Danbo"
+    },
+    "taekwondo/name": {
+        "name": "Taekwondo"
+    },
+    "skeletonskin/name": {
+        "name": "SkellyMcNelly"
+    },
+    "darkskeletonskin/name": {
+        "name": "SkellyMcSpooky"
+    },
+    "oldmanskin/name": {
+        "name": "Old Man's Skin"
+    },
+    "balloonblue/name": {
+        "name": "Blue Balloon"
+    },
+    "balloongreen/name": {
+        "name": "Green Balloon"
+    },
+    "balloonpink/name": {
+        "name": "Pink Balloon"
+    },
+    "balloonyellow/name": {
+        "name": "Yellow Balloon"
+    },
+    "balloonturquoise/name": {
+        "name": "Turquoise Balloon"
+    },
+    "balloonwhite/name": {
+        "name": "White Balloon"
+    },
+    "gun/name": {
+        "name": "Gun"
+    },
+    "pendant1/name": {
+        "name": "Pendant"
+    },
+    "greenpendant/name": {
+        "name": "Jade Pendant"
+    },
+    "pearlpendant/name": {
+        "name": "Pearl Pendant"
+    },
+    "berylpendant/name": {
+        "name": "Beryl Pendant"
+    },
+    "rubypendant/name": {
+        "name": "Ruby Pendant"
+    },
+    "emeraldpendant/name": {
+        "name": "Emerald Pendant"
+    },
+    "goldring/name": {
+        "name": "Gold Ring"
+    },
+    "goldring2/name": {
+        "name": "Slotted Gold Ring"
+    },
+    "silverring/name": {
+        "name": "Silver Ring"
+    },
+    "silverring2/name": {
+        "name": "Slotted Silver Ring"
+    },
+    "ring1/name": {
+        "name": "Emerald Ring"
+    },
+    "sproutring/name": {
+        "name": "Sprout Ring"
+    },
+    "pearlring/name": {
+        "name": "Pearl Ring"
+    },
+    "topazring/name": {
+        "name": "Topaz Ring"
+    },
+    "spiritring/name": {
+        "name": "Spirit Ring"
+    },
+    "essentialrage/name": {
+        "name": "Essential Rage"
+    },
+    "rubyring/name": {
+        "name": "Ruby Ring"
+    },
+    "sapphirering/name": {
+        "name": "Sapphire Ring"
+    },
+    "emeraldring/name": {
+        "name": "Emerald Ring"
+    },
+    "dolring/name": {
+        "name": "Fragmented Ring"
+    },
+    "diamondring/name": {
+        "name": "Diamond Ring"
+    },
+    "pytharring/name": {
+        "name": "Pythar Ring"
+    },
+    "nisocring/name": {
+        "name": "Nisoc Ring"
+    },
+    "flask/name": {
+        "name": "Flask"
+    },
+    "flask/description": {
+        "en": "A flask used to increment your health from one point to another. How much does it increment it by? +100 HP!",
+        "zh": "能把你的生命从一个点数提到另一个点数的药瓶。能提多少？+100 生命！"
+    },
+    "hotsauce/name": {
+        "name": "Hot Sauce"
+    },
+    "hotsauce/description": {
+        "en": "It's really weird why random mobs would be carrying this item. Like what could they possibly use this for?",
+        "zh": "真搞不懂为什么路边的怪物会带着这玩意儿，它们到底拿来干嘛？"
+    },
+    "cure/name": {
+        "name": "Antidote"
+    },
+    "cure/description": {
+        "en": "Are you poisoned? Have you been involved in a fight with a poisonous snake or venomous spider? Well this is the cure for you!",
+        "zh": "中毒了？跟毒蛇毒蜘蛛打了一架？解药在此！"
+    },
+    "manaflask/name": {
+        "name": "Mana Flask"
+    },
+    "manaflask/description": {
+        "en": "A refreshing drink for those a little bit low on mana! +35 MP!",
+        "zh": "给法力有点见底的人来一口清爽！+35 法力！"
+    },
+    "burger/name": {
+        "name": "Burger"
+    },
+    "burger/description": {
+        "en": "How did a burger make its way into a fantasy world? Who knows, but it's delicious! +200 HP!",
+        "zh": "汉堡是怎么混进奇幻世界的？谁知道呢，反正好吃！+200 生命！"
+    },
+    "bigflask/name": {
+        "name": "Big Flask"
+    },
+    "bigflask/description": {
+        "en": "It's like the other flask, except it's bigger, so obviously it must heal more! +250 HP!",
+        "zh": "跟另一种药瓶一样，只是更大，那肯定回得更多！+250 生命！"
+    },
+    "bigmanaflask/name": {
+        "name": "Big Mana Flask"
+    },
+    "bigmanaflask/description": {
+        "en": "For those seriously thirsty for some mana! +95 MP!",
+        "zh": "给渴求法力渴到不行的人！+95 法力！"
+    },
+    "firepotion/name": {
+        "name": "Fire Potion"
+    },
+    "firepotion/description": {
+        "en": "Feeling a little hot? Have you been burnt to a crisp and can't seem to shake off that burning sensation? The fire potion is the answer to your ailments!",
+        "zh": "觉得有点热？被烧得外焦里嫩，灼烧感怎么都甩不掉？火焰药水专治你这毛病！"
+    },
+    "smallemptyvial/name": {
+        "name": "Small Empty Vial"
+    },
+    "smallemptyvial/description": {
+        "en": "A relatively small vial used for storing any liquid really. You could probably put water in this and it'll be just fine.",
+        "zh": "比较小的瓶子，什么液体都能装。装水大概也没问题。"
+    },
+    "bigemptyvial/name": {
+        "name": "Big Empty Vial"
+    },
+    "bigemptyvial/description": {
+        "en": "A big vial used for storing any liquid really.",
+        "zh": "不小的瓶子，什么液体都能装。"
+    },
+    "largeemptyvial/name": {
+        "name": "Large Empty Vial"
+    },
+    "largeemptyvial/description": {
+        "en": "A large vial used for storing any liquid really.",
+        "zh": "很大的瓶子，什么液体都能装。"
+    },
+    "snowpotion/name": {
+        "name": "Snow Potion"
+    },
+    "snowpotion/description": {
+        "en": "A magical potion received by some weird monument. It temporarily prevents the player from taking damage from the cold.",
+        "zh": "某座怪石碑给的魔法药水，能让你暂时不受寒冷伤害。"
+    },
+    "royalazalea/name": {
+        "name": "Royal Azalea"
+    },
+    "blackpotion/name": {
+        "name": "Black Potion"
+    },
+    "blackpotion/description": {
+        "en": "This potion is not at all suspicious. Drink up, it's really yummy!",
+        "zh": "这瓶药水一点都不可疑。喝吧，可好喝了！"
+    },
+    "book/name": {
+        "name": "Book"
+    },
+    "cd/name": {
+        "name": "CD [Quest]"
+    },
+    "cd/description": {
+        "en": "A CD received by some dying soldier. Contains his last mixtape. I should probably get this to his wife or something.",
+        "zh": "一位垂死的士兵给的光盘，里面是他最后的歌单。大概该把它交给他妻子。"
+    },
+    "gold/name": {
+        "name": "Gold"
+    },
+    "gold/description": {
+        "en": "A very useful shiny metal that for some reason people like to exchange for goods.",
+        "zh": "一种很有用的闪亮金属，不知为何大家都爱拿它换东西。"
+    },
+    "token/name": {
+        "name": "Token"
+    },
+    "token/description": {
+        "en": "A special token that can be exchanged for special stuff at a special store somewhere special.",
+        "zh": "一枚特别的代币，可以在某个特别的地方的特别的店里换特别的东西。"
+    },
+    "banana/name": {
+        "name": "Banana"
+    },
+    "banana/description": {
+        "en": "A banana, a fruit that is yellow and long. It is a good source of potassium and fiber.",
+        "zh": "香蕉，又黄又长的水果，富含钾和膳食纤维。"
+    },
+    "watermelon/name": {
+        "name": "Watermelon"
+    },
+    "watermelon/description": {
+        "en": "A watermelon, I should probably cut this up before eating it.",
+        "zh": "西瓜，吃之前大概该先切开。"
+    },
+    "apple/name": {
+        "name": "Apple"
+    },
+    "apple/description": {
+        "en": "An apple, an excellent source of energy!",
+        "zh": "苹果，绝佳的能量来源！"
+    },
+    "orange/name": {
+        "name": "Orange"
+    },
+    "orange/description": {
+        "en": "It's funny, the name of the fruit is the same as the colour and its colour.",
+        "zh": "有意思，这水果的名字就是它的颜色，它的颜色也就是它的名字。"
+    },
+    "blueberry/name": {
+        "name": "Blueberry"
+    },
+    "blueberry/description": {
+        "en": "A blueberry, a fruit that is blue and round. It is a good source of antioxidants.",
+        "zh": "蓝莓，又蓝又圆的水果，富含抗氧化物。"
+    },
+    "shardt1/name": {
+        "name": "Shard - Tier 1"
+    },
+    "shardt1/description": {
+        "en": "Shards are items used to enchant equipments. Each tier represents the maximum attainable enchantment level and chance of enchanting succeeding.",
+        "zh": "碎片用来给装备附魔。阶数越高，能附到的最高等级和成功率就越高。"
+    },
+    "shardt2/name": {
+        "name": "Shard - Tier 2"
+    },
+    "shardt2/description": {
+        "en": "Shards are items used to enchant equipments. Each tier represents the maximum attainable enchantment level and chance of enchanting succeeding.",
+        "zh": "碎片用来给装备附魔。阶数越高，能附到的最高等级和成功率就越高。"
+    },
+    "shardt3/name": {
+        "name": "Shard - Tier 3"
+    },
+    "shardt3/description": {
+        "en": "Shards are items used to enchant equipments. Each tier represents the maximum attainable enchantment level and chance of enchanting succeeding.",
+        "zh": "碎片用来给装备附魔。阶数越高，能附到的最高等级和成功率就越高。"
+    },
+    "shardt4/name": {
+        "name": "Shard - Tier 4"
+    },
+    "shardt4/description": {
+        "en": "Shards are items used to enchant equipments. Each tier represents the maximum attainable enchantment level and chance of enchanting succeeding.",
+        "zh": "碎片用来给装备附魔。阶数越高，能附到的最高等级和成功率就越高。"
+    },
+    "shardt5/name": {
+        "name": "Shard - Tier 5"
+    },
+    "shardt5/description": {
+        "en": "Shards are items used to enchant equipments. Each tier represents the maximum attainable enchantment level and chance of enchanting succeeding.",
+        "zh": "碎片用来给装备附魔。阶数越高，能附到的最高等级和成功率就越高。"
+    },
+    "knife/name": {
+        "name": "Knife"
+    },
+    "knife/description": {
+        "en": "A versatile cutting tool that will primarily be used for fletching and stuff.",
+        "zh": "多功能切割工具，主要用来削箭之类的。"
+    },
+    "chisel/name": {
+        "name": "Chisel"
+    },
+    "chisel/description": {
+        "en": "A chisel used for crafting gems and stuff like that.",
+        "zh": "用来打磨宝石之类东西的凿子。"
+    },
+    "hammer/name": {
+        "name": "items:Hammer"
+    },
+    "hammer/description": {
+        "en": "This looks like a mystical hammer from some blacksmith or something.",
+        "zh": "看着像哪位铁匠的神秘锤子。"
+    },
+    "string/name": {
+        "name": "String"
+    },
+    "string/description": {
+        "en": "A piece of string, can probably be used to make things with it.",
+        "zh": "一段细绳，大概能拿来做点东西。"
+    },
+    "logs/name": {
+        "name": "Logs"
+    },
+    "logs/description": {
+        "en": "Ah yes, the classic logs. Looking at them I can see that they're made out of wood.",
+        "zh": "啊，经典的原木。仔细一看，它是木头做的。"
+    },
+    "palmlogs/name": {
+        "name": "Palm Logs"
+    },
+    "palmlogs/description": {
+        "en": "Funny enough, these logs are made out of palm wood. Which is not the same as the other kinds of wood.",
+        "zh": "有趣的是，这些原木是棕榈木做的，跟别的木头可不一样。"
+    },
+    "pinelogs/name": {
+        "name": "Pine Logs"
+    },
+    "pinelogs/description": {
+        "en": "I think I found these when I accidentally swung my axe at a tree repeatedly until it fell down.",
+        "zh": "好像是我不小心对着一棵树连砍几斧子，它倒了以后捡到的。"
+    },
+    "icelogs/name": {
+        "name": "Ice Logs"
+    },
+    "icelogs/description": {
+        "en": "These logs are made out of ice. They're very cold to the touch. No matter what, they will not thaw. I wonder what happens when you put it in fire.",
+        "zh": "这些原木是冰做的，摸起来冰凉，怎么都不会化。不知道扔进火里会怎样。"
+    },
+    "icepalmlogs/name": {
+        "name": "Ice Palm Logs"
+    },
+    "icepalmlogs/description": {
+        "en": "These logs are made out of ice and palm wood. They're very cold to the touch.",
+        "zh": "冰和棕榈木做成的原木，摸起来冰凉。"
+    },
+    "icepinelogs/name": {
+        "name": "Ice Pine Logs"
+    },
+    "icepinelogs/description": {
+        "en": "I think I found these when I accidentally swung my axe at a tree repeatedly until it fell down.",
+        "zh": "好像是我不小心对着一棵树连砍几斧子，它倒了以后捡到的。"
+    },
+    "aquasilliuslogs/name": {
+        "name": "Aquasillius Logs"
+    },
+    "aquasilliuslogs/description": {
+        "en": "Mystical logs found in the forests of Kaetram. Can be used to craft powerful bows, granted that you have the requirements I guess.",
+        "zh": "{Kaetram}森林里的神秘原木，能做出强力的弓，前提是你得够格。"
+    },
+    "alkythnlogs/name": {
+        "name": "Alkythn Logs"
+    },
+    "alkythnlogs/description": {
+        "en": "Mystical logs found in the forests of Kaetram. Can be used to craft powerful bows, granted that you have the requirements I guess.",
+        "zh": "{Kaetram}森林里的神秘原木，能做出强力的弓，前提是你得够格。"
+    },
+    "heliphatitlogs/name": {
+        "name": "Heliphatit Logs"
+    },
+    "heliphatitlogs/description": {
+        "en": "Mystical logs found in the forests of Kaetram. Can be used to craft powerful bows, granted that you have the requirements I guess.",
+        "zh": "{Kaetram}森林里的神秘原木，能做出强力的弓，前提是你得够格。"
+    },
+    "zoncillogs/name": {
+        "name": "Zoncil Logs"
+    },
+    "zoncillogs/description": {
+        "en": "Mystical logs found in the forests of Kaetram. Can be used to craft powerful bows, granted that you have the requirements I guess.",
+        "zh": "{Kaetram}森林里的神秘原木，能做出强力的弓，前提是你得够格。"
+    },
+    "zondullogs/name": {
+        "name": "Zondul Logs"
+    },
+    "zondullogs/description": {
+        "en": "Mystical logs found in the forests of Kaetram. Can be used to craft powerful bows, granted that you have the requirements I guess.",
+        "zh": "{Kaetram}森林里的神秘原木，能做出强力的弓，前提是你得够格。"
+    },
+    "bloodwoodlogs/name": {
+        "name": "Bloodwood Logs"
+    },
+    "bloodwoodlogs/description": {
+        "en": "It almost looks like they're crying blood.",
+        "zh": "看上去简直像在流血泪。"
+    },
+    "nisocore/name": {
+        "name": "Nisoc Ore"
+    },
+    "nisocore/description": {
+        "en": "An ancient rock forming in volcanic areas. Generally used for crafting pendants and rings, and perhaps other things.",
+        "zh": "火山地带形成的远古岩石，一般用来做项链和戒指，也许还有别的用处。"
+    },
+    "cinnabarore/name": {
+        "name": "Cinnabar Ore"
+    },
+    "cinnabarore/description": {
+        "en": "A red ore containing special metals. May be used for crafting of certain weapons.",
+        "zh": "含有特殊金属的红色矿石，可以用来打造某些武器。"
+    },
+    "pytharore/name": {
+        "name": "Pythar Ore"
+    },
+    "pytharore/description": {
+        "en": "A purple crystal with magical properties.",
+        "zh": "带有魔力的紫色晶体。"
+    },
+    "goldnugget/name": {
+        "name": "Gold Nugget"
+    },
+    "goldnugget/description": {
+        "en": "A piece of pure gold. For some reason it still has to be processed before it can be used.",
+        "zh": "一块纯金。但不知为什么，还得加工一下才能用。"
+    },
+    "iboore/name": {
+        "name": "Ibo Ore"
+    },
+    "iboore/description": {
+        "en": "A peculiar ore. Its uses are not well understood, perhaps with further research it can be used for something.",
+        "zh": "一种古怪的矿石，用途还不清楚，也许多研究研究就能派上用场。"
+    },
+    "moonrockore/name": {
+        "name": "Space Rock"
+    },
+    "moonrockore/description": {
+        "en": "Part of an Astroid that fell from the sky 172,000 Earthling years ago. Must be special!",
+        "zh": "17.2 万地球年前从天而降的小行星碎片，肯定很特别！"
+    },
+    "bead/name": {
+        "name": "Magic Bead"
+    },
+    "bead/description": {
+        "en": "A bead that emanates magical properties. Can be used in conjunction with other items to create magical items.",
+        "zh": "散发魔力的珠子，和别的东西一起能做出魔法物品。"
+    },
+    "lightningbead/name": {
+        "name": "Lightning Bead"
+    },
+    "lightningbead/description": {
+        "en": "A magical bead imbued with lightning properties. Can be used to craft magical items.",
+        "zh": "注入了闪电之力的魔法珠，可以制作魔法物品。"
+    },
+    "naturebead/name": {
+        "name": "Magic Bead"
+    },
+    "naturebead/description": {
+        "en": "A magical bead imbued with the power of nature. Can be used to craft magical items.",
+        "zh": "注入了自然之力的魔法珠，可以制作魔法物品。"
+    },
+    "firebead/name": {
+        "name": "Magic Bead"
+    },
+    "firebead/description": {
+        "en": "A magical bead imbued with fire. Can be used to craft magical items.",
+        "zh": "注入了火焰之力的魔法珠，可以制作魔法物品。"
+    },
+    "icebead/name": {
+        "name": "Magic Bead"
+    },
+    "icebead/description": {
+        "en": "A strong magical bead perpetually frozen. Can be used to craft magical items.",
+        "zh": "永远冰封的强力魔法珠，可以制作魔法物品。"
+    },
+    "stick/name": {
+        "name": "Shaft"
+    },
+    "stick/description": {
+        "en": "A stick. It's a stick. What else do you want me to say about it? You can probably use it to craft stuff now that it has been added in the game.",
+        "zh": "一根木棍。就是木棍。你还想让我说什么？反正现在游戏里加了它，应该能拿来做点东西。"
+    },
+    "feather/name": {
+        "name": "Feather"
+    },
+    "feather/description": {
+        "en": "A feather, I think it came off of a bird or something. You could make arrows with this thing.",
+        "zh": "一根羽毛，大概是从鸟身上掉的。可以拿来做箭。"
+    },
+    "candykey/name": {
+        "name": "Candy Key"
+    },
+    "candykey/description": {
+        "en": "A key that allows entrance into Santa's secret chamber. Crumbles upon entering.",
+        "zh": "能进入圣诞老人密室的钥匙，用一次就碎。"
+    },
+    "speedpotion/name": {
+        "name": "Speed Potion"
+    },
+    "speedpotion/description": {
+        "en": "Drinking this will probably speed up your attack rate for a short period of time. I think.",
+        "zh": "喝了它大概能短时间加快攻击速度，我猜。"
+    },
+    "accuracypotion/name": {
+        "name": "Accuracy Potion"
+    },
+    "accuracypotion/description": {
+        "en": "If there's one thing I know is that potions in this world are always sketchy and do something else from what their name implies. I hope that's not the case here.",
+        "zh": "我只知道这个世界的药水都不太靠谱，效果总跟名字对不上。希望这瓶不会。"
+    },
+    "defensepotion/name": {
+        "name": "Defence Potion"
+    },
+    "defensepotion/description": {
+        "en": "Drinking this will make give you some serious defense for a short period of time.",
+        "zh": "喝了它，短时间内会变得相当扛打。"
+    },
+    "strengthpotion/name": {
+        "name": "Strength Potion"
+    },
+    "strengthpotion/description": {
+        "en": "Do you wanna partake in maximum damage contests? This potion is probably your best friend.",
+        "zh": "想参加最高伤害大赛吗？这瓶药水就是你最好的朋友。"
+    },
+    "beermug/name": {
+        "name": "Beer"
+    },
+    "beermug/description": {
+        "en": "Nothing is quite as refreshing as a beer, though this may potentially inhibit your accuracy for a wee bit.",
+        "zh": "没有什么比啤酒更爽快了，不过可能会让你一时准头不太行。"
+    },
+    "clamobject/name": {
+        "name": "items:Clam"
+    },
+    "clamobject/description": {
+        "en": "It has a hard outer shell but I bet it's yummy inside.",
+        "zh": "外壳很硬，但里面肯定很好吃。"
+    },
+    "clamchowder/name": {
+        "name": "Clam Chowder"
+    },
+    "clamchowder/description": {
+        "en": "A delicious soup made from clams. It's a bit salty though.",
+        "zh": "用蛤蜊做的美味浓汤，就是有点咸。"
+    },
+    "rawshrimp/name": {
+        "name": "Raw Shrimp"
+    },
+    "rawshrimp/description": {
+        "en": "Maybe if I cook this it'll become something actually edible.",
+        "zh": "煮熟了也许就真的能吃了。"
+    },
+    "cookedshrimp/name": {
+        "name": "Cooked Shrimp"
+    },
+    "cookedshrimp/description": {
+        "en": "A singular cooked shrimp, alone and dead. But still delicious.",
+        "zh": "孤零零的一只熟虾，死透了，但还是很好吃。"
+    },
+    "jellyfish/name": {
+        "name": "Jellyfish"
+    },
+    "jellyfish/description": {
+        "en": "Did you know that jellyfish don't actually have a brain. So don't feel so bad about yourself!",
+        "zh": "你知道水母其实没有脑子吗？所以别太难过！"
+    },
+    "jellyfishsmoothie/name": {
+        "name": "Jellyfish Smoothie"
+    },
+    "jellyfishsmoothie/description": {
+        "en": "I can't believe someone would actually think up to create something like this.",
+        "zh": "真不敢相信居然有人能想出这种东西。"
+    },
+    "kelp/name": {
+        "name": "Kelp"
+    },
+    "kelp/description": {
+        "en": "Kelp is a type of seaweed that grows in water. It's pretty tasty when combined with other stuff.",
+        "zh": "长在水里的海藻，和别的东西搭着吃挺香。"
+    },
+    "seed/name": {
+        "name": "Seed"
+    },
+    "seed/description": {
+        "en": "A seed that is used to plant things.",
+        "zh": "用来种东西的种子。"
+    },
+    "rawbeef/name": {
+        "name": "Raw Beef"
+    },
+    "rawbeef/description": {
+        "en": "A piece of raw beef. It's probably not the best idea to eat it raw.",
+        "zh": "一块生牛肉，生吃大概不是个好主意。"
+    },
+    "rawtuna/name": {
+        "name": "Raw Tuna"
+    },
+    "rawtuna/description": {
+        "en": "A fish that is commonly found in water. It's pretty tasty when cooked.",
+        "zh": "水里很常见的鱼，煮熟了挺好吃。"
+    },
+    "tunasushi/name": {
+        "name": "Tuna Sushi"
+    },
+    "tunasushi/description": {
+        "en": "A delicious sushi made from tuna. Probably the best in-game food at the moment, or not, who knows, I'm just a piece of text.",
+        "zh": "金枪鱼做的美味寿司，大概是目前游戏里最好吃的东西。也可能不是，谁知道呢，我只是一段文字。"
+    },
+    "seaweedroll/name": {
+        "name": "Seaweed Roll"
+    },
+    "seaweedroll/description": {
+        "en": "A tasty seaweed roll filled with a variety of fresh ingredients. A popular choice for sushi lovers.",
+        "zh": "包着各种新鲜食材的海苔卷，寿司爱好者的心头好。"
+    },
+    "barley/name": {
+        "name": "Barley"
+    },
+    "barley/description": {
+        "en": "It's a fruit, no it's a sald, no it's a grain. You can probably use it to make bread or something like that.",
+        "zh": "它是水果，不对是沙拉，不对是谷物。大概能拿来做面包之类的。"
+    },
+    "horseradish/name": {
+        "name": "Horseraddish"
+    },
+    "horseradish/description": {
+        "en": "A horse's raddish, I think. I don't know, I'm not a botanist, I'm just a text prompt.",
+        "zh": "大概就是很辣的根。我也不清楚，我不是植物学家，我只是一段说明文字。"
+    },
+    "blackberry/name": {
+        "name": "Blackberry"
+    },
+    "blackberry/description": {
+        "en": "A berry that grows on bushes. It's pretty tasty when cooked.",
+        "zh": "长在灌木上的莓果，煮熟了挺好吃。"
+    },
+    "borth/name": {
+        "name": "Borth"
+    },
+    "borth/description": {
+        "en": "A nice yummy warm and nice smelling... I really don't know what it is.",
+        "zh": "热乎乎、香喷喷的一份……我真不知道这是什么。"
+    },
+    "bronzebar/name": {
+        "name": "Bronze Bar"
+    },
+    "bronzebar/description": {
+        "en": "A bar of bronze. It's pretty heavy.",
+        "zh": "一块青铜锭，挺沉的。"
+    },
+    "bronzeore/name": {
+        "name": "Bronze Ore"
+    },
+    "bronzeore/description": {
+        "en": "A piece of bronze ore. It's pretty heavy.",
+        "zh": "一块青铜矿石，挺沉的。"
+    },
+    "bucket/name": {
+        "name": "Bucket"
+    },
+    "bucket/description": {
+        "en": "A bucket, you can use it to put a variety of liquids in it.",
+        "zh": "一只桶，能装各种液体。"
+    },
+    "cake/name": {
+        "name": "Cake"
+    },
+    "cake/description": {
+        "en": "A delicious cake. It's pretty tasty.",
+        "zh": "一块美味的蛋糕，挺好吃的。"
+    },
+    "cheese/name": {
+        "name": "Cheese"
+    },
+    "cheese/description": {
+        "en": "A piece of cheese. I think it came from milk.",
+        "zh": "一块奶酪，我猜是牛奶变的。"
+    },
+    "leaf/name": {
+        "name": "Leaf"
+    },
+    "leaf/description": {
+        "en": "A piece of cheese. I think it came from milk.",
+        "zh": "一块奶酪，我猜是牛奶变的。"
+    },
+    "cilantro/name": {
+        "name": "Cilantro"
+    },
+    "cilantro/description": {
+        "en": "A leafy herb that is commonly used in Mexican cuisine. It's pretty tasty when cooked.",
+        "zh": "一种叶子香草，做菜常用。好吃不好吃，两派人能吵一天。"
+    },
+    "cloudberry/name": {
+        "name": "Cloudberry"
+    },
+    "cloudberry/description": {
+        "en": "A berry that grows on bushes. It's pretty tasty when cooked.",
+        "zh": "长在灌木上的莓果，煮熟了挺好吃。"
+    },
+    "rawchicken/name": {
+        "name": "Raw Chicken"
+    },
+    "rawchicken/description": {
+        "en": "I think I should cook this before I eat it.",
+        "zh": "我觉得吃之前应该先煮熟。"
+    },
+    "cookedchicken/name": {
+        "name": "Cooked Chicken"
+    },
+    "cookedchicken/description": {
+        "en": "A delicious piece of chicken. It's pretty tasty.",
+        "zh": "一块美味的鸡肉，挺好吃的。"
+    },
+    "cookedbeef/name": {
+        "name": "Cooked Beef"
+    },
+    "cookedbeef/description": {
+        "en": "A scrumptious piece of beef. You can eat it and it'll heal you.",
+        "zh": "一块香喷喷的牛肉，吃了能回血。"
+    },
+    "rawpork/name": {
+        "name": "Raw Pork"
+    },
+    "rawpork/description": {
+        "en": "I think I should cook this before I eat it.",
+        "zh": "我觉得吃之前应该先煮熟。"
+    },
+    "cookedpork/name": {
+        "name": "Cooked Pork"
+    },
+    "cookedpork/description": {
+        "en": "A delicious piece of pork. It's pretty tasty.",
+        "zh": "一块美味的猪肉，挺好吃的。"
+    },
+    "rawsausage/name": {
+        "name": "Raw Sausage"
+    },
+    "rawsausage/description": {
+        "en": "I think I should cook this before I eat it.",
+        "zh": "我觉得吃之前应该先煮熟。"
+    },
+    "cookedsausage/name": {
+        "name": "Cooked Sausage"
+    },
+    "cookedsausage/description": {
+        "en": "A delicious sausage. It's pretty tasty.",
+        "zh": "一根美味的香肠，挺好吃的。"
+    },
+    "corn/name": {
+        "name": "Corn"
+    },
+    "corn/description": {
+        "en": "It's corn, and it's on a cob.",
+        "zh": "玉米，还是带棒的。"
+    },
+    "egg/name": {
+        "name": "Egg"
+    },
+    "egg/description": {
+        "en": "A wonderful sorta round egg, it came from a chicken, I think.",
+        "zh": "一颗漂亮的、差不多圆的蛋，我猜是鸡下的。"
+    },
+    "gooseberry/name": {
+        "name": "Gooseberry"
+    },
+    "gooseberry/description": {
+        "en": "A berry that grows on bushes. It's pretty tasty when cooked.",
+        "zh": "长在灌木上的莓果，煮熟了挺好吃。"
+    },
+    "ironbar/name": {
+        "name": "Iron Bar"
+    },
+    "ironbar/description": {
+        "en": "A bar of iron. It's pretty heavy.",
+        "zh": "一块铁锭，挺沉的。"
+    },
+    "mango/name": {
+        "name": "Mango"
+    },
+    "mango/description": {
+        "en": "A mango, it's a fruit and it's edible",
+        "zh": "芒果，是水果，能吃。"
+    },
+    "milkbottle/name": {
+        "name": "Milk Bottle"
+    },
+    "milkbottle/description": {
+        "en": "A bottle of milk. It's pretty tasty when cooked.",
+        "zh": "一瓶牛奶，热一热挺好喝。"
+    },
+    "mulberry/name": {
+        "name": "Mulberry"
+    },
+    "mulberry/description": {
+        "en": "A berry that grows on or in bushes.",
+        "zh": "长在灌木上或者灌木里的莓果。"
+    },
+    "oat/name": {
+        "name": "Oat"
+    },
+    "oat/description": {
+        "en": "A grain that is commonly used in bread.",
+        "zh": "做面包常用的谷物。"
+    },
+    "peach/name": {
+        "name": "Peach"
+    },
+    "peach/description": {
+        "en": "A peach, it's a fruit and it's edible",
+        "zh": "桃子，是水果，能吃。"
+    },
+    "pineapple/name": {
+        "name": "Pineapple"
+    },
+    "pineapple/description": {
+        "en": "A pineapple, it's a fruit and it's edible",
+        "zh": "菠萝，是水果，能吃。"
+    },
+    "plum/name": {
+        "name": "Plum"
+    },
+    "plum/description": {
+        "en": "A plum, it's a fruit and it's edible",
+        "zh": "李子，是水果，能吃。"
+    },
+    "quinoa/name": {
+        "name": "Quinoa"
+    },
+    "quinoa/description": {
+        "en": "Hello this is the developer, I really don't know what this is even used in so I can't come up with a witty description.",
+        "zh": "你好，我是开发者。我真不知道这东西有什么用，所以想不出好笑的说明。"
+    },
+    "raspberry/name": {
+        "name": "Raspberry"
+    },
+    "raspberry/description": {
+        "en": "A berry that grows on or around bushes..",
+        "zh": "长在灌木上或者灌木附近的莓果……"
+    },
+    "kiwi/name": {
+        "name": "Kiwi"
+    },
+    "kiwi/description": {
+        "en": "A fruit that grows on or around bushes..",
+        "zh": "长在灌木上或者灌木附近的水果……"
+    },
+    "rock/name": {
+        "name": "Rock"
+    },
+    "rock/description": {
+        "en": "A rock, it's a rock. What more do you want me to say.",
+        "zh": "石头。就是石头。你还想让我说什么？"
+    },
+    "rice/name": {
+        "name": "Rice"
+    },
+    "rice/description": {
+        "en": "You can eat this after you cook it for a bit.",
+        "zh": "煮一会儿就能吃了。"
+    },
+    "mustardplant/name": {
+        "name": "Mustard"
+    },
+    "mustardplant/description": {
+        "en": "A plant found throughout the kingdom of Kaetram. Might be good for some ingredients.",
+        "zh": "{Kaetram}各地都能见到的植物，也许是不错的配料。"
+    },
+    "cuminplant/name": {
+        "name": "Cumin"
+    },
+    "cuminplant/description": {
+        "en": "A herb used in certain cooking recipes. Not sure I'm just a description.",
+        "zh": "某些菜谱会用到的香料。不太确定，我只是段说明。"
+    },
+    "paprika/name": {
+        "name": "Paprika"
+    },
+    "paprika/description": {
+        "en": "A very nice vegetable used in very nice condiments.",
+        "zh": "很棒的蔬菜，能做很棒的调料。"
+    },
+    "dandelion/name": {
+        "name": "Dandelion"
+    },
+    "dandelion/description": {
+        "en": "A cute little yellow plant that grows in the grass. Or on tree stumps.",
+        "zh": "长在草地里的可爱小黄花，树桩上也有。"
+    },
+    "strawberry/name": {
+        "name": "Strawberry"
+    },
+    "strawberry/description": {
+        "en": "A berry that grows on bushes.",
+        "zh": "长在灌木上的莓果。"
+    },
+    "copperbar/name": {
+        "name": "Copper Bar"
+    },
+    "copperbar/description": {
+        "en": "A bar of copper. It's pretty heavy.",
+        "zh": "一块铜锭，挺沉的。"
+    },
+    "tinbar/name": {
+        "name": "Tin Bar"
+    },
+    "tinbar/description": {
+        "en": "A bar of tin. It's pretty heavy.",
+        "zh": "一块锡锭，挺沉的。"
+    },
+    "goldbar/name": {
+        "name": "Gold Bar"
+    },
+    "goldbar/description": {
+        "en": "A bar of gold. It's pretty heavy and shiny.",
+        "zh": "一块金锭，又沉又闪。"
+    },
+    "tofu/name": {
+        "name": "Tofu"
+    },
+    "tofu/description": {
+        "en": "A block of tofu. I don't know what to do with this, I'm not vegan.",
+        "zh": "一块豆腐。我不吃素，不知道该拿它怎么办。"
+    },
+    "tomato/name": {
+        "name": "items:Tomato"
+    },
+    "tomato/description": {
+        "en": "A tomato, it's a fruit and it's edible. Yes it's a fruit get over it.",
+        "zh": "番茄，是水果，能吃。对，就是水果，接受现实吧。"
+    },
+    "onion/name": {
+        "name": "Onion"
+    },
+    "onion/description": {
+        "en": "An onion, it has layers, like an ogre.",
+        "zh": "洋葱，一层又一层，就像食人魔。"
+    },
+    "potato/name": {
+        "name": "Potato"
+    },
+    "potato/description": {
+        "en": "A potato, it's a vegetable and it's edible, though cooking it might be better.",
+        "zh": "土豆，是蔬菜，能吃，不过煮熟了大概更好。"
+    },
+    "chilli/name": {
+        "name": "Chilli"
+    },
+    "chilli/description": {
+        "en": "A chilli pepper, it's hot so be careful.",
+        "zh": "辣椒，很辣，小心点。"
+    },
+    "waterbucket/name": {
+        "name": "Water Bucket"
+    },
+    "waterbucket/description": {
+        "en": "A bucket of water. You can use it to cook stuff with it.",
+        "zh": "一桶水，做饭用得上。"
+    },
+    "bowlsmall/name": {
+        "name": "Small Bowl"
+    },
+    "bowlsmall/description": {
+        "en": "A small bowl. Can be used to cook stuff in it.",
+        "zh": "一只小碗，能拿来煮东西。"
+    },
+    "bowlmedium/name": {
+        "name": "Medium Bowl"
+    },
+    "bowlmedium/description": {
+        "en": "A medium bowl. Can be used to cook stuff in it.",
+        "zh": "一只中碗，能拿来煮东西。"
+    },
+    "copperore/name": {
+        "name": "items:Copper Ore"
+    },
+    "copperore/description": {
+        "en": "A piece of copper ore. It's pretty heavy.",
+        "zh": "一块铜矿石，挺沉的。"
+    },
+    "tinore/name": {
+        "name": "items:Tin Ore"
+    },
+    "tinore/description": {
+        "en": "A piece of tin ore.",
+        "zh": "一块锡矿石。"
+    },
+    "ironore/name": {
+        "name": "items:Iron Ore"
+    },
+    "ironore/description": {
+        "en": "A piece of iron ore.",
+        "zh": "一块铁矿石。"
+    },
+    "goldore/name": {
+        "name": "items:Gold Ore"
+    },
+    "goldore/description": {
+        "en": "A piece of gold ore. It's pretty heavy.",
+        "zh": "一块金矿石，挺沉的。"
+    },
+    "coal/name": {
+        "name": "items:Coal"
+    },
+    "coal/description": {
+        "en": "A piece of coal. You can use it smelt ores.",
+        "zh": "一块煤，熔炼矿石用得上。"
+    },
+    "topaz/name": {
+        "name": "Topaz"
+    },
+    "topaz/description": {
+        "en": "A topaz gemstome, it's quite pretty.",
+        "zh": "一颗黄玉，挺漂亮的。"
+    },
+    "beryl/name": {
+        "name": "Beryl"
+    },
+    "beryl/description": {
+        "en": "Beryl gemstone, it's quite pretty.",
+        "zh": "一颗绿柱石，挺漂亮的。"
+    },
+    "lapislazuli/name": {
+        "name": "Lapis Lazuli"
+    },
+    "lapislazuli/description": {
+        "en": "A semi-precious stone, it's quite pretty.",
+        "zh": "半宝石的一种，挺漂亮的。"
+    },
+    "citrine/name": {
+        "name": "Citrine"
+    },
+    "citrine/description": {
+        "en": "It's rather shiny and nice to hold.",
+        "zh": "亮晶晶的，握在手里很舒服。"
+    },
+    "taaffeite/name": {
+        "name": "Taaffeite"
+    },
+    "taaffeite/description": {
+        "en": "A nice purple gemstone that is somewhat valuable I guess.",
+        "zh": "一颗好看的紫色宝石，应该值点钱吧。"
+    },
+    "ruby/name": {
+        "name": "Ruby"
+    },
+    "ruby/description": {
+        "en": "A very nice gemstone that can be used to made rings or pendants.",
+        "zh": "很棒的宝石，能做戒指或者项链。"
+    },
+    "rubygem/name": {
+        "name": "Ruby Gem"
+    },
+    "rubygem/description": {
+        "en": "A nicely chiseled piece of rock that can actually be used to make fancy things with..",
+        "zh": "精心打磨过的石头，这下真能做出好东西了。"
+    },
+    "peridot/name": {
+        "name": "Peridot"
+    },
+    "peridot/description": {
+        "en": "A nice green gemstone that is somewhat valuable I guess.",
+        "zh": "一颗好看的绿色宝石，应该值点钱吧。"
+    },
+    "opal/name": {
+        "name": "Opal"
+    },
+    "opal/description": {
+        "en": "A nice gemstone that is somewhat valuable I guess.",
+        "zh": "一颗好看的宝石，应该值点钱吧。"
+    },
+    "emerald/name": {
+        "name": "Emerald"
+    },
+    "emerald/description": {
+        "en": "A very nice gemstone that can be used to made rings or pendants.",
+        "zh": "很棒的宝石，能做戒指或者项链。"
+    },
+    "amethyst/name": {
+        "name": "Amethyst"
+    },
+    "amethyst/description": {
+        "en": "A nice purple gemstone that is somewhat valuable I guess.",
+        "zh": "一颗好看的紫色宝石，应该值点钱吧。"
+    },
+    "bluelily/name": {
+        "name": "Blue Lily"
+    },
+    "bluelily/description": {
+        "en": "A blue lily, a flower that can be used for crafting stuff.",
+        "zh": "蓝百合，可以拿来做东西的花。"
+    },
+    "stew/name": {
+        "name": "Tomato Stew"
+    },
+    "stew/description": {
+        "en": "A stew composed of tomato, mushrooms, and a bowl.",
+        "zh": "用番茄、蘑菇和一只碗做成的炖菜。"
+    },
+    "stew2/name": {
+        "name": "Corn Stew"
+    },
+    "stew2/description": {
+        "en": "A very filling stew, possibly the best stew currently available.",
+        "zh": "非常顶饱的炖菜，可能是目前最好的一款。"
+    },
+    "mushroom1/name": {
+        "name": "Shiitake"
+    },
+    "mushroom1/description": {
+        "en": "A mushroom that can be used for cooking.",
+        "zh": "可以拿来做菜的蘑菇。"
+    },
+    "mushroom2/name": {
+        "name": "Russula"
+    },
+    "mushroom2/description": {
+        "en": "A mushroom that can be used for cooking.",
+        "zh": "可以拿来做菜的蘑菇。"
+    },
+    "mushroom3/name": {
+        "name": "Kuriositas"
+    },
+    "mushroom3/description": {
+        "en": "A mushroom that can be used for cooking.",
+        "zh": "可以拿来做菜的蘑菇。"
+    },
+    "mushroom4/name": {
+        "name": "Matsutake"
+    },
+    "mushroom4/description": {
+        "en": "A mushroom that can be used for cooking.",
+        "zh": "可以拿来做菜的蘑菇。"
+    },
+    "mushroom5/name": {
+        "name": "Cortinarius"
+    },
+    "mushroom5/description": {
+        "en": "A mushroom that can be used for cooking.",
+        "zh": "可以拿来做菜的蘑菇。"
+    },
+    "mushroom6/name": {
+        "name": "Violet Cort"
+    },
+    "mushroom6/description": {
+        "en": "A mushroom that can be used for cooking.",
+        "zh": "可以拿来做菜的蘑菇。"
+    },
+    "hilt1/name": {
+        "name": "Hilt"
+    },
+    "hilt1/description": {
+        "en": "May be used with certain metals to produce a sword.",
+        "zh": "配上某些金属，也许能做成一把剑。"
+    },
+    "hilt2/name": {
+        "name": "Hilt"
+    },
+    "hilt2/description": {
+        "en": "May be used with certain metals to produce a sword.",
+        "zh": "配上某些金属，也许能做成一把剑。"
+    },
+    "ratpet/name": {
+        "name": "Rat Pet"
+    },
+    "ratpet/description": {
+        "en": "A little cute rat that follows you around.",
+        "zh": "一只跟着你跑的可爱小老鼠。"
+    },
+    "rathatpet/name": {
+        "name": "Rat Hat Pet"
+    },
+    "rathatpet/description": {
+        "en": "A little cute rat with a little cute hat that follows you around.",
+        "zh": "一只跟着你跑、戴着可爱小帽子的可爱小老鼠。"
+    },
+    "ratballoonpet/name": {
+        "name": "Rat Balloon Pet"
+    },
+    "ratballoonpet/description": {
+        "en": "A cute little rat tied to a balloon... Wait what?",
+        "zh": "一只绑在气球上的可爱小老鼠……等等，什么？"
+    },
+    "arcanahypercube/name": {
+        "name": "Arcan Hypercube"
+    },
+    "arcanahypercube/description": {
+        "en": "Yoo why we going so frickin fast?",
+        "zh": "哇哦，我们怎么跑得这么快？"
+    },
+    "ettispinefruit/name": {
+        "name": "Etti Spine Fruit"
+    },
+    "ettispinefruit/description": {
+        "en": "Kinda looks like a tasty noodle... for sociopaths.",
+        "zh": "看着像好吃的面条……如果你口味够怪的话。"
+    },
+    "galaxylilies/name": {
+        "name": "Galaxy Lilies"
+    },
+    "galaxylilies/description": {
+        "en": "They say that galaxies exsist everywhere looks like you found one on the ground, how careless.",
+        "zh": "据说银河无处不在，看来你在地上捡到了一个，谁这么粗心。"
+    },
+    "godscroissant/name": {
+        "name": "God's Croissant"
+    },
+    "godscroissant/description": {
+        "en": "Said to have the most heavenly taste in nature. Unfortunately it is very poisonous.",
+        "zh": "据说有着自然界最美妙的味道，可惜有剧毒。"
+    },
+    "stellarcluster/name": {
+        "name": "Stellar Cluster"
+    },
+    "stellarcluster/description": {
+        "en": "They say this is formed by an odd mutation from the over exposure to the sun, it's quite impressive",
+        "zh": "据说是晒太阳晒过头产生的奇怪变异，挺震撼的。"
+    },
+    "harmoniccrossband/name": {
+        "name": "Harmonic Crossband"
+    },
+    "harmoniccrossband/description": {
+        "en": "They say the only peace that can be found is by throwing everything away... don't do it.",
+        "zh": "据说抛下一切才能得到安宁……别照做。"
+    },
+    "livinganchorroot/name": {
+        "name": "Living Anchor Root"
+    },
+    "livinganchorroot/description": {
+        "en": "By far the heaviest plant you will ever try to take. It must be asked if it's worth it to carry it around.",
+        "zh": "你这辈子想搬走的最重的植物。值不值得背着它走，得好好想想。"
+    },
+    "manaberry/name": {
+        "name": "Mana Berry"
+    },
+    "manaberry/description": {
+        "en": "I heard a story about a wizard that killed an entire town just to taste one. Too bad he slipped on his tunic and died before he could eat it.",
+        "zh": "听说有个巫师为了尝一口屠了整座镇子，可惜踩到自己的袍子摔死了，没吃上。"
+    },
+    "nexuscross/name": {
+        "name": "Nexus Cross"
+    },
+    "nexuscross/description": {
+        "en": "Legend says that if buried with the dead their souls will ascend to godhood. What a crock",
+        "zh": "传说把它和死者同葬，灵魂就能升格成神。真能扯。"
+    },
+    "orchardsbane/name": {
+        "name": "Orchard's Bane"
+    },
+    "orchardsbane/description": {
+        "en": "If found in one's orchard be warry as either it is your crop's life or the first witness to the cursed weed.",
+        "zh": "如果果园里长出了它，要小心：它不是来要庄稼的命，就是这场诅咒的第一个见证。"
+    },
+    "wartberries/name": {
+        "name": "Wart Berries"
+    },
+    "wartberries/description": {
+        "en": "If observed please seek medical attention as soon as possible. Can never be too careful.",
+        "zh": "看到它请尽快就医，小心点总没错。"
+    },
+    "zephyrsgaleblade/name": {
+        "name": "Zephyr's Gale Blade"
+    },
+    "zephyrsgaleblade/description": {
+        "en": "Much like its name sake, you can never quite control its form, but it's lovely to be in the presence of.",
+        "zh": "就像它名字里的风，形状永远捉摸不定，但待在它旁边很舒服。"
+    },
+    "arrow/name": {
+        "name": "Arrow"
+    },
+    "firearrow/name": {
+        "name": "Fire Arrow"
+    },
+    "poisonarrow/name": {
+        "name": "Poison Arrow"
+    },
+    "lightningarrow/name": {
+        "name": "Lightning Arrow"
+    },
+    "icearrow/name": {
+        "name": "Ice Arrow"
+    },
+    "nisocarrow/name": {
+        "name": "Nisoc Arrow"
+    },
+    "cinnabararrow/name": {
+        "name": "Cinnabar Arrow"
+    },
+    "pythararrow/name": {
+        "name": "Pythar Arrow"
+    },
+    "iboarrow/name": {
+        "name": "Ibo Arrow"
+    }
+}

@@ -18,7 +18,7 @@ export default abstract class WebSocket {
      */
 
     public httpResponse(response: HttpResponse, _request: HttpRequest): void {
-        response.end('This is server, why are you here?');
+        response.end('This is the game server.');
     }
 
     /**

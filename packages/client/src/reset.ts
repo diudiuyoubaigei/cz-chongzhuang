@@ -18,7 +18,7 @@ export default class Main {
     public constructor() {
         // If we don't have tokens we don't do anything.
         if (!this.token || !this.id) {
-            this.setValidation('validation-error', 'Invalid reset link.');
+            this.setValidation('validation-error', '重置链接无效。');
             return;
         }
 
@@ -38,25 +38,25 @@ export default class Main {
 
         // Check if the password is empty.
         if (password.length === 0) {
-            this.setValidation('validation-error', 'Password cannot be empty.');
+            this.setValidation('validation-error', '密码不能为空。');
             return;
         }
 
         // Check that the password is at least 3 characters long.
         if (password.length < 3) {
-            this.setValidation('validation-error', 'Password must be at least 3 characters long.');
+            this.setValidation('validation-error', '密码至少要 3 个字符。');
             return;
         }
 
         // Check that the password is no longer than 64 characters long.
         if (password.length > 64) {
-            this.setValidation('validation-error', 'Password cannot be longer than 64 characters.');
+            this.setValidation('validation-error', '密码不能超过 64 个字符。');
             return;
         }
 
         // Check if the passwords match.
         if (password !== passwordConfirm) {
-            this.setValidation('validation-error', 'Passwords do not match.');
+            this.setValidation('validation-error', '两次输入的密码不一致。');
             return;
         }
 
@@ -74,22 +74,15 @@ export default class Main {
         }).catch(() => null);
 
         // If we didn't get a response, we don't do anything.
-        if (!response)
-            return this.setValidation(
-                'validation-error',
-                'Something went wrong. Please try again later.'
-            );
+        if (!response) return this.setValidation('validation-error', '出错了，请稍后再试。');
 
         let json = await response.json();
 
         // Generic response error.
         if (json?.status !== 'success')
-            return this.setValidation(
-                'validation-error',
-                'Your password reset link has expired. Please try again.'
-            );
+            return this.setValidation('validation-error', '重置链接已过期，请重新申请。');
 
-        this.setValidation('status', 'Password reset successfully, redirecting in 5 seconds...');
+        this.setValidation('status', '密码已重置，5 秒后跳转……');
 
         // Redirect to the login page after 5 seconds.
         setTimeout(() => (window.location.href = '/'), 5000);

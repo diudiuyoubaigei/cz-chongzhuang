@@ -1,0 +1,97 @@
+{
+    "name": {
+        "name": "Anvil's Echoes"
+    },
+    "description": {
+        "en": "The local blacksmith has lost his hammer and needs your help.|Seriously, he was just using it and now it's gone. I'm sure he'll be offering you a very nice reward for it if you help him out. Just go talk to him, he should be located somewhere in Mudwich, like right in the centre or something.",
+        "zh": "当地铁匠丢了锤子，需要你的帮助。|真的，他刚刚还在用，转眼就不见了。帮了他，他肯定会好好谢你。去找他聊聊吧，他应该就在{Mudwich}，大概在正中间那一带。"
+    },
+    "rewards/0": {
+        "en": "Blacksmith's Boots",
+        "zh": "铁匠之靴"
+    },
+    "rewards/1": {
+        "en": "420 Smithing experience",
+        "zh": "420 点锻造经验"
+    },
+    "rewards/2": {
+        "en": "Access to the Smithing skill",
+        "zh": "解锁锻造技能"
+    },
+    "stages/0/text/0": {
+        "en": "Dear adventurer, I have a huge problem.",
+        "zh": "亲爱的冒险者，我遇上大麻烦了。"
+    },
+    "stages/0/text/1": {
+        "en": "My ancestral hammer has been stolen by a thief.",
+        "zh": "我祖传的锤子被贼偷走了。"
+    },
+    "stages/0/text/2": {
+        "en": "Without it I cannot produce some of my finest work.",
+        "zh": "没有它，我做不出最拿手的活儿。"
+    },
+    "stages/0/text/3": {
+        "en": "I'm now stuck having to use this old hammer.",
+        "zh": "现在只能凑合用这把旧锤子。"
+    },
+    "stages/0/text/4": {
+        "en": "Listen, if you help me out I will give you something cool.",
+        "zh": "听着，你要是帮我，我就送你个好东西。"
+    },
+    "stages/0/text/5": {
+        "en": "How about some smithing boots? They will help you smith faster.",
+        "zh": "锻造靴怎么样？穿上打铁更快。"
+    },
+    "stages/0/text/6": {
+        "en": "It's definitely not some voodoo magic, I promise.",
+        "zh": "绝对不是什么巫术，我保证。"
+    },
+    "stages/0/text/7": {
+        "en": "I last seen it when I was trying to smith on the beach.",
+        "zh": "我最后一次见到它，是在海滩上打铁的时候。"
+    },
+    "stages/0/text/8": {
+        "en": "I looked away for a second and it was gone.",
+        "zh": "我才转头一秒钟，它就没了。"
+    },
+    "stages/0/text/9": {
+        "en": "I think you should start there and see if you can find any clues.",
+        "zh": "你可以先从那里查起，看看有没有线索。"
+    },
+    "stages/0/completedText/0": {
+        "en": "Please, go check out the beach for any clues.",
+        "zh": "拜托了，去海滩上找找线索吧。"
+    },
+    "stages/1/text/0": {
+        "en": "Please, go check out the beach for any clues.",
+        "zh": "拜托了，去海滩上找找线索吧。"
+    },
+    "stages/1/hasItemText/0": {
+        "en": "Oh! My wonderful hammer!",
+        "zh": "哦！我心爱的锤子！"
+    },
+    "stages/1/hasItemText/1": {
+        "en": "I can finally get back to break- I mean smithing.",
+        "zh": "我终于可以继续砸——我是说，打铁了。"
+    },
+    "stages/1/hasItemText/2": {
+        "en": "Here, take these smithing boots as a reward.",
+        "zh": "来，收下这双锻造靴当奖励。"
+    },
+    "stages/1/hasItemText/3": {
+        "en": "You can also use my anvil to smith anything you want.",
+        "zh": "你也可以用我的铁砧，想打什么都行。"
+    },
+    "stages/1/hasItemText/4": {
+        "en": "I'm sure you'll find it useful.",
+        "zh": "你肯定用得上。"
+    },
+    "stages/1/popup/title": {
+        "en": "Quest completed!",
+        "zh": "任务完成！"
+    },
+    "stages/1/popup/text": {
+        "en": "@green@You've been awarded @crimson@3000 Smithing experience@green@ and @crimson@Smithing Gloves@green@.",
+        "zh": "@green@你获得了@crimson@3000 点锻造经验@green@和@crimson@锻造手套@green@。"
+    }
+}

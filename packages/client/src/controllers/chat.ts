@@ -82,7 +82,8 @@ export default class ChatController {
 
     private createElement(source: string, message: string): HTMLElement {
         let element = document.createElement('p');
-        element.innerHTML = `${source} » ${message}`;
+        // The server uses `WORLD` as the source for system messages.
+        element.innerHTML = `${source.replace('WORLD', '系统')} » ${message}`;
 
         return element;
     }

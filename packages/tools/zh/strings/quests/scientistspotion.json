@@ -1,0 +1,53 @@
+{
+    "name": {
+        "name": "Scientist's Potion"
+    },
+    "description": {
+        "en": "The local scientist needs your help with creating his special potion.|A lonely scientist is in dire need of your assistance in creating his magica- I mean, scientific concotions. No seriously, this quest is pretty essential if you wish to create potions that'll help you in fighting bigger and badder monsters in the future. Just trust me, this quest prompt. I'm not making any of this up. Just go help the dude out, he's located somewhere in Mudwich, possibly in one of the houses. It's more mysterious if I give cryptic hints.",
+        "zh": "当地的科学家想做他的特制药水，需要你的帮助。|一位孤独的科学家急需你帮他做魔法——我是说，科学制剂。说真的，你以后要是想做药水去打更大更凶的怪物，这个任务就很关键。相信我，相信这段任务说明，我可没瞎编。去帮帮这位老兄吧，他就在{Mudwich}的某个地方，可能在哪间屋子里。提示说得神秘点才有气氛嘛。"
+    },
+    "rewards/0": {
+        "en": "Access to the Potion store",
+        "zh": "解锁药水商店"
+    },
+    "rewards/1": {
+        "en": "2000 Alchemy experience",
+        "zh": "2000 点炼金经验"
+    },
+    "stages/0/text/0": {
+        "en": "Hey there kid, do you wanna help me with something?",
+        "zh": "嘿，小家伙，想不想帮我个忙？"
+    },
+    "stages/0/text/1": {
+        "en": "Listen, I need a bunch of ingredients in order to create a potion",
+        "zh": "听着，我要做一瓶药水，需要一堆材料，"
+    },
+    "stages/0/text/2": {
+        "en": "this is the perfect potion. It'll make you stronger, faster, and smarter",
+        "zh": "这可是完美的药水，能让你同时变得"
+    },
+    "stages/0/text/3": {
+        "en": "all at the same time.",
+        "zh": "更强、更快、更聪明。"
+    },
+    "stages/0/text/4": {
+        "en": "Listen, if you help me out I'll let you in on a little secret",
+        "zh": "听着，你要是帮我，我就告诉你一个小秘密，"
+    },
+    "stages/0/text/5": {
+        "en": "I'll teach you how to make potions all by yourself.",
+        "zh": "教你自己做药水。"
+    },
+    "stages/0/text/6": {
+        "en": "Heck, I'll even give you access to all my cauldr- I mean,",
+        "zh": "我甚至可以让你用我所有的大锅——我是说，"
+    },
+    "stages/0/text/7": {
+        "en": "my scientific equipment throughout the world.",
+        "zh": "我放在世界各地的科学仪器。"
+    },
+    "stages/0/text/8": {
+        "en": "Okay so what I need is you to make me one of my special potions.",
+        "zh": "好了，我需要你给我做一瓶我的特制药水。"
+    }
+}

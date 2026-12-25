@@ -1,469 +1,469 @@
 {
     "king": {
-        "name": "King",
+        "name": "国王",
         "text": [
-            "Welcome to the kingdom of Kaetram!",
-            "You have travelled long and far, and for that you have my respect."
+            "欢迎来到凯特拉姆王国！",
+            "你一路远道而来，我敬你是条好汉。"
         ]
     },
 
     "king2": {
-        "name": "King"
+        "name": "国王"
     },
 
     "prisoner": {
-        "name": "Prisoner",
+        "name": "囚犯",
         "text": [
-            "Oh hey there, it's been so long since I've seen a new face.",
-            "I've been trapped here for ages.",
-            "But you'll probably be fine to be honest.",
-            "I'm guessing you did something to get in here?",
-            "Let me let you in on a little secret.",
-            "This whole world is a prison.",
-            "I don't even think it's real.",
-            "I think it's just a simulation.",
-            "I think we're all just a simulation.",
-            "I think I'm just a simulation.",
-            "I think you're just a simulation.",
-            "Anyway, hang in there and when your time runs out,",
-            "You can just teleport back.",
-            "As for me, I'll stay here...",
-            "Forever..."
+            "哦，你好，我好久没见过新面孔了。",
+            "我被关在这儿好多年了。",
+            "不过说实话，你应该没事。",
+            "我猜你是犯了什么事才进来的？",
+            "我跟你说个小秘密。",
+            "这整个世界就是一座监狱。",
+            "我甚至觉得它不是真的。",
+            "我觉得这只是一场模拟。",
+            "我觉得我们都只是模拟出来的。",
+            "我觉得我就是模拟出来的。",
+            "我觉得你也是模拟出来的。",
+            "总之，撑住，等时间到了，",
+            "你直接传送回去就行。",
+            "至于我嘛，我就留在这儿……",
+            "永远……"
         ]
     },
 
     "villagegirl": {
-        "name": "Wife",
-        "text": ["Please, call me Azaria."]
+        "name": "妻子",
+        "text": ["叫我阿扎莉亚就好。"]
     },
 
     "villagegirl2": {
-        "name": "Village Girl",
-        "text": ["Hope you're having a good day!"]
+        "name": "村姑",
+        "text": ["祝你今天愉快！"]
     },
 
     "villagegirl3": {
-        "name": "Another Village Girl",
-        "text": ["How's yous doings?"]
+        "name": "又一个村姑",
+        "text": ["最近咋样啊？"]
     },
 
     "villagegirl4": {
-        "name": "Another Village Girl",
-        "text": ["How's yous doings?"]
+        "name": "又一个村姑",
+        "text": ["最近咋样啊？"]
     },
 
     "villagegirl5": {
-        "name": "Yet Another Village Girl",
-        "text": ["How's yous doings?"]
+        "name": "又又一个村姑",
+        "text": ["最近咋样啊？"]
     },
 
     "villagegirl6": {
-        "name": "Just Village Girl",
-        "text": ["How's yous doings?"]
+        "name": "就是个村姑",
+        "text": ["最近咋样啊？"]
     },
 
     "villagegirl7": {
-        "name": "Village Girl",
-        "text": ["How's yous doings?"]
+        "name": "村姑",
+        "text": ["最近咋样啊？"]
     },
 
     "forestnpc": {
-        "name": "Forester",
-        "text": ["Good day to you!"],
+        "name": "林务员",
+        "text": ["你好呀！"],
         "store": "forester"
     },
 
     "miner": {
-        "name": "Miner",
-        "text": ["Leave me alone, I'm busy pretending to work!"],
+        "name": "矿工",
+        "text": ["别烦我，我正忙着假装干活！"],
         "store": "miner"
     },
 
     "miner2": {
-        "name": "Yet Another Miner",
-        "text": ["Leave me alone, I'm busy pretending to work!"],
+        "name": "又又一个矿工",
+        "text": ["别烦我，我正忙着假装干活！"],
         "store": "miner"
     },
 
     "beachnpc": {
-        "name": "Bubba",
+        "name": "巴巴",
         "text": [
-            "Well, thanks for the help.",
-            "Not really doing much but thanks regardless.",
-            "Though I did hear some crunbling east of here, a cave might've opened up.",
-            "This might just be an urban legend but it is said that an entire",
-            "underworld exists beneath the surface of this beach."
+            "嗯，多谢帮忙。",
+            "其实你也没帮上什么，但还是谢了。",
+            "不过我听到东边有东西塌下来的动静，可能露出了一个洞穴。",
+            "也许只是传说，但据说这片海滩的地底下",
+            "藏着一整个地下世界。"
         ]
     },
 
     "agent": {
-        "name": "Secret Agent",
+        "name": "特工",
         "text": [
-            "Hello there, would you be so kind as to assist me?",
-            "It seems I have stumbled upon this strange phenomenon.",
-            "You see, this cave I am heavily guarding appears to be",
-            "exhibiting a warm-hole like situation.",
-            "Regardless, I feel its best to send a stup-",
-            "I mean, brave adventurer in there rather than me."
+            "你好，能不能麻烦你帮我个忙？",
+            "我好像撞见了一个奇怪的现象。",
+            "你看，我重兵把守的这个洞穴里，似乎",
+            "出现了类似虫洞的情况。",
+            "不管怎样，我觉得最好派个傻——",
+            "我是说，派位勇敢的冒险者进去，而不是我。"
         ]
     },
 
     "nyan": {
-        "name": "Nyan Cat (Stale Meme)"
+        "name": "彩虹猫（过气梗）"
     },
 
     "rick": {
-        "name": "Rick",
+        "name": "瑞克",
         "text": [
-            "We're no strangers to love...",
-            "You know the rules and so do I...",
-            "A full commitment's what I'm thinking of...",
-            "You wouldn't get this from any other guy...",
-            "I just wanna tell you how I'm feeling...",
-            "Gotta make you understand...",
-            "Never gonna give you up...",
-            "Never gonna let you down...",
-            "Never gonna run around and desert you...",
-            "Never gonna make you cry...",
-            "Never gonna say goodbye...",
-            "Never gonna tell a lie and hurt you...",
-            "We've known each other for so long...",
-            "Your heart's been aching but you're too shy to say it...",
-            "Inside we both know what's been going on...",
-            "We know the game and we're gonna play it...",
-            "And if you ask me how I'm feeling...",
-            "Don't tell me you're too blind to see...",
-            "Never gonna give you up...",
-            "Never gonna let you down...",
-            "Never gonna run around and desert you...",
-            "Never gonna make you cry...",
-            "Never gonna say goodbye...",
-            "Never gonna tell a lie and hurt you...",
-            "Never gonna give you up...",
-            "Never gonna let you down...",
-            "Never gonna run around and desert you...",
-            "Never gonna make you cry...",
-            "Never gonna say goodbye...",
-            "Never gonna tell a lie and hurt you...",
-            "Never gonna give, never gonna give...",
-            "(Give you up)",
-            "(Ooh) Never gonna give, never gonna give...",
-            "(Give you up)",
-            "We've known each other for so long...",
-            "Your heart's been aching but you're too shy to say it...",
-            "Inside we both know what's been going on..."
+            "来都来了，听我唱两句……",
+            "这个套路你懂，我也懂……",
+            "我可是认真的，不是闹着玩……",
+            "换个人可不会这么卖力地唱给你听……",
+            "我有一肚子话想说……",
+            "你先别走，听我说完……",
+            "我不会丢下你不管……",
+            "也不会让你失望……",
+            "更不会到处乱跑把你晾在一边……",
+            "我不会惹你掉眼泪……",
+            "也不会突然说再见……",
+            "撒谎骗你这种事，我更干不出来……",
+            "咱俩都认识这么久了……",
+            "你心里有话，就是不好意思开口……",
+            "其实咱们心里都清楚……",
+            "没错，你中招了，这就是个老梗……",
+            "要是你问我现在什么感觉……",
+            "别告诉我你还没反应过来……",
+            "我不会丢下你不管……",
+            "也不会让你失望……",
+            "更不会到处乱跑把你晾在一边……",
+            "我不会惹你掉眼泪……",
+            "也不会突然说再见……",
+            "撒谎骗你这种事，我更干不出来……",
+            "我不会丢下你不管……",
+            "也不会让你失望……",
+            "更不会到处乱跑把你晾在一边……",
+            "我不会惹你掉眼泪……",
+            "也不会突然说再见……",
+            "撒谎骗你这种事，我更干不出来……",
+            "不放弃，绝不放弃……",
+            "（不放弃你）",
+            "（哦哦）不放弃，绝不放弃……",
+            "（不放弃你）",
+            "咱俩都认识这么久了……",
+            "你心里有话，就是不好意思开口……",
+            "其实咱们心里都清楚……"
         ]
     },
 
     "rick2": {
-        "name": "Rick",
+        "name": "瑞克",
         "text": [
-            "We're no strangers to love...",
-            "You know the rules and so do I...",
-            "A full commitment's what I'm thinking of...",
-            "You wouldn't get this from any other guy...",
-            "I just wanna tell you how I'm feeling...",
-            "Gotta make you understand...",
-            "Never gonna give you up...",
-            "Never gonna let you down...",
-            "Never gonna run around and desert you...",
-            "Never gonna make you cry...",
-            "Never gonna say goodbye...",
-            "Never gonna tell a lie and hurt you...",
-            "We've known each other for so long...",
-            "Your heart's been aching but you're too shy to say it...",
-            "Inside we both know what's been going on...",
-            "We know the game and we're gonna play it...",
-            "And if you ask me how I'm feeling...",
-            "Don't tell me you're too blind to see...",
-            "Never gonna give you up...",
-            "Never gonna let you down...",
-            "Never gonna run around and desert you...",
-            "Never gonna make you cry...",
-            "Never gonna say goodbye...",
-            "Never gonna tell a lie and hurt you...",
-            "Never gonna give you up...",
-            "Never gonna let you down...",
-            "Never gonna run around and desert you...",
-            "Never gonna make you cry...",
-            "Never gonna say goodbye...",
-            "Never gonna tell a lie and hurt you...",
-            "Never gonna give, never gonna give...",
-            "(Give you up)",
-            "(Ooh) Never gonna give, never gonna give...",
-            "(Give you up)",
-            "We've known each other for so long...",
-            "Your heart's been aching but you're too shy to say it...",
-            "Inside we both know what's been going on..."
+            "来都来了，听我唱两句……",
+            "这个套路你懂，我也懂……",
+            "我可是认真的，不是闹着玩……",
+            "换个人可不会这么卖力地唱给你听……",
+            "我有一肚子话想说……",
+            "你先别走，听我说完……",
+            "我不会丢下你不管……",
+            "也不会让你失望……",
+            "更不会到处乱跑把你晾在一边……",
+            "我不会惹你掉眼泪……",
+            "也不会突然说再见……",
+            "撒谎骗你这种事，我更干不出来……",
+            "咱俩都认识这么久了……",
+            "你心里有话，就是不好意思开口……",
+            "其实咱们心里都清楚……",
+            "没错，你中招了，这就是个老梗……",
+            "要是你问我现在什么感觉……",
+            "别告诉我你还没反应过来……",
+            "我不会丢下你不管……",
+            "也不会让你失望……",
+            "更不会到处乱跑把你晾在一边……",
+            "我不会惹你掉眼泪……",
+            "也不会突然说再见……",
+            "撒谎骗你这种事，我更干不出来……",
+            "我不会丢下你不管……",
+            "也不会让你失望……",
+            "更不会到处乱跑把你晾在一边……",
+            "我不会惹你掉眼泪……",
+            "也不会突然说再见……",
+            "撒谎骗你这种事，我更干不出来……",
+            "不放弃，绝不放弃……",
+            "（不放弃你）",
+            "（哦哦）不放弃，绝不放弃……",
+            "（不放弃你）",
+            "咱俩都认识这么久了……",
+            "你心里有话，就是不好意思开口……",
+            "其实咱们心里都清楚……"
         ]
     },
 
     "priest": {
-        "name": "Priest"
+        "name": "牧师"
     },
 
     "guard": {
-        "name": "Guard",
-        "text": ["We're seriously busy at the moment."]
+        "name": "卫兵",
+        "text": ["我们现在真的很忙。"]
     },
 
     "guard2": {
-        "name": "Royal Guard",
-        "text": ["Any form of defiance will be met with death."]
+        "name": "皇家卫兵",
+        "text": ["任何形式的反抗，下场都是死。"]
     },
 
     "scientist": {
-        "name": "Scientist"
+        "name": "科学家"
     },
 
     "madscientist": {
-        "name": "Mad Scientisto"
+        "name": "疯狂科学家"
     },
 
     "desertnpc": {
-        "name": "Billey"
+        "name": "比利"
     },
 
     "lavanpc": {
-        "name": "Dying Soldier",
-        "text": ["Thank you for all your help. I will perish in your absence."]
+        "name": "垂死的士兵",
+        "text": ["谢谢你的帮助。你不在的时候，我会慢慢死去。"]
     },
 
     "boxingman": {
-        "name": "Bike Lyson",
-        "text": ["Woosh."]
+        "name": "拜克·莱森",
+        "text": ["嗖。"]
     },
 
     "vampire": {
-        "name": "Vampire"
+        "name": "吸血鬼"
     },
 
     "doctor": {
-        "name": "Doctor",
-        "text": ["I'm a doctor, not a magician."]
+        "name": "医生",
+        "text": ["我是医生，不是魔法师。"]
     },
 
     "oddeyecat": {
-        "name": "Odd-Eyed Cat"
+        "name": "异瞳猫"
     },
 
     "sorcerer": {
-        "name": "Sorcerer",
+        "name": "术士",
         "store": "sorcerer"
     },
 
     "coder": {
-        "name": "Programmer",
+        "name": "程序员",
         "text": [
-            "Well well, hello there. Seems you managed to esca- I mean,",
-            "find your way out of that tutorial.",
-            "Listen, your first task should be to discover the world around you.",
-            "Why don't you go talk to the villagers for starters?",
-            "After that, maybe we can look into getting you some tasks to do."
+            "哎哟，你好。看来你成功逃出——我是说，",
+            "从那个新手教程里找到了出路。",
+            "听着，你的第一件事应该是去看看周围的世界。",
+            "不如先去跟村民们聊聊？",
+            "之后嘛，也许可以给你找点活干。"
         ]
     },
 
     "villager": {
-        "name": "Villager",
-        "text": ["Howdy!"]
+        "name": "村民",
+        "text": ["嗨！"]
     },
 
     "villager2": {
-        "name": "Villager",
-        "text": ["Howdy!"]
+        "name": "村民",
+        "text": ["嗨！"]
     },
 
     "villager3": {
-        "name": "Villager",
-        "text": ["Howdy!"]
+        "name": "村民",
+        "text": ["嗨！"]
     },
 
     "villager4": {
-        "name": "Villager",
-        "text": ["Howdy!"]
+        "name": "村民",
+        "text": ["嗨！"]
     },
 
     "octocat": {
-        "name": "Octocat",
+        "name": "章鱼猫",
         "text": [
-            "Hey there!",
-            "I am the Octocat, the programmer and I",
-            "are very well acquainted.",
-            "In case you did not know, Kaetram is completely open-source.",
-            "You can <a target=\"_blank\" href=\"https://github.com/Kaetram/Kaetram-Open\">check out the source on GitHub!</a>"
+            "嘿，你好！",
+            "我是章鱼猫，我和程序员",
+            "可是老熟人了。",
+            "也许你还不知道，Kaetram 是完全开源的。",
+            "你可以<a target=\"_blank\" href=\"https://github.com/Kaetram/Kaetram-Open\">到 GitHub 上看源代码！</a>"
         ]
     },
 
     "soldier": {
-        "name": "Soldier"
+        "name": "士兵"
     },
 
     "fisherman": {
-        "name": "Fisherman",
+        "name": "渔夫",
         "store": "fishingstore"
     },
 
     "octopus": {
-        "name": "Octopus"
+        "name": "章鱼"
     },
 
     "mermaidnpc": {
-        "name": "Mermaid"
+        "name": "美人鱼"
     },
 
     "sponge": {
-        "name": "Sponge"
+        "name": "海绵"
     },
 
     "fairynpc": {
-        "name": "Fairy"
+        "name": "仙子"
     },
 
     "shepherdboy": {
-        "name": "Shepherd Boy"
+        "name": "牧童"
     },
 
     "zombiegf": {
-        "name": "Zombie Girlfriend"
+        "name": "僵尸女友"
     },
 
     "pirategirlnpc": {
-        "name": "Pirate Girl",
-        "text": ["Hi"]
+        "name": "海盗女孩",
+        "text": ["嗨"]
     },
 
     "bluebikinigirlnpc": {
-        "name": "Pretzel"
+        "name": "椒盐卷饼"
     },
 
     "redbikinigirlnpc": {
-        "name": "Flaris"
+        "name": "弗拉里斯"
     },
 
     "iamverycoldnpc": {
-        "name": "Babushka",
+        "name": "巴布什卡奶奶",
         "store": "ingredientsstore"
     },
 
     "iceelfnpc": {
-        "name": "Ice Elf"
+        "name": "冰精灵"
     },
 
     "elfnpc": {
-        "name": "Elf"
+        "name": "精灵"
     },
 
     "snowshepherdboy": {
-        "name": "Sherpa",
-        "text": ["Hello dear adventurer!", "Hope you're enjoying the beautiful sights!"]
+        "name": "向导",
+        "text": ["你好呀，亲爱的冒险者！", "希望你喜欢这里的美景！"]
     },
 
     "angelnpc": {
-        "name": "Angel"
+        "name": "天使"
     },
 
     "momangelnpc": {
-        "name": "Archangel"
+        "name": "大天使"
     },
 
     "superiorangelnpc": {
-        "name": "Mentor"
+        "name": "导师"
     },
 
     "firstsonangelnpc": {
-        "name": "Angel"
+        "name": "天使"
     },
 
     "secondsonangelnpc": {
-        "name": "Superior Angel"
+        "name": "高阶天使"
     },
 
     "mojojojonpc": {
-        "name": "Monky"
+        "name": "猴猴"
     },
 
     "ancientmanumentnpc": {
-        "name": "Ancient Monument"
+        "name": "远古石碑"
     },
 
     "vendingmachine": {
-        "name": "Enchantment Vendor",
+        "name": "附魔商人",
         "role": "enchanter"
     },
 
     "redstoremannpc": {
-        "name": "Banker",
+        "name": "银行家",
         "role": "banker"
     },
 
     "purplestoremannpc": {
-        "name": "Kosmetics Vendor",
+        "name": "外观商人",
         "store": "cosmetics"
     },
 
     "bluestoremannpc": {
-        "name": "Clerk",
+        "name": "店员",
         "store": "startshop"
     },
 
     "royalguard": {
-        "name": "Royal Guard",
-        "text": ["There shall be no trespassing!"]
+        "name": "皇家卫兵",
+        "text": ["闲人免进！"]
     },
 
     "royalguard2": {
-        "name": "Royal Guard",
-        "text": ["There shall be no trespassing!"]
+        "name": "皇家卫兵",
+        "text": ["闲人免进！"]
     },
 
     "royalguard3": {
-        "name": "Royal Guard",
-        "text": ["There shall be no trespassing!"]
+        "name": "皇家卫兵",
+        "text": ["闲人免进！"]
     },
 
     "picklenpc": {
-        "name": "Sea Cucumber"
+        "name": "海参"
     },
 
     "guildnpc": {
-        "name": "Guild Master"
+        "name": "公会会长"
     },
 
     "santaelfnpc": {
-        "name": "Santa's Helper",
-        "text": ["What do you want? I'm busy being overworked."]
+        "name": "圣诞老人的助手",
+        "text": ["你想干嘛？我正忙着加班呢。"]
     },
 
     "oldlady": {
-        "name": "Old Lady",
-        "text": ["Hello there dear adventurer!", "Make sure you're careful on your adventures."]
+        "name": "老奶奶",
+        "text": ["你好呀，亲爱的冒险者！", "冒险路上千万要小心。"]
     },
 
     "oldlady2": {
-        "name": "Old Lady"
+        "name": "老奶奶"
     },
 
     "ratnpc": {
-        "name": "Rat",
-        "text": ["Squeak!"]
+        "name": "老鼠",
+        "text": ["吱吱！"]
     },
 
     "blacksmith": {
-        "name": "Blacksmith",
-        "text": ["Hi!"]
+        "name": "铁匠",
+        "text": ["嗨！"]
     },
 
     "blacksmith2": {
-        "name": "Blacksmith",
-        "text": ["Hi!"]
+        "name": "铁匠",
+        "text": ["嗨！"]
     },
 
     "herbalist": {
-        "name": "Herby Mc. Herb",
-        "text": ["Hi!"]
+        "name": "草草·麦克草",
+        "text": ["嗨！"]
     },
     "rickgf": {
-        "name": "Lena",
-        "text": ["Oh, it's been so long since I've seen another soul.", "Have you seen my love, Rick?"]
+        "name": "莉娜",
+        "text": ["哦，我好久没见到活人了。", "你见过我的爱人瑞克吗？"]
     }
 }

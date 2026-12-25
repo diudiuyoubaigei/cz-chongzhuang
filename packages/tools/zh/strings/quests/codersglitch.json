@@ -1,0 +1,93 @@
+{
+    "name": {
+        "name": "The Coder's Glitch"
+    },
+    "description": {
+        "en": "The coder requires your help sorting out his bugs.|The coder (as you were probably told about in the tutorial if you didn't skip it), requires your help with defeating the bugs he has created. He seeks the trophy of the first three bosses.",
+        "zh": "程序员需要你帮他收拾 bug。|程序员（如果你没跳过新手教程，应该已经见过他了）需要你帮忙打败他弄出来的 bug。他想要前三个 Boss 的战利品。"
+    },
+    "rewards/0": {
+        "en": "5000 strength experience",
+        "zh": "5000 点力量经验"
+    },
+    "rewards/1": {
+        "en": "A surprise weapon",
+        "zh": "一把神秘武器"
+    },
+    "stages/0/text/0": {
+        "en": "Alright perfect, seems you have gotten the gist of how this world works.",
+        "zh": "很好，看来你已经摸清这个世界的规矩了。"
+    },
+    "stages/0/text/1": {
+        "en": "One of my first glitches is the Skeleton King.",
+        "zh": "我最早弄出来的故障之一，就是{Skeleton King}。"
+    },
+    "stages/0/text/2": {
+        "en": "I created this entity due to needing a boss in this ga- I mean, world.",
+        "zh": "当时这个游——我是说，这个世界缺个 Boss，我就造了他。"
+    },
+    "stages/0/text/3": {
+        "en": "Turns out he's rather unstable and tends to attack random people in his",
+        "zh": "结果他很不稳定，老爱在他那间"
+    },
+    "stages/0/text/4": {
+        "en": "suspiciously boss-like-shaped room. I need you to defeat him and bring me",
+        "zh": "怎么看都像 Boss 房的屋子里乱打人。我需要你打败他，"
+    },
+    "stages/0/text/5": {
+        "en": "his head as a trophy.",
+        "zh": "把他的脑袋带来给我当战利品。"
+    },
+    "stages/0/text/6": {
+        "en": "The skeleton king resides east of the desert within",
+        "zh": "{Skeleton King}在沙漠的东边，"
+    },
+    "stages/0/text/7": {
+        "en": "the volcano land known as Patsow.",
+        "zh": "就在那片叫{Patsow}的火山地带。"
+    },
+    "stages/0/completedText/0": {
+        "en": "Find and defeat the Skeleton King. He's located east of the desert.",
+        "zh": "找到并打败{Skeleton King}，他在沙漠东边，"
+    },
+    "stages/0/completedText/1": {
+        "en": "Within the lavalands known as Patsow. Bring me his talisman.",
+        "zh": "那片叫{Patsow}的熔岩地带里。把他的护符带给我。"
+    },
+    "stages/2/hasItemText/0": {
+        "en": "Wow I really didn't think I'd see you aga-",
+        "zh": "哇，我真没想到还能再见到——"
+    },
+    "stages/2/hasItemText/1": {
+        "en": "Sorry, congratulations hero! Thank you for doing this task for me.",
+        "zh": "不好意思，恭喜你，英雄！谢谢你帮我完成了任务。"
+    },
+    "stages/2/hasItemText/2": {
+        "en": "It is super important that you do this for me, as I need to test",
+        "zh": "你帮我做这件事非常重要，因为我得测试一下"
+    },
+    "stages/2/hasItemText/3": {
+        "en": "the limits of the real cod- I mean, the limits of this world.",
+        "zh": "真正的程——我是说，这个世界的极限。"
+    },
+    "stages/2/hasItemText/4": {
+        "en": "Well, regardless. I may have another task for you in the nearby future.",
+        "zh": "好吧，不管怎样，过不久我可能还有别的任务给你。"
+    },
+    "stages/2/hasItemText/5": {
+        "en": "Why don't you go and explore the world a bit more? I'm sure you'll",
+        "zh": "不如你再去到处逛逛？我相信你会"
+    },
+    "stages/2/hasItemText/6": {
+        "en": "find something or someone interesting...",
+        "zh": "碰上什么有意思的事或者人……"
+    },
+    "stages/2/popup/title": {
+        "en": "Quest completed!",
+        "zh": "任务完成！"
+    },
+    "stages/2/popup/text": {
+        "en": "@green@You have just finished @crimson@Coder's Glitch@green@. You've been awarded @crimson@5000@green@ Strength experience!",
+        "zh": "@green@你完成了任务@crimson@{The Coder's Glitch}@green@，获得了@crimson@5000@green@ 点力量经验！"
+    }
+}

@@ -188,37 +188,37 @@ export default class Crafting extends Menu {
         }
 
         // Update the craft button text according to the type of interface.
-        let text = 'Craft';
+        let text = '制作';
 
         switch (type) {
             case Modules.Skills.Cooking: {
-                text = 'Cook';
+                text = '烹饪';
                 break;
             }
 
             case Modules.Skills.Chiseling:
             case Modules.Skills.Crafting: {
-                text = 'Craft';
+                text = '制作';
                 break;
             }
 
             case Modules.Skills.Fletching: {
-                text = 'Fletch';
+                text = '削制';
                 break;
             }
 
             case Modules.Skills.Smithing: {
-                text = 'Smith';
+                text = '锻造';
                 break;
             }
 
             case Modules.Skills.Smelting: {
-                text = 'Smelt';
+                text = '熔炼';
                 break;
             }
 
             case Modules.Skills.Alchemy: {
-                text = 'Brew';
+                text = '炼制';
                 break;
             }
         }

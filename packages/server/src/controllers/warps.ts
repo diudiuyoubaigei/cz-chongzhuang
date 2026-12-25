@@ -65,7 +65,7 @@ export default class Warp {
             y = Utils.randomInt(warp.y, warp.y + warp.height - 1);
 
         player.teleport(x, y, true);
-        player.notify(`warps:WARPED_TO;name=${Utils.formatName(warp.name)}`);
+        player.notify(`warps:WARPED_TO;name=${this.getName(warp)}`);
     }
 
     /**
@@ -110,9 +110,7 @@ export default class Warp {
 
             if (!quest?.isFinished()) {
                 player.notify(
-                    `warps:CANNOT_WARP_QUEST;questName=${quest.name};name=${Utils.formatName(
-                        warp.name
-                    )}`
+                    `warps:CANNOT_WARP_QUEST;questName=${quest.name};name=${this.getName(warp)}`
                 );
                 return false;
             }
@@ -142,6 +140,15 @@ export default class Warp {
     }
 
     /**
+     * Grabs the name of the warp that we display to the player.
+     * @param warp The warp we are getting the name of.
+     */
+
+    private getName(warp: ProcessedArea): string {
+        return Modules.WarpNames[warp.name!] || Utils.formatName(warp.name);
+    }
+
+    /**
      * Looks through our list of warps and grabs those that contain an achievement.
      * @param achievement The key of the achievement we're looking for.
      * @returns The warp area or undefined if not found.
@@ -161,11 +168,11 @@ export default class Warp {
     private getDuration(player: Player): string {
         let difference = this.warpTimeout - this.getDifference(player);
 
-        if (!difference) return '5 minutes';
+        if (!difference) return '5 分钟';
 
         return difference > 60_000
-            ? `${Math.ceil(difference / 60_000)} minutes`
-            : `${Math.floor(difference / 1000)} seconds`;
+            ? `${Math.ceil(difference / 60_000)} 分钟`
+            : `${Math.floor(difference / 1000)} 秒`;
     }
 
     /**

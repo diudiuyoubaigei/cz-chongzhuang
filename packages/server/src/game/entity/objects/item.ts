@@ -260,7 +260,9 @@ export default class Item extends Entity {
                 if (skill.level < requirement) {
                     // If the player's skill level is less than the requirement.
                     player.notify(
-                        `item:SKILL_LEVEL_REQUIREMENT_EQUIP;skill=${skill.name};level=${requirement}`
+                        `item:SKILL_LEVEL_REQUIREMENT_EQUIP;skill=${
+                            Modules.SkillNames[skill.type]
+                        };level=${requirement}`
                     );
                     return false;
                 } else return true; // If the player's skill fulfills the requirement.

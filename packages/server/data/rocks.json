@@ -1,6 +1,6 @@
 {
     "nisocrock": {
-        "name": "Nisoc Rock",
+        "name": "尼索矿石",
         "levelRequirement": 1,
         "experience": 20,
         "difficulty": 15,
@@ -9,7 +9,7 @@
     },
 
     "cinnabarrock": {
-        "name": "Cinnabar Rock",
+        "name": "辰砂矿石",
         "levelRequirement": 5,
         "experience": 30,
         "difficulty": 20,
@@ -17,7 +17,7 @@
     },
 
     "pytharrock": {
-        "name": "Pythar Rock",
+        "name": "派萨矿石",
         "levelRequirement": 15,
         "experience": 70,
         "difficulty": 40,
@@ -25,7 +25,7 @@
     },
 
     "goldrock": {
-        "name": "Gold Ore",
+        "name": "金矿",
         "levelRequirement": 25,
         "experience": 150,
         "difficulty": 80,
@@ -33,7 +33,7 @@
     },
 
     "iborock": {
-        "name": "Ibo Rock",
+        "name": "伊波矿石",
         "levelRequirement": 30,
         "experience": 210,
         "difficulty": 160,
@@ -41,7 +41,7 @@
     },
 
     "moonrockrock": {
-        "name": "Moonrock Rock",
+        "name": "月岩矿石",
         "levelRequirement": 40,
         "experience": 300,
         "difficulty": 220,
@@ -50,7 +50,7 @@
     },
 
     "topazrock": {
-        "name": "Topaz Rock",
+        "name": "黄玉矿石",
         "levelRequirement": 15,
         "experience": 160,
         "difficulty": 160,
@@ -58,7 +58,7 @@
     },
 
     "berylrock": {
-        "name": "Beryl Rock",
+        "name": "绿柱石矿石",
         "levelRequirement": 1,
         "experience": 22,
         "difficulty": 20,
@@ -68,7 +68,7 @@
     },
 
     "lapislazulirock": {
-        "name": "Lapis Lazuli Rock",
+        "name": "青金石矿石",
         "levelRequirement": 45,
         "experience": 350,
         "difficulty": 250,
@@ -76,7 +76,7 @@
     },
 
     "citrinerock": {
-        "name": "Citrine Rock",
+        "name": "黄水晶矿石",
         "levelRequirement": 50,
         "experience": 400,
         "difficulty": 285,
@@ -85,7 +85,7 @@
     },
 
     "taaffeiterock": {
-        "name": "Taaffeite Rock",
+        "name": "塔菲石矿石",
         "levelRequirement": 30,
         "experience": 310,
         "difficulty": 225,
@@ -94,7 +94,7 @@
     },
 
     "rubyrock": {
-        "name": "Ruby Rock",
+        "name": "红宝石矿石",
         "levelRequirement": 62,
         "experience": 550,
         "difficulty": 325,
@@ -103,7 +103,7 @@
     },
 
     "peridotrock": {
-        "name": "Peridot Rock",
+        "name": "橄榄石矿石",
         "levelRequirement": 55,
         "experience": 475,
         "difficulty": 345,
@@ -112,7 +112,7 @@
     },
 
     "opalrock": {
-        "name": "Opal Rock",
+        "name": "蛋白石矿石",
         "levelRequirement": 10,
         "experience": 100,
         "difficulty": 140,
@@ -120,7 +120,7 @@
     },
 
     "emeraldrock": {
-        "name": "Emerald Rock",
+        "name": "祖母绿矿石",
         "levelRequirement": 57,
         "experience": 510,
         "difficulty": 345,
@@ -129,7 +129,7 @@
     },
 
     "amethystrock": {
-        "name": "Amethyst Rock",
+        "name": "紫水晶矿石",
         "levelRequirement": 65,
         "experience": 580,
         "difficulty": 375,
@@ -138,7 +138,7 @@
     },
 
     "coalrock": {
-        "name": "Coal",
+        "name": "煤矿",
         "levelRequirement": 1,
         "experience": 20,
         "difficulty": 5,
@@ -147,7 +147,7 @@
     },
 
     "copperrock": {
-        "name": "Copper Ore",
+        "name": "铜矿",
         "levelRequirement": 1,
         "experience": 20,
         "difficulty": 15,
@@ -156,7 +156,7 @@
     },
 
     "tinrock": {
-        "name": "Tin Ore",
+        "name": "锡矿",
         "levelRequirement": 1,
         "experience": 20,
         "difficulty": 15,
@@ -165,7 +165,7 @@
     },
 
     "ironrock": {
-        "name": "Iron Ore",
+        "name": "铁矿",
         "levelRequirement": 10,
         "experience": 40,
         "difficulty": 15,

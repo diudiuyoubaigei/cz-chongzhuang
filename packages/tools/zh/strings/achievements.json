@@ -1,0 +1,779 @@
+{
+    "firstrock/name": {
+        "name": "First Rock"
+    },
+    "firstrock/description": {
+        "en": "Mine your first rock!",
+        "zh": "挖到你的第一块矿！"
+    },
+    "firstfish/name": {
+        "name": "First Fish"
+    },
+    "firstfish/description": {
+        "en": "Catch your first fish!",
+        "zh": "钓到你的第一条鱼！"
+    },
+    "ratinfestation/name": {
+        "name": "Generic Task 1"
+    },
+    "ratinfestation/description": {
+        "en": "Bulk Bogan needs you to defeat 20 rats!",
+        "zh": "帮大块头博根消灭 20 只老鼠！"
+    },
+    "ratinfestation/region": {
+        "name": "Mudwich"
+    },
+    "ratinfestation/dialogueHidden/0": {
+        "en": "Hello there fellow adventurer!",
+        "zh": "你好呀，冒险者同行！"
+    },
+    "ratinfestation/dialogueHidden/1": {
+        "en": "Please...",
+        "zh": "拜托……"
+    },
+    "ratinfestation/dialogueHidden/2": {
+        "en": "Please help me with these rats!",
+        "zh": "拜托帮我收拾这些老鼠！"
+    },
+    "ratinfestation/dialogueHidden/3": {
+        "en": "If you slay 20 of them, I'll su-",
+        "zh": "你要是消灭 20 只，我肯定——"
+    },
+    "ratinfestation/dialogueHidden/4": {
+        "en": "Reward you with something special!",
+        "zh": "送你一份特别的奖励！"
+    },
+    "ratinfestation/dialogueStarted/0": {
+        "en": "Please, those rats are really annoying!",
+        "zh": "拜托，这些老鼠真的烦死了！"
+    },
+    "ratinfestation/dialogueStarted/1": {
+        "en": "They won't let me be.",
+        "zh": "它们就是不肯放过我。"
+    },
+    "examiner10/name": {
+        "name": "Examiner"
+    },
+    "examiner10/description": {
+        "en": "Inspect 10 random things around the world.",
+        "zh": "随便查看世界上的 10 样东西。"
+    },
+    "lumberjacking10/name": {
+        "name": "Lumberjacker"
+    },
+    "lumberjacking10/description": {
+        "en": "Chop down 10 trees.",
+        "zh": "砍倒 10 棵树。"
+    },
+    "mining10/name": {
+        "name": "Miner Man"
+    },
+    "mining10/description": {
+        "en": "Acquire 10 rocks.",
+        "zh": "挖到 10 块矿。"
+    },
+    "fishing10/name": {
+        "name": "achievements:Fisherman"
+    },
+    "fishing10/description": {
+        "en": "Catch 10 fishies.",
+        "zh": "钓到 10 条小鱼。"
+    },
+    "boxingman/name": {
+        "name": "Generic Task 2"
+    },
+    "boxingman/description": {
+        "en": "Talk to Bike Lyson in Mudwich about beating stuff up",
+        "zh": "去{Mudwich}找{Bike Lyson}聊聊揍东西的事"
+    },
+    "boxingman/region": {
+        "name": "Mudwich"
+    },
+    "boxingman/dialogueHidden/0": {
+        "en": "Hey there, you look like you can take a punch!",
+        "zh": "嘿，看你的样子挺能挨揍啊！"
+    },
+    "boxingman/dialogueHidden/1": {
+        "en": "I'm looking for someone to beat up some stuff for me.",
+        "zh": "我正找人替我揍点东西。"
+    },
+    "boxingman/dialogueHidden/2": {
+        "en": "If you go and beat up 25 snakes, I have a special reward for you!",
+        "zh": "你要是去揍翻 25 条蛇，我有特别奖励给你！"
+    },
+    "boxingman/dialogueStarted/0": {
+        "en": "Beat up 25 sneks for me!",
+        "zh": "替我揍翻 25 条蛇蛇！"
+    },
+    "boxingman/dialogueStarted/1": {
+        "en": "I'll show you something special if you do!",
+        "zh": "办到了，我给你看点特别的！"
+    },
+    "ahiddenpath/name": {
+        "name": "Hidden Path"
+    },
+    "ahiddenpath/description": {
+        "en": "Discover the hidden path.",
+        "zh": "发现那条隐秘小径。"
+    },
+    "ahiddenpath/region": {
+        "name": "Mudwich"
+    },
+    "hiddenreward/name": {
+        "name": "Hidden Reward"
+    },
+    "hiddenreward/description": {
+        "en": "Kill some secret spooky skeletons somewhere.",
+        "zh": "在某个地方干掉几只神秘的阴森骷髅。"
+    },
+    "hiddenreward/region": {
+        "name": "Mudwich"
+    },
+    "wormholes/name": {
+        "name": "Wormholes"
+    },
+    "wormholes/description": {
+        "en": "Investigate the spooky occurrence in Mudwich.",
+        "zh": "调查{Mudwich}的诡异事件。"
+    },
+    "wormholes/region": {
+        "name": "Mudwich"
+    },
+    "ancientwizard/name": {
+        "name": "Ancient Wizard"
+    },
+    "ancientwizard/description": {
+        "en": "Defeat the ancient wizard in Mudwich!",
+        "zh": "打败{Mudwich}的{Ancient Wizard}！"
+    },
+    "crabproblem/name": {
+        "name": "Oh Crab!"
+    },
+    "crabproblem/description": {
+        "en": "Help Bubba by defeating 10 crabs!",
+        "zh": "帮{Bubba}打败 10 只螃蟹！"
+    },
+    "crabproblem/region": {
+        "name": "Mudwich"
+    },
+    "crabproblem/dialogueHidden/0": {
+        "en": "Wassup man!",
+        "zh": "哟，兄弟！"
+    },
+    "crabproblem/dialogueHidden/1": {
+        "en": "Listen, could you lend me a hand?",
+        "zh": "听着，能搭把手吗？"
+    },
+    "crabproblem/dialogueHidden/2": {
+        "en": "I see you're pretty good with the killing stuff.",
+        "zh": "看得出来，你很擅长打打杀杀。"
+    },
+    "crabproblem/dialogueHidden/3": {
+        "en": "Mind killing 10 crabs for me?",
+        "zh": "帮我干掉 10 只螃蟹怎么样？"
+    },
+    "crabproblem/dialogueStarted/0": {
+        "en": "C'mon man, please kill me 10 crabs.",
+        "zh": "别这样嘛兄弟，帮我干掉 10 只螃蟹吧。"
+    },
+    "warriorcrab/name": {
+        "name": "Warrior Crab"
+    },
+    "warriorcrab/description": {
+        "en": "Defeat the Hermit Crab Warrior hidden on the beach.",
+        "zh": "打败藏在海滩上的{Hermit Crab Warrior}。"
+    },
+    "warriorcrab/region": {
+        "name": "Mudwich"
+    },
+    "sandtreasure/name": {
+        "name": "Sand Treasure"
+    },
+    "sandtreasure/description": {
+        "en": "Find the treasure hidden somewhere on the beach.",
+        "zh": "找到藏在海滩某处的宝藏。"
+    },
+    "sandtreasure/region": {
+        "name": "Mudwich"
+    },
+    "waterguardian/name": {
+        "name": "Water Guardian"
+    },
+    "waterguardian/description": {
+        "en": "Defeat the Water Guardian!",
+        "zh": "打败{Water Guardian}！"
+    },
+    "waterguardian/region": {
+        "name": "Mudwich"
+    },
+    "mermaidguard/name": {
+        "name": "Mermaid Guard"
+    },
+    "mermaidguard/description": {
+        "en": "Defeat the mermaid guarding the Sea Cucumber!",
+        "zh": "打败守护{Sea Cucumber}的美人鱼！"
+    },
+    "mermaidguard/region": {
+        "name": "Under the Sea"
+    },
+    "pirates/name": {
+        "name": "Pirates"
+    },
+    "pirates/description": {
+        "en": "There's skeleton pirates under the sea?",
+        "zh": "海底居然有骷髅海盗？"
+    },
+    "pirates/region": {
+        "name": "Under the Sea"
+    },
+    "piratestreasure/name": {
+        "name": "Pirate's Treasure"
+    },
+    "piratestreasure/description": {
+        "en": "Find the treasure hidden in the pirate's ship.",
+        "zh": "找到藏在海盗船里的宝藏。"
+    },
+    "piratestreasure/region": {
+        "name": "Under the Sea"
+    },
+    "zombielovers/name": {
+        "name": "Zombie Lovers"
+    },
+    "zombielovers/description": {
+        "en": "The worried zombie girlfriend needs your help!",
+        "zh": "忧心忡忡的{Zombie Girlfriend}需要你的帮助！"
+    },
+    "zombielovers/region": {
+        "name": "Under the Sea"
+    },
+    "zombielovers/dialogueHidden/0": {
+        "en": "You! Please, you need to help me!",
+        "zh": "你！拜托，你得帮帮我！"
+    },
+    "zombielovers/dialogueHidden/1": {
+        "en": "My boyfriend went down in that mine below and got stuck!",
+        "zh": "我男朋友下到底下那个矿洞里，被困住了！"
+    },
+    "zombielovers/dialogueHidden/2": {
+        "en": "He looks just like one of those zombies!",
+        "zh": "他长得跟那些僵尸一模一样！"
+    },
+    "zombielovers/dialogueHidden/3": {
+        "en": "Slay 20 of them just to make sure they're not my boyfriend.",
+        "zh": "干掉 20 个，确认一下它们不是我男朋友。"
+    },
+    "zombielovers/dialogueHidden/4": {
+        "en": "What? I gotta give you a task, isn't that why you talked to me?",
+        "zh": "什么？总得给你派个任务吧，你找我不就是为了这个吗？"
+    },
+    "zombielovers/dialogueStarted/0": {
+        "en": "Please, slay 20 zombies for me!",
+        "zh": "拜托，替我干掉 20 个僵尸！"
+    },
+    "babyseadragon/name": {
+        "name": "Baby Sea Dragon"
+    },
+    "babyseadragon/description": {
+        "en": "Defeat the baby sea dragon guardian!",
+        "zh": "打败守卫{Baby Sea Dragon}！"
+    },
+    "babyseadragon/region": {
+        "name": "Under the Sea"
+    },
+    "underwatertreasure/name": {
+        "name": "Water Chest"
+    },
+    "underwatertreasure/description": {
+        "en": "Find the treasure hidden underwater.",
+        "zh": "找到藏在水下的宝藏。"
+    },
+    "underwatertreasure/region": {
+        "name": "Under the Sea"
+    },
+    "patsow/name": {
+        "name": "Patsow Pleateau"
+    },
+    "patsow/description": {
+        "en": "Arrive at Patsow plateau!",
+        "zh": "到达{Patsow Pleateau}！"
+    },
+    "patsow/region": {
+        "name": "Patsow"
+    },
+    "ogreguardian/name": {
+        "name": "Ogre Guardian"
+    },
+    "ogreguardian/description": {
+        "en": "Defeat the Ogre Guardian!",
+        "zh": "打败{Ogre Guardian}！"
+    },
+    "ogreguardian/region": {
+        "name": "Patsow"
+    },
+    "pathofdeath/name": {
+        "name": "Path of Death"
+    },
+    "pathofdeath/description": {
+        "en": "Defeat the ogre defending the ogre lord.",
+        "zh": "打败保护{Ogre Lord}的食人魔。"
+    },
+    "pathofdeath/region": {
+        "name": "Patsow"
+    },
+    "treadcarefully/name": {
+        "name": "Tread Carefully"
+    },
+    "treadcarefully/description": {
+        "en": "I literally said to tread carefully.",
+        "zh": "我都说了要小心脚下。"
+    },
+    "treadcarefully/region": {
+        "name": "Patsow"
+    },
+    "goldengolem/name": {
+        "name": "Golden Golem"
+    },
+    "goldengolem/description": {
+        "en": "Defeat the Golden Golem!",
+        "zh": "打败{Golden Golem}！"
+    },
+    "goldengolem/region": {
+        "name": "Patsow"
+    },
+    "skeletonking/name": {
+        "name": "Skeleton King"
+    },
+    "skeletonking/description": {
+        "en": "Defeat the Skeleton King!",
+        "zh": "打败{Skeleton King}！"
+    },
+    "skeletonking/region": {
+        "name": "Patsow"
+    },
+    "ogrelord/name": {
+        "name": "Ogre Lord"
+    },
+    "ogrelord/description": {
+        "en": "Defeat the Ogre Lord!",
+        "zh": "打败{Ogre Lord}！"
+    },
+    "ogrelord/region": {
+        "name": "Patsow"
+    },
+    "queenant/name": {
+        "name": "Queen Ant"
+    },
+    "queenant/description": {
+        "en": "Defeat the Queen Ant!",
+        "zh": "打败{Queen Ant}！"
+    },
+    "queenant/region": {
+        "name": "Crullfeld"
+    },
+    "notwhatitseems/name": {
+        "name": "Spooky Look-alike"
+    },
+    "notwhatitseems/description": {
+        "en": "Discover a mimic.",
+        "zh": "发现一只宝箱怪。"
+    },
+    "webdeveloper/name": {
+        "name": "Web Developer"
+    },
+    "webdeveloper/description": {
+        "en": "Spiders are developing webs left and right!",
+        "zh": "蜘蛛们到处织网，个个都是网页开发者！"
+    },
+    "webdeveloper/region": {
+        "name": "Lakesworld"
+    },
+    "vulture/name": {
+        "name": "Vulture"
+    },
+    "vulture/description": {
+        "en": "Defeat a vulture!",
+        "zh": "打败一只秃鹫！"
+    },
+    "vulture/region": {
+        "name": "Crullfeld"
+    },
+    "ogresgateway/name": {
+        "name": "Ogre's Gateway"
+    },
+    "ogresgateway/description": {
+        "en": "Discover the secret portal after defeating ogres.",
+        "zh": "打败食人魔后，发现秘密传送门。"
+    },
+    "ogresgateway/region": {
+        "name": "Crullfeld"
+    },
+    "frozentundra/name": {
+        "name": "Frozen Tundra"
+    },
+    "frozentundra/description": {
+        "en": "Gain access to icelands by defeating the guardians.",
+        "zh": "打败守护者，获准进入冰原。"
+    },
+    "frozentundra/region": {
+        "name": "Lakesworld"
+    },
+    "iceworld/name": {
+        "name": "Ice World"
+    },
+    "iceworld/description": {
+        "en": "Gain access into the ice world!",
+        "zh": "获准进入{Ice World}！"
+    },
+    "iceworld/region": {
+        "name": "Yontil Pass"
+    },
+    "forestdragon/name": {
+        "name": "Forest Dragon"
+    },
+    "forestdragon/description": {
+        "en": "Defeat the dragon laying dormant under Mudwich.",
+        "zh": "打败沉睡在{Mudwich}地下的巨龙。"
+    },
+    "forestdragon/region": {
+        "name": "Mudwich"
+    },
+    "getmaxlevel/name": {
+        "name": "Get Max Level!"
+    },
+    "getmaxlevel/description": {
+        "en": "Receive max amount of experience if you talk to this inhabitant in hell.",
+        "zh": "在地狱里跟这位居民聊聊，经验直接拉满。"
+    },
+    "getmaxlevel/region": {
+        "name": "Kingdom of Kaetram"
+    },
+    "roadtohell/name": {
+        "name": "Road to Hell"
+    },
+    "roadtohell/description": {
+        "en": "Defeat the Dark Wolf guarding the entrance to the Hellhound.",
+        "zh": "打败把守{Hellhound}入口的{Dark Wolf}。"
+    },
+    "roadtohell/region": {
+        "name": "Kingdom of Kaetram"
+    },
+    "hellhound/name": {
+        "name": "Hellhound"
+    },
+    "hellhound/description": {
+        "en": "Defeat the hellhound in the hell dungeon!",
+        "zh": "打败地狱地牢里的{Hellhound}！"
+    },
+    "hellhound/region": {
+        "name": "Kingdom of Kaetram"
+    },
+    "miniemperor/name": {
+        "name": "Mini Emperor"
+    },
+    "miniemperor/description": {
+        "en": "Defeat the mini emperor in the mini knight's land!",
+        "zh": "在迷你骑士的地盘上打败{Mini Emperor}！"
+    },
+    "miniemperor/region": {
+        "name": "Chymos"
+    },
+    "examiner25/name": {
+        "name": "Examiner"
+    },
+    "examiner25/description": {
+        "en": "Inspect 25 random things around the world.",
+        "zh": "随便查看世界上的 25 样东西。"
+    },
+    "examiner50/name": {
+        "name": "Examiner"
+    },
+    "examiner50/description": {
+        "en": "Inspect 50 random things around the world.",
+        "zh": "随便查看世界上的 50 样东西。"
+    },
+    "lumberjacking50/name": {
+        "name": "Lumberjacker"
+    },
+    "lumberjacking50/description": {
+        "en": "Cut down 50 trees.",
+        "zh": "砍倒 50 棵树。"
+    },
+    "lumberjacking100/name": {
+        "name": "Lumberjacker"
+    },
+    "lumberjacking100/description": {
+        "en": "Cut down 100 trees.",
+        "zh": "砍倒 100 棵树。"
+    },
+    "lumberjacking500/name": {
+        "name": "Lumberjacker"
+    },
+    "lumberjacking500/description": {
+        "en": "Cut down 500 trees.",
+        "zh": "砍倒 500 棵树。"
+    },
+    "lumberjacking1000/name": {
+        "name": "Lumberjacker"
+    },
+    "lumberjacking1000/description": {
+        "en": "Cut down 1000 trees.",
+        "zh": "砍倒 1000 棵树。"
+    },
+    "lumberjacking5000/name": {
+        "name": "Lumberjacker"
+    },
+    "lumberjacking5000/description": {
+        "en": "Cut down 5000 trees.",
+        "zh": "砍倒 5000 棵树。"
+    },
+    "lumberjacking10000/name": {
+        "name": "Lumberjacker"
+    },
+    "lumberjacking10000/description": {
+        "en": "Cut down 10000 trees.",
+        "zh": "砍倒 10000 棵树。"
+    },
+    "mining50/name": {
+        "name": "Miner Man"
+    },
+    "mining50/description": {
+        "en": "Acquire 50 ores.",
+        "zh": "挖到 50 块矿石。"
+    },
+    "mining100/name": {
+        "name": "Miner Man"
+    },
+    "mining100/description": {
+        "en": "Acquire 100 ores.",
+        "zh": "挖到 100 块矿石。"
+    },
+    "mining500/name": {
+        "name": "Miner Man"
+    },
+    "mining500/description": {
+        "en": "Acquire 500 ores.",
+        "zh": "挖到 500 块矿石。"
+    },
+    "mining1000/name": {
+        "name": "Miner Man"
+    },
+    "mining1000/description": {
+        "en": "Acquire 1000 ores.",
+        "zh": "挖到 1000 块矿石。"
+    },
+    "mining5000/name": {
+        "name": "Miner Man"
+    },
+    "mining5000/description": {
+        "en": "Acquire 5000 ores.",
+        "zh": "挖到 5000 块矿石。"
+    },
+    "mining10000/name": {
+        "name": "Miner Man"
+    },
+    "mining10000/description": {
+        "en": "Acquire 10000 ores.",
+        "zh": "挖到 10000 块矿石。"
+    },
+    "fishing50/name": {
+        "name": "achievements:Fisherman"
+    },
+    "fishing50/description": {
+        "en": "Catch 50 fishies.",
+        "zh": "钓到 50 条小鱼。"
+    },
+    "fishing100/name": {
+        "name": "achievements:Fisherman"
+    },
+    "fishing100/description": {
+        "en": "Catch 100 fishies.",
+        "zh": "钓到 100 条小鱼。"
+    },
+    "fishing500/name": {
+        "name": "achievements:Fisherman"
+    },
+    "fishing500/description": {
+        "en": "Catch 500 fishies.",
+        "zh": "钓到 500 条小鱼。"
+    },
+    "fishing1000/name": {
+        "name": "achievements:Fisherman"
+    },
+    "fishing1000/description": {
+        "en": "Catch 1000 fishies.",
+        "zh": "钓到 1000 条小鱼。"
+    },
+    "fishing5000/name": {
+        "name": "achievements:Fisherman"
+    },
+    "fishing5000/description": {
+        "en": "Catch 5000 fishies.",
+        "zh": "钓到 5000 条小鱼。"
+    },
+    "fishing10000/name": {
+        "name": "achievements:Fisherman"
+    },
+    "fishing10000/description": {
+        "en": "Catch 10000 fishies.",
+        "zh": "钓到 10000 条小鱼。"
+    },
+    "gravemystery/name": {
+        "name": "Grave Mystery"
+    },
+    "gravemystery/description": {
+        "en": "Discovered a cryptic set of gravestones.",
+        "zh": "发现了一组神秘的墓碑。"
+    },
+    "kaetramdungeon/name": {
+        "name": "Kaetram's Dungeon"
+    },
+    "kaetramdungeon/description": {
+        "en": "Discovered the secret ladder to enter Kaetram's dungeon!",
+        "zh": "发现了通往{Kaetram's Dungeon}的秘密梯子！"
+    },
+    "masterofcrafts/name": {
+        "name": "Master of Crafts"
+    },
+    "masterofcrafts/description": {
+        "en": "Craft 100 items.",
+        "zh": "制作 100 件物品。"
+    },
+    "gildedhands/name": {
+        "name": "Gilded Hands"
+    },
+    "gildedhands/description": {
+        "en": "Craft 500 gold items.",
+        "zh": "制作 500 件黄金物品。"
+    },
+    "traveller15/name": {
+        "name": "Globe Trotter"
+    },
+    "traveller15/description": {
+        "en": "Travel to 15 different locations.",
+        "zh": "到访 15 个不同的地点。"
+    },
+    "traveller50/name": {
+        "name": "Seasoned Explorer"
+    },
+    "traveller50/description": {
+        "en": "Travel to 50 different locations.",
+        "zh": "到访 50 个不同的地点。"
+    },
+    "treasurehunter/name": {
+        "name": "Treasure Hunter"
+    },
+    "treasurehunter/description": {
+        "en": "Find 50 hidden treasures.",
+        "zh": "找到 50 处隐藏的宝藏。"
+    },
+    "cultbuster/name": {
+        "name": "Cult Buster"
+    },
+    "cultbuster/description": {
+        "en": "Disband 5 dark cults.",
+        "zh": "捣毁 5 个黑暗教团。"
+    },
+    "cultbuster/region": {
+        "name": "Hellgate Marsh"
+    },
+    "darkruins/name": {
+        "name": "Ruins Explorer"
+    },
+    "darkruins/description": {
+        "en": "Discover the ancient ruins of Zanrik.",
+        "zh": "发现赞里克的远古遗迹。"
+    },
+    "darkruins/region": {
+        "name": "Zanrik Plains"
+    },
+    "arenamaster/name": {
+        "name": "Arena Master"
+    },
+    "arenamaster/description": {
+        "en": "Win 20 arena battles.",
+        "zh": "在竞技场赢下 20 场战斗。"
+    },
+    "potionmaster/name": {
+        "name": "Potion Master"
+    },
+    "potionmaster/description": {
+        "en": "Craft 1000 potions.",
+        "zh": "制作 1000 瓶药水。"
+    },
+    "bookworm/name": {
+        "name": "Bookworm"
+    },
+    "bookworm/description": {
+        "en": "Read 100 books in the world.",
+        "zh": "读完世界上的 100 本书。"
+    },
+    "ancientsecrets/name": {
+        "name": "Ancient Secrets"
+    },
+    "ancientsecrets/description": {
+        "en": "Decipher 5 ancient scrolls.",
+        "zh": "破译 5 张远古卷轴。"
+    },
+    "ancientsecrets/region": {
+        "name": "Valus Temples"
+    },
+    "darkhorse/name": {
+        "name": "Dark Horse"
+    },
+    "darkhorse/description": {
+        "en": "Tame the elusive Shadowmare.",
+        "zh": "驯服神出鬼没的影马。"
+    },
+    "darkhorse/region": {
+        "name": "Mystic Woods"
+    },
+    "merchantprince/name": {
+        "name": "Merchant Prince"
+    },
+    "merchantprince/description": {
+        "en": "Trade goods worth 100,000 gold coins.",
+        "zh": "交易价值 100,000 金币的货物。"
+    },
+    "merchantlord/name": {
+        "name": "Merchant Lord"
+    },
+    "merchantlord/description": {
+        "en": "Trade goods worth 1,000,000 gold coins.",
+        "zh": "交易价值 1,000,000 金币的货物。"
+    },
+    "craigslist/name": {
+        "name": "Craigslist"
+    },
+    "craigslist/description": {
+        "en": "Trade with 10 different players.",
+        "zh": "和 10 名不同的玩家交易。"
+    },
+    "socialite/name": {
+        "name": "Socialite"
+    },
+    "socialite/description": {
+        "en": "Interact with 500 different players.",
+        "zh": "和 500 名不同的玩家互动。"
+    },
+    "errandboy/name": {
+        "name": "Errand Boy"
+    },
+    "errandboy/description": {
+        "en": "Complete 10 quests.",
+        "zh": "完成 10 个任务。"
+    },
+    "questmaster/name": {
+        "name": "Quest Master"
+    },
+    "questmaster/description": {
+        "en": "Complete all quests in Kaetram.",
+        "zh": "完成{Kaetram}的所有任务。"
+    },
+    "dungeoncrawler/name": {
+        "name": "Dungeon Crawler"
+    },
+    "dungeoncrawler/description": {
+        "en": "Complete 50 different dungeons.",
+        "zh": "通关 50 个不同的地牢。"
+    }
+}

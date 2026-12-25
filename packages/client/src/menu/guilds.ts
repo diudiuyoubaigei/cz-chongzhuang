@@ -231,8 +231,8 @@ export default class Guilds extends Menu {
         this.setError();
 
         // Ensure the guild name is valid.
-        if (this.nameInput.value.length < 3 || this.nameInput.value.length > 16)
-            return this.setError('Guild name must be between 3 and 15 characters.');
+        if (this.nameInput.value.length < 2 || this.nameInput.value.length > 16)
+            return this.setError('公会名要 2 到 15 个字。');
 
         // Send the packet to the server with the information.
         this.game.socket.send(Packets.Guild, {
@@ -335,12 +335,12 @@ export default class Guilds extends Menu {
 
         name.className = 'stroke';
 
-        name.innerHTML = info.name || 'Unknown';
+        name.innerHTML = info.name || '未知';
 
         this.guildName.append(name);
 
         // Update the leave button to disband if we're the leader.
-        if (this.getUsername() === info.owner) this.leaveButton.innerHTML = 'Disband';
+        if (this.getUsername() === info.owner) this.leaveButton.innerHTML = '解散';
 
         // Update the guild members list.
         for (let member of info.members!)
@@ -541,7 +541,7 @@ export default class Guilds extends Menu {
         let description = this.listContainer.querySelector('#guilds-info')!;
 
         // Description is empty if there are any guilds.
-        description.innerHTML = total === 0 ? 'There are no guilds available...' : '';
+        description.innerHTML = total === 0 ? '还没有公会……' : '';
 
         // Iterate through the guilds and create a list element for each one.
         for (let guild of guilds)
@@ -690,9 +690,7 @@ export default class Guilds extends Menu {
             serverElement.className = `server ${colour}`;
 
             serverElement.innerHTML =
-                member.serverId === -1
-                    ? 'Offline'
-                    : `${this.game.app.config.name} ${member.serverId}`;
+                member.serverId === -1 ? '离线' : `${this.game.app.config.name} ${member.serverId}`;
         }
     }
 
@@ -814,7 +812,7 @@ export default class Guilds extends Menu {
 
             serverElement.className = `server ${isPlayer ? 'text-green' : 'text-red'}`;
 
-            serverElement.innerHTML = isPlayer ? `Kaetram ${this.game.player.serverId}` : 'Offline';
+            serverElement.innerHTML = isPlayer ? `Kaetram ${this.game.player.serverId}` : '离线';
 
             element.append(serverElement);
 

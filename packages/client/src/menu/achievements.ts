@@ -19,7 +19,7 @@ export default class Achievements extends Menu {
     private list: HTMLUListElement = document.querySelector('#achievements-content > ul')!;
 
     // The current region the player is viewing.
-    private currentRegion = 'Mudwich';
+    private currentRegion = '泥村';
 
     // The list of regions that the player has activated.
     private regions: string[] = [];
@@ -107,7 +107,7 @@ export default class Achievements extends Menu {
                 { region } = task;
 
             // Achievements without a region are miscellaneous.
-            if (!region) region = 'Miscellaneous';
+            if (!region) region = '其他';
 
             // If the region isn't in the list then we add it.
             if (!this.regions.includes(region)) this.regions.push(region);
@@ -117,8 +117,8 @@ export default class Achievements extends Menu {
         }
 
         // Remove the miscellaneous region and add it to the end.
-        this.regions.splice(this.regions.indexOf('Miscellaneous'), 1);
-        this.regions.push('Miscellaneous');
+        this.regions.splice(this.regions.indexOf('其他'), 1);
+        this.regions.push('其他');
 
         // Update the tab text.
         this.tabText.innerHTML = this.currentRegion;

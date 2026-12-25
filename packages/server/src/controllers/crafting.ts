@@ -164,9 +164,9 @@ export default class Crafting {
         if (failures > 0)
             player.notify(
                 failures > 1
-                    ? `crafting:FAILED_CRAFT;failedText=${failures}x ${
+                    ? `crafting:FAILED_CRAFT;failedText=${
                           (Items as RawData)[key].name
-                      }.`
+                      } ×${failures}`
                     : 'crafting:FAILED_CRAFT_ONE'
             );
 

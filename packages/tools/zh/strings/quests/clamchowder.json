@@ -1,0 +1,197 @@
+{
+    "name": {
+        "name": "Clam Chowder"
+    },
+    "description": {
+        "en": "Some human being needs your help in the ice world.|Someone, somewhere, I can't say where because I'm spoiling what's upcoming in this game needs your help to make some clam chowder. You know, I feel like I'm spoiling it already by telling you what the quest requires but knowing how these quests are setup should tell you that it may not just be about clam chowder.",
+        "zh": "冰雪世界里有人需要你的帮助。|在某个地方，有个人，我不能说在哪，不然就剧透了，需要你帮忙做蛤蜊浓汤。其实把任务要求告诉你就已经是剧透了，不过你也知道这些任务的套路，多半不只是蛤蜊浓汤那么简单。"
+    },
+    "stages/0/text/0": {
+        "en": "Oh hello, you look particularly capable of running some errands.",
+        "zh": "哦，你好，你看起来很适合跑腿。"
+    },
+    "stages/0/text/1": {
+        "en": "You see, I was trying to cook some clam chowder but I'm missing the ingredients",
+        "zh": "是这样，我想做点蛤蜊浓汤，可是缺材料，"
+    },
+    "stages/0/text/2": {
+        "en": "primarily the clam meat.",
+        "zh": "主要是缺蛤蜊肉。"
+    },
+    "stages/0/text/3": {
+        "en": "Could you defeat some clams and bring me some meat?",
+        "zh": "你能去打几只蛤蜊，带点肉回来吗？"
+    },
+    "stages/0/text/4": {
+        "en": "Lets say 5 of them?",
+        "zh": "就先来 5 份吧？"
+    },
+    "stages/0/completedText/0": {
+        "en": "Please bring me 5 clam meat.",
+        "zh": "请给我带 5 份蛤蜊肉来。"
+    },
+    "stages/1/hasItemText/0": {
+        "en": "Oh no adventurer, I almost forgot!",
+        "zh": "哎呀冒险者，我差点忘了！"
+    },
+    "stages/1/hasItemText/1": {
+        "en": "I don't actually need the clam chowder.",
+        "zh": "其实我并不需要蛤蜊浓汤。"
+    },
+    "stages/1/hasItemText/2": {
+        "en": "So you've probably heard this before but I'm too lazy",
+        "zh": "这话你大概听过，但我实在懒得"
+    },
+    "stages/1/hasItemText/3": {
+        "en": "to come up with a better lie.",
+        "zh": "编一个更好的谎了。"
+    },
+    "stages/1/hasItemText/4": {
+        "en": "Okay, so my grandmother is very sick and I need you",
+        "zh": "好吧，是这样，我奶奶病得很重，我需要你"
+    },
+    "stages/1/hasItemText/5": {
+        "en": "to find out where she is.",
+        "zh": "帮我找到她在哪儿。"
+    },
+    "stages/1/hasItemText/6": {
+        "en": "I was supposed to take care",
+        "zh": "本来该由我照顾她，"
+    },
+    "stages/1/hasItemText/7": {
+        "en": "of her but I really wanted to go to the ice beach.",
+        "zh": "可我实在太想去冰海滩了。"
+    },
+    "stages/1/hasItemText/8": {
+        "en": "I know one of the villagers might've seen her recently.",
+        "zh": "我知道有个村民最近可能见过她。"
+    },
+    "stages/1/completedText/0": {
+        "en": "Please find out where my grandmother is.",
+        "zh": "请帮我找找奶奶在哪儿。"
+    },
+    "stages/1/completedText/1": {
+        "en": "If you ask some of the villagers you might find some information.",
+        "zh": "去问问村民，也许能打听到消息。"
+    },
+    "stages/2/text/0": {
+        "en": "Oh hey there, how is your day going?",
+        "zh": "哦，你好，今天过得怎么样？"
+    },
+    "stages/2/text/1": {
+        "en": "Oh you are looking for that girl's grandmother?",
+        "zh": "哦，你在找那个女孩的奶奶？"
+    },
+    "stages/2/text/2": {
+        "en": "You know that's not actually her grandmother, she just likes",
+        "zh": "你知道吗，那其实不是她亲奶奶，她就是喜欢"
+    },
+    "stages/2/text/3": {
+        "en": "sending adventurers on redundant quests.",
+        "zh": "打发冒险者去做些多余的任务。"
+    },
+    "stages/2/text/4": {
+        "en": "Regardless, I can tell you where she was last seen",
+        "zh": "不过，我可以告诉你最后一次在哪儿见过她，"
+    },
+    "stages/2/text/5": {
+        "en": "if you bring me 2 clam chowders.",
+        "zh": "只要你给我带 2 份蛤蜊浓汤来。"
+    },
+    "stages/2/completedText/0": {
+        "en": "Please bring me 2 clam chowders and I'll tell you what I know.",
+        "zh": "请给我带 2 份蛤蜊浓汤，我就把知道的告诉你。"
+    },
+    "stages/3/hasItemText/0": {
+        "en": "Thank you so much, clam chowder is quite the delicacy around here.",
+        "zh": "太感谢了，蛤蜊浓汤在我们这儿可是美味。"
+    },
+    "stages/3/hasItemText/1": {
+        "en": "Maybe it has something to do with the surplus of clams.",
+        "zh": "也许是因为蛤蜊实在太多了吧。"
+    },
+    "stages/3/hasItemText/2": {
+        "en": "Anyway, I can tell you that I've seen that old lady venture",
+        "zh": "总之，我见过那位老奶奶往冰森林里走，"
+    },
+    "stages/3/hasItemText/3": {
+        "en": "into the ice forest in one of the caves trying to find mushrooms.",
+        "zh": "进了那边的一个洞穴，说是去找蘑菇。"
+    },
+    "stages/3/hasItemText/4": {
+        "en": "It's probably your best bet to check out the caves nearby.",
+        "zh": "去附近的洞穴看看，应该最有希望。"
+    },
+    "stages/3/completedText/0": {
+        "en": "You should probably check out the caves nearby.",
+        "zh": "你应该去附近的洞穴看看。"
+    },
+    "stages/4/text/0": {
+        "en": "No no no, absolutely not!",
+        "zh": "不不不，绝对不行！"
+    },
+    "stages/4/text/1": {
+        "en": "I am not moving from here, let me just enjoy my last days.",
+        "zh": "我哪儿也不去，就让我安安静静过完最后的日子吧。"
+    },
+    "stages/4/text/2": {
+        "en": "Unless of course you bring me 2 hot bowls of clam chowder.",
+        "zh": "当然，除非你给我带 2 碗热腾腾的蛤蜊浓汤。"
+    },
+    "stages/4/text/3": {
+        "en": "But even then I might not actually wanna go.",
+        "zh": "不过就算那样，我也不一定真想走。"
+    },
+    "stages/4/text/4": {
+        "en": "That granddaughter of mine doesn't care about me.",
+        "zh": "我那个孙女根本不关心我。"
+    },
+    "stages/4/text/5": {
+        "en": "Why is it such a recurring theme in this game?",
+        "zh": "怎么这游戏里老是这个套路？"
+    },
+    "stages/4/completedText/0": {
+        "en": "I might sorta possibly potentially move if you bring me",
+        "zh": "我也许、大概、可能、说不定会挪挪地方，如果你带来"
+    },
+    "stages/4/completedText/1": {
+        "en": "2 hot bowls of clam chowder.",
+        "zh": "2 碗热腾腾的蛤蜊浓汤。"
+    },
+    "stages/5/hasItemText/0": {
+        "en": "Oh my, this is delicious!",
+        "zh": "哎呀，真好喝！"
+    },
+    "stages/5/hasItemText/1": {
+        "en": "I guess I'll get out of here.",
+        "zh": "那我就离开这儿吧。"
+    },
+    "stages/5/hasItemText/2": {
+        "en": "Tell that granddaughter of mine that I am very hurt.",
+        "zh": "告诉我那孙女，我很伤心。"
+    },
+    "stages/5/completedText/0": {
+        "en": "Tell that granddaughter of mine that I am very hurt.",
+        "zh": "告诉我那孙女，我很伤心。"
+    },
+    "stages/6/text/0": {
+        "en": "Oh my, I really didn't expect to see you again.",
+        "zh": "哎呀，我真没想到还能再见到你。"
+    },
+    "stages/6/text/1": {
+        "en": "Oh you even found her? That's... great!",
+        "zh": "哦，你居然找到她了？那……太好了！"
+    },
+    "stages/6/text/2": {
+        "en": "Here is a small reward for your troubles.",
+        "zh": "辛苦了，这是一点小小的谢礼。"
+    },
+    "stages/6/popup/title": {
+        "en": "Quest completed!",
+        "zh": "任务完成！"
+    },
+    "stages/6/popup/text": {
+        "en": "@green@You have just finished @crimson@Clam Chowder@green@ quest.",
+        "zh": "@green@你完成了任务@crimson@{Clam Chowder}@green@。"
+    }
+}

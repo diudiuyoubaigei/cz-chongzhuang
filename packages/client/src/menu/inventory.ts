@@ -345,9 +345,7 @@ export default class Inventory extends Menu {
     private formatDescription(name: string, count: number, description: string): string {
         return count < 1000
             ? description
-            : `${description} You have a stack of ${count.toLocaleString(
-                  'en-US'
-              )} ${name.toLowerCase()}. `;
+            : `${description || ''}你有 ${count.toLocaleString('zh-CN')} 个${name}。`;
     }
 
     /**

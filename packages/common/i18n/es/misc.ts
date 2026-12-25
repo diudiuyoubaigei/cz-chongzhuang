@@ -38,7 +38,7 @@ export default {
     MINIMUM_PLAYERS_MINIGAME:
         'Debe haber al menos {{minimum}} jugadores para comenzar este minijuego.',
     NEED_COMBAT: 'Debes estar en combate para usar esta habilidad.',
-    NEED_WAIT_ABILIY: 'Debes esperar {{duration}} segundos antes de volver a usar esta habilidad.',
+    NEED_WAIT_ABILITY: 'Debes esperar {{duration}} segundos antes de volver a usar esta habilidad.',
     NO_IDEA: 'No tengo idea de qué es eso.',
     NO_ARROWS: 'No tienes flechas para disparar.',
     NO_ACHIEVEMENT_DOOR: 'Debes completar el logro {{achievement}} para pasar por esta puerta.',

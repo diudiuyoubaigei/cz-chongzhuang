@@ -1,35 +1,35 @@
 {
-    "name": "Herbalist's Desperation",
-    "description": "A local herbalist is in dire need of rare herbs.|The small village of Lakesworld relies on the potions of a local herbalist for their daily needs. However, the herbalist has run out of their most important ingredients and seeks the aid of a brave adventurer. Travel to the Misty Marshlands and obtain these elusive herbs for them.",
-    "rewards": ["Mystical Potion", "1500 Foraging experience"],
+    "name": "草药师的绝望",
+    "description": "当地的草药师急需稀有草药。|小村庄湖境的日常生活离不开这位草药师的药水。可是最重要的材料用完了，草药师想请一位勇敢的冒险者帮忙。去迷雾沼泽，把这些难找的草药带回来吧。",
+    "rewards": ["神秘药水", "1500 点采集经验"],
     "stages": {
         "0": {
             "task": "talk",
             "npc": "herbalist",
             "text": [
-                "Ah, adventurer! Just the person I was hoping to see.",
-                "You see, I have a bit of a predicament.",
-                "The herbs I need for my potions are all gone!",
-                "Could you fetch me 3 Blue Lilies?",
-                "I would go myself, but the marshes are treacherous and I am no fighter."
+                "啊，冒险者！我正盼着你来呢。",
+                "是这样，我碰上了点难题。",
+                "做药水要用的草药全用光了！",
+                "你能帮我采 3 朵蓝百合吗？",
+                "我本想自己去，可是沼泽太凶险，我又不会打架。"
             ],
             "completedText": [
-                "The villagers are crossing their fingers, toes, and spaghetti noodles in anticipation.",
-                "Please bring back 3 Blue Lilies."
+                "村民们手指脚趾连面条都交叉起来祈祷，眼巴巴等着呢。",
+                "请带 3 朵蓝百合回来。"
             ]
         },
         "1": {
             "task": "talk",
             "npc": "herbalist",
             "hasItemText": [
-                "Ah! These are perfect! However...",
-                "It seems I've omitted to mention a few more ingredients.",
-                "My bad, it's been a wacky day.",
-                "Could you kindly round up 2 paprikas and 2 tomatoes for me?",
-                "I have a hunch they're lurking nearby",
-                "I promise, this will be the last request."
+                "啊！太完美了！不过……",
+                "我好像漏说了几样材料。",
+                "怪我，今天实在是乱七八糟。",
+                "能不能再麻烦你带 2 个红椒和 2 个番茄来？",
+                "我有预感，它们就藏在附近。",
+                "我保证，这是最后一次了。"
             ],
-            "completedText": ["The villagers are getting restless.", "Please bring back 2 paprikas and 2 tomatoes."],
+            "completedText": ["村民们已经坐不住了。", "请带 2 个红椒和 2 个番茄回来。"],
             "itemRequirements": [
                 {
                     "key": "bluelily",
@@ -41,9 +41,9 @@
             "task": "talk",
             "npc": "herbalist",
             "hasItemText": [
-                "You've done it! The potions can now be made.",
-                "Thank you, brave adventurer. Take this potion as a token of my never-ending gratitude.",
-                "See you around!"
+                "你做到了！现在可以做药水了。",
+                "谢谢你，勇敢的冒险者。收下这瓶药水吧，代表我无尽的感激。",
+                "回头见！"
             ],
             "itemRequirements": [
                 {
@@ -68,8 +68,8 @@
                 }
             ],
             "popup": {
-                "title": "Quest completed!",
-                "text": "@green@You have just finished @crimson@Herbalist's Desperation@green@. You've been awarded a @crimson@Hot Sauce@green@ and @crimson@1500@green@ Foragingexperience!",
+                "title": "任务完成！",
+                "text": "@green@你完成了任务@crimson@草药师的绝望@green@，获得了@crimson@辣酱@green@和@crimson@1500@green@ 点采集经验！",
                 "colour": "#33cc33"
             }
         }

@@ -98,37 +98,38 @@ export default class Actions extends Menu {
             enchantmentsDiv.id = 'action-description-enchantments';
 
             // Apply the attack stats to the attack div.
-            attack.innerHTML = `<u>Attack Stats:</u>
-                Crush: ${attackStats.crush} <br>
-                Slash: ${attackStats.slash} <br>
-                Stab: ${attackStats.stab} <br>
-                Archery: ${attackStats.archery} <br>
-                Magic: ${attackStats.magic} <br>`;
+            attack.innerHTML = `<u>攻击属性</u>
+                钝击 ${attackStats.crush} <br>
+                斩击 ${attackStats.slash} <br>
+                刺击 ${attackStats.stab} <br>
+                弓术 ${attackStats.archery} <br>
+                魔法 ${attackStats.magic} <br>`;
 
             // Apply the defense stats to the defense div.
-            defense.innerHTML = `<u>Defense Stats:</u>
-                Crush: ${defenseStats.crush} <br>
-                Slash: ${defenseStats.slash} <br>
-                Stab: ${defenseStats.stab} <br>
-                Archery: ${defenseStats.archery} <br>
-                Magic: ${defenseStats.magic} <br>`;
+            defense.innerHTML = `<u>防御属性</u>
+                钝击 ${defenseStats.crush} <br>
+                斩击 ${defenseStats.slash} <br>
+                刺击 ${defenseStats.stab} <br>
+                弓术 ${defenseStats.archery} <br>
+                魔法 ${defenseStats.magic} <br>`;
 
             // Apply the bonuses to the bonuses div.
-            bonusesDiv.innerHTML = `<u>Bonuses:</u>
-                Accuracy: ${bonuses.accuracy} <br>
-                Strength: ${bonuses.strength} <br>
-                Archery: ${bonuses.archery} <br>
-                Magic: ${bonuses.magic} <br>`;
+            bonusesDiv.innerHTML = `<u>加成</u>
+                精准 ${bonuses.accuracy} <br>
+                力量 ${bonuses.strength} <br>
+                弓术 ${bonuses.archery} <br>
+                魔法 ${bonuses.magic} <br>`;
 
             // If the item has enchantments, apply them to the enchantments div.
             if (Object.keys(enchantments).length > 0) {
                 // Apply the enchantments to the enchantments div.
-                enchantmentsDiv.innerHTML = `<u>Enchantments:</u>`;
+                enchantmentsDiv.innerHTML = `<u>附魔</u>`;
 
                 for (let key in enchantments) {
-                    let enchantment = Modules.Enchantment[key];
+                    let enchantment =
+                        Modules.EnchantmentNames[key as unknown as Modules.Enchantment];
 
-                    enchantmentsDiv.innerHTML += `${enchantment}: ${enchantments[key].level} <br>`;
+                    enchantmentsDiv.innerHTML += `${enchantment} ${enchantments[key].level} 级<br>`;
                 }
             }
 

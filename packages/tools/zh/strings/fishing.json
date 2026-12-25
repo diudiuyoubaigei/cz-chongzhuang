@@ -1,0 +1,17 @@
+{
+    "shrimpspot/name": {
+        "name": "Shrimp Fishing Spot"
+    },
+    "tutorialshrimpspot/name": {
+        "name": "Shrimp Fishing Spot"
+    },
+    "tunaspot/name": {
+        "name": "Tuna Fishing Spot"
+    },
+    "jellyfishspot/name": {
+        "name": "Jellyfish Fishing Spot"
+    },
+    "clamspot/name": {
+        "name": "Clam Fishing Spot"
+    }
+}

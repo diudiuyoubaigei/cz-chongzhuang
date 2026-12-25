@@ -1,0 +1,77 @@
+{
+    "name": {
+        "name": "Sorcery and Stuff"
+    },
+    "description": {
+        "en": "Learn the basics to sorcery|The sorcerer needs your help to re-assemble a long-lost magic staff that he lost on the beach. Help him out and perhaps he may teach you a thing or two about sorcery and stuff.",
+        "zh": "学习魔法的基础知识|{Sorcerer}在海滩上弄丢了一根失传已久的魔法杖，需要你帮忙重新拼起来。帮帮他，也许他会教你一两招魔法之类的。"
+    },
+    "rewards/0": {
+        "en": "A Magic Staff",
+        "zh": "一根魔法杖"
+    },
+    "rewards/1": {
+        "en": "Access to Sorcerer's store",
+        "zh": "解锁{Sorcerer}的商店"
+    },
+    "stages/0/text/0": {
+        "en": "Oh dear adventurer, it's you! One of the thousands",
+        "zh": "哦，亲爱的冒险者，是你！你是我教过的"
+    },
+    "stages/0/text/1": {
+        "en": "I've trained and definitely not someone I don't remember.",
+        "zh": "几千人之一，绝对不是我不记得的人。"
+    },
+    "stages/0/text/2": {
+        "en": "Listen, I'm on vacation here and was relaxing on the beach",
+        "zh": "听着，我在这儿度假，正躺在海滩上放松，"
+    },
+    "stages/0/text/3": {
+        "en": "when all of the sudden I lost my entire magic contrband!",
+        "zh": "突然间，我的魔法走私——货物全丢了！"
+    },
+    "stages/0/text/4": {
+        "en": "I can't run a business if I don't have my equipment.",
+        "zh": "没有装备，我可没法做生意。"
+    },
+    "stages/0/text/5": {
+        "en": "Tell you what, if you bring me back 3 magic beads, I'll",
+        "zh": "这样吧，你帮我找回 3 颗魔法珠，我就"
+    },
+    "stages/0/text/6": {
+        "en": "grant you access to my shop!",
+        "zh": "让你进我的店！"
+    },
+    "stages/0/text/7": {
+        "en": "You'll be taught how to",
+        "zh": "我还会教你怎么"
+    },
+    "stages/0/text/8": {
+        "en": "craft your own magic staffs!",
+        "zh": "自己做魔法杖！"
+    },
+    "stages/0/completedText/0": {
+        "en": "Please bring me 3 magic beads.",
+        "zh": "请给我带 3 颗魔法珠来。"
+    },
+    "stages/0/completedText/1": {
+        "en": "If I recall correctly, some big macho crab took it",
+        "zh": "要是没记错，是一只壮得像肌肉男的大螃蟹拿走的，"
+    },
+    "stages/0/completedText/2": {
+        "en": "and then retreated in a cave west of here.",
+        "zh": "然后它躲进了西边的一个洞穴。"
+    },
+    "stages/1/hasItemText/0": {
+        "en": "Perfect, just perfect. These will surely be great.",
+        "zh": "完美，太完美了，这些一定很好用。"
+    },
+    "stages/1/popup/title": {
+        "en": "Quest completed!",
+        "zh": "任务完成！"
+    },
+    "stages/1/popup/text": {
+        "en": "@green@You have just finished @crimson@Sorcery and Stuff@green@ quest. You have received a @crimson@Magic Staff@green@!",
+        "zh": "@green@你完成了任务@crimson@{Sorcery and Stuff}@green@，获得了一根@crimson@魔法杖@green@！"
+    }
+}

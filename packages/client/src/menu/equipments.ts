@@ -264,26 +264,25 @@ export default class Equipments extends Menu {
             bonuses.magic += equipment.bonuses.magic;
         }
 
-        let stats = ['Crush', 'Slash', 'Stab', 'Archery', 'Magic'],
-            statBonuses = ['Accuracy', 'Strength', 'Archery', 'Magic'];
+        // Keys of the stats and bonuses alongside the names displayed to the player.
+        let stats = { crush: '钝击', slash: '斩击', stab: '刺击', archery: '弓术', magic: '魔法' },
+            statBonuses = { accuracy: '精准', strength: '力量', archery: '弓术', magic: '魔法' };
 
-        for (let stat of stats) {
-            let lStat = stat.toLowerCase(),
-                attackElement = this.attackStats.querySelector(`.${lStat.toLowerCase()}`)!,
-                defenseElement = this.defenseStats.querySelector(`.${lStat.toLowerCase()}`)!,
+        for (let [lStat, stat] of Object.entries(stats)) {
+            let attackElement = this.attackStats.querySelector(`.${lStat}`)!,
+                defenseElement = this.defenseStats.querySelector(`.${lStat}`)!,
                 attackStat = attackStats[lStat as keyof Stats],
                 defenseStat = defenseStats[lStat as keyof Stats];
 
-            attackElement.textContent = `${stat}: ${attackStat > 0 ? '+' : ''}${attackStat}`;
-            defenseElement.textContent = `${stat}: ${defenseStat > 0 ? '+' : ''}${defenseStat}`;
+            attackElement.textContent = `${stat} ${attackStat > 0 ? '+' : ''}${attackStat}`;
+            defenseElement.textContent = `${stat} ${defenseStat > 0 ? '+' : ''}${defenseStat}`;
         }
 
-        for (let bonus of statBonuses) {
-            let lBonus = bonus.toLowerCase(),
-                bonusElement = this.bonuses.querySelector(`.${lBonus.toLowerCase()}`)!,
+        for (let [lBonus, bonus] of Object.entries(statBonuses)) {
+            let bonusElement = this.bonuses.querySelector(`.${lBonus}`)!,
                 bonusStat = bonuses[lBonus as keyof Bonuses];
 
-            bonusElement.textContent = `${bonus}: ${bonusStat > 0 ? '+' : ''}${bonusStat}`;
+            bonusElement.textContent = `${bonus} ${bonusStat > 0 ? '+' : ''}${bonusStat}`;
         }
     }
 

@@ -1,3 +1,12 @@
+import CraftingZh from './zh/crafting';
+import EnchantZh from './zh/enchant';
+import GuildsZh from './zh/guilds';
+import ItemZh from './zh/item';
+import MiscZh from './zh/misc';
+import ResourceZh from './zh/resource';
+import StoreZh from './zh/store';
+import GameZh from './zh/game';
+import WarpsZh from './zh/warps';
 import CraftingEn from './en/crafting';
 import EnchantEn from './en/enchant';
 import GuildsEn from './en/guilds';
@@ -72,6 +81,17 @@ import GameTl from './tl/game';
 import WarpsTl from './tl/warps';
 
 export let resources = {
+    zh: {
+        crafting: CraftingZh,
+        enchant: EnchantZh,
+        guilds: GuildsZh,
+        item: ItemZh,
+        misc: MiscZh,
+        resource: ResourceZh,
+        store: StoreZh,
+        game: GameZh,
+        warps: WarpsZh
+    },
     en: {
         crafting: CraftingEn,
         enchant: EnchantEn,
@@ -165,6 +185,7 @@ export let resources = {
 export type Locale = keyof typeof resources;
 
 export let locales: { [K in Locale]: string } = {
+    zh: 'zh-CN',
     en: 'en-US',
     de: 'de-DE',
     es: 'es-ES',
@@ -175,7 +196,7 @@ export let locales: { [K in Locale]: string } = {
     tl: 'tl-PH'
 } as const;
 
-export let defaultLocale = 'en' as const;
+export let defaultLocale = 'zh' as const;
 export let defaultResource = resources[defaultLocale];
 
 export let ns = Object.keys(defaultResource);

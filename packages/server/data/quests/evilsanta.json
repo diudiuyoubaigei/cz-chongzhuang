@@ -1,55 +1,55 @@
 {
-    "name": "Evil Santa",
-    "description": "The young sherpa on the mountain needs your help!|Okay so here's what's happening. You know how Santa is supposed to be nice and bring you presents? Well this one throws them in your face, so he must be stopped before he goes on one of his yearly rampages again!",
-    "rewards": ["Access to the ice world!"],
+    "name": "邪恶圣诞老人",
+    "description": "山上的年轻向导需要你的帮助！|事情是这样的。你知道圣诞老人应该是个好人，会给你送礼物吧？可这一位是把礼物往你脸上砸，所以得在他又一次年度大暴走之前拦住他！",
+    "rewards": ["获准进入冰雪世界！"],
     "stages": {
         "0": {
             "task": "talk",
             "npc": "snowshepherdboy",
             "text": [
-                "Oh dear adventurer, I'm so glad you're here!",
-                "I have discovered something sinister.",
-                "You see, I came up here looking for Santa.",
-                "But while I was looking through his factory",
-                "I've stumbled upon his evil plan to take over the world!",
-                "Please, you must help me defeat him.",
-                "In exchange I will show you how to get to the hidden ice world."
+                "哦，亲爱的冒险者，你来了真是太好了！",
+                "我发现了一件很邪恶的事。",
+                "是这样，我上山来找圣诞老人。",
+                "可当我在他的工厂里到处看的时候，",
+                "我撞见了他征服世界的邪恶计划！",
+                "拜托，你一定要帮我打败他。",
+                "作为交换，我会告诉你怎么去隐藏的冰雪世界。"
             ],
             "completedText": [
-                "Please start by exploring the factory on the northern side of the mountain.",
-                "Come back to me when you have found any information."
+                "请先去山北边的工厂探查一下。",
+                "有了消息就回来找我。"
             ]
         },
         "1": {
             "task": "door",
             "npc": "santaelfnpc",
             "text": [
-                "Welcome to Santa's sweatshop, how may I help you?",
-                "Oh, an adventurer! Please, you must try to help me!",
-                "The other 50 of you died trying to take on Santa!",
-                "It's not worth it man, oh geez, just please, help me!",
-                "No, please, don't try to fight Santa, he's too strong!",
-                "But if you really insist you must first obtain a key..."
+                "欢迎来到圣诞老人的血汗工厂，有什么可以帮您？",
+                "哦，是冒险者！拜托，你一定要帮帮我！",
+                "在你之前有 50 个人想挑战圣诞老人，都死了！",
+                "不值得啊兄弟，天哪，拜托，帮帮我！",
+                "不，拜托，别去打圣诞老人，他太强了！",
+                "不过要是你非去不可，得先弄到一把钥匙……"
             ],
             "completedText": [
-                "If you really feel you can take him on, the only way",
-                "is by obtaining the magical key that lets you in his chamber."
+                "要是你真觉得打得过他，唯一的办法",
+                "就是弄到那把能进他房间的魔法钥匙。"
             ]
         },
         "2": {
             "task": "talk",
             "npc": "snowshepherdboy",
             "text": [
-                "You have some information don't you?",
-                "I see, you need a magical key to get into Santa's room.",
-                "I know the elves hold the key, but it's a hit or miss",
-                "if you'll be able to get one out of them. I guess you can try.",
-                "However I think there is a less dangerous way to get the key.",
-                "Perhaps it's worth checking out the underground factory?"
+                "你打听到消息了，对吧？",
+                "原来如此，进圣诞老人的房间需要一把魔法钥匙。",
+                "我知道精灵们身上有钥匙，不过能不能",
+                "从他们那儿弄到，全看运气。你可以试试。",
+                "不过我觉得还有个没那么危险的办法。",
+                "也许可以去地下工厂看看？"
             ],
             "completedText": [
-                "Try finding a key in the underground factory.",
-                "If you manage, defeat the evil Santa and save the world!"
+                "去地下工厂找找钥匙吧。",
+                "要是成功了，就打败邪恶圣诞老人，拯救世界！"
             ]
         },
         "3": {
@@ -61,13 +61,13 @@
             "task": "talk",
             "npc": "snowshepherdboy",
             "text": [
-                "Congratulations, you did it!",
-                "I will make sure to tell everyone about your heroic deeds.",
-                "I will open up a path for you to the ice world."
+                "恭喜，你做到了！",
+                "我一定会把你的英勇事迹告诉所有人。",
+                "我这就为你打开通往冰雪世界的路。"
             ],
             "popup": {
-                "title": "Quest completed!",
-                "text": "@green@You have just finished @crimson@Evil Santa@green@ quest. You can now access the @crimson@Ice World@green@",
+                "title": "任务完成！",
+                "text": "@green@你完成了任务@crimson@邪恶圣诞老人@green@，现在可以进入@crimson@冰雪世界@green@了。",
                 "colour": "#33cc33"
             }
         }

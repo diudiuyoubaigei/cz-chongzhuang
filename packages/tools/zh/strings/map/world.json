@@ -1,0 +1,58 @@
+{
+    "areas/signs/0/text": {
+        "en": "Tread carefully of what lies ahead.",
+        "zh": "前方危险，小心脚下。"
+    },
+    "areas/signs/1/text": {
+        "en": "One shouldn't venture alone in these caves.",
+        "zh": "不要独自深入这些洞穴。"
+    },
+    "areas/signs/2/text": {
+        "en": "In memory of Azaria,my dearest friend.",
+        "zh": "纪念阿扎莉亚，我最亲爱的朋友。"
+    },
+    "areas/signs/3/text": {
+        "en": "Here lies R,a bittersweet memory,at peace.",
+        "zh": "R 长眠于此，苦涩又甜蜜的回忆，愿你安息。"
+    },
+    "areas/signs/4/text": {
+        "en": "Iz.",
+        "zh": "Iz。"
+    },
+    "areas/signs/5/text": {
+        "en": "A path may open once the lord of ogres perishes.",
+        "zh": "{Ogre Lord}倒下之时，道路或将开启。"
+    },
+    "areas/signs/6/text": {
+        "en": "Do not underestimate.",
+        "zh": "切勿轻敌。"
+    },
+    "areas/signs/7/text": {
+        "en": "An ancient warrior carrying a forgotten weapon.",
+        "zh": "一位手持被遗忘武器的远古战士。"
+    },
+    "areas/signs/8/text": {
+        "en": "The Queen's death will open a path.",
+        "zh": "女王之死，将打开一条道路。"
+    },
+    "areas/signs/9/text": {
+        "en": "Turn back now,or bring an army.",
+        "zh": "现在回头，或者带支军队来。"
+    },
+    "areas/signs/10/text": {
+        "en": "A graveyard created to come to peace., With all of it.",
+        "zh": "一座为了释怀而建的墓园。,释怀这一切。"
+    },
+    "areas/signs/11/text": {
+        "en": "This rock was used to test tile rotations.,I now refuse to remove it.",
+        "zh": "这块石头曾用来测试图块旋转。,现在我拒绝移走它。"
+    },
+    "areas/signs/12/text": {
+        "en": "This is a Sandy lump of sand.,Quite Sandy indeed.,Did I mention Sandy?,Isn't this pile of sand funny?",
+        "zh": "这是一堆沙沙的沙子。,真的很沙。,我说过它很沙吗？,这堆沙子是不是很搞笑？"
+    },
+    "areas/signs/13/text": {
+        "en": "We're no strangers to love ♫",
+        "zh": "♫ 你被骗点进来了 ♫"
+    }
+}

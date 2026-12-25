@@ -1,0 +1,149 @@
+{
+    "name": {
+        "name": "Rick's Roll"
+    },
+    "description": {
+        "en": "Rick needs help to make his famous roll to be together forever with his girlfriend.|Rick finds himself in need of assistance to create his famous roll. Go talk to him and see what he needs! ",
+        "zh": "{Rick}想做他的招牌面包卷送给女朋友，需要帮忙。|{Rick}要做他的招牌面包卷，正缺个帮手。去跟他聊聊，看看他需要什么！"
+    },
+    "rewards/0": {
+        "en": "1987 Cooking experience",
+        "zh": "1987 点烹饪经验"
+    },
+    "stages/0/text/0": {
+        "en": "Hello adventurer please help me.",
+        "zh": "你好冒险者，请帮帮我。"
+    },
+    "stages/0/text/1": {
+        "en": "Me and my girlfriend are no strangers to love",
+        "zh": "我和我女朋友感情好着呢。"
+    },
+    "stages/0/text/2": {
+        "en": "She knows the rules and so do I",
+        "zh": "我俩那点小默契，她懂，我也懂。"
+    },
+    "stages/0/text/3": {
+        "en": "A full commitment’s what I’m thinking of",
+        "zh": "我这回可是认真的，"
+    },
+    "stages/0/text/4": {
+        "en": "She wouldn’t get this from any other guy",
+        "zh": "换个人可做不出我这手艺。"
+    },
+    "stages/0/text/5": {
+        "en": "I just wanna tell her how I’m feeling",
+        "zh": "我就想让她知道我的心意，"
+    },
+    "stages/0/text/6": {
+        "en": "Gotta make her understand",
+        "zh": "让她一口就能尝出来。"
+    },
+    "stages/0/text/7": {
+        "en": "That's why I need your help",
+        "zh": "所以我需要你的帮助。"
+    },
+    "stages/0/text/8": {
+        "en": "Please bring me 5 cooked shrimps",
+        "zh": "请给我带 5 只熟虾来。"
+    },
+    "stages/0/text/9": {
+        "en": "They are the key ingredients of my perfect rolls",
+        "zh": "它们是我完美面包卷的关键食材。"
+    },
+    "stages/0/text/10": {
+        "en": "I need to make it so we could be together forever",
+        "zh": "我得做出来，好让我俩长长久久。"
+    },
+    "stages/0/completedText/0": {
+        "en": "Don't give up on me",
+        "zh": "可别丢下我不管啊。"
+    },
+    "stages/0/completedText/1": {
+        "en": "Don't let me down",
+        "zh": "可别让我失望啊。"
+    },
+    "stages/0/completedText/2": {
+        "en": "Don't let me say goodbye",
+        "zh": "也别现在就跟我说再见。"
+    },
+    "stages/0/completedText/3": {
+        "en": "Please bring me 5 cooked shrimps",
+        "zh": "请给我带 5 只熟虾来。"
+    },
+    "stages/1/hasItemText/0": {
+        "en": "Thank you. I'm so touched",
+        "zh": "谢谢你，我太感动了。"
+    },
+    "stages/1/hasItemText/1": {
+        "en": "I'll never gonna go around and desert you",
+        "zh": "就冲这个，我绝不会扔下你自己跑掉。"
+    },
+    "stages/1/hasItemText/2": {
+        "en": "Give me a second",
+        "zh": "等我一下。"
+    },
+    "stages/1/hasItemText/3": {
+        "en": "....",
+        "zh": "……"
+    },
+    "stages/1/hasItemText/4": {
+        "en": "....",
+        "zh": "……"
+    },
+    "stages/1/hasItemText/5": {
+        "en": "Perfect!",
+        "zh": "完美！"
+    },
+    "stages/1/hasItemText/6": {
+        "en": "Could you do me a favour and give my rolls to my girlfriend?",
+        "zh": "能不能帮个忙，把面包卷送给我女朋友？"
+    },
+    "stages/1/popup/title": {
+        "en": "Item acquired!",
+        "zh": "获得物品！"
+    },
+    "stages/1/popup/text": {
+        "en": "Rick handed over his rolls, you can tell that it was made with love!",
+        "zh": "{Rick}把面包卷交给了你，看得出来是用爱做的！"
+    },
+    "stages/1/completedText/0": {
+        "en": "Don't give up on me",
+        "zh": "可别丢下我不管啊。"
+    },
+    "stages/1/completedText/1": {
+        "en": "Don't let me down",
+        "zh": "可别让我失望啊。"
+    },
+    "stages/1/completedText/2": {
+        "en": "Don't let me say goodbye",
+        "zh": "也别现在就跟我说再见。"
+    },
+    "stages/1/completedText/3": {
+        "en": "Please deliver my rolls to my girlfriend, Lena!",
+        "zh": "请把我的面包卷送给我女朋友{Lena}！"
+    },
+    "stages/3/hasItemText/0": {
+        "en": "Oh!",
+        "zh": "哦！"
+    },
+    "stages/3/hasItemText/1": {
+        "en": "Is this from Rick?",
+        "zh": "这是{Rick}给我的？"
+    },
+    "stages/3/hasItemText/2": {
+        "en": "Thank you so much adventurer!",
+        "zh": "太谢谢你了，冒险者！"
+    },
+    "stages/3/hasItemText/3": {
+        "en": "Please take this as a token of my appreciation",
+        "zh": "请收下这个，算是我的一点心意。"
+    },
+    "stages/3/popup/title": {
+        "en": "Quest completed!",
+        "zh": "任务完成！"
+    },
+    "stages/3/popup/text": {
+        "en": "@green@You have just finished @crimson@Rick's Roll@green@. You have gained 1987 gold!",
+        "zh": "@green@你完成了任务@crimson@{Rick's Roll}@green@，获得了 1987 金币！"
+    }
+}

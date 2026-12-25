@@ -1,30 +1,30 @@
 {
-    "name": "Arts and Crafts",
-    "description": "Help the old lady on the great mountai with her crafts.|The old lady on the great mountain is very cold and needs a brave adventurer to run errands for her. In exchange you will be taught how to start crafting items.",
-    "rewards": ["Access to crafting benches"],
+    "name": "手工时间",
+    "description": "帮大山上的老奶奶做手工。|大山上的老奶奶冻得不行，需要一位勇敢的冒险者替她跑腿。作为交换，她会教你怎么制作物品。",
+    "rewards": ["解锁制作台"],
     "stages": {
         "0": {
             "task": "talk",
             "npc": "iamverycoldnpc",
             "text": [
-                "Hello there young one...",
-                "Would you be interested in learning how to craft things?",
-                "I can teach you, but you'll need to bring me some materials first.",
-                "I'm gonna teach you how to make pendants.",
-                "First bring me some string, you can craft it by finding blue lilies.",
-                "Secondly I will need some beryl, you can find it in various caves.",
-                "You can use the crafting table to make a Beryl Pendant."
+                "你好呀，年轻人……",
+                "想不想学怎么做东西？",
+                "我可以教你，不过你得先给我带点材料来。",
+                "我来教你怎么做项链。",
+                "先给我带点细绳来，找到蓝百合就能做。",
+                "再来还需要绿柱石，很多洞穴里都有。",
+                "用制作台就能做出一条绿柱石项链。"
             ],
-            "completedText": ["Bring me some string and some beryl gemstone and use it to make a pendant."]
+            "completedText": ["带上细绳和绿柱石，用它们做一条项链。"]
         },
         "1": {
             "task": "talk",
             "npc": "iamverycoldnpc",
             "hasItemText": [
-                "Wonderful, now you can use crafting in combination with other skills",
-                "to create more complex items. Fletch a small bowl and bring it to me."
+                "真棒，现在你可以把制作和其他技能结合起来，",
+                "做更复杂的东西了。削一只小碗给我带来。"
             ],
-            "completedText": ["Fletch me a small bowl and bring it to me."],
+            "completedText": ["给我削一只小碗带过来。"],
             "itemRequirements": [
                 {
                     "key": "berylpendant",
@@ -36,11 +36,11 @@
             "task": "talk",
             "npc": "iamverycoldnpc",
             "hasItemText": [
-                "Perfect, I'm gonna take that bowl just to annoy you. Go make another",
-                "one and use this tomato to make a stew using the cauldron.",
-                "You may need to go find the rest of the ingredients, I'm getting old."
+                "完美，这碗我收走了，就是想气气你。再去做一只，",
+                "然后用这个番茄在大锅里炖一锅菜。",
+                "其余的食材你得自己去找，我年纪大啦。"
             ],
-            "completedText": ["Try making a stew using a bowl, a tomato, and the cauldron."],
+            "completedText": ["试着用碗、番茄和大锅做一份炖菜。"],
             "itemRequirements": [
                 {
                     "key": "bowlsmall",
@@ -57,7 +57,7 @@
         "3": {
             "task": "talk",
             "npc": "iamverycoldnpc",
-            "hasItemText": ["Wonderful, see, you're getting the hang of it."],
+            "hasItemText": ["真棒，你看，你越来越上手了。"],
             "itemRequirements": [
                 {
                     "key": "stew",
@@ -65,8 +65,8 @@
                 }
             ],
             "popup": {
-                "title": "Quest completed!",
-                "text": "@green@You have just finished @crimson@Arts and Craft@green@ quest.",
+                "title": "任务完成！",
+                "text": "@green@你完成了任务@crimson@手工时间@green@。",
                 "colour": "#33cc33"
             }
         }

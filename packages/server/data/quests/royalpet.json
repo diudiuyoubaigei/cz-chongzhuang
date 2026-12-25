@@ -1,22 +1,22 @@
 {
-    "name": "Royal Pet",
-    "description": "The king needs your help with distributing the good news to the people of Kaetram.|The king has asked you personally, yes, you, to run a couple errands for him. You must deliver some stuff and whatnot. Actually why don't you go talk to him instead of reading this description and spoiling the surprise. By surprise I mean you have to run around the place doing stupid stuff, but whatever, who cares, that's why you signed up on this game didn't you. Or was it because you wanted to grind but your addiction to being a completionist leads you to complete these useless quests. Oh well, this description is long enough.",
-    "rewards": ["A cute little pet kitty"],
+    "name": "王室宠物",
+    "description": "国王需要你帮忙把好消息带给凯特拉姆的人民。|国王亲自点名，对，就是你，去替他跑几趟腿，送点东西什么的。其实你不如直接去跟他聊，别看这段说明了，免得破坏惊喜。所谓惊喜，就是你得到处跑来跑去做些傻事，不过管他呢，你注册这游戏不就是为了这个吗？还是说你本来只想练级，结果全收集强迫症发作，非要把这些没用的任务也做完？算了，这段说明已经够长了。",
+    "rewards": ["一只可爱的宠物小猫"],
     "questRequirements": ["royaldrama"],
     "stages": {
         "0": {
             "task": "talk",
             "npc": "king",
             "text": [
-                "Hello fellow idiot, I mean adventurer.",
-                "I must distribute the good news to the residents of Kaetram",
-                "I have all these books that I must hand out. Would you be so kind",
-                "as to deliver these to some of Kaetram's residents.",
-                "There should be a couple located throughout the city and in the swamp."
+                "你好呀，傻瓜同胞，我是说，冒险者。",
+                "我得把好消息带给凯特拉姆的居民。",
+                "我手上有这么多书要发出去。你能不能好心",
+                "帮我送给凯特拉姆的几位居民？",
+                "城里和沼泽里应该都有几位。"
             ],
             "completedText": [
-                "Please deliver the books to residents of Kaetram. They're located",
-                "throughout the city and in the swamp."
+                "请把书送给凯特拉姆的居民，他们",
+                "分布在城里和沼泽里。"
             ],
             "itemRewards": [
                 {
@@ -31,14 +31,14 @@
                 {
                     "task": "talk",
                     "npc": "shepherdboy",
-                    "text": ["Oh hello there adventurer!"],
+                    "text": ["哦，你好呀，冒险者！"],
                     "hasItemText": [
-                        "Hello there adventurer!",
-                        "Oh, you have a book from the king?",
-                        "Is he hiring random people to hand out pamphlets again?",
-                        "Oh well, I'll take it I guess."
+                        "你好呀，冒险者！",
+                        "哦，国王让你送书来？",
+                        "他又随便雇人发小册子了？",
+                        "好吧，那我就收下吧。"
                     ],
-                    "completedText": ["Thank you for the book I guess."],
+                    "completedText": ["那就谢谢你的书吧。"],
                     "itemRequirements": [
                         {
                             "key": "book",
@@ -49,13 +49,13 @@
                 {
                     "task": "talk",
                     "npc": "redbikinigirlnpc",
-                    "text": ["Oh hello!"],
+                    "text": ["哦，你好！"],
                     "hasItemText": [
-                        "Oh, hello there, what are you doing here?",
-                        "Oh, you have more propagan- I mean, news from the king?",
-                        "Okay well thank you I guess..."
+                        "哦，你好，你来这儿做什么？",
+                        "哦，国王又有新的宣传——我是说，新消息了？",
+                        "好吧，那谢谢你了……"
                     ],
-                    "completedText": ["Oh hello adventurer."],
+                    "completedText": ["哦，你好，冒险者。"],
                     "itemRequirements": [
                         {
                             "key": "book",
@@ -66,13 +66,13 @@
                 {
                     "task": "talk",
                     "npc": "fisherman",
-                    "text": ["Oh hello there adventurer!"],
+                    "text": ["哦，你好呀，冒险者！"],
                     "hasItemText": [
-                        "Oh, hello there, what are you doing here?",
-                        "Oh, you have more propagan- I mean, news from the king?",
-                        "Okay well thank you I guess..."
+                        "哦，你好，你来这儿做什么？",
+                        "哦，国王又有新的宣传——我是说，新消息了？",
+                        "好吧，那谢谢你了……"
                     ],
-                    "completedText": ["Oh hello adventurer."],
+                    "completedText": ["哦，你好，冒险者。"],
                     "itemRequirements": [
                         {
                             "key": "book",
@@ -86,10 +86,10 @@
             "task": "talk",
             "npc": "king",
             "text": [
-                "Thank you for delivering the books adventurer.",
-                "I have a special reward for you.",
-                "I have this cute little kitty that I want to give to you.",
-                "I hope you enjoy it."
+                "谢谢你把书都送到了，冒险者。",
+                "我有一份特别的奖励给你。",
+                "我想把这只可爱的小猫送给你。",
+                "希望你喜欢它。"
             ],
             "itemRewards": [
                 {
@@ -98,8 +98,8 @@
                 }
             ],
             "popup": {
-                "title": "Quest completed!",
-                "text": "@green@You have just finished @crimson@Royal Pet@green@. You have gained a cute little pet kitty!",
+                "title": "任务完成！",
+                "text": "@green@你完成了任务@crimson@王室宠物@green@，获得了一只可爱的宠物小猫！",
                 "colour": "#33cc33"
             }
         }

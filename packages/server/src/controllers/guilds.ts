@@ -54,7 +54,7 @@ export default class Guilds {
             guild = await this.database.loader.loadGuild(identifier);
 
         // Ensure a guild doesn't already exist with that name.
-        if (guild) return player.guildNotify('A guild with that name already exists.');
+        if (guild) return player.guildNotify('这个公会名已经有人用了。');
 
         // Remove the gold from the player's inventory.
         player.inventory.removeItem('gold', 30_000);

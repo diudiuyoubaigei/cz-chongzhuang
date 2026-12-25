@@ -80,7 +80,7 @@ export default class App {
     public focusCallback?: EmptyCallback;
 
     public constructor() {
-        this.sendStatus('Initializing the game client');
+        this.sendStatus('正在加载游戏');
 
         this.load();
     }
@@ -95,7 +95,7 @@ export default class App {
     private load(): void {
         if (!this.config.acceptLicense) {
             this.sendError(
-                'You must read and accept both MPL2.0 and OPL licensing agreements. Once you have done so, toggle ACCEPT_LICENSE in your environment variables.'
+                '请先阅读并同意 MPL2.0 和 OPL 两份许可协议，然后在环境变量里打开 ACCEPT_LICENSE。'
             );
 
             return;
@@ -211,7 +211,7 @@ export default class App {
         if (!('indexedDB' in window))
             this.setValidation(
                 'validation-warning',
-                'Your browser does not support IndexedDB. Regions will not be cached.'
+                '你的浏览器不支持 IndexedDB，地图不会缓存到本地。'
             );
     }
 
@@ -344,35 +344,27 @@ export default class App {
         if (this.isGuest()) return true;
 
         // Check the username is not empty.
-        if (!this.getUsername())
-            return this.sendError('Please enter a username.', this.getUsernameField());
+        if (!this.getUsername()) return this.sendError('请输入用户名。', this.getUsernameField());
 
         // Check if the password is not empty.
-        if (!this.getPassword())
-            return this.sendError('Please enter a password.', this.getPasswordField());
+        if (!this.getPassword()) return this.sendError('请输入密码。', this.getPasswordField());
 
         // Handle registration page.
         if (this.isRegistering()) {
             // Password must be at least 3 characters long.
             if (this.getPassword().length < 3)
-                return this.sendError(
-                    'Password must be at least 3 characters long.',
-                    this.getPasswordField()
-                );
+                return this.sendError('密码至少要 3 个字符。', this.getPasswordField());
 
             if (this.getPassword().length > 64)
-                return this.sendError(
-                    'Password must be less than 64 characters long.',
-                    this.getPasswordField()
-                );
+                return this.sendError('密码不能超过 64 个字符。', this.getPasswordField());
 
             // Check that the password matches the password confirmation.
             if (this.getPassword() !== this.getPasswordConfirmation())
-                return this.sendError('Passwords do not match.', this.passwordConfirmation);
+                return this.sendError('两次输入的密码不一致。', this.passwordConfirmation);
 
             // Verify email against regex.
             if (!Util.isEmail(this.getEmail()))
-                return this.sendError(`The email you've entered is not valid.`, this.emailField);
+                return this.sendError(`邮箱地址无效。`, this.emailField);
         }
 
         return true;
@@ -475,7 +467,7 @@ export default class App {
      */
 
     public toggleLogin(toggle: boolean): void {
-        this.updateLoader('Connecting');
+        this.updateLoader('正在连接');
 
         this.toggleTyping(toggle);
 
@@ -677,7 +669,7 @@ export default class App {
         name.textContent = `${server.name} ${server.id}`;
 
         let players = this.worldSelectButton.querySelector('span')!;
-        players.textContent = `(${server.players}/${server.maxPlayers} players)`;
+        players.textContent = `(${server.players}/${server.maxPlayers} 人)`;
     }
 
     /**
@@ -687,14 +679,14 @@ export default class App {
 
     private async forgotPassword(): Promise<void> {
         if (!this.config.hub)
-            return this.setValidation('validation-error', 'No hub is configured.');
+            return this.setValidation('validation-error', '这个服务器没有开启找回密码。');
 
         // Grab the input field value for the email address.
         let email = this.emailResetInput.value;
 
         // Validate the input email.
         if (!email || !Util.isEmail(email))
-            return this.setValidation('validation-error', 'Please enter a valid email address.');
+            return this.setValidation('validation-error', '请输入有效的邮箱地址。');
 
         // Send a post request to the hub to request a password reset.
         let res = await fetch(`${this.config.hub}/api/v1/requestReset`, {
@@ -704,14 +696,10 @@ export default class App {
         }).catch(() => null);
 
         // If we do not get a response, then we display an error message.
-        if (!res)
-            return this.setValidation(
-                'validation-error',
-                'Please contact an administrator for support.'
-            );
+        if (!res) return this.setValidation('validation-error', '请联系管理员处理。');
 
         // If we receive a response then just let the player know that the request was sent.
-        this.setValidation('status', 'Password reset request sent, please check your email.');
+        this.setValidation('status', '重置密码的邮件已发出，请查收。');
     }
 
     /**
@@ -725,7 +713,7 @@ export default class App {
         // Fetch a list of servers from the hub
         let res = await fetch(`${this.config.hub}/all`).catch(() => null);
 
-        if (!res) return this.setValidation('validation-error', 'Unable to load world list.');
+        if (!res) return this.setValidation('validation-error', '无法加载服务器列表。');
 
         let servers: SerializedServer[] = await res.json(),
             [firstServer] = servers;
@@ -733,7 +721,7 @@ export default class App {
         // Check if there are no servers
         if (!firstServer)
             // Display an error message.
-            return this.setValidation('validation-error', 'No servers are currently available.');
+            return this.setValidation('validation-error', '当前没有可用的服务器。');
 
         // Select the first server
         this.selectServer(firstServer);
@@ -755,7 +743,7 @@ export default class App {
 
             name.textContent = `${server.name} ${server.id}`;
 
-            players.textContent = `${server.players}/${server.maxPlayers} players`;
+            players.textContent = `${server.players}/${server.maxPlayers} 人`;
 
             li.append(name);
             li.append(players);

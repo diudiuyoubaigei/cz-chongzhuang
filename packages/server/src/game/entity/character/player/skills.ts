@@ -165,7 +165,7 @@ export default class Skills {
         if (newLevel) {
             this.player.popup(
                 `misc:SKILL_LEVEL_UP`,
-                `misc:SKILL_LEVEL_UP_DESC;name=${name};level=${level}`,
+                `misc:SKILL_LEVEL_UP_DESC;name=${Modules.SkillNames[type]};level=${level}`,
                 '#9933ff'
             );
 

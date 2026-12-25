@@ -481,13 +481,13 @@ export default class Player extends Character {
         this.notify(`misc:WELCOME_BACK;name=${config.name}`);
 
         let population = this.world.getPopulation(),
-            { activeEvent } = this.world.events;
+            { events } = this.world;
 
         if (population > 1)
             this.notify(`misc:PEOPLE_ONLINE;population=${population}`, '', '', true);
 
-        if (activeEvent)
-            this.notify(`The ${activeEvent} event is currently active!`, 'crimsonred', '', true);
+        if (events.activeEvent)
+            this.notify(`${events.getName()}活动正在进行！`, 'crimsonred', '', true);
 
         if (this.isJailed())
             this.notify(`misc:JAILED;duration=${this.getJailDuration()}`, 'crimsonred', '', true);
@@ -521,7 +521,7 @@ export default class Player extends Character {
 
             case 'hitpoints':
             case 'mana': {
-                if (this.isCheater()) this.notify(`Healing is disabled for cheaters, sorry.`);
+                if (this.isCheater()) this.notify(`抱歉，作弊者不能回复生命。`);
 
                 if (type === 'hitpoints') this.hitPoints.increment(amount);
                 else if (type === 'mana') this.mana.increment(amount);
@@ -1133,7 +1133,7 @@ export default class Player extends Character {
 
         // No-clip detection if the difference is greater than 2 tiles.
         if (diffX > 2 || diffY > 2) {
-            this.notify(`No-clip detected at ${this.x}(${x}), ${this.y}(${y}). Please relog.`);
+            this.notify(`检测到穿墙，位置 ${this.x}(${x})，${this.y}(${y})。请重新登录。`);
 
             this.cheatScore++;
 
@@ -1248,7 +1248,7 @@ export default class Player extends Character {
         if (entity?.isLootBag()) {
             // Prevent access to the loot bag by other players.
             if (!entity.isOwner(this.username))
-                return this.notify(`This lootbag belongs to ${Utils.formatName(entity.owner)}.`);
+                return this.notify(`这个战利品袋属于 ${Utils.formatName(entity.owner)}。`);
 
             entity.open(this);
         }
@@ -2192,10 +2192,10 @@ export default class Player extends Character {
             oFormattedName = Utils.formatName(playerName), // Formated username of the player receiving the message.
             formattedName = Utils.formatName(source || this.username); // Formatted username of the source
 
-        if (source) this.notify(message, 'aquamarine', `[From ${formattedName}]`, true);
-        else otherPlayer.notify(message, 'aquamarine', `[From ${formattedName}]`, true);
+        if (source) this.notify(message, 'aquamarine', `[来自 ${formattedName}]`, true);
+        else otherPlayer.notify(message, 'aquamarine', `[来自 ${formattedName}]`, true);
 
-        if (!source) this.notify(message, 'aquamarine', `[To ${oFormattedName}]`, true);
+        if (!source) this.notify(message, 'aquamarine', `[发给 ${oFormattedName}]`, true);
     }
 
     /**
@@ -2255,7 +2255,7 @@ export default class Player extends Character {
             colour = global ? 'rgba(191, 161, 63, 1.0)' : Modules.RankColours[this.rank];
         }
 
-        let source = `${global ? '[Global]' : ''} ${name}`;
+        let source = `${global ? '[世界]' : ''} ${name}`;
 
         // Relay the message to the discord channel if it is enabled.
         this.world.discord.sendMessage(source, message, undefined, true);
@@ -2661,8 +2661,8 @@ export default class Player extends Character {
         let duration = this.jail - Date.now();
 
         return duration > 60_000
-            ? `${Math.ceil(duration / 60_000)} more minutes`
-            : `${Math.floor(duration / 1000)} more seconds`;
+            ? `${Math.ceil(duration / 60_000)} 分钟`
+            : `${Math.floor(duration / 1000)} 秒`;
     }
 
     /**

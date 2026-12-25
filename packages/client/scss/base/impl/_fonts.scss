@@ -92,3 +92,12 @@
 
     size-adjust: 109.58%;
 }
+
+// Chinese pixel font (SIL Open Font License), used for glyphs the fonts above do not have.
+@font-face {
+    font-family: 'Fusion Pixel';
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+    src: url('/fonts/fusion-pixel/fusion-pixel-12px-proportional-sc.woff2') format('woff2');
+}

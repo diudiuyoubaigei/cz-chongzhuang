@@ -56,14 +56,9 @@ export default class Commands {
         switch (command) {
             case 'players': {
                 let players = this.world.entities.getPlayerUsernames(),
-                    population = players.length,
-                    singular = population === 1;
+                    population = players.length;
 
-                this.player.notify(
-                    `There ${singular ? 'is' : 'are'} currently ${population} ${
-                        singular ? 'person' : 'people'
-                    } online.`
-                );
+                this.player.notify(`当前有 ${population} 人在线。`);
 
                 // Show the names of the players that are online.
                 if (this.player.isAdmin()) this.player.notify(players.join(', '));
@@ -72,7 +67,7 @@ export default class Commands {
             }
 
             case 'coords': {
-                return this.player.notify(`x: ${this.player.x} y: ${this.player.y}`);
+                return this.player.notify(`坐标 ${this.player.x}, ${this.player.y}`);
             }
 
             case 'g':
@@ -108,20 +103,18 @@ export default class Commands {
             case 'guild': {
                 let subCommand = blocks.shift()!;
 
-                if (!this.player.guild) return this.player.notify('You are not in a guild.');
+                if (!this.player.guild) return this.player.notify('你还没有加入公会。');
 
                 switch (subCommand) {
                     case 'kick': {
                         let username = blocks.join(' ');
 
                         if (!username)
-                            return this.player.notify(
-                                'Malformed command, expected /guild kick [username]'
-                            );
+                            return this.player.notify('命令格式不对，应为 /guild kick [username]');
 
                         this.world.guilds.kick(this.player, username);
 
-                        this.player.notify(`You have kicked ${username} from your guild.`);
+                        this.player.notify(`你已将 ${username} 踢出公会。`);
 
                         break;
                     }
@@ -132,27 +125,24 @@ export default class Commands {
 
                         if (!rank || !username)
                             return this.player.notify(
-                                'Malformed command, expected /guild rank [rank 0-6] [username]'
+                                '命令格式不对，应为 /guild rank [rank 0-6] [username]'
                             );
 
                         // Prevent the player from setting the rank to landlord.
                         if (parseInt(rank) === 7 || rank === 'landlord')
-                            return this.player.notify('You cannot set a rank to landlord.');
+                            return this.player.notify('不能把职位设为会长。');
 
                         let guild = await this.world.guilds.getGuild(this.player.guild);
 
-                        if (!guild) return this.player.notify('You are not in a guild.');
+                        if (!guild) return this.player.notify('你还没有加入公会。');
 
                         let member = await this.world.guilds.getMember(guild, username);
 
-                        if (!member)
-                            return this.player.notify(
-                                `Could not find a member with the name: ${username}.`
-                            );
+                        if (!member) return this.player.notify(`找不到名叫 ${username} 的成员。`);
 
                         this.world.guilds.setRank(guild, this.player, member, parseInt(rank));
 
-                        this.player.notify(`You have set ${username}'s rank to ${rank}.`);
+                        this.player.notify(`你已将 ${username} 的职位设为 ${rank}。`);
 
                         break;
                     }
@@ -180,17 +170,16 @@ export default class Commands {
 
                 if (!duration || !targetName)
                     return this.player.notify(
-                        'Malformed command, expected /ban(mute) [duration] [username]'
+                        '命令格式不对，应为 /ban(mute) [duration] [username]'
                     );
 
                 // Prevent banning yourself.
                 if (targetName === this.player.username)
-                    return this.player.notify(`You cannot ban yourself you silly. Thanks James.`);
+                    return this.player.notify(`别闹，你不能封禁自己。`);
 
                 let user: Player = this.world.getPlayerByName(targetName);
 
-                if (!user)
-                    return this.player.notify(`Could not find player with name: ${targetName}.`);
+                if (!user) return this.player.notify(`找不到玩家 ${targetName}。`);
 
                 // Moderators can only mute/ban people within certain limits.
                 if (this.player.isMod()) {
@@ -209,14 +198,14 @@ export default class Commands {
                     user.mute = timeFrame;
                     user.save();
 
-                    this.player.notify(`${user.username} has been muted for ${hours} hours.`);
+                    this.player.notify(`${user.username} 已被禁言 ${hours} 小时。`);
                 } else if (command === 'ban') {
                     user.ban = timeFrame;
 
                     user.connection.sendUTF8('ban');
                     user.connection.close('banned');
 
-                    this.player.notify(`${user.username} has been banned for ${hours} hours.`);
+                    this.player.notify(`${user.username} 已被封禁 ${hours} 小时。`);
                 }
 
                 return;
@@ -226,13 +215,13 @@ export default class Commands {
                 let uTargetName = blocks.join(' '),
                     uUser = this.world.getPlayerByName(uTargetName);
 
-                if (!uTargetName) return this.player.notify(`Player ${uTargetName} not found.`);
+                if (!uTargetName) return this.player.notify(`找不到玩家 ${uTargetName}。`);
 
                 uUser.mute = Date.now() - 3600;
 
                 uUser.save();
 
-                this.player.notify(`${uUser.username} has been unmuted.`);
+                this.player.notify(`${uUser.username} 已解除禁言。`);
 
                 return;
             }
@@ -241,13 +230,11 @@ export default class Commands {
             case 'forcekick': {
                 let username = blocks.join(' ');
 
-                if (!username)
-                    return this.player.notify(`Malformed command, expected /kick username`);
+                if (!username) return this.player.notify(`命令格式不对，应为 /kick username`);
 
                 let player = this.world.getPlayerByName(username);
 
-                if (!player)
-                    return this.player.notify(`Could not find player with name: ${username}`);
+                if (!player) return this.player.notify(`找不到玩家 ${username}。`);
 
                 player.connection.close(
                     `${this.player.username} kicked ${username}`,
@@ -262,14 +249,11 @@ export default class Commands {
                     username = blocks.join(' ');
 
                 if (!duration || !username)
-                    return this.player.notify(
-                        'Malformed command, expected /jail [duration] [username]'
-                    );
+                    return this.player.notify('命令格式不对，应为 /jail [duration] [username]');
 
                 let player = this.world.getPlayerByName(username);
 
-                if (!player)
-                    return this.player.notify(`Could not find player with name: ${username}`);
+                if (!player) return this.player.notify(`找不到玩家 ${username}。`);
 
                 // Limit the duration of the jail sentence for mods.
                 if (this.player.isMod() && duration > 12) duration = 12;
@@ -282,8 +266,8 @@ export default class Commands {
                 player.jail = Date.now() + duration;
                 player.sendToSpawn();
 
-                player.notify(`You have been jailed for ${hours} hours.`, 'crimsonred');
-                this.player.notify(`${player.username} has been jailed for ${hours} hours.`);
+                player.notify(`你被关了 ${hours} 小时禁闭。`, 'crimsonred');
+                this.player.notify(`${player.username} 被关了 ${hours} 小时禁闭。`);
 
                 break;
             }
@@ -291,19 +275,17 @@ export default class Commands {
             case 'unjail': {
                 let username = blocks.join(' ');
 
-                if (!username)
-                    return this.player.notify(`Malformed command, expected /unjail [username]`);
+                if (!username) return this.player.notify(`命令格式不对，应为 /unjail [username]`);
 
                 let player = this.world.getPlayerByName(username);
 
-                if (!player)
-                    return this.player.notify(`Could not find player with name: ${username}`);
+                if (!player) return this.player.notify(`找不到玩家 ${username}。`);
 
                 player.jail = 0;
                 player.sendToSpawn();
 
-                player.notify(`You have been unjailed.`);
-                this.player.notify(`${player.username} has been unjailed.`);
+                player.notify(`你被放出来了。`);
+                this.player.notify(`${player.username} 已被放出。`);
             }
         }
     }
@@ -344,7 +326,7 @@ export default class Commands {
 
                 item = new Item(key, -1, -1, true, 1);
 
-                if (!item.exists) return this.player.notify(`No item with key ${key} exists.`);
+                if (!item.exists) return this.player.notify(`没有代号为 ${key} 的物品。`);
 
                 item.count = count;
 
@@ -360,22 +342,22 @@ export default class Commands {
 
                 if (!index || !username)
                     return this.player.notify(
-                        'Invalid command, usage /take [index] [container=bank/inventory] [username]'
+                        '命令格式不对，应为 /take [index] [container=bank/inventory] [username]'
                     );
 
                 let player = this.world.getPlayerByName(username);
 
-                if (!player) return this.player.notify(`Player ${username} not found.`);
+                if (!player) return this.player.notify(`找不到玩家 ${username}。`);
 
                 let containerType = container === 'inventory' ? player.inventory : player.bank,
                     slot = containerType.get(index);
 
                 if (!slot.key)
-                    return this.player.notify(`Player ${username} has no item at index ${index}.`);
+                    return this.player.notify(`玩家 ${username} 的第 ${index} 格没有物品。`);
 
                 containerType.remove(index, slot.count);
 
-                this.player.notify(`Took ${slot.count}x ${slot.key} from ${username}.`);
+                this.player.notify(`从 ${username} 那里拿走了 ${slot.key} ×${slot.count}。`);
 
                 return;
             }
@@ -388,18 +370,18 @@ export default class Commands {
 
                 if (!key || !username || (container !== 'inventory' && container !== 'bank'))
                     return this.player.notify(
-                        'Invalid command, usage /takeitem [key] [count] [container=bank/inventory] [username]'
+                        '命令格式不对，应为 /takeitem [key] [count] [container=bank/inventory] [username]'
                     );
 
                 let player = this.world.getPlayerByName(username);
 
-                if (!player) return this.player.notify(`Player ${username} not found.`);
+                if (!player) return this.player.notify(`找不到玩家 ${username}。`);
 
                 let containerType = container === 'inventory' ? player.inventory : player.bank;
 
                 containerType.removeItem(key, count);
 
-                this.player.notify(`Took ${count}x ${key} from ${username}.`);
+                this.player.notify(`从 ${username} 那里拿走了 ${key} ×${count}。`);
 
                 return;
             }
@@ -408,12 +390,11 @@ export default class Commands {
             case 'copyinventory': {
                 let username = blocks.join(' ');
 
-                if (!username)
-                    return this.player.notify('Invalid command, usage /copybank [username]');
+                if (!username) return this.player.notify('命令格式不对，应为 /copybank [username]');
 
                 let player = this.world.getPlayerByName(username);
 
-                if (!player) return this.player.notify(`Player ${username} is not online.`);
+                if (!player) return this.player.notify(`玩家 ${username} 不在线。`);
 
                 if (command === 'copybank') {
                     this.player.bank.empty();
@@ -429,7 +410,7 @@ export default class Commands {
                     );
                 }
 
-                this.player.notify(`Copied ${username}'s ${command} to your ${command}.`);
+                this.player.notify(`已复制 ${username} 的 ${command}。`);
 
                 break;
             }
@@ -496,11 +477,11 @@ export default class Commands {
                 if (this.player.status.has(Modules.Effects.Invincible)) {
                     this.player.status.remove(Modules.Effects.Invincible);
 
-                    this.player.notify('You are no longer invincible.');
+                    this.player.notify('无敌已关闭。');
                 } else {
                     this.player.status.add(Modules.Effects.Invincible);
 
-                    this.player.notify('You are now invincible.');
+                    this.player.notify('无敌已开启。');
                 }
                 return;
             }
@@ -508,7 +489,7 @@ export default class Commands {
             case 'mob': {
                 target = blocks.shift()!;
 
-                if (!target) return this.player.notify('No mob specified.');
+                if (!target) return this.player.notify('没有指定怪物。');
 
                 this.entities.spawnMob(target, this.player.x, this.player.y);
 
@@ -520,11 +501,9 @@ export default class Commands {
                 target = blocks.shift()!;
 
                 if (!target)
-                    return this.player.notify(
-                        `Invalid command. Usage: /allattack [target_instance]`
-                    );
+                    return this.player.notify(`命令格式不对，应为 /allattack [target_instance]`);
 
-                if (!region) return this.player.notify('Bro what.');
+                if (!region) return this.player.notify('找不到所在区域。');
 
                 targetEntity = this.entities.get(target) as Character;
 
@@ -578,7 +557,7 @@ export default class Commands {
             }
 
             case 'getregion': {
-                this.player.notify(`Current Region: ${this.player.region}`);
+                this.player.notify(`当前区域 ${this.player.region}`);
                 return;
             }
 
@@ -611,18 +590,18 @@ export default class Commands {
 
                 if (!username || !key || !x)
                     return this.player.notify(
-                        'Malformed command, expected /setlevel [skill] [level] [username]'
+                        '命令格式不对，应为 /setlevel [skill] [level] [username]'
                     );
 
                 player = this.world.getPlayerByName(username);
 
-                if (!player) return this.player.notify(`Player ${username} is not online.`);
+                if (!player) return this.player.notify(`玩家 ${username} 不在线。`);
 
                 key = key.charAt(0).toUpperCase() + key.slice(1);
 
                 let skill = player.skills.get(Modules.Skills[key as keyof typeof Modules.Skills]);
 
-                if (!skill) return this.player.notify('Invalid skill.');
+                if (!skill) return this.player.notify('技能无效。');
 
                 if (x < skill.level) {
                     skill.setExperience(0);
@@ -690,12 +669,12 @@ export default class Commands {
                 let movementSpeed = parseInt(blocks.shift()!);
 
                 if (!movementSpeed) {
-                    this.player.notify('No movement speed specified.');
+                    this.player.notify('没有指定移动速度。');
                     return;
                 }
 
                 if (isNaN(movementSpeed)) {
-                    this.player.notify('Invalid movement speed specified.');
+                    this.player.notify('移动速度无效。');
                     return;
                 }
 
@@ -711,10 +690,7 @@ export default class Commands {
             }
 
             case 'popup': {
-                this.player.popup(
-                    'New Quest Found!',
-                    '@blue@New @darkblue@quest @green@has@red@ been discovered!'
-                );
+                this.player.popup('发现新任务！', '@blue@发现@darkblue@了一个@green@新@red@任务！');
 
                 break;
             }
@@ -722,11 +698,11 @@ export default class Commands {
             case 'undostage': {
                 key = blocks.shift()!;
 
-                if (!key) return this.player.notify('No quest specified.');
+                if (!key) return this.player.notify('没有指定任务。');
 
                 let quest = this.player.quests.get(key);
 
-                if (!quest) return this.player.notify('Could not find quest.');
+                if (!quest) return this.player.notify('找不到任务。');
 
                 quest.setStage(quest.getStage() - 1);
 
@@ -743,7 +719,7 @@ export default class Commands {
             case 'resetquest': {
                 key = blocks.shift()!;
 
-                if (!key) return this.player.notify('No quest specified.');
+                if (!key) return this.player.notify('没有指定任务。');
 
                 let quest = this.player.quests.get(key);
 
@@ -767,11 +743,11 @@ export default class Commands {
                 y = parseInt(blocks.shift()!);
 
                 if (!instance)
-                    return this.player.notify(`Malformed command, expected /movenpc instance x y`);
+                    return this.player.notify(`命令格式不对，应为 /movenpc instance x y`);
 
                 entity = this.entities.get(instance) as Character;
 
-                if (!entity) return this.player.notify(`Entity not found.`);
+                if (!entity) return this.player.notify(`找不到目标。`);
 
                 if (entity.isMob()) entity.setPosition(x, y);
 
@@ -784,17 +760,16 @@ export default class Commands {
                 target = blocks.shift()!;
 
                 if (!instance || !target)
-                    return this.player.notify(`Malformed command, expected /nvn instance target`);
+                    return this.player.notify(`命令格式不对，应为 /nvn instance target`);
 
                 entity = this.entities.get(instance) as Character;
                 targetEntity = this.entities.get(target) as Character;
 
-                if (!entity || !targetEntity)
-                    return this.player.notify(`Could not find entity instances specified.`);
+                if (!entity || !targetEntity) return this.player.notify(`找不到指定的目标。`);
 
                 entity.combat.attack(targetEntity);
 
-                this.player.notify(`${entity.name} is attacking ${targetEntity.name}`);
+                this.player.notify(`${entity.name} 正在攻击 ${targetEntity.name}`);
 
                 break;
             }
@@ -803,9 +778,7 @@ export default class Commands {
                 username = blocks.join(' ');
 
                 if (!username)
-                    return this.player.notify(
-                        `Malformed command, expected /kill username/instance`
-                    );
+                    return this.player.notify(`命令格式不对，应为 /kill username/instance`);
 
                 player = this.world.getPlayerByName(username);
 
@@ -822,12 +795,12 @@ export default class Commands {
                 questKey = blocks.shift()!;
 
                 if (!questKey)
-                    return this.player.notify(`Malformed command, expected /finishquest questKey`);
+                    return this.player.notify(`命令格式不对，应为 /finishquest questKey`);
 
                 quest = this.player.quests.get(questKey);
 
                 if (quest) quest.setStage(9999);
-                else this.player.notify(`Could not find quest with key: ${questKey}`);
+                else this.player.notify(`找不到代号为 ${questKey} 的任务。`);
 
                 break;
             }
@@ -837,13 +810,13 @@ export default class Commands {
 
                 if (!achievementKey)
                     return this.player.notify(
-                        `Malformed command, expected /finishachievement achievementKey`
+                        `命令格式不对，应为 /finishachievement achievementKey`
                     );
 
                 achievement = this.player.achievements.get(achievementKey);
 
                 if (achievement) achievement.finish();
-                else this.player.notify(`Could not find achievement with key: ${achievementKey}`);
+                else this.player.notify(`找不到代号为 ${achievementKey} 的成就。`);
 
                 break;
             }
@@ -862,30 +835,27 @@ export default class Commands {
 
                     entity = this.entities.get(instance) as Character;
 
-                    if (!entity)
-                        return this.player.notify(
-                            `Could not find entity with instance: ${instance}`
-                        );
+                    if (!entity) return this.player.notify(`找不到编号为 ${instance} 的目标。`);
 
                     if (!entity.isMob() && !entity.isPlayer())
-                        this.player.notify('That entity cannot be poisoned.');
+                        this.player.notify('这个目标不能中毒。');
 
                     if (entity.poison) {
                         entity.setPoison();
-                        this.player.notify('Entity has been cured of poison.');
+                        this.player.notify('目标的毒已解除。');
                     } else {
                         entity.setPoison(0);
-                        this.player.notify('Entity has been poisoned.');
+                        this.player.notify('目标中毒了。');
                     }
                 } else {
                     log.debug('Poisoning player.');
 
                     if (this.player.poison) {
                         this.player.setPoison();
-                        this.player.notify('Your poison has been cured!');
+                        this.player.notify('你的毒解了！');
                     } else {
                         this.player.setPoison(0); // 0 === Modules.PoisonType.Venom
-                        this.player.notify('You have been poisoned!');
+                        this.player.notify('你中毒了！');
                     }
                 }
 
@@ -895,9 +865,9 @@ export default class Commands {
             case 'poisonarea': {
                 region = this.world.map.regions.get(this.player.region);
 
-                if (!region) this.player.notify('Bro something went badly wrong wtf.');
+                if (!region) this.player.notify('找不到所在区域，出错了。');
 
-                this.player.notify(`All entities in the region will be nuked with poison.`);
+                this.player.notify(`区域内的所有目标都会中毒。`);
 
                 region.forEachEntity((entity: Entity) => {
                     if (!entity.isMob() && !entity.isPlayer()) return;
@@ -911,9 +881,9 @@ export default class Commands {
             case 'roam': {
                 region = this.world.map.regions.get(this.player.region);
 
-                if (!region) this.player.notify('Bro something went badly wrong wtf.');
+                if (!region) this.player.notify('找不到所在区域，出错了。');
 
-                this.player.notify(`All mobs in the region will now roam!`);
+                this.player.notify(`区域内的所有怪物开始游走！`);
 
                 region.forEachEntity((entity: Entity) => {
                     if (!entity.isMob()) return;
@@ -927,15 +897,13 @@ export default class Commands {
             case 'talk': {
                 instance = blocks.shift()!;
 
-                if (!instance)
-                    return this.player.notify(`Malformed command, expected /talk instance`);
+                if (!instance) return this.player.notify(`命令格式不对，应为 /talk instance`);
 
                 targetEntity = this.entities.get(instance) as Character;
 
-                if (!targetEntity)
-                    return this.player.notify(`Could not find entity with instance: ${instance}`);
+                if (!targetEntity) return this.player.notify(`找不到编号为 ${instance} 的目标。`);
 
-                (targetEntity as Mob).talkCallback?.('This is a test talking message lol');
+                (targetEntity as Mob).talkCallback?.('这是一条测试对话。');
 
                 break;
             }
@@ -944,12 +912,9 @@ export default class Commands {
                 x = parseInt(blocks.shift()!);
                 y = parseInt(blocks.shift()!);
 
-                if (!x || !y)
-                    return this.player.notify(`Malformed command, expected /distance x y`);
+                if (!x || !y) return this.player.notify(`命令格式不对，应为 /distance x y`);
 
-                this.player.notify(
-                    `Distance: ${Utils.getDistance(this.player.x, this.player.y, x, y)}`
-                );
+                this.player.notify(`距离 ${Utils.getDistance(this.player.x, this.player.y, x, y)}`);
 
                 break;
             }
@@ -968,9 +933,7 @@ export default class Commands {
                     entity.deathCallback?.(this.player);
                 });
 
-                this.player.notify(
-                    'Congratulations, you killed everyone, are you happy with yourself?'
-                );
+                this.player.notify('恭喜，你把所有人都杀了，满意了吗？');
 
                 break;
             }
@@ -978,14 +941,14 @@ export default class Commands {
             case 'noclip': {
                 this.player.noclip = !this.player.noclip;
 
-                this.player.notify(`Noclip: ${this.player.noclip}`);
+                this.player.notify(`穿墙 ${this.player.noclip ? '开' : '关'}`);
                 break;
             }
 
             case 'addability': {
                 key = blocks.shift()!;
 
-                if (!key) return this.player.notify(`Malformed command, expected /addability key`);
+                if (!key) return this.player.notify(`命令格式不对，应为 /addability key`);
 
                 this.player.abilities.add(key, 1);
                 break;
@@ -996,7 +959,7 @@ export default class Commands {
                 x = parseInt(blocks.shift()!);
 
                 if (!key || !x)
-                    return this.player.notify(`Malformed command, expected /setability key level`);
+                    return this.player.notify(`命令格式不对，应为 /setability key level`);
 
                 this.player.abilities.setLevel(key, x);
 
@@ -1008,9 +971,7 @@ export default class Commands {
                 x = parseInt(blocks.shift()!);
 
                 if (!key || isNaN(x))
-                    return this.player.notify(
-                        `Malformed command, expected /setquickslot key quickslot`
-                    );
+                    return this.player.notify(`命令格式不对，应为 /setquickslot key quickslot`);
 
                 this.player.abilities.setQuickSlot(key, x);
                 break;
@@ -1023,7 +984,7 @@ export default class Commands {
             case 'store': {
                 key = blocks.shift()!;
 
-                if (!key) return this.player.notify(`Malformed command, expected /store key`);
+                if (!key) return this.player.notify(`命令格式不对，应为 /store key`);
 
                 this.player.send(
                     new StorePacket(Opcodes.Store.Open, this.world.stores.serialize(key))
@@ -1049,12 +1010,11 @@ export default class Commands {
             case 'openbank': {
                 let username = blocks.shift()!;
 
-                if (!username)
-                    return this.player.notify(`Malformed command, expected /openbank username`);
+                if (!username) return this.player.notify(`命令格式不对，应为 /openbank username`);
 
                 let player = this.world.getPlayerByName(username);
 
-                if (!player) return this.player.notify(`Could not find player: ${username}`);
+                if (!player) return this.player.notify(`找不到玩家 ${username}。`);
 
                 this.player.send(new NPCPacket(Opcodes.NPC.Bank, player.bank.serialize()));
 
@@ -1069,7 +1029,7 @@ export default class Commands {
                 username = blocks.join(' ');
 
                 if (!username || !rankText)
-                    return this.player.notify(`Malformed command, expected /setrank username rank`);
+                    return this.player.notify(`命令格式不对，应为 /setrank username rank`);
 
                 player = this.world.getPlayerByName(username);
 
@@ -1081,7 +1041,7 @@ export default class Commands {
 
                 let rank = Modules.Ranks[rankText as keyof typeof Modules.Ranks];
 
-                if (isNaN(rank)) return this.player.notify(`Invalid rank: ${rankText}`);
+                if (isNaN(rank)) return this.player.notify(`头衔无效，${rankText}`);
 
                 player.setRank(rank);
                 player.sync();
@@ -1092,7 +1052,7 @@ export default class Commands {
             case 'setpet': {
                 let key = blocks.shift()!;
 
-                if (!key) return this.player.notify(`Malformed command, expected /setpet key`);
+                if (!key) return this.player.notify(`命令格式不对，应为 /setpet key`);
 
                 this.player.setPet(key);
 
@@ -1138,8 +1098,7 @@ export default class Commands {
             case 'ipban': {
                 let username = blocks.join(' ').toLowerCase();
 
-                if (!username)
-                    return log.info(`Malformed command, expected /${command} <username>`);
+                if (!username) return log.info(`命令格式不对，应为 /${command} <username>`);
 
                 let player = this.world.getPlayerByName(username);
 
@@ -1147,7 +1106,7 @@ export default class Commands {
 
                 this.player.database.setIpBan(player.connection.address, command === 'ipban');
 
-                this.player.notify(`Player ${player.username} has been IP banned`);
+                this.player.notify(`玩家 ${player.username} 的 IP 已被封禁。`);
 
                 // Kick all players with the same IP.
                 for (let p of this.entities.getPlayersByIp(player.connection.address))
@@ -1159,7 +1118,7 @@ export default class Commands {
             case 'countdown': {
                 let time = parseInt(blocks.shift()!);
 
-                if (!time) return this.player.notify(`Malformed command, expected /countdown time`);
+                if (!time) return this.player.notify(`命令格式不对，应为 /countdown time`);
 
                 this.player.countdown(time);
 
@@ -1170,9 +1129,7 @@ export default class Commands {
                 let npc = this.world.entities.getNPCByKey(blocks.join(' '));
 
                 this.player.notify(
-                    npc
-                        ? `Found NPC: ${npc.name} at x: ${npc.x}, y: ${npc.y}`
-                        : `Could not find NPC.`
+                    npc ? `找到 NPC ${npc.name}，坐标 ${npc.x}, ${npc.y}` : `找不到 NPC。`
                 );
 
                 break;
@@ -1191,8 +1148,7 @@ export default class Commands {
                 let x = parseInt(blocks.shift()!) || this.player.x,
                     y = parseInt(blocks.shift()!) || this.player.y;
 
-                if (!x || !y)
-                    return this.player.notify(`Malformed command, expected /collision x y`);
+                if (!x || !y) return this.player.notify(`命令格式不对，应为 /collision x y`);
 
                 let index = this.world.map.coordToIndex(x, y);
 
@@ -1207,11 +1163,11 @@ export default class Commands {
                 this.player.visible = !this.player.visible;
 
                 if (this.player.visible) {
-                    this.player.notify(`You are now visible.`);
+                    this.player.notify(`你现在可见了。`);
 
                     this.player.sendToRegions(new SpawnPacket(this.player), true);
                 } else {
-                    this.player.notify(`You are now invisible.`);
+                    this.player.notify(`你现在隐身了。`);
 
                     this.player.sendToRegions(
                         new DespawnPacket({ instance: this.player.instance }),

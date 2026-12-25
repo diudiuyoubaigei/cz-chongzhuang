@@ -1,32 +1,32 @@
 {
-    "name": "Sorcery and Stuff",
-    "description": "Learn the basics to sorcery|The sorcerer needs your help to re-assemble a long-lost magic staff that he lost on the beach. Help him out and perhaps he may teach you a thing or two about sorcery and stuff.",
-    "rewards": ["A Magic Staff", "Access to Sorcerer's store"],
+    "name": "魔法那些事",
+    "description": "学习魔法的基础知识|术士在海滩上弄丢了一根失传已久的魔法杖，需要你帮忙重新拼起来。帮帮他，也许他会教你一两招魔法之类的。",
+    "rewards": ["一根魔法杖", "解锁术士的商店"],
     "stages": {
         "0": {
             "task": "talk",
             "npc": "sorcerer",
             "text": [
-                "Oh dear adventurer, it's you! One of the thousands",
-                "I've trained and definitely not someone I don't remember.",
-                "Listen, I'm on vacation here and was relaxing on the beach",
-                "when all of the sudden I lost my entire magic contrband!",
-                "I can't run a business if I don't have my equipment.",
-                "Tell you what, if you bring me back 3 magic beads, I'll",
-                "grant you access to my shop!",
-                "You'll be taught how to",
-                "craft your own magic staffs!"
+                "哦，亲爱的冒险者，是你！你是我教过的",
+                "几千人之一，绝对不是我不记得的人。",
+                "听着，我在这儿度假，正躺在海滩上放松，",
+                "突然间，我的魔法走私——货物全丢了！",
+                "没有装备，我可没法做生意。",
+                "这样吧，你帮我找回 3 颗魔法珠，我就",
+                "让你进我的店！",
+                "我还会教你怎么",
+                "自己做魔法杖！"
             ],
             "completedText": [
-                "Please bring me 3 magic beads.",
-                "If I recall correctly, some big macho crab took it",
-                "and then retreated in a cave west of here."
+                "请给我带 3 颗魔法珠来。",
+                "要是没记错，是一只壮得像肌肉男的大螃蟹拿走的，",
+                "然后它躲进了西边的一个洞穴。"
             ]
         },
         "1": {
             "task": "talk",
             "npc": "sorcerer",
-            "hasItemText": ["Perfect, just perfect. These will surely be great."],
+            "hasItemText": ["完美，太完美了，这些一定很好用。"],
             "itemRequirements": [
                 {
                     "key": "bead",
@@ -40,8 +40,8 @@
                 }
             ],
             "popup": {
-                "title": "Quest completed!",
-                "text": "@green@You have just finished @crimson@Sorcery and Stuff@green@ quest. You have received a @crimson@Magic Staff@green@!",
+                "title": "任务完成！",
+                "text": "@green@你完成了任务@crimson@魔法那些事@green@，获得了一根@crimson@魔法杖@green@！",
                 "colour": "#33cc33"
             }
         }

@@ -364,21 +364,21 @@ export let RankColours = {
 
 export let RankTitles = {
     [Ranks.None]: '',
-    [Ranks.Moderator]: 'Mod',
-    [Ranks.Admin]: 'Admin',
-    [Ranks.Veteran]: 'Veteran',
-    [Ranks.Patron]: 'Patron',
-    [Ranks.Artist]: 'Artist',
-    [Ranks.Cheater]: 'Cheater',
-    [Ranks.TierOne]: 'T1 Patron',
-    [Ranks.TierTwo]: 'T2 Patron',
-    [Ranks.TierThree]: 'T3 Patron',
-    [Ranks.TierFour]: 'T4 Patron',
-    [Ranks.TierFive]: 'T5 Patron',
-    [Ranks.TierSix]: 'T6 Patron',
-    [Ranks.TierSeven]: 'T7 Patron',
-    [Ranks.HollowAdmin]: 'Admin',
-    [Ranks.Booster]: 'Booster'
+    [Ranks.Moderator]: '版主',
+    [Ranks.Admin]: '管理员',
+    [Ranks.Veteran]: '老玩家',
+    [Ranks.Patron]: '赞助者',
+    [Ranks.Artist]: '画师',
+    [Ranks.Cheater]: '作弊者',
+    [Ranks.TierOne]: '1 级赞助者',
+    [Ranks.TierTwo]: '2 级赞助者',
+    [Ranks.TierThree]: '3 级赞助者',
+    [Ranks.TierFour]: '4 级赞助者',
+    [Ranks.TierFive]: '5 级赞助者',
+    [Ranks.TierSix]: '6 级赞助者',
+    [Ranks.TierSeven]: '7 级赞助者',
+    [Ranks.HollowAdmin]: '管理员',
+    [Ranks.Booster]: '助力者'
 };
 
 export interface Colours {
@@ -578,6 +578,64 @@ export enum NPCRole {
     Enchanter,
     Clerk
 }
+
+// Names of the skills as displayed to the player.
+export let SkillNames: { [key in Skills]: string } = {
+    [Skills.Lumberjacking]: '伐木',
+    [Skills.Accuracy]: '精准',
+    [Skills.Archery]: '弓术',
+    [Skills.Health]: '生命',
+    [Skills.Magic]: '魔法',
+    [Skills.Mining]: '采矿',
+    [Skills.Strength]: '力量',
+    [Skills.Defense]: '防御',
+    [Skills.Fishing]: '钓鱼',
+    [Skills.Cooking]: '烹饪',
+    [Skills.Smithing]: '锻造',
+    [Skills.Crafting]: '制作',
+    [Skills.Chiseling]: '雕琢',
+    [Skills.Fletching]: '制箭',
+    [Skills.Smelting]: '熔炼',
+    [Skills.Foraging]: '采集',
+    [Skills.Eating]: '进食',
+    [Skills.Loitering]: '闲逛',
+    [Skills.Alchemy]: '炼金'
+};
+
+// Names of the enchantments as displayed to the player.
+export let EnchantmentNames: { [key in Enchantment]: string } = {
+    [Enchantment.Bloodsucking]: '吸血',
+    [Enchantment.Critical]: '暴击',
+    [Enchantment.Evasion]: '闪避',
+    [Enchantment.Thorns]: '荆棘',
+    [Enchantment.Explosive]: '爆炸',
+    [Enchantment.Stun]: '眩晕',
+    [Enchantment.AntiStun]: '抗眩晕',
+    [Enchantment.Splash]: '溅射',
+    [Enchantment.DoubleEdged]: '双刃'
+};
+
+// Names of the abilities (by key) as displayed to the player.
+export let AbilityNames: { [key: string]: string } = {
+    intimidate: '威吓',
+    run: '疾跑',
+    dualistsmark: '决斗者印记',
+    thickskin: '厚皮',
+    hotshot: '神射',
+    precognition: '预知',
+    awareness: '警觉',
+    secretcalling: '秘密召唤'
+};
+
+// Names of the warps (by key) as displayed to the player.
+export let WarpNames: { [key: string]: string } = {
+    mudwich: '泥村',
+    aynor: '艾诺尔',
+    lakesworld: '湖境',
+    patsow: '帕索',
+    crullfield: '克鲁菲尔德沙漠',
+    undersea: '海底'
+};
 
 export enum GuildRank {
     Fledgling,

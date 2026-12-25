@@ -16,7 +16,7 @@ import type Player from '../../entity/character/player/player';
  */
 
 export default class Coursing extends Minigame {
-    public override name = 'Coursing';
+    public override name = '追猎';
 
     protected override countdown: number = Modules.MinigameConstants.COURSING_COUNTDOWN;
 

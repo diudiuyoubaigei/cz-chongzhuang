@@ -9,7 +9,7 @@ import type World from '../../world';
 import type Player from '../../entity/character/player/player';
 
 export default class TeamWar extends Minigame {
-    public override name = 'TeamWar';
+    public override name = '团队战争';
 
     protected override countdown: number = Modules.MinigameConstants.TEAM_WAR_COUNTDOWN;
 

@@ -1,0 +1,97 @@
+{
+    "name": {
+        "name": "Herbalist's Desperation"
+    },
+    "description": {
+        "en": "A local herbalist is in dire need of rare herbs.|The small village of Lakesworld relies on the potions of a local herbalist for their daily needs. However, the herbalist has run out of their most important ingredients and seeks the aid of a brave adventurer. Travel to the Misty Marshlands and obtain these elusive herbs for them.",
+        "zh": "当地的草药师急需稀有草药。|小村庄{Lakesworld}的日常生活离不开这位草药师的药水。可是最重要的材料用完了，草药师想请一位勇敢的冒险者帮忙。去迷雾沼泽，把这些难找的草药带回来吧。"
+    },
+    "rewards/0": {
+        "en": "Mystical Potion",
+        "zh": "神秘药水"
+    },
+    "rewards/1": {
+        "en": "1500 Foraging experience",
+        "zh": "1500 点采集经验"
+    },
+    "stages/0/text/0": {
+        "en": "Ah, adventurer! Just the person I was hoping to see.",
+        "zh": "啊，冒险者！我正盼着你来呢。"
+    },
+    "stages/0/text/1": {
+        "en": "You see, I have a bit of a predicament.",
+        "zh": "是这样，我碰上了点难题。"
+    },
+    "stages/0/text/2": {
+        "en": "The herbs I need for my potions are all gone!",
+        "zh": "做药水要用的草药全用光了！"
+    },
+    "stages/0/text/3": {
+        "en": "Could you fetch me 3 Blue Lilies?",
+        "zh": "你能帮我采 3 朵蓝百合吗？"
+    },
+    "stages/0/text/4": {
+        "en": "I would go myself, but the marshes are treacherous and I am no fighter.",
+        "zh": "我本想自己去，可是沼泽太凶险，我又不会打架。"
+    },
+    "stages/0/completedText/0": {
+        "en": "The villagers are crossing their fingers, toes, and spaghetti noodles in anticipation.",
+        "zh": "村民们手指脚趾连面条都交叉起来祈祷，眼巴巴等着呢。"
+    },
+    "stages/0/completedText/1": {
+        "en": "Please bring back 3 Blue Lilies.",
+        "zh": "请带 3 朵蓝百合回来。"
+    },
+    "stages/1/hasItemText/0": {
+        "en": "Ah! These are perfect! However...",
+        "zh": "啊！太完美了！不过……"
+    },
+    "stages/1/hasItemText/1": {
+        "en": "It seems I've omitted to mention a few more ingredients.",
+        "zh": "我好像漏说了几样材料。"
+    },
+    "stages/1/hasItemText/2": {
+        "en": "My bad, it's been a wacky day.",
+        "zh": "怪我，今天实在是乱七八糟。"
+    },
+    "stages/1/hasItemText/3": {
+        "en": "Could you kindly round up 2 paprikas and 2 tomatoes for me?",
+        "zh": "能不能再麻烦你带 2 个红椒和 2 个番茄来？"
+    },
+    "stages/1/hasItemText/4": {
+        "en": "I have a hunch they're lurking nearby",
+        "zh": "我有预感，它们就藏在附近。"
+    },
+    "stages/1/hasItemText/5": {
+        "en": "I promise, this will be the last request.",
+        "zh": "我保证，这是最后一次了。"
+    },
+    "stages/1/completedText/0": {
+        "en": "The villagers are getting restless.",
+        "zh": "村民们已经坐不住了。"
+    },
+    "stages/1/completedText/1": {
+        "en": "Please bring back 2 paprikas and 2 tomatoes.",
+        "zh": "请带 2 个红椒和 2 个番茄回来。"
+    },
+    "stages/2/hasItemText/0": {
+        "en": "You've done it! The potions can now be made.",
+        "zh": "你做到了！现在可以做药水了。"
+    },
+    "stages/2/hasItemText/1": {
+        "en": "Thank you, brave adventurer. Take this potion as a token of my never-ending gratitude.",
+        "zh": "谢谢你，勇敢的冒险者。收下这瓶药水吧，代表我无尽的感激。"
+    },
+    "stages/2/hasItemText/2": {
+        "en": "See you around!",
+        "zh": "回头见！"
+    },
+    "stages/2/popup/title": {
+        "en": "Quest completed!",
+        "zh": "任务完成！"
+    },
+    "stages/2/popup/text": {
+        "en": "@green@You have just finished @crimson@Herbalist's Desperation@green@. You've been awarded a @crimson@Hot Sauce@green@ and @crimson@1500@green@ Foragingexperience!",
+        "zh": "@green@你完成了任务@crimson@{Herbalist's Desperation}@green@，获得了@crimson@{Hot Sauce}@green@和@crimson@1500@green@ 点采集经验！"
+    }
+}

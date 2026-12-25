@@ -7,9 +7,9 @@ import type Mob from '@kaetram/server/src/game/entity/character/mob/mob';
 
 export default class OgreLord extends Default {
     private dialogues: string[] = [
-        'The great ogre lord will trample over you!',
-        'No, do not touch my onions!',
-        'Me smash you!'
+        '伟大的食人魔领主要把你踩扁！',
+        '不，别碰我的洋葱！',
+        '我，砸扁你！'
     ];
 
     private positions: Position[] = [
@@ -96,7 +96,7 @@ export default class OgreLord extends Default {
         else if (wave === 1) this.secondWaveMinions = true;
 
         // Spawn minions text message.
-        this.mob.talkCallback?.('My minions will surely help defeat you!');
+        this.mob.talkCallback?.('我的手下一定会帮我打败你！');
     }
 
     /**

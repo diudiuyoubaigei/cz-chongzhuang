@@ -4,28 +4,28 @@ export default {
     INVALID_LEVEL(type: Modules.Skills, level: number) {
         switch (type) {
             case Modules.Skills.Fletching: {
-                return `You must be level ${level} in order to fletch this.`;
+                return `制箭达到 ${level} 级才能制作它。`;
             }
 
             case Modules.Skills.Chiseling:
             case Modules.Skills.Crafting: {
-                return `You must be level ${level} in order to craft this.`;
+                return `制作达到 ${level} 级才能制作它。`;
             }
 
             case Modules.Skills.Cooking: {
-                return `You must be level ${level} in order to cook this.`;
+                return `烹饪达到 ${level} 级才能制作它。`;
             }
 
             case Modules.Skills.Smithing: {
-                return `You must be level ${level} in order to smith this.`;
+                return `锻造达到 ${level} 级才能制作它。`;
             }
 
             case Modules.Skills.Smelting: {
-                return `You must be level ${level} in order to smelt this.`;
+                return `锻造达到 ${level} 级才能制作它。`;
             }
 
             case Modules.Skills.Alchemy: {
-                return `You must be level ${level} in order to brew this.`;
+                return `炼金达到 ${level} 级才能制作它。`;
             }
 
             default: {

@@ -1,0 +1,97 @@
+{
+    "name": {
+        "name": "Miner's Quest II"
+    },
+    "description": {
+        "en": "The miner is at it again, this time he doesn't just need ores.|The miner requires your help once again, this time his sketch creations include bars of metals and stuff like that. You should probably go see what he's up to and whatnot.",
+        "zh": "{Miner}又来了，这次他要的不只是矿石。|{Miner}又需要你帮忙了，这次他那些可疑的发明要用到金属锭之类的东西。你最好去看看他又在搞什么名堂。"
+    },
+    "rewards/0": {
+        "en": "Access to the mining cave",
+        "zh": "获准进入矿工洞穴"
+    },
+    "stages/0/text/0": {
+        "en": "Oh it's you again, seems you didn't learn your lesson last time.",
+        "zh": "哦，又是你，看来上次你没长记性啊。"
+    },
+    "stages/0/text/1": {
+        "en": "Anyway, what do you say you help me out again, this time I need",
+        "zh": "总之，你再帮我一次怎么样？这次我得"
+    },
+    "stages/0/text/2": {
+        "en": "to do something with the ores I've collected.",
+        "zh": "拿收来的矿石做点东西。"
+    },
+    "stages/0/text/3": {
+        "en": "But I'm not gonna give them to you, you have to actually go",
+        "zh": "不过我可不会把矿石给你，你得自己"
+    },
+    "stages/0/text/4": {
+        "en": "and collect ores again and this time smelt them.",
+        "zh": "再去挖一遍，这次还得把它们熔炼好。"
+    },
+    "stages/0/text/5": {
+        "en": "Doesn't that sound like an amazing deal where only I benefit?",
+        "zh": "只有我占便宜，听起来是不是很划算？"
+    },
+    "stages/0/text/6": {
+        "en": "Tell you what, you help me out and I will give you access to",
+        "zh": "这样吧，你帮我这个忙，我就让你进"
+    },
+    "stages/0/text/7": {
+        "en": "my special secret cave where only miners are allowed.",
+        "zh": "我那个只有矿工才能进的秘密洞穴。"
+    },
+    "stages/0/text/8": {
+        "en": "Okay so anyway, I need you to bring me 5 tin bars, 5 copper bars.",
+        "zh": "好了，我需要你给我带 5 块锡锭、5 块铜锭。"
+    },
+    "stages/0/completedText/0": {
+        "en": "Please hurry, the time is ticking!",
+        "zh": "请快一点，时间不等人！"
+    },
+    "stages/0/completedText/1": {
+        "en": "Bring me 5 tin bars and 5 copper bars.",
+        "zh": "给我带 5 块锡锭和 5 块铜锭来。"
+    },
+    "stages/1/hasItemText/0": {
+        "en": "Oh wonderful, but unfortunately it's not enough.",
+        "zh": "哦，太棒了，可惜还不够。"
+    },
+    "stages/1/hasItemText/1": {
+        "en": "I want you to bring me 5 bronze bars.",
+        "zh": "我要你再给我带 5 块青铜锭。"
+    },
+    "stages/1/completedText/0": {
+        "en": "Please hurry, the time is ticking!",
+        "zh": "请快一点，时间不等人！"
+    },
+    "stages/1/completedText/1": {
+        "en": "Bring me 5 bronze bars.",
+        "zh": "给我带 5 块青铜锭来。"
+    },
+    "stages/2/hasItemText/0": {
+        "en": "Okay fine, I think I'm done sending you on errands.",
+        "zh": "好吧好吧，我想我不会再使唤你跑腿了。"
+    },
+    "stages/2/hasItemText/1": {
+        "en": "For now that is, who knows maybe I'll need you in",
+        "zh": "暂时不会。谁知道呢，说不定以后"
+    },
+    "stages/2/hasItemText/2": {
+        "en": "the future for redundant tasks like these.",
+        "zh": "还有这种多余的活要找你。"
+    },
+    "stages/2/hasItemText/3": {
+        "en": "Thank you for your help, I guess you can use my cave now.",
+        "zh": "谢谢你的帮助，现在你可以用我的洞穴了。"
+    },
+    "stages/2/popup/title": {
+        "en": "Quest completed!",
+        "zh": "任务完成！"
+    },
+    "stages/2/popup/text": {
+        "en": "@green@You have just finished @crimson@Miner's Quest II@green@. You've been awarded @crimson@Access to the mining cave@green@!",
+        "zh": "@green@你完成了任务@crimson@{Miner's Quest II}@green@，@crimson@获准进入矿工洞穴@green@！"
+    }
+}

@@ -1,7 +1,7 @@
 import log from '@kaetram/common/util/log';
 import Utils from '@kaetram/common/util/utils';
 
-import type { Modules } from '@kaetram/common/network';
+import { Modules } from '@kaetram/common/network';
 import type { AchievementData, RawAchievement } from '@kaetram/common/network/impl/achievement';
 import type { PopupData } from '@kaetram/common/types/popup';
 import type NPC from '../../../npc/npc';
@@ -269,14 +269,22 @@ export default class Achievement {
     }
 
     /**
+     * @returns The name of the ability that the achievement rewards, as displayed to the player.
+     */
+
+    private getAbilityName(): string {
+        return Modules.AbilityNames[this.rewardAbility] || this.rewardAbility;
+    }
+
+    /**
      * Returns a popup for when the player has discovered the achievement.
      * @returns Popup data for when the player has discovered the achievement.
      */
 
     private getDiscoveredPopup(): PopupData {
         return {
-            title: 'Achievement Discovered',
-            text: `${this.name} has been discovered!`,
+            title: '发现新成就',
+            text: `发现了成就“${this.name}”！`,
             colour: '#33cc33'
         };
     }
@@ -288,20 +296,21 @@ export default class Achievement {
      */
 
     private getFinishPopup(): PopupData {
-        let text = `@green@You have completed the achievement @crimson@${this.getName()}@green@!`;
+        let text = `@green@你完成了成就@crimson@${this.getName()}@green@！`;
 
         if (this.rewardExperience > 0)
-            text = `@green@ You have received @crimson@${this.rewardExperience} experience@green@.`;
+            text = `@green@你获得了@crimson@${this.rewardExperience} 点经验@green@。`;
         else if (this.rewardAbility)
             text =
                 this.rewardAbilityLevel === 1
-                    ? `@green@ You have unlocked the @crimson@${this.rewardAbility}@green@ ability.`
-                    : `@green@ Your @crimson@${this.rewardAbility} ability is now level ${this.rewardAbilityLevel}@green@.`;
-        else if (this.secret)
-            text = `@green@You have completed the secret achievement @crimson@${this.getName()}@green@!`;
+                    ? `@green@你解锁了能力@crimson@${this.getAbilityName()}@green@。`
+                    : `@green@你的能力@crimson@${this.getAbilityName()}@green@升到了 @crimson@${
+                          this.rewardAbilityLevel
+                      } 级@green@。`;
+        else if (this.secret) text = `@green@你完成了秘密成就@crimson@${this.getName()}@green@！`;
 
         return {
-            title: 'Achievement Completed!',
+            title: '成就达成！',
             text,
             colour: '#33cc33',
             soundEffect: 'achievement'

@@ -1,0 +1,844 @@
+﻿分类,英文,中文
+地名,Mudwich,泥村
+地名,Under the Sea,海底
+地名,Patsow,帕索
+地名,Crullfeld,克鲁菲尔德
+地名,Lakesworld,湖境
+地名,Yontil Pass,永蒂尔山口
+地名,Kingdom of Kaetram,凯特拉姆王国
+地名,Chymos,凯莫斯
+地名,Hellgate Marsh,地狱门沼泽
+地名,Zanrik Plains,赞里克平原
+地名,Valus Temples,瓦鲁斯神庙
+地名,Mystic Woods,秘林
+地名,Kaetram,凯特拉姆
+怪物,Rat,老鼠
+怪物,Batterfly,蝙蝶
+怪物,Crab,螃蟹
+怪物,Wizard,巫师
+怪物,Goblin,哥布林
+怪物,Spooky Skeleton,阴森骷髅
+怪物,Ogre,食人魔
+怪物,Scary Skeleton,吓人骷髅
+怪物,Snek,蛇蛇
+怪物,Spectre,幽魂
+怪物,Lava Slime,熔岩史莱姆
+怪物,Eye,眼魔
+怪物,Death Knight,死亡骑士
+怪物,Dark Mage,黑暗法师
+怪物,Dark Region Henchman,暗域爪牙
+怪物,Angel,天使
+怪物,Worker Ant,工蚁
+怪物,Beetle,甲虫
+怪物,Poker Card,扑克牌
+怪物,Another Card,又一张牌
+怪物,Cow Warrior,奶牛战士
+怪物,Angry Rooster,暴躁公鸡
+怪物,Pirate Skeleton,海盗骷髅
+怪物,Green Pirate Skeleton,绿衣海盗骷髅
+怪物,Red Pirate Skeleton,红衣海盗骷髅
+怪物,Blue Pirate Skeleton,蓝衣海盗骷髅
+怪物,Pirate Captain,海盗船长
+怪物,Dark Wizard,黑暗巫师
+怪物,Ice Wizard,冰霜巫师
+怪物,Baby Spooder,小蛛蛛
+怪物,Spooder,蛛蛛
+怪物,Poison Spooder,剧毒蛛蛛
+怪物,Fire Spooder,火焰蛛蛛
+怪物,Blaze Spooder,烈焰蛛蛛
+怪物,Hell Spooder,地狱蛛蛛
+怪物,Blue Preta,蓝饿鬼
+怪物,Cactus,仙人掌怪
+怪物,Cat,猫
+怪物,Clam,蛤蜊
+怪物,Cobra,眼镜蛇
+怪物,Crystal Scorpion,水晶蝎
+怪物,Cursed Hahoe Mask,诅咒河回面具
+怪物,Cursed Djangseung,诅咒长丞
+怪物,Dark Ogre,黑暗食人魔
+怪物,Dark Scorpion,黑蝎
+怪物,Dark Skeleton,黑暗骷髅
+怪物,Desert Scorpion,沙漠蝎
+怪物,Devil Blox,恶魔方块
+怪物,Earth Worm,蚯蚓
+怪物,Cursed Knight,诅咒骑士
+怪物,Frog,青蛙
+怪物,Skeleton Knight,骷髅骑士
+怪物,Golden Golem,黄金魔像
+怪物,Golem,魔像
+怪物,Red Fesh,红鱼鱼
+怪物,Yellow Fesh,黄鱼鱼
+怪物,Green Fesh,绿鱼鱼
+怪物,Hermit Crab,寄居蟹
+怪物,Hobgoblin,大哥布林
+怪物,Hong Chul,洪哲
+怪物,Ice Golem,冰魔像
+怪物,Ice Knight,冰霜骑士
+怪物,Ice Vulture,冰秃鹫
+怪物,Infected Guard,感染卫兵
+怪物,Iron Ogre,钢铁食人魔
+怪物,Living armor,活铠甲
+怪物,Praying Mantis,螳螂
+怪物,Mermaid,美人鱼
+怪物,Mimic,宝箱怪
+怪物,Mini Ice Knight,迷你冰霜骑士
+怪物,Mini Knight,迷你骑士
+怪物,Mini Emperor,迷你皇帝
+怪物,Old Ogre,老食人魔
+怪物,Orc,兽人
+怪物,Infected Villager,感染村民
+怪物,Penguin,企鹅
+怪物,Clown,小丑
+怪物,Pink Elf,粉精灵
+怪物,Preta,饿鬼
+怪物,Purple Preta,紫饿鬼
+怪物,Green Cockroach,绿蟑螂
+怪物,Red Cockroach,红蟑螂
+怪物,Red Elf,红精灵
+怪物,Guard,卫兵
+怪物,Bandit,强盗
+怪物,Red Mouse,红鼠
+怪物,Cricket,蟋蟀
+怪物,Raindeer,驯鹿
+怪物,Santa's Elf,圣诞精灵
+怪物,Scorpion,蝎子
+怪物,Sky Elf,天空精灵
+怪物,Slime,史莱姆
+怪物,Corrupted Bat,腐化蝙蝠
+怪物,Snow Elf,雪精灵
+怪物,Snowman,雪人
+怪物,The Rabbit Man,兔人
+怪物,Snow Rabbit,雪兔
+怪物,Snow Wolf,雪狼
+怪物,Frost Goblin,冰霜哥布林
+怪物,Soldier Ant,兵蚁
+怪物,Soy Bean Bug,豆虫
+怪物,Ghost,幽灵
+怪物,Vulture,秃鹫
+怪物,Molar Bear,大白熊
+怪物,Mouse,小鼠
+怪物,Tiger,老虎
+怪物,Wolf,狼
+怪物,Dark Wolf,黑狼
+怪物,Mutated Bat,变异蝙蝠
+怪物,Paladin,圣骑士
+怪物,Yellow Mouse,黄鼠
+怪物,Yellow Preta,黄饿鬼
+怪物,Zombie,僵尸
+怪物,Brown Mouse,棕鼠
+怪物,Sea Cucumber,海参
+怪物,Ice Rat,冰鼠
+怪物,Frozen Bat,冰冻蝙蝠
+怪物,Ice Crab,冰蟹
+怪物,Skeleton King,骷髅王
+怪物,Ogre Lord,食人魔领主
+怪物,Hellhound,地狱犬
+怪物,Wind Guardian,风之守护者
+怪物,Lightning Guardian,雷之守护者
+怪物,Tenebris,特内布里斯
+怪物,Mini Sea Dragon,迷你海龙
+怪物,Forest Dragon,森林巨龙
+怪物,Lucendi,卢森迪
+怪物,Sea Dragon,海龙
+怪物,Mini Dragon,迷你龙
+怪物,Queen Ant,蚁后
+怪物,Fulgur,弗尔古
+怪物,Great Squid,巨型乌贼
+怪物,Queen of Snow,雪之女王
+怪物,Frost Queen,霜之女王
+怪物,Eliminator,歼灭者
+怪物,Santa,圣诞老人
+怪物,Hermit Crab Warrior,寄居蟹战士
+怪物,Ice Guardian,冰之守护者
+怪物,Big Baby Spooder,大号小蛛蛛
+NPC,King,国王
+NPC,Prisoner,囚犯
+NPC,Wife,妻子
+NPC,Village Girl,村姑
+NPC,Another Village Girl,又一个村姑
+NPC,Yet Another Village Girl,又又一个村姑
+NPC,Just Village Girl,就是个村姑
+NPC,Forester,林务员
+NPC,Miner,矿工
+NPC,Yet Another Miner,又又一个矿工
+NPC,Bubba,巴巴
+NPC,Secret Agent,特工
+NPC,Nyan Cat (Stale Meme),彩虹猫（过气梗）
+NPC,Rick,瑞克
+NPC,Priest,牧师
+NPC,Royal Guard,皇家卫兵
+NPC,Scientist,科学家
+NPC,Mad Scientisto,疯狂科学家
+NPC,Billey,比利
+NPC,Dying Soldier,垂死的士兵
+NPC,Bike Lyson,拜克·莱森
+NPC,Vampire,吸血鬼
+NPC,Doctor,医生
+NPC,Odd-Eyed Cat,异瞳猫
+NPC,Sorcerer,术士
+NPC,Programmer,程序员
+NPC,Villager,村民
+NPC,Octocat,章鱼猫
+NPC,Soldier,士兵
+NPC,Fisherman,渔夫
+NPC,Octopus,章鱼
+NPC,Sponge,海绵
+NPC,Fairy,仙子
+NPC,Shepherd Boy,牧童
+NPC,Zombie Girlfriend,僵尸女友
+NPC,Pirate Girl,海盗女孩
+NPC,Pretzel,椒盐卷饼
+NPC,Flaris,弗拉里斯
+NPC,Babushka,巴布什卡奶奶
+NPC,Ice Elf,冰精灵
+NPC,Elf,精灵
+NPC,Sherpa,向导
+NPC,Archangel,大天使
+NPC,Mentor,导师
+NPC,Superior Angel,高阶天使
+NPC,Monky,猴猴
+NPC,Ancient Monument,远古石碑
+NPC,Enchantment Vendor,附魔商人
+NPC,Banker,银行家
+NPC,Kosmetics Vendor,外观商人
+NPC,Clerk,店员
+NPC,Guild Master,公会会长
+NPC,Santa's Helper,圣诞老人的助手
+NPC,Old Lady,老奶奶
+NPC,npcs:Rat,老鼠
+NPC,Blacksmith,铁匠
+NPC,Herby Mc. Herb,草草·麦克草
+NPC,Lena,莉娜
+任务,Ancient Lands,远古之地
+任务,Anvil's Echoes,铁砧回响
+任务,Arts and Crafts,手工时间
+任务,Coder's Fallacy,程序员的谬误
+任务,The Coder's Glitch,程序员的故障
+任务,The Coder's Glitch II,程序员的故障 II
+任务,Desert Quest,沙漠来信
+任务,Evil Santa,邪恶圣诞老人
+任务,Foresting,林务
+任务,Herbalist's Desperation,草药师的绝望
+任务,Miner's Quest,矿工的委托
+任务,Miner's Quest II,矿工的委托 II
+任务,Rick's Roll,瑞克的面包卷
+任务,Royal Drama,王室风波
+任务,Royal Pet,王室宠物
+任务,Scavenger,拾荒者
+任务,Scientist's Potion,科学家的药水
+任务,Sea Activities,海底活动
+任务,Sorcery and Stuff,魔法那些事
+任务,Welcome to Kaetram,欢迎来到凯特拉姆
+成就,First Rock,第一块矿
+成就,First Fish,第一条鱼
+成就,Generic Task 1,普通任务 1
+成就,Examiner,观察员
+成就,Lumberjacker,伐木工
+成就,Miner Man,采矿人
+成就,achievements:Fisherman,捕鱼人
+成就,Generic Task 2,普通任务 2
+成就,Hidden Path,隐秘小径
+成就,Hidden Reward,隐藏奖励
+成就,Wormholes,虫洞
+成就,Ancient Wizard,远古巫师
+成就,Oh Crab!,螃蟹来袭！
+成就,Warrior Crab,螃蟹战士
+成就,Sand Treasure,沙中宝藏
+成就,Water Guardian,水之守护者
+成就,Mermaid Guard,美人鱼守卫
+成就,Pirates,海盗
+成就,Pirate's Treasure,海盗宝藏
+成就,Zombie Lovers,僵尸恋人
+成就,Baby Sea Dragon,小海龙
+成就,Water Chest,水下宝箱
+成就,Patsow Pleateau,帕索高原
+成就,Ogre Guardian,食人魔守护者
+成就,Path of Death,死亡之路
+成就,Tread Carefully,步步小心
+成就,Spooky Look-alike,诡异的替身
+成就,Web Developer,网页开发者
+成就,Ogre's Gateway,食人魔传送门
+成就,Frozen Tundra,冰封苔原
+成就,Ice World,冰雪世界
+成就,Get Max Level!,直接满级！
+成就,Road to Hell,地狱之路
+成就,Grave Mystery,墓碑之谜
+成就,Kaetram's Dungeon,凯特拉姆地牢
+成就,Master of Crafts,制作大师
+成就,Gilded Hands,点金之手
+成就,Globe Trotter,环游四方
+成就,Seasoned Explorer,资深探险家
+成就,Treasure Hunter,宝藏猎人
+成就,Cult Buster,邪教克星
+成就,Ruins Explorer,遗迹探索者
+成就,Arena Master,竞技场大师
+成就,Potion Master,药水大师
+成就,Bookworm,书虫
+成就,Ancient Secrets,远古秘密
+成就,Dark Horse,黑马
+成就,Merchant Prince,商业王子
+成就,Merchant Lord,商业领主
+成就,Craigslist,二手交易
+成就,Socialite,社交达人
+成就,Errand Boy,跑腿小弟
+成就,Quest Master,任务大师
+成就,Dungeon Crawler,地牢行者
+资源点,Oak,橡树
+资源点,Spruce,云杉
+资源点,Snow Oak,雪橡树
+资源点,Palm,棕榈树
+资源点,Ice Oak,冰橡树
+资源点,Ice Palm,冰棕榈
+资源点,Pine,松树
+资源点,Alkythn,阿尔基辛树
+资源点,Heliphatit,赫利法提树
+资源点,Aquasillius,水灵树
+资源点,Zoncil,宗西尔树
+资源点,Zondul,宗杜尔树
+资源点,Bloodwood,血木
+资源点,Flastel,弗拉斯特树
+资源点,Puhrix,普里克斯树
+资源点,Nisoc Rock,尼索矿石
+资源点,Cinnabar Rock,辰砂矿石
+资源点,Pythar Rock,派萨矿石
+资源点,Gold Ore,金矿
+资源点,Ibo Rock,伊波矿石
+资源点,Moonrock Rock,月岩矿石
+资源点,Topaz Rock,黄玉矿石
+资源点,Beryl Rock,绿柱石矿石
+资源点,Lapis Lazuli Rock,青金石矿石
+资源点,Citrine Rock,黄水晶矿石
+资源点,Taaffeite Rock,塔菲石矿石
+资源点,Ruby Rock,红宝石矿石
+资源点,Peridot Rock,橄榄石矿石
+资源点,Opal Rock,蛋白石矿石
+资源点,Emerald Rock,祖母绿矿石
+资源点,Amethyst Rock,紫水晶矿石
+资源点,Coal,煤矿
+资源点,Copper Ore,铜矿
+资源点,Tin Ore,锡矿
+资源点,Iron Ore,铁矿
+资源点,Shrimp Fishing Spot,虾捕捞点
+资源点,Tuna Fishing Spot,金枪鱼钓点
+资源点,Jellyfish Fishing Spot,水母捕捞点
+资源点,Clam Fishing Spot,蛤蜊捕捞点
+资源点,Blueberry Bush,蓝莓丛
+资源点,Blue Lily Bush,蓝百合丛
+资源点,Tomato Plant Thingy,番茄苗什么的
+资源点,Peach Bush,桃树丛
+资源点,Raspberry Bush,覆盆子丛
+资源点,Blackberry Bush,黑莓丛
+资源点,Mustard Bush,芥菜丛
+资源点,Paprika Bush,红椒丛
+资源点,Cumin Bush,孜然丛
+资源点,Tree Stump,树桩
+物品,Copper Sword,铜剑
+物品,Tin Sword,锡剑
+物品,Bronze Sword,青铜剑
+物品,Iron Sword,铁剑
+物品,Gold Sword,黄金剑
+物品,Nisoc Sword,尼索剑
+物品,Cinnabar Sword,辰砂剑
+物品,Pythar Sword,派萨剑
+物品,Ibo Sword,伊波剑
+物品,Ice Sword,冰霜剑
+物品,Night Sword,暗夜剑
+物品,Sentinel Sword,哨卫剑
+物品,Hellhound Fang,地狱犬之牙
+物品,Bronze Spear,青铜长矛
+物品,Iron Spear,铁长矛
+物品,Gold Spear,黄金长矛
+物品,Cobalt Spear,钴长矛
+物品,Bronze Scythe,青铜镰刀
+物品,Iron Scythe,铁镰刀
+物品,Gold Scythe,黄金镰刀
+物品,Cobalt Scythe,钴镰刀
+物品,Bronze Pickaxe,青铜镐
+物品,Iron Pickaxe,铁镐
+物品,Gold Pickaxe,黄金镐
+物品,Cobalt Pickaxe,钴镐
+物品,Bone Pickaxe,骨镐
+物品,Cursed Pickaxe,诅咒镐
+物品,Cursed Sapphire Pickaxe,诅咒蓝宝石镐
+物品,Heavy Beryl Pickaxe,重型绿柱石镐
+物品,Bronze Axe,青铜斧
+物品,Iron Axe,铁斧
+物品,Cobalt Axe,钴斧
+物品,Gold Axe,黄金斧
+物品,Adamantite's Worth,精金之价
+物品,Adept's Rapier,行家细剑
+物品,Alchemist's Alimony,炼金师的赡养费
+物品,Ancient Shovel,远古铲子
+物品,Angelic Blade,天使之刃
+物品,Berserker's Sanity,狂战士的理智
+物品,Bident,双叉戟
+物品,Blade of Darkness,黑暗之刃
+物品,Blue Lightsaber,蓝色光剑
+物品,Bone Bonker,敲骨棒
+物品,Brutish Blade,蛮荒之刃
+物品,Club,棍棒
+物品,Dragon Scale,龙鳞
+物品,Etherial Blade,虚空之刃
+物品,Executioner's Squeaky Hammer,刽子手的吱吱锤
+物品,Eye Sword,眼之剑
+物品,Firesword,火焰剑
+物品,Golem's Mace,魔像钉锤
+物品,Gold Golem's Mace,黄金魔像钉锤
+物品,Green Lightsaber,绿色光剑
+物品,Hell Sword,地狱之剑
+物品,Moon Greataxe,月之巨斧
+物品,Old One's Blade,古神之刃
+物品,Peddle Pounder,小贩之锤
+物品,Pink Lightsaber,粉色光剑
+物品,Red Lightsaber,红色光剑
+物品,Royal Rapier,皇家细剑
+物品,Scimitar,弯刀
+物品,Smith's Hammer,铁匠之锤
+物品,Sunrise Greataxe,日出巨斧
+物品,Swash Buckler,侠盗之刃
+物品,Sword of Liberty,自由之剑
+物品,Sycophant,马屁精
+物品,Timeless Glaive,永恒长刀
+物品,Twilight Greataxe,暮光巨斧
+物品,Zwei Piercer,双刃穿刺者
+物品,Bronze Battle Axe,青铜战斧
+物品,Iron Battle Axe,铁战斧
+物品,Gold Battle Axe,黄金战斧
+物品,Cobalt Battle Axe,钴战斧
+物品,Cursed Battle Axe,诅咒战斧
+物品,Fishing Pole,钓竿
+物品,Leather Helmet,皮革头盔
+物品,Copper Helmet,铜头盔
+物品,Tin Helmet,锡头盔
+物品,Bronze Helmet,青铜头盔
+物品,Iron Helmet,铁头盔
+物品,Gold Helmet,黄金头盔
+物品,Cobalt Helmet,钴头盔
+物品,Night Helm,暗夜头盔
+物品,Moon Helm,月之头盔
+物品,Red Moon Helm,红月头盔
+物品,Demonic Helm,恶魔头盔
+物品,Wolf Helmet,狼头盔
+物品,Helm of Liberty,自由头盔
+物品,Helm of Haste,迅捷头盔
+物品,Sapphire Helm,蓝宝石头盔
+物品,Amethyst Helm,紫水晶头盔
+物品,Midnight Amethyst Helm,午夜紫水晶头盔
+物品,Ruby Helm,红宝石头盔
+物品,Magma Helm,岩浆头盔
+物品,Hellkeeper Helm,狱卒头盔
+物品,Sentinel Helm,哨卫头盔
+物品,Mushroom Hat,蘑菇帽
+物品,Blue Wizard Hat,蓝色巫师帽
+物品,Black Wizard Hat,黑色巫师帽
+物品,Crimson Wizard Hat,绯红巫师帽
+物品,Dark Blue Wizard Hat,深蓝巫师帽
+物品,Green Wizard Hat,绿色巫师帽
+物品,Pink Wizard Hat,粉色巫师帽
+物品,Purple Wizard Hat,紫色巫师帽
+物品,Red Wizard Hat,红色巫师帽
+物品,Turquoise Wizard Hat,青绿巫师帽
+物品,White Wizard Hat,白色巫师帽
+物品,Yellow Wizard Hat,黄色巫师帽
+物品,Pilgrim Hat,朝圣者帽
+物品,Pink Pilgrim Hat,粉色朝圣者帽
+物品,Witch Hat,女巫帽
+物品,Blue Witch Hat,蓝色女巫帽
+物品,Dark Mage Hood,黑暗法师兜帽
+物品,Crystal Hood,水晶兜帽
+物品,Demonic Crystal Hood,恶魔水晶兜帽
+物品,Nature Crystal Hood,自然水晶兜帽
+物品,Sunshine Crystal Hood,阳光水晶兜帽
+物品,Fishbowl,鱼缸头
+物品,Frog Helm,青蛙头盔
+物品,Bear Helm,熊头盔
+物品,Dark Skeleton Helm,黑暗骷髅头盔
+物品,Flame Helmet,火焰头盔
+物品,Black Flame Helmet,黑焰头盔
+物品,Blue Flame Helmet,蓝焰头盔
+物品,Cursed Flame Helmet,诅咒火焰头盔
+物品,Jester Hat,小丑帽
+物品,Refined Sapphire Helmet,精制蓝宝石头盔
+物品,Sholar's Hat,学者帽
+物品,Black Sholar's Hat,黑色学者帽
+物品,Green Sholar's Hat,绿色学者帽
+物品,Red Sholar's Hat,红色学者帽
+物品,Yellow Sholar's Hat,黄色学者帽
+物品,Slime Helmet,史莱姆头盔
+物品,Slime King Helmet,史莱姆王头盔
+物品,Rare Slime King Helmet,稀有史莱姆王头盔
+物品,Purple Slime Helmet,紫色史莱姆头盔
+物品,Red Slime Helmet,红色史莱姆头盔
+物品,Teal Slime Helmet,青色史莱姆头盔
+物品,Knight Helmet,骑士头盔
+物品,Paladin Helmet,圣骑士头盔
+物品,Samurai Helmet,武士头盔
+物品,Conqueror Helmet,征服者头盔
+物品,Scarab Helmet,圣甲虫头盔
+物品,Minitaur's Helmet,迷你牛头人头盔
+物品,Elf Helmet,精灵头盔
+物品,Grown Elf Helmet,成年精灵头盔
+物品,Old Man's Face,老头的脸
+物品,Artist Helmet,艺术家头盔
+物品,Toy Hat,玩具帽
+物品,Toy Hat Programmer,程序员玩具帽
+物品,White Toy Hat,白色玩具帽
+物品,Leather Chestpiece,皮革胸甲
+物品,Mystic Chestpiece,秘法胸甲
+物品,Blue Mystic Chestpiece,蓝色秘法胸甲
+物品,Green Mystic Chestpiece,绿色秘法胸甲
+物品,Copper Chestplate,铜胸甲
+物品,Tin Chestplate,锡胸甲
+物品,Bronze Chestplate,青铜胸甲
+物品,Iron Chestplate,铁胸甲
+物品,Gold Chestplate,黄金胸甲
+物品,Cobalt Chestplate,钴胸甲
+物品,Night Chestplate,暗夜胸甲
+物品,Sapphire Chestplate,蓝宝石胸甲
+物品,Refined Sapphire Chestplate,精制蓝宝石胸甲
+物品,Amethyst Chestplate,紫水晶胸甲
+物品,Midnight Amethyst Chestplate,午夜紫水晶胸甲
+物品,Ruby Chestplate,红宝石胸甲
+物品,Hellkeeper Chestplate,狱卒胸甲
+物品,Sentinel Chestplate,哨卫胸甲
+物品,Paladin Chestplate,圣骑士胸甲
+物品,Samurai Chestplate,武士胸甲
+物品,Knight Chestplate,骑士胸甲
+物品,Minitaur's Chest,迷你牛头人胸甲
+物品,Scarab's Chest,圣甲虫胸甲
+物品,Conqueror Chestplate,征服者胸甲
+物品,Leather Leggings,皮革护腿
+物品,Copper Legplates,铜腿甲
+物品,Tin Legplates,锡腿甲
+物品,Bronze Legplates,青铜腿甲
+物品,Iron Legplates,铁腿甲
+物品,Gold Legplates,黄金腿甲
+物品,Cobalt Legplates,钴腿甲
+物品,Night Legplates,暗夜腿甲
+物品,Sapphire Legplates,蓝宝石腿甲
+物品,Amethyst Legplates,紫水晶腿甲
+物品,Midnight Amethyst Legplates,午夜紫水晶腿甲
+物品,Ruby Legplates,红宝石腿甲
+物品,Hellkeeper Legplates,狱卒腿甲
+物品,Sentinel Legplates,哨卫腿甲
+物品,Paladin Legplates,圣骑士腿甲
+物品,Samurai Legplates,武士腿甲
+物品,Knight Legplates,骑士腿甲
+物品,Refined Sapphire Legplates,精制蓝宝石腿甲
+物品,Wings,翅膀
+物品,Dark Wings,黑暗之翼
+物品,Bronze Boots,青铜靴
+物品,Iron Boots,铁靴
+物品,Golden Boots,黄金靴
+物品,Leather Boots,皮革靴
+物品,Steel Boots,钢靴
+物品,Swift Boots,疾行靴
+物品,Lava Boots,熔岩靴
+物品,Magma Boots,岩浆靴
+物品,Night Boots,暗夜靴
+物品,Sapphire Boots,蓝宝石靴
+物品,Refined Sapphire Boots,精制蓝宝石靴
+物品,Amethyst Boots,紫水晶靴
+物品,Midnight Amethyst Boots,午夜紫水晶靴
+物品,Ruby Boots,红宝石靴
+物品,Hellkeeper Boots,狱卒靴
+物品,Sentinel Boots,哨卫靴
+物品,Bronze Ring,青铜戒指
+物品,Iron Ring,铁戒指
+物品,Beryl Gold Ring,绿柱石黄金戒指
+物品,Emerald Bronze Ring,祖母绿青铜戒指
+物品,Pythar Bronze Ring,派萨青铜戒指
+物品,Ruby Bronze Ring,红宝石青铜戒指
+物品,Sapphire Bronze Ring,蓝宝石青铜戒指
+物品,Beryl Silver Ring,绿柱石白银戒指
+物品,Emerald Silver Ring,祖母绿白银戒指
+物品,Pythar Silver Ring,派萨白银戒指
+物品,Ruby Silver Ring,红宝石白银戒指
+物品,Sapphire Silver Ring,蓝宝石白银戒指
+物品,Emerald Gold Ring,祖母绿黄金戒指
+物品,Pythar Gold Ring,派萨黄金戒指
+物品,Ruby Gold Ring,红宝石黄金戒指
+物品,Sapphire Gold Ring,蓝宝石黄金戒指
+物品,Beryl Gold Pendant,绿柱石黄金项链
+物品,Emerald Bronze Pendant,祖母绿青铜项链
+物品,Pythar Bronze Pendant,派萨青铜项链
+物品,Ruby Bronze Pendant,红宝石青铜项链
+物品,Sapphire Bronze Pendant,蓝宝石青铜项链
+物品,Beryl Silver Pendant,绿柱石白银项链
+物品,Emerald Silver Pendant,祖母绿白银项链
+物品,Pythar Silver Pendant,派萨白银项链
+物品,Ruby Silver Pendant,红宝石白银项链
+物品,Sapphire Silver Pendant,蓝宝石白银项链
+物品,Emerald Gold Pendant,祖母绿黄金项链
+物品,Pythar Gold Pendant,派萨黄金项链
+物品,Ruby Gold Pendant,红宝石黄金项链
+物品,Sapphire Gold Pendant,蓝宝石黄金项链
+物品,Beryl Bronze Bracelet,绿柱石青铜手镯
+物品,Emerald Bronze Bracelet,祖母绿青铜手镯
+物品,Pythar Bronze Bracelet,派萨青铜手镯
+物品,Ruby Bronze Bracelet,红宝石青铜手镯
+物品,Sapphire Bronze Bracelet,蓝宝石青铜手镯
+物品,Beryl Silver Bracelet,绿柱石白银手镯
+物品,Emerald Silver Bracelet,祖母绿白银手镯
+物品,Pythar Silver Bracelet,派萨白银手镯
+物品,Ruby Silver Bracelet,红宝石白银手镯
+物品,Sapphire Silver Bracelet,蓝宝石白银手镯
+物品,Beryl Gold Bracelet,绿柱石黄金手镯
+物品,Emerald Gold Bracelet,祖母绿黄金手镯
+物品,Pythar Gold Bracelet,派萨黄金手镯
+物品,Ruby Gold Bracelet,红宝石黄金手镯
+物品,Sapphire Gold Bracelet,蓝宝石黄金手镯
+物品,Wooden Bow,木弓
+物品,Bamboo Bow,竹弓
+物品,Deuteranom Bow,绿色弱弓
+物品,Flesh Flinger Bow,抛肉者弓
+物品,Ice Ice Maybe,冰冰也许吧
+物品,Ill Muscal Bow,走调弓
+物品,Kelpy's Burden,水马的重负
+物品,Cool Magic Bow,清凉魔法弓
+物品,Hot Magic Bow,炽热魔法弓
+物品,Moon Bow,月之弓
+物品,Ocean Bow,海洋弓
+物品,Pine Bow,松木弓
+物品,Sky Bow,天空弓
+物品,Sun Bow,太阳弓
+物品,Swine Slayer Bow,屠猪者弓
+物品,Willow Twine Bow,柳藤弓
+物品,Magic Hamberge,魔法汉堡
+物品,Aqua Staff,水流法杖
+物品,Lightning Staff,闪电法杖
+物品,Nature Staff,自然法杖
+物品,Fire Staff,火焰法杖
+物品,Ice Staff,冰霜法杖
+物品,Bluemoon Staff,蓝月法杖
+物品,Demonic Staff,恶魔法杖
+物品,Sunshine Staff,阳光法杖
+物品,Ancient Witch's Staff,远古女巫法杖
+物品,Witch's Staff of Blood,女巫鲜血法杖
+物品,Demonic Witch's Staff,恶魔女巫法杖
+物品,Witch's Staff of the Moon,女巫月之法杖
+物品,Witch's Staff of Sunshine,女巫阳光法杖
+物品,Bloodmoon Staff,血月法杖
+物品,Ancient Staff,远古法杖
+物品,Copper Shield,铜盾
+物品,Tin Shield,锡盾
+物品,Wooden Shield,木盾
+物品,Iron Shield,铁盾
+物品,Iron Round Shield,铁圆盾
+物品,Cobalt Shield,钴盾
+物品,Gold Shield,黄金盾
+物品,Shield of Liberty,自由之盾
+物品,Shield of Glory,荣耀之盾
+物品,Lantern,提灯
+物品,Lantern 2,提灯 2
+物品,Arcan Lantern,奥术提灯
+物品,Cello Bello,美妙大提琴
+物品,Lolipop,棒棒糖
+物品,Spoon,勺子
+物品,Danbo,纸箱人
+物品,Taekwondo,跆拳道服
+物品,SkellyMcNelly,骨瘦如柴
+物品,SkellyMcSpooky,骨怪吓人
+物品,Old Man's Skin,老头的皮
+物品,Blue Balloon,蓝色气球
+物品,Green Balloon,绿色气球
+物品,Pink Balloon,粉色气球
+物品,Yellow Balloon,黄色气球
+物品,Turquoise Balloon,青绿气球
+物品,White Balloon,白色气球
+物品,Gun,枪
+物品,Pendant,项链
+物品,Jade Pendant,翡翠项链
+物品,Pearl Pendant,珍珠项链
+物品,Beryl Pendant,绿柱石项链
+物品,Ruby Pendant,红宝石项链
+物品,Emerald Pendant,祖母绿项链
+物品,Gold Ring,黄金戒指
+物品,Slotted Gold Ring,镶孔黄金戒指
+物品,Silver Ring,白银戒指
+物品,Slotted Silver Ring,镶孔白银戒指
+物品,Emerald Ring,祖母绿戒指
+物品,Sprout Ring,新芽戒指
+物品,Pearl Ring,珍珠戒指
+物品,Topaz Ring,黄玉戒指
+物品,Spirit Ring,灵魂戒指
+物品,Essential Rage,本源之怒
+物品,Ruby Ring,红宝石戒指
+物品,Sapphire Ring,蓝宝石戒指
+物品,Fragmented Ring,破碎戒指
+物品,Diamond Ring,钻石戒指
+物品,Pythar Ring,派萨戒指
+物品,Nisoc Ring,尼索戒指
+物品,Flask,药瓶
+物品,Hot Sauce,辣酱
+物品,Antidote,解毒剂
+物品,Mana Flask,法力药瓶
+物品,Burger,汉堡
+物品,Big Flask,大药瓶
+物品,Big Mana Flask,大法力药瓶
+物品,Fire Potion,火焰药水
+物品,Small Empty Vial,小空瓶
+物品,Big Empty Vial,中空瓶
+物品,Large Empty Vial,大空瓶
+物品,Snow Potion,抗寒药水
+物品,Royal Azalea,皇家杜鹃
+物品,Black Potion,黑色药水
+物品,Book,书
+物品,CD [Quest],光盘【任务】
+物品,Gold,金
+物品,Token,代币
+物品,Banana,香蕉
+物品,Watermelon,西瓜
+物品,Apple,苹果
+物品,Orange,橙子
+物品,Blueberry,蓝莓
+物品,Shard - Tier 1,附魔碎片（1 阶）
+物品,Shard - Tier 2,附魔碎片（2 阶）
+物品,Shard - Tier 3,附魔碎片（3 阶）
+物品,Shard - Tier 4,附魔碎片（4 阶）
+物品,Shard - Tier 5,附魔碎片（5 阶）
+物品,Knife,小刀
+物品,Chisel,凿子
+物品,items:Hammer,锤子
+物品,String,细绳
+物品,Logs,原木
+物品,Palm Logs,棕榈原木
+物品,Pine Logs,松木原木
+物品,Ice Logs,冰霜原木
+物品,Ice Palm Logs,冰棕榈原木
+物品,Ice Pine Logs,冰松原木
+物品,Aquasillius Logs,水灵木原木
+物品,Alkythn Logs,阿尔基辛原木
+物品,Heliphatit Logs,赫利法提原木
+物品,Zoncil Logs,宗西尔原木
+物品,Zondul Logs,宗杜尔原木
+物品,Bloodwood Logs,血木原木
+物品,Nisoc Ore,尼索矿石
+物品,Cinnabar Ore,辰砂矿石
+物品,Pythar Ore,派萨矿石
+物品,Gold Nugget,天然金块
+物品,Ibo Ore,伊波矿石
+物品,Space Rock,太空石
+物品,Magic Bead,魔法珠
+物品,Lightning Bead,闪电珠
+物品,Shaft,箭杆
+物品,Feather,羽毛
+物品,Candy Key,糖果钥匙
+物品,Speed Potion,速度药水
+物品,Accuracy Potion,精准药水
+物品,Defence Potion,防御药水
+物品,Strength Potion,力量药水
+物品,Beer,啤酒
+物品,items:Clam,蛤蜊肉
+物品,Clam Chowder,蛤蜊浓汤
+物品,Raw Shrimp,生虾
+物品,Cooked Shrimp,熟虾
+物品,Jellyfish,水母
+物品,Jellyfish Smoothie,水母冰沙
+物品,Kelp,海带
+物品,Seed,种子
+物品,Raw Beef,生牛肉
+物品,Raw Tuna,生金枪鱼
+物品,Tuna Sushi,金枪鱼寿司
+物品,Seaweed Roll,海苔卷
+物品,Barley,大麦
+物品,Horseraddish,辣根
+物品,Blackberry,黑莓
+物品,Borth,高汤
+物品,Bronze Bar,青铜锭
+物品,Bronze Ore,青铜矿石
+物品,Bucket,桶
+物品,Cake,蛋糕
+物品,Cheese,奶酪
+物品,Leaf,叶子
+物品,Cilantro,香菜
+物品,Cloudberry,云莓
+物品,Raw Chicken,生鸡肉
+物品,Cooked Chicken,熟鸡肉
+物品,Cooked Beef,熟牛肉
+物品,Raw Pork,生猪肉
+物品,Cooked Pork,熟猪肉
+物品,Raw Sausage,生香肠
+物品,Cooked Sausage,熟香肠
+物品,Corn,玉米
+物品,Egg,鸡蛋
+物品,Gooseberry,醋栗
+物品,Iron Bar,铁锭
+物品,Mango,芒果
+物品,Milk Bottle,瓶装牛奶
+物品,Mulberry,桑葚
+物品,Oat,燕麦
+物品,Peach,桃子
+物品,Pineapple,菠萝
+物品,Plum,李子
+物品,Quinoa,藜麦
+物品,Raspberry,覆盆子
+物品,Kiwi,猕猴桃
+物品,Rock,石头
+物品,Rice,大米
+物品,Mustard,芥菜
+物品,Cumin,孜然
+物品,Paprika,红椒
+物品,Dandelion,蒲公英
+物品,Strawberry,草莓
+物品,Copper Bar,铜锭
+物品,Tin Bar,锡锭
+物品,Gold Bar,黄金锭
+物品,Tofu,豆腐
+物品,items:Tomato,番茄
+物品,Onion,洋葱
+物品,Potato,土豆
+物品,Chilli,辣椒
+物品,Water Bucket,一桶水
+物品,Small Bowl,小碗
+物品,Medium Bowl,中碗
+物品,items:Copper Ore,铜矿石
+物品,items:Tin Ore,锡矿石
+物品,items:Iron Ore,铁矿石
+物品,items:Gold Ore,金矿石
+物品,items:Coal,煤炭
+物品,Topaz,黄玉
+物品,Beryl,绿柱石
+物品,Lapis Lazuli,青金石
+物品,Citrine,黄水晶
+物品,Taaffeite,塔菲石
+物品,Ruby,红宝石
+物品,Ruby Gem,红宝石切石
+物品,Peridot,橄榄石
+物品,Opal,蛋白石
+物品,Emerald,祖母绿
+物品,Amethyst,紫水晶
+物品,Blue Lily,蓝百合
+物品,Tomato Stew,番茄炖菜
+物品,Corn Stew,玉米炖菜
+物品,Shiitake,香菇
+物品,Russula,红菇
+物品,Kuriositas,奇异菇
+物品,Matsutake,松茸
+物品,Cortinarius,丝膜菌
+物品,Violet Cort,紫丝膜菌
+物品,Hilt,剑柄
+物品,Rat Pet,宠物老鼠
+物品,Rat Hat Pet,戴帽老鼠宠物
+物品,Rat Balloon Pet,气球老鼠宠物
+物品,Arcan Hypercube,奥术超立方
+物品,Etti Spine Fruit,面条脊果
+物品,Galaxy Lilies,银河百合
+物品,God's Croissant,神之可颂
+物品,Stellar Cluster,星团花
+物品,Harmonic Crossband,和谐十字草
+物品,Living Anchor Root,活锚根
+物品,Mana Berry,法力莓
+物品,Nexus Cross,枢纽十字花
+物品,Orchard's Bane,果园灾星
+物品,Wart Berries,疣莓
+物品,Zephyr's Gale Blade,西风叶刃
+物品,Arrow,箭
+物品,Fire Arrow,火焰箭
+物品,Poison Arrow,剧毒箭
+物品,Lightning Arrow,闪电箭
+物品,Ice Arrow,冰霜箭
+物品,Nisoc Arrow,尼索箭
+物品,Cinnabar Arrow,辰砂箭
+物品,Pythar Arrow,派萨箭
+物品,Ibo Arrow,伊波箭

@@ -3,6 +3,7 @@ import { t, getLanguage } from '@kaetram/common/i18n';
 
 let currentLanguage = getLanguage(),
     languages = [
+        { locale: 'zh', name: '简体中文' },
         { locale: 'en', name: 'English' },
         { locale: 'de', name: 'Deutsch' },
         { locale: 'es', name: 'Español' },
@@ -25,8 +26,8 @@ let currentLanguage = getLanguage(),
                     id="login-name-input"
                     class="stroke slice-input"
                     name="player-name"
-                    placeholder="Username"
-                    aria-label="Username"
+                    placeholder="用户名"
+                    aria-label="用户名"
                     maxlength="32"
                     autocomplete="off"
                 />
@@ -35,8 +36,8 @@ let currentLanguage = getLanguage(),
                     id="login-password-input"
                     class="stroke slice-input"
                     name="player-password"
-                    placeholder="Password"
-                    aria-label="Password"
+                    placeholder="密码"
+                    aria-label="密码"
                     maxlength="64"
                     autocomplete="off"
                 />
@@ -48,42 +49,42 @@ let currentLanguage = getLanguage(),
                         <input type="checkbox" aria-labelledby="remember-me-text" />
                         <span class="checkmark"></span>
 
-                        <span id="remember-me-text">Remember Me</span>
+                        <span id="remember-me-text">记住我</span>
                     </label>
                     <label id="guest" class="check">
                         <input type="checkbox" aria-labelledby="guest-text" />
                         <span class="checkmark"></span>
 
-                        <span id="guest-text">Play as a guest</span>
+                        <span id="guest-text">游客试玩</span>
                     </label>
                 </div>
 
                 <div class="button-row">
                     <button
-                        title="Login"
-                        aria-label="Login"
+                        title="登录"
+                        aria-label="登录"
                         type="submit"
                         id="login"
                         class="stroke slice-button"
                         disabled
                     >
-                        LOGIN
+                        登录
                     </button>
                     <button
-                        title="New Account"
-                        aria-label="New Account"
+                        title="注册账号"
+                        aria-label="注册账号"
                         type="button"
                         id="new-account"
                         class="stroke slice-button"
                     >
-                        NEW ACCOUNT
+                        注册账号
                     </button>
                 </div>
             </form>
         </article>
 
         <article id="create-character">
-            <h1 class="title-decoration">New Character</h1>
+            <h1 class="title-decoration">创建角色</h1>
 
             <form onsubmit={'return false'}>
                 <input
@@ -91,8 +92,8 @@ let currentLanguage = getLanguage(),
                     id="register-name-input"
                     class="stroke slice-input"
                     name="player-name"
-                    placeholder="Username"
-                    aria-label="Username"
+                    placeholder="用户名"
+                    aria-label="用户名"
                     maxlength="32"
                     autocomplete="off"
                 />
@@ -101,8 +102,8 @@ let currentLanguage = getLanguage(),
                     id="register-password-input"
                     class="stroke slice-input"
                     name="player-password"
-                    placeholder="Password"
-                    aria-label="Password"
+                    placeholder="密码"
+                    aria-label="密码"
                     maxlength="64"
                     autocomplete="off"
                 />
@@ -111,8 +112,8 @@ let currentLanguage = getLanguage(),
                     id="register-password-confirmation-input"
                     class="stroke slice-input"
                     name="player-password2"
-                    placeholder="Confirm Password"
-                    aria-label="Confirm Password"
+                    placeholder="确认密码"
+                    aria-label="确认密码"
                     maxlength="64"
                     autocomplete="off"
                 />
@@ -121,8 +122,8 @@ let currentLanguage = getLanguage(),
                     id="register-email-input"
                     class="stroke slice-input"
                     name="player-email"
-                    placeholder="Email Address"
-                    aria-label="Email Address"
+                    placeholder="邮箱地址"
+                    aria-label="邮箱地址"
                     maxlength="64"
                     autocomplete="off"
                 />
@@ -131,22 +132,22 @@ let currentLanguage = getLanguage(),
 
                 <div class="button-row">
                     <button
-                        title="Cancel"
-                        aria-label="Cancel"
+                        title="取消"
+                        aria-label="取消"
                         type="button"
                         id="cancel-register"
                         class="stroke slice-button"
                     >
-                        CANCEL
+                        取消
                     </button>
                     <button
-                        title="Play"
-                        aria-label="Play"
+                        title="开始游戏"
+                        aria-label="开始游戏"
                         type="submit"
                         id="play"
                         class="stroke slice-button"
                     >
-                        PLAY
+                        开始游戏
                     </button>
                 </div>
             </form>
@@ -155,7 +156,7 @@ let currentLanguage = getLanguage(),
         <article id="reset-password">
             <h1>
                 <span class="left-ornament"></span>
-                 Reset Password
+                 重置密码
                 <span class="right-ornament"></span>
             </h1>
 
@@ -165,8 +166,8 @@ let currentLanguage = getLanguage(),
                     id="email-reset-input"
                     class="stroke slice-input"
                     name="player-email"
-                    placeholder="Email Address"
-                    aria-label="Email Address"
+                    placeholder="邮箱地址"
+                    aria-label="邮箱地址"
                     maxlength="32"
                     autocomplete="off"
                 />
@@ -175,22 +176,22 @@ let currentLanguage = getLanguage(),
 
                 <div class="button-row">
                     <button
-                        title="Cancel"
-                        aria-label="Cancel"
+                        title="取消"
+                        aria-label="取消"
                         type="button"
                         id="cancel-forget"
                         class="stroke slice-button"
                     >
-                        CANCEL
+                        取消
                     </button>
                     <button
-                        title="Submit"
-                        aria-label="Submit"
+                        title="提交"
+                        aria-label="提交"
                         type="submit"
                         id="continue-forget"
                         class="stroke slice-button"
                     >
-                        CONTINUE
+                        继续
                     </button>
                 </div>
             </form>
@@ -199,7 +200,7 @@ let currentLanguage = getLanguage(),
         <article id="world-select">
             <h1>
                 <span class="left-ornament"></span>
-                 World Select
+                 选择服务器
                 <span class="right-ornament"></span>
             </h1>
 
@@ -208,46 +209,46 @@ let currentLanguage = getLanguage(),
 
                 <div class="button-row">
                     <button
-                        title="Cancel"
-                        aria-label="Cancel"
+                        title="取消"
+                        aria-label="取消"
                         type="button"
                         id="cancel-worlds"
                         class="stroke slice-button"
                     >
-                        CANCEL
+                        取消
                     </button>
                     <button
-                        title="Continue"
-                        aria-label="Continue"
+                        title="继续"
+                        aria-label="继续"
                         type="submit"
                         id="continue-worlds"
                         class="stroke slice-button"
                     >
-                        CONTINUE
+                        继续
                     </button>
                 </div>
             </form>
         </article>
 
         <article id="credits">
-            <h1 class="title-decoration">Credits</h1>
+            <h1 class="title-decoration">制作名单</h1>
 
             <p>
                 <br />
-                 Special thanks to
+                 特别感谢
                 <a
                     rel="noopener noreferrer"
                     class="clickable"
                     target="_blank"
                     href="https://www.littleworkshop.fr/">Little Workshop</a
                 >
-                 for the pixel art,
+                 提供的像素画，
                 <br />
                 <br />
-                 and the Asky Team.
+                 以及 Asky 团队。
                 <br />
                 <br />
-                 More pixel assets by
+                 更多像素素材来自
                 <a
                     rel="noopener noreferrer"
                     class="clickable"
@@ -275,7 +276,7 @@ let currentLanguage = getLanguage(),
                 >, &amp; Boo
                 <br />
                 <br />
-                 Music by
+                 音乐来自
                 <a
                     rel="noopener noreferrer"
                     class="clickable"
@@ -300,56 +301,62 @@ let currentLanguage = getLanguage(),
                     class="clickable"
                     href="https://soundcloud.com/aaron-anderson-11">Aaron Krogh</a
                 >
+                <br />
+                <br />
+                 游戏由 OmniaDev 制作，官网
+                <a
+                    rel="noopener noreferrer"
+                    class="clickable"
+                    target="_blank"
+                    href="https://kaetram.com">kaetram.com</a
+                >
             </p>
 
             <div class="close-about">
-                <span>-- Click anywhere to close --</span>
+                <span>-- 点击任意处关闭 --</span>
             </div>
         </article>
 
         <article id="about">
-            <h1 class="title-decoration">About</h1>
+            <h1 class="title-decoration">关于</h1>
 
             <p>
-                Kaetram is a browser-based 2D MMORPG adventure. You play as an adventurer amongst
-                others and explore the world of Kaetram. Originally started as a fork of
-                BrowserQuest, Kaetram has evolved into its own game. In honour to the original idea,
-                the assets have been preserved and expanded upon. We are one of a few open-source
-                community driven game projects. We are always looking for assistance in terms of
-                programming, graphic artists, and/or music composers. Our source-code can be found
-                on our
-                <a target="_blank" href="https://github.com/Kaetram/Kaetram-Open"
-                    >GitHub Repository</a
-                >. If you would like to stay up-to-date with the project, make sure you join our
-                <a target="_blank" href="https://discord.gg/MmbGAaw">Discord server</a>.
+                Kaetram 是一款网页 2D 多人在线冒险游戏。你将和其他冒险者一起，探索 Kaetram 的世界。
+                它最初是 BrowserQuest 的一个分支，后来发展成了独立的游戏，并保留和扩充了原作的素材。
+                这里是给朋友玩的中文版，由 OmniaDev 的
+                <a target="_blank" href="https://github.com/Kaetram/Kaetram-Open">开源版 Kaetram</a
+                >
+                汉化而来。想玩官方正式版，请前往
+                <a target="_blank" href="https://kaetram.com">kaetram.com</a>，也欢迎加入官方的
+                <a target="_blank" href="https://discord.gg/MmbGAaw">Discord 服务器</a>。
             </p>
 
             <div class="close-about">
-                <span>-- Click anywhere to close --</span>
+                <span>-- 点击任意处关闭 --</span>
             </div>
         </article>
 
         <article id="git">Structure this later</article>
 
         <article id="death">
-            <h1>You have died...</h1>
+            <h1>你死了……</h1>
             <button
-                title="Respawn"
+                title="复活"
                 id="respawn"
-                title="Respawn"
-                aria-label="Respawn"
-                class="stroke slice-button">RESPAWN</button
+                title="复活"
+                aria-label="复活"
+                class="stroke slice-button">复活</button
             >
         </article>
 
         <span class="loader" hidden>
-            Connecting<span class="loader-dot">.</span><span class="loader-dot">.</span><span
+            正在连接<span class="loader-dot">.</span><span class="loader-dot">.</span><span
                 class="loader-dot">.</span
             >
         </span>
     </section>
 
-    <select id="lang-select" oninput={'location = "/" + this.value + "/"'}>
+    <select id="lang-select" oninput={'location = this.value === "zh" ? "/" : "/" + this.value + "/"'}>
         {
             languages.map(({ locale, name }) => (
                 <option value={locale} selected={locale === currentLanguage}>
@@ -368,11 +375,17 @@ let currentLanguage = getLanguage(),
 
     <footer>
         <div id="about-link" class="clickable">
-            <span id="toggle-about">About</span>
+            <span id="toggle-about">关于</span>
         </div>
         <span>&ndash;</span>
         <div id="credits-link" class="clickable">
-            <span id="toggle-credits">Credits</span>
+            <span id="toggle-credits">制作名单</span>
+        </div>
+        <span>&ndash;</span>
+        <div id="kaetram-link" class="clickable">
+            <a class="footer-button" target="_blank" href="https://kaetram.com">
+                <span>Kaetram 官网</span>
+            </a>
         </div>
         <span>&ndash;</span>
         <div id="discord-link" class="clickable">
@@ -393,12 +406,12 @@ let currentLanguage = getLanguage(),
         <span>&ndash;</span>
         <div id="privacy" class="clickable">
             <a class="footer-button" href="/privacy/">
-                <span>Privacy</span>
+                <span>隐私</span>
             </a>
         </div>
         <span>&ndash;</span>
         <div id="reset" class="clickable">
-            <span id="toggle-reset-password">Reset Password</span>
+            <span id="toggle-reset-password">重置密码</span>
         </div>
     </footer>
 </div>

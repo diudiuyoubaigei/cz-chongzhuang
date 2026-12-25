@@ -21,7 +21,7 @@ export default class AnvilsEchoes extends Quest {
         if (this.stage < door.stage) {
             let npc = player.world.entities.getNPCByKey(door.npc);
 
-            npc?.talk(player, [`Hey, don't go in there, it's dangerous!`]);
+            npc?.talk(player, [`嘿，别进去，里面很危险！`]);
 
             return;
         }

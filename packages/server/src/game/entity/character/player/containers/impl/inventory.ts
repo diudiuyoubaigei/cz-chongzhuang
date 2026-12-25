@@ -48,7 +48,7 @@ export default class Inventory extends Container {
         let item = this.getItem(this.slots[index]);
 
         if (item.undroppable && drop) {
-            this.notifyCallback?.('You cannot drop this item.');
+            this.notifyCallback?.('这件物品不能丢弃。');
             return;
         }
 

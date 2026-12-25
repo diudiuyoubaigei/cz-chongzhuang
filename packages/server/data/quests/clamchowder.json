@@ -1,37 +1,37 @@
 {
-    "name": "Clam Chowder",
-    "description": "Some human being needs your help in the ice world.|Someone, somewhere, I can't say where because I'm spoiling what's upcoming in this game needs your help to make some clam chowder. You know, I feel like I'm spoiling it already by telling you what the quest requires but knowing how these quests are setup should tell you that it may not just be about clam chowder.",
+    "name": "蛤蜊浓汤",
+    "description": "冰雪世界里有人需要你的帮助。|在某个地方，有个人，我不能说在哪，不然就剧透了，需要你帮忙做蛤蜊浓汤。其实把任务要求告诉你就已经是剧透了，不过你也知道这些任务的套路，多半不只是蛤蜊浓汤那么简单。",
     "reward": ["Nothing in particular"],
     "stages": {
         "0": {
             "task": "talk",
             "npc": "bluebikinigirlnpc",
             "text": [
-                "Oh hello, you look particularly capable of running some errands.",
-                "You see, I was trying to cook some clam chowder but I'm missing the ingredients",
-                "primarily the clam meat.",
-                "Could you defeat some clams and bring me some meat?",
-                "Lets say 5 of them?"
+                "哦，你好，你看起来很适合跑腿。",
+                "是这样，我想做点蛤蜊浓汤，可是缺材料，",
+                "主要是缺蛤蜊肉。",
+                "你能去打几只蛤蜊，带点肉回来吗？",
+                "就先来 5 份吧？"
             ],
-            "completedText": ["Please bring me 5 clam meat."]
+            "completedText": ["请给我带 5 份蛤蜊肉来。"]
         },
         "1": {
             "task": "talk",
             "npc": "bluebikinigirlnpc",
             "hasItemText": [
-                "Oh no adventurer, I almost forgot!",
-                "I don't actually need the clam chowder.",
-                "So you've probably heard this before but I'm too lazy",
-                "to come up with a better lie.",
-                "Okay, so my grandmother is very sick and I need you",
-                "to find out where she is.",
-                "I was supposed to take care",
-                "of her but I really wanted to go to the ice beach.",
-                "I know one of the villagers might've seen her recently."
+                "哎呀冒险者，我差点忘了！",
+                "其实我并不需要蛤蜊浓汤。",
+                "这话你大概听过，但我实在懒得",
+                "编一个更好的谎了。",
+                "好吧，是这样，我奶奶病得很重，我需要你",
+                "帮我找到她在哪儿。",
+                "本来该由我照顾她，",
+                "可我实在太想去冰海滩了。",
+                "我知道有个村民最近可能见过她。"
             ],
             "completedText": [
-                "Please find out where my grandmother is.",
-                "If you ask some of the villagers you might find some information."
+                "请帮我找找奶奶在哪儿。",
+                "去问问村民，也许能打听到消息。"
             ],
             "itemRequirements": [
                 {
@@ -44,26 +44,26 @@
             "task": "talk",
             "npc": "doctor",
             "text": [
-                "Oh hey there, how is your day going?",
-                "Oh you are looking for that girl's grandmother?",
-                "You know that's not actually her grandmother, she just likes",
-                "sending adventurers on redundant quests.",
-                "Regardless, I can tell you where she was last seen",
-                "if you bring me 2 clam chowders."
+                "哦，你好，今天过得怎么样？",
+                "哦，你在找那个女孩的奶奶？",
+                "你知道吗，那其实不是她亲奶奶，她就是喜欢",
+                "打发冒险者去做些多余的任务。",
+                "不过，我可以告诉你最后一次在哪儿见过她，",
+                "只要你给我带 2 份蛤蜊浓汤来。"
             ],
-            "completedText": ["Please bring me 2 clam chowders and I'll tell you what I know."]
+            "completedText": ["请给我带 2 份蛤蜊浓汤，我就把知道的告诉你。"]
         },
         "3": {
             "task": "talk",
             "npc": "doctor",
             "hasItemText": [
-                "Thank you so much, clam chowder is quite the delicacy around here.",
-                "Maybe it has something to do with the surplus of clams.",
-                "Anyway, I can tell you that I've seen that old lady venture",
-                "into the ice forest in one of the caves trying to find mushrooms.",
-                "It's probably your best bet to check out the caves nearby."
+                "太感谢了，蛤蜊浓汤在我们这儿可是美味。",
+                "也许是因为蛤蜊实在太多了吧。",
+                "总之，我见过那位老奶奶往冰森林里走，",
+                "进了那边的一个洞穴，说是去找蘑菇。",
+                "去附近的洞穴看看，应该最有希望。"
             ],
-            "completedText": ["You should probably check out the caves nearby."],
+            "completedText": ["你应该去附近的洞穴看看。"],
             "itemRequirements": [
                 {
                     "key": "clamchowder",
@@ -75,24 +75,24 @@
             "task": "talk",
             "npc": "oldlady2",
             "text": [
-                "No no no, absolutely not!",
-                "I am not moving from here, let me just enjoy my last days.",
-                "Unless of course you bring me 2 hot bowls of clam chowder.",
-                "But even then I might not actually wanna go.",
-                "That granddaughter of mine doesn't care about me.",
-                "Why is it such a recurring theme in this game?"
+                "不不不，绝对不行！",
+                "我哪儿也不去，就让我安安静静过完最后的日子吧。",
+                "当然，除非你给我带 2 碗热腾腾的蛤蜊浓汤。",
+                "不过就算那样，我也不一定真想走。",
+                "我那个孙女根本不关心我。",
+                "怎么这游戏里老是这个套路？"
             ],
-            "completedText": ["I might sorta possibly potentially move if you bring me", "2 hot bowls of clam chowder."]
+            "completedText": ["我也许、大概、可能、说不定会挪挪地方，如果你带来", "2 碗热腾腾的蛤蜊浓汤。"]
         },
         "5": {
             "task": "talk",
             "npc": "oldlady2",
             "hasItemText": [
-                "Oh my, this is delicious!",
-                "I guess I'll get out of here.",
-                "Tell that granddaughter of mine that I am very hurt."
+                "哎呀，真好喝！",
+                "那我就离开这儿吧。",
+                "告诉我那孙女，我很伤心。"
             ],
-            "completedText": ["Tell that granddaughter of mine that I am very hurt."],
+            "completedText": ["告诉我那孙女，我很伤心。"],
             "itemRequirements": [
                 {
                     "key": "clamchowder",
@@ -104,9 +104,9 @@
             "task": "talk",
             "npc": "bluebikinigirlnpc",
             "text": [
-                "Oh my, I really didn't expect to see you again.",
-                "Oh you even found her? That's... great!",
-                "Here is a small reward for your troubles."
+                "哎呀，我真没想到还能再见到你。",
+                "哦，你居然找到她了？那……太好了！",
+                "辛苦了，这是一点小小的谢礼。"
             ],
             "itemRewards": [
                 {
@@ -115,8 +115,8 @@
                 }
             ],
             "popup": {
-                "title": "Quest completed!",
-                "text": "@green@You have just finished @crimson@Clam Chowder@green@ quest.",
+                "title": "任务完成！",
+                "text": "@green@你完成了任务@crimson@蛤蜊浓汤@green@。",
                 "colour": "#33cc33"
             }
         }

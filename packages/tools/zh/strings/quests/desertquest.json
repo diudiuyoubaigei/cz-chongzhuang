@@ -1,0 +1,113 @@
+{
+    "name": {
+        "name": "Desert Quest"
+    },
+    "description": {
+        "en": "Help the dying adventurer send a letter to his wife.|The adventurer is dying and is in dire need of your help with super important matters prior to his death. You can find him in the desert.",
+        "zh": "帮垂死的冒险者给他妻子捎封信。|这位冒险者快不行了，临终前有几件特别要紧的事急需你帮忙。你可以在沙漠里找到他。"
+    },
+    "rewards/0": {
+        "en": "Secret Reward",
+        "zh": "秘密奖励"
+    },
+    "stages/0/text/0": {
+        "en": "Please dear adventurer, beware of what lies ahead.",
+        "zh": "拜托，亲爱的冒险者，小心前面的路。"
+    },
+    "stages/0/text/1": {
+        "en": "I am no longer able to carry on forth.",
+        "zh": "我已经走不下去了。"
+    },
+    "stages/0/text/2": {
+        "en": "Would you please be so kind as to aid me?",
+        "zh": "你能好心帮帮我吗？"
+    },
+    "stages/0/text/3": {
+        "en": "I must tell my wife I will no longer be coming home.",
+        "zh": "我得告诉妻子，我回不了家了。"
+    },
+    "stages/0/text/4": {
+        "en": "Could you deliver this CD for me?",
+        "zh": "你能帮我把这张光盘交给她吗？"
+    },
+    "stages/0/text/5": {
+        "en": "She lives south of the desert.",
+        "zh": "她住在沙漠南边。"
+    },
+    "stages/0/completedText/0": {
+        "en": "Please adventurer, deliver the CD.",
+        "zh": "拜托了冒险者，把光盘送到吧。"
+    },
+    "stages/0/completedText/1": {
+        "en": "It's my new Demo Tape, I must ensure she hears it.",
+        "zh": "这是我新录的小样，我一定要让她听到。"
+    },
+    "stages/1/text/0": {
+        "en": "Hello? Why are you in my house..?",
+        "zh": "喂？你怎么在我家里……？"
+    },
+    "stages/1/hasItemText/0": {
+        "en": "Who are you and why are you in my house?",
+        "zh": "你是谁，为什么在我家里？"
+    },
+    "stages/1/hasItemText/1": {
+        "en": "Is it about my husband?",
+        "zh": "是跟我丈夫有关吗？"
+    },
+    "stages/1/hasItemText/2": {
+        "en": "Oh my god I knew it, that bastard is cheating on me!",
+        "zh": "天哪，我就知道，那混蛋出轨了！"
+    },
+    "stages/1/hasItemText/3": {
+        "en": "Wait, I can sorta read your thoughts.",
+        "zh": "等等，我好像能读到你的想法。"
+    },
+    "stages/1/hasItemText/4": {
+        "en": "Oh no, he's dying. That is super sad",
+        "zh": "哦不，他快死了。真是太惨了。"
+    },
+    "stages/1/hasItemText/5": {
+        "en": "He wanted me to have this CD?",
+        "zh": "他想让我收下这张光盘？"
+    },
+    "stages/1/hasItemText/6": {
+        "en": "That bastard is still trying to sell his",
+        "zh": "那混蛋都躺在临终的床上了，"
+    },
+    "stages/1/hasItemText/7": {
+        "en": "demo tape even on his death bed.",
+        "zh": "还想着推销他的小样。"
+    },
+    "stages/1/hasItemText/8": {
+        "en": "Tell him I'll take it but will probably never listen to it.",
+        "zh": "告诉他我收下了，不过大概永远不会听。"
+    },
+    "stages/1/completedText/0": {
+        "en": "Go on now, tell him.",
+        "zh": "去吧，去告诉他。"
+    },
+    "stages/2/text/0": {
+        "en": "Well? Did you tell her? Was she super happy?",
+        "zh": "怎么样？你告诉她了吗？她是不是特别高兴？"
+    },
+    "stages/2/text/1": {
+        "en": "Oh she said she'll take it?",
+        "zh": "哦，她说她收下了？"
+    },
+    "stages/2/text/2": {
+        "en": "Well, at least I can die knowing I was unloved.",
+        "zh": "好吧，至少我可以明明白白地作为没人爱的人死去了。"
+    },
+    "stages/2/completedText/0": {
+        "en": "Farewell adventurer, this may be the last time we meet.",
+        "zh": "再见了冒险者，这也许是我们最后一次见面。"
+    },
+    "stages/2/popup/title": {
+        "en": "Quest completed!",
+        "zh": "任务完成！"
+    },
+    "stages/2/popup/text": {
+        "en": "@green@You have just finished @crimson@Desert Quest@green@. You have gained nothing out of that!",
+        "zh": "@green@你完成了任务@crimson@{Desert Quest}@green@，什么也没得到！"
+    }
+}

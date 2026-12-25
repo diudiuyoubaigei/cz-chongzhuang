@@ -1112,7 +1112,7 @@ export default class Renderer {
             drawLevels = this.drawLevels && !entity.isNPC() && !entity.isItem(),
             nameY = this.drawLevels ? y - 10 : y - 4,
             levelY = this.drawLevels ? y : y - 7,
-            levelText = `Level ${entity.level}`;
+            levelText = `${entity.level} 级`;
 
         // NPCs will have their name displayed closer to their sprite.
         if (entity.isNPC()) nameY = y - 2;
@@ -1165,7 +1165,7 @@ export default class Renderer {
 
         if (this.drawLevels && entity.level)
             this.drawText(
-                `Level ${entity.level}`,
+                `${entity.level} 级`,
                 this.camera.borderOffsetWidth / 2 + 8 * this.camera.zoomFactor,
                 this.camera.borderOffsetHeight / 2 - 10 * this.camera.zoomFactor,
                 true,
@@ -1207,9 +1207,7 @@ export default class Renderer {
         switch (status) {
             case 'lobby': {
                 this.drawText(
-                    started
-                        ? `There is a game in progress, remaining time: ${countdown} seconds`
-                        : `Game starts in ${countdown} seconds`,
+                    started ? `对局进行中，还剩 ${countdown} 秒` : `${countdown} 秒后开始`,
                     scoreX,
                     30,
                     true
@@ -1218,9 +1216,9 @@ export default class Renderer {
             }
 
             case 'ingame': {
-                this.drawText(`Red: ${redTeamScore}`, scoreX - 20, 30, true, false, 'red');
-                this.drawText(`Blue: ${blueTeamScore}`, scoreX + 20, 30, true, false, 'blue');
-                this.drawText(`Time left: ${countdown} seconds`, scoreX, 50, true, false, 'white');
+                this.drawText(`红队 ${redTeamScore}`, scoreX - 20, 30, true, false, 'red');
+                this.drawText(`蓝队 ${blueTeamScore}`, scoreX + 20, 30, true, false, 'blue');
+                this.drawText(`剩余 ${countdown} 秒`, scoreX, 50, true, false, 'white');
                 return;
             }
         }
@@ -1239,9 +1237,7 @@ export default class Renderer {
         switch (status) {
             case 'lobby': {
                 this.drawText(
-                    started
-                        ? `There is a game in progress, remaining time: ${countdown} seconds`
-                        : `Game starts in ${countdown} seconds`,
+                    started ? `对局进行中，还剩 ${countdown} 秒` : `${countdown} 秒后开始`,
                     scoreX,
                     30
                 );
@@ -1249,7 +1245,7 @@ export default class Renderer {
             }
 
             case 'ingame': {
-                this.drawText(`Score: ${score}`, scoreX, 30, true);
+                this.drawText(`得分 ${score}`, scoreX, 30, true);
                 return;
             }
         }
@@ -1371,7 +1367,7 @@ export default class Renderer {
 
         this.textContext.strokeStyle = strokeColour;
         this.textContext.lineWidth = this.strokeSize;
-        this.textContext.font = `${fontSize}px Quaver`;
+        this.textContext.font = `${fontSize}px Quaver, 'Fusion Pixel', sans-serif`;
         this.textContext.strokeText(text, x, y);
         this.textContext.fillStyle = colour || 'white';
         this.textContext.fillText(text, x, y);

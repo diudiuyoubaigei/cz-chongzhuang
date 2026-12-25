@@ -1,0 +1,77 @@
+{
+    "name": {
+        "name": "Miner's Quest"
+    },
+    "description": {
+        "en": "The miner needs your help with acuqiring ore.|A miner is in need of your immediate assistance. Instead of going out and looking for ore by himself, he wants to harass random adventurers to do his job for him. You can find him pretending to mine where the desert meets the volcano.",
+        "zh": "{Miner}需要你帮忙弄矿石。|一位矿工急需你的帮助。他不想自己去找矿，只想缠着路过的冒险者替他干活。你可以在沙漠和火山交界的地方找到他，他正假装在挖矿。"
+    },
+    "rewards/0": {
+        "en": "Access to Miner's store",
+        "zh": "解锁{Miner}的商店"
+    },
+    "rewards/1": {
+        "en": "2000 Mining experience",
+        "zh": "2000 点采矿经验"
+    },
+    "stages/0/text/0": {
+        "en": "Oh please, adventurer, please help me.",
+        "zh": "哦拜托，冒险者，请帮帮我。"
+    },
+    "stages/0/text/1": {
+        "en": "I'm supposed to be mining, but I really don't feel like it.",
+        "zh": "我本来该在挖矿的，可我真的不想动。"
+    },
+    "stages/0/text/2": {
+        "en": "Please you must help me before my supervisor finds out.",
+        "zh": "拜托，你一定要在主管发现之前帮我一把。"
+    },
+    "stages/0/text/3": {
+        "en": "I need to collect 15 nisoc ores by the end of the day or else",
+        "zh": "今天下班前我得交 15 块尼索矿石，不然"
+    },
+    "stages/0/text/4": {
+        "en": "I'm going to be fired!",
+        "zh": "我就要被炒了！"
+    },
+    "stages/0/text/5": {
+        "en": "Bring me 15 of those ores and I'll",
+        "zh": "给我带 15 块那种矿石来，我就"
+    },
+    "stages/0/text/6": {
+        "en": "give you access to my store!",
+        "zh": "让你进我的商店买东西！"
+    },
+    "stages/0/completedText/0": {
+        "en": "Please hurry, the time is ticking!",
+        "zh": "请快一点，时间不等人！"
+    },
+    "stages/0/completedText/1": {
+        "en": "Bring me 15 nisoc ores.",
+        "zh": "给我带 15 块尼索矿石。"
+    },
+    "stages/1/hasItemText/0": {
+        "en": "Phew, thank you for your help, now I can just do nothing.",
+        "zh": "呼，谢谢帮忙，现在我可以什么都不干了。"
+    },
+    "stages/1/hasItemText/1": {
+        "en": "It sure is nice being self-employed eh?",
+        "zh": "自己当老板真不错，是吧？"
+    },
+    "stages/1/hasItemText/2": {
+        "en": "Come back any time and I'll buy your ores at a better price",
+        "zh": "随时回来，我收你矿石的价钱"
+    },
+    "stages/1/hasItemText/3": {
+        "en": "than any other store!",
+        "zh": "比别家都高！"
+    },
+    "stages/1/popup/title": {
+        "en": "Quest completed!",
+        "zh": "任务完成！"
+    },
+    "stages/1/popup/text": {
+        "en": "@green@You have just finished @crimson@Miner's Quest@green@. You've been awarded @crimson@2000@green@ Mining experience!",
+        "zh": "@green@你完成了任务@crimson@{Miner's Quest}@green@，获得了@crimson@2000@green@ 点采矿经验！"
+    }
+}

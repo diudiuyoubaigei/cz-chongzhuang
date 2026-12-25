@@ -1,7 +1,7 @@
 {
-    "name": "Miner's Quest II",
-    "description": "The miner is at it again, this time he doesn't just need ores.|The miner requires your help once again, this time his sketch creations include bars of metals and stuff like that. You should probably go see what he's up to and whatnot.",
-    "rewards": ["Access to the mining cave"],
+    "name": "矿工的委托 II",
+    "description": "矿工又来了，这次他要的不只是矿石。|矿工又需要你帮忙了，这次他那些可疑的发明要用到金属锭之类的东西。你最好去看看他又在搞什么名堂。",
+    "rewards": ["获准进入矿工洞穴"],
     "skillRequirements": {
         "mining": 30
     },
@@ -11,26 +11,26 @@
             "task": "talk",
             "npc": "miner",
             "text": [
-                "Oh it's you again, seems you didn't learn your lesson last time.",
-                "Anyway, what do you say you help me out again, this time I need",
-                "to do something with the ores I've collected.",
-                "But I'm not gonna give them to you, you have to actually go",
-                "and collect ores again and this time smelt them.",
-                "Doesn't that sound like an amazing deal where only I benefit?",
-                "Tell you what, you help me out and I will give you access to",
-                "my special secret cave where only miners are allowed.",
-                "Okay so anyway, I need you to bring me 5 tin bars, 5 copper bars."
+                "哦，又是你，看来上次你没长记性啊。",
+                "总之，你再帮我一次怎么样？这次我得",
+                "拿收来的矿石做点东西。",
+                "不过我可不会把矿石给你，你得自己",
+                "再去挖一遍，这次还得把它们熔炼好。",
+                "只有我占便宜，听起来是不是很划算？",
+                "这样吧，你帮我这个忙，我就让你进",
+                "我那个只有矿工才能进的秘密洞穴。",
+                "好了，我需要你给我带 5 块锡锭、5 块铜锭。"
             ],
-            "completedText": ["Please hurry, the time is ticking!", "Bring me 5 tin bars and 5 copper bars."]
+            "completedText": ["请快一点，时间不等人！", "给我带 5 块锡锭和 5 块铜锭来。"]
         },
         "1": {
             "task": "talk",
             "npc": "miner",
             "hasItemText": [
-                "Oh wonderful, but unfortunately it's not enough.",
-                "I want you to bring me 5 bronze bars."
+                "哦，太棒了，可惜还不够。",
+                "我要你再给我带 5 块青铜锭。"
             ],
-            "completedText": ["Please hurry, the time is ticking!", "Bring me 5 bronze bars."],
+            "completedText": ["请快一点，时间不等人！", "给我带 5 块青铜锭来。"],
             "itemRequirements": [
                 {
                     "key": "tinbar",
@@ -46,10 +46,10 @@
             "task": "talk",
             "npc": "miner",
             "hasItemText": [
-                "Okay fine, I think I'm done sending you on errands.",
-                "For now that is, who knows maybe I'll need you in",
-                "the future for redundant tasks like these.",
-                "Thank you for your help, I guess you can use my cave now."
+                "好吧好吧，我想我不会再使唤你跑腿了。",
+                "暂时不会。谁知道呢，说不定以后",
+                "还有这种多余的活要找你。",
+                "谢谢你的帮助，现在你可以用我的洞穴了。"
             ],
             "itemRequirements": [
                 {
@@ -58,8 +58,8 @@
                 }
             ],
             "popup": {
-                "title": "Quest completed!",
-                "text": "@green@You have just finished @crimson@Miner's Quest II@green@. You've been awarded @crimson@Access to the mining cave@green@!",
+                "title": "任务完成！",
+                "text": "@green@你完成了任务@crimson@矿工的委托 II@green@，@crimson@获准进入矿工洞穴@green@！",
                 "colour": "#33cc33"
             }
         }

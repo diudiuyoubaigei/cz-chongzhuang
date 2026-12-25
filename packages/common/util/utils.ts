@@ -230,12 +230,12 @@ export default {
 
     /**
      * Checks if the username is valid. Valid usersnames are latin
-     * characters only (lowercase and uppercase), numbers, spaces, underscores, and special symbols.
+     * characters (lowercase and uppercase), Chinese characters, numbers, spaces, and underscores.
      * @param text The text we are trying to validate.
      */
 
     isValidUsername(text: string): boolean {
-        return /^[\w ]+$/.test(text);
+        return /^[\w \u4E00-\u9FFF]+$/.test(text);
     },
 
     /**

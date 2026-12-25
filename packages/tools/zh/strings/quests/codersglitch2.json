@@ -1,0 +1,89 @@
+{
+    "name": {
+        "name": "The Coder's Glitch II"
+    },
+    "description": {
+        "en": "The coder yet again needs your help with his silly glitches.|He's done it again, well, more like, he already has done it and is waiting on you to get strong enough so that you can actually help him out with the tasks at hand. Probably something more about slaying stuff, you know, the generic things.",
+        "zh": "程序员又需要你来帮他收拾那些傻乎乎的故障了。|他又闯祸了。好吧，准确地说，祸早就闯了，他只是在等你变强，好来帮他收拾。大概又是打打杀杀那一套，你懂的，老样子。"
+    },
+    "rewards/0": {
+        "en": "7500 Accuracy experience",
+        "zh": "7500 点精准经验"
+    },
+    "rewards/1": {
+        "en": "4500 Strength experience",
+        "zh": "4500 点力量经验"
+    },
+    "rewards/2": {
+        "en": "3000 Defense experience",
+        "zh": "3000 点防御经验"
+    },
+    "rewards/3": {
+        "en": "A surprise shield",
+        "zh": "一面神秘盾牌"
+    },
+    "stages/0/text/0": {
+        "en": "Okay, so like, I need more of those glitchy things defeated.",
+        "zh": "好，是这样，我需要你再打败几个故障玩意儿。"
+    },
+    "stages/0/text/1": {
+        "en": "Listen, they are slowly deteriorating these lands so we must hurry.",
+        "zh": "听着，它们正在慢慢侵蚀这片土地，我们得抓紧。"
+    },
+    "stages/0/text/2": {
+        "en": "Because I want this quest to waste as much of your time as possible,",
+        "zh": "因为我想让这个任务尽可能浪费你的时间，"
+    },
+    "stages/0/text/3": {
+        "en": "I will require you bring me three talismans in order to continue.",
+        "zh": "所以你得给我带来三个护符才能继续。"
+    },
+    "stages/0/text/4": {
+        "en": "But here's the catch, I also want you to defeat the said bosses.",
+        "zh": "不过有个条件，我还要你亲手打败那几个 Boss。"
+    },
+    "stages/0/text/5": {
+        "en": "That way you can't just sneak in there and pick up the talismans.",
+        "zh": "这样你就没法偷偷溜进去捡护符了。"
+    },
+    "stages/0/text/6": {
+        "en": "I'm not sure how you would do that, but I'm sure you would find a way.",
+        "zh": "我不知道你要怎么溜，但我相信你总能想出办法。"
+    },
+    "stages/0/text/7": {
+        "en": "Anyways, I want you to defeat the following bosses:",
+        "zh": "总之，我要你打败下面这几个 Boss："
+    },
+    "stages/0/text/8": {
+        "en": "The Ogre Lord, the Queen Ant, and the Forest Dragon.",
+        "zh": "{Ogre Lord}、{Queen Ant}和{Forest Dragon}。"
+    },
+    "stages/0/text/9": {
+        "en": "You must defeat the bosses in order.",
+        "zh": "你必须按顺序打败它们。"
+    },
+    "stages/0/completedText/0": {
+        "en": "Head out and defeat the Ogre Lord, the Queen Ant, and the Forest Dragon.",
+        "zh": "出发吧，去打败{Ogre Lord}、{Queen Ant}和{Forest Dragon}。"
+    },
+    "stages/0/completedText/1": {
+        "en": "You must defeat the bosses in order.",
+        "zh": "你必须按顺序打败它们。"
+    },
+    "stages/4/hasItemText/0": {
+        "en": "Wonderful, the anti-coder will surely be displeased- Oh sorry, amazing job man!",
+        "zh": "太棒了，反程序员肯定要不高兴了——哦抱歉，干得漂亮，兄弟！"
+    },
+    "stages/4/hasItemText/1": {
+        "en": "Your work is surely masterful and very exquisite, I must say.",
+        "zh": "我不得不说，你的手艺真是炉火纯青、精妙绝伦。"
+    },
+    "stages/4/hasItemText/2": {
+        "en": "No I'm not losing my mind haha, you are. I'm perfectly fine the way I am.",
+        "zh": "不，我没疯，哈哈，疯的是你。我这样好得很。"
+    },
+    "stages/4/hasItemText/3": {
+        "en": "Regardless, thank you for your help.",
+        "zh": "总之，谢谢你的帮助。"
+    }
+}

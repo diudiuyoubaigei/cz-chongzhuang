@@ -151,7 +151,7 @@ export default class World {
     public globalMessage(source: string, message: string, colour = '', noPrefix = false): void {
         this.push(Modules.PacketType.Broadcast, {
             packet: new ChatPacket({
-                source: noPrefix ? source : `[Global]: ${source}`,
+                source: noPrefix ? source : `[世界] ${source}`,
                 message,
                 colour
             })

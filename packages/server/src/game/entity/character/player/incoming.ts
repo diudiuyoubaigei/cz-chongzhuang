@@ -451,7 +451,7 @@ export default class Incoming {
 
                 let time = Date.now();
 
-                this.player.notify(`Latency of ${time - this.player.pingTime}ms`, 'red');
+                this.player.notify(`延迟 ${time - this.player.pingTime} 毫秒`, 'red');
 
                 this.player.requestedPing = false;
 

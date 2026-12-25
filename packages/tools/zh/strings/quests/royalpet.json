@@ -1,0 +1,129 @@
+{
+    "name": {
+        "name": "Royal Pet"
+    },
+    "description": {
+        "en": "The king needs your help with distributing the good news to the people of Kaetram.|The king has asked you personally, yes, you, to run a couple errands for him. You must deliver some stuff and whatnot. Actually why don't you go talk to him instead of reading this description and spoiling the surprise. By surprise I mean you have to run around the place doing stupid stuff, but whatever, who cares, that's why you signed up on this game didn't you. Or was it because you wanted to grind but your addiction to being a completionist leads you to complete these useless quests. Oh well, this description is long enough.",
+        "zh": "国王需要你帮忙把好消息带给{Kaetram}的人民。|国王亲自点名，对，就是你，去替他跑几趟腿，送点东西什么的。其实你不如直接去跟他聊，别看这段说明了，免得破坏惊喜。所谓惊喜，就是你得到处跑来跑去做些傻事，不过管他呢，你注册这游戏不就是为了这个吗？还是说你本来只想练级，结果全收集强迫症发作，非要把这些没用的任务也做完？算了，这段说明已经够长了。"
+    },
+    "rewards/0": {
+        "en": "A cute little pet kitty",
+        "zh": "一只可爱的宠物小猫"
+    },
+    "stages/0/text/0": {
+        "en": "Hello fellow idiot, I mean adventurer.",
+        "zh": "你好呀，傻瓜同胞，我是说，冒险者。"
+    },
+    "stages/0/text/1": {
+        "en": "I must distribute the good news to the residents of Kaetram",
+        "zh": "我得把好消息带给{Kaetram}的居民。"
+    },
+    "stages/0/text/2": {
+        "en": "I have all these books that I must hand out. Would you be so kind",
+        "zh": "我手上有这么多书要发出去。你能不能好心"
+    },
+    "stages/0/text/3": {
+        "en": "as to deliver these to some of Kaetram's residents.",
+        "zh": "帮我送给{Kaetram}的几位居民？"
+    },
+    "stages/0/text/4": {
+        "en": "There should be a couple located throughout the city and in the swamp.",
+        "zh": "城里和沼泽里应该都有几位。"
+    },
+    "stages/0/completedText/0": {
+        "en": "Please deliver the books to residents of Kaetram. They're located",
+        "zh": "请把书送给{Kaetram}的居民，他们"
+    },
+    "stages/0/completedText/1": {
+        "en": "throughout the city and in the swamp.",
+        "zh": "分布在城里和沼泽里。"
+    },
+    "stages/1/subStages/0/text/0": {
+        "en": "Oh hello there adventurer!",
+        "zh": "哦，你好呀，冒险者！"
+    },
+    "stages/1/subStages/0/hasItemText/0": {
+        "en": "Hello there adventurer!",
+        "zh": "你好呀，冒险者！"
+    },
+    "stages/1/subStages/0/hasItemText/1": {
+        "en": "Oh, you have a book from the king?",
+        "zh": "哦，国王让你送书来？"
+    },
+    "stages/1/subStages/0/hasItemText/2": {
+        "en": "Is he hiring random people to hand out pamphlets again?",
+        "zh": "他又随便雇人发小册子了？"
+    },
+    "stages/1/subStages/0/hasItemText/3": {
+        "en": "Oh well, I'll take it I guess.",
+        "zh": "好吧，那我就收下吧。"
+    },
+    "stages/1/subStages/0/completedText/0": {
+        "en": "Thank you for the book I guess.",
+        "zh": "那就谢谢你的书吧。"
+    },
+    "stages/1/subStages/1/text/0": {
+        "en": "Oh hello!",
+        "zh": "哦，你好！"
+    },
+    "stages/1/subStages/1/hasItemText/0": {
+        "en": "Oh, hello there, what are you doing here?",
+        "zh": "哦，你好，你来这儿做什么？"
+    },
+    "stages/1/subStages/1/hasItemText/1": {
+        "en": "Oh, you have more propagan- I mean, news from the king?",
+        "zh": "哦，国王又有新的宣传——我是说，新消息了？"
+    },
+    "stages/1/subStages/1/hasItemText/2": {
+        "en": "Okay well thank you I guess...",
+        "zh": "好吧，那谢谢你了……"
+    },
+    "stages/1/subStages/1/completedText/0": {
+        "en": "Oh hello adventurer.",
+        "zh": "哦，你好，冒险者。"
+    },
+    "stages/1/subStages/2/text/0": {
+        "en": "Oh hello there adventurer!",
+        "zh": "哦，你好呀，冒险者！"
+    },
+    "stages/1/subStages/2/hasItemText/0": {
+        "en": "Oh, hello there, what are you doing here?",
+        "zh": "哦，你好，你来这儿做什么？"
+    },
+    "stages/1/subStages/2/hasItemText/1": {
+        "en": "Oh, you have more propagan- I mean, news from the king?",
+        "zh": "哦，国王又有新的宣传——我是说，新消息了？"
+    },
+    "stages/1/subStages/2/hasItemText/2": {
+        "en": "Okay well thank you I guess...",
+        "zh": "好吧，那谢谢你了……"
+    },
+    "stages/1/subStages/2/completedText/0": {
+        "en": "Oh hello adventurer.",
+        "zh": "哦，你好，冒险者。"
+    },
+    "stages/2/text/0": {
+        "en": "Thank you for delivering the books adventurer.",
+        "zh": "谢谢你把书都送到了，冒险者。"
+    },
+    "stages/2/text/1": {
+        "en": "I have a special reward for you.",
+        "zh": "我有一份特别的奖励给你。"
+    },
+    "stages/2/text/2": {
+        "en": "I have this cute little kitty that I want to give to you.",
+        "zh": "我想把这只可爱的小猫送给你。"
+    },
+    "stages/2/text/3": {
+        "en": "I hope you enjoy it.",
+        "zh": "希望你喜欢它。"
+    },
+    "stages/2/popup/title": {
+        "en": "Quest completed!",
+        "zh": "任务完成！"
+    },
+    "stages/2/popup/text": {
+        "en": "@green@You have just finished @crimson@Royal Pet@green@. You have gained a cute little pet kitty!",
+        "zh": "@green@你完成了任务@crimson@{Royal Pet}@green@，获得了一只可爱的宠物小猫！"
+    }
+}

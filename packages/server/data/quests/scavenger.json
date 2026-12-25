@@ -1,43 +1,43 @@
 {
-    "name": "Scavenger",
-    "description": "The local village girl needs your help to get out of her responsibilities.|Quick, there is a village girl who does not want to fulfill her duties towards her grandmother and you must go help her immediately. I think this quest involves scavenging for ingredients and stuff but I'm not particularly sure.",
-    "rewards": ["Nothing in particular, but it'll be fun!"],
+    "name": "拾荒者",
+    "description": "当地的村姑想甩掉自己的责任，需要你的帮助。|快，有个村姑不想照顾她奶奶，你得马上去帮她。我记得这个任务要到处搜集食材之类的，不过也不太确定。",
+    "rewards": ["没什么特别的，不过会很好玩！"],
     "stages": {
         "0": {
             "task": "talk",
             "npc": "villagegirl2",
             "text": [
-                "Hey you, you look like someone particularly du-",
-                "I mean, you look like someone who can help me.",
-                "You see, my grandmother asked me to bring her some flowers",
-                "and blueberries, and some mushrooms, and some coal, and some logs",
-                "and some tomatoes, and some potatoes, and some string, and some strawberries",
-                "anyway, I won't have you bring all that.",
-                "Can you go check on my grandma first, she's probably in one of those houses",
-                "I'm not sure, try looking around."
+                "嘿，你，你看起来特别傻——",
+                "我是说，你看起来像能帮上我的人。",
+                "是这样，我奶奶叫我给她带点花，",
+                "还有蓝莓、蘑菇、煤、原木，",
+                "还有番茄、土豆、细绳、草莓……",
+                "总之，我不会让你全都带来的。",
+                "你能先去看看我奶奶吗？她大概在那几间屋子里，",
+                "我也不确定，你到处找找吧。"
             ],
-            "completedText": ["Look through the houses for my grandma and see what she needs."]
+            "completedText": ["到那些屋子里找找我奶奶，看看她需要什么。"]
         },
         "1": {
             "task": "talk",
             "npc": "oldlady",
             "text": [
-                "Oh hello, please don't mind the random tent in my house.",
-                "I've been waiting for my granddaughter to bring me some ingredients",
-                "but that was months ago. Do you think you can help me out?",
-                "I only ask that you bring me 2 tomatoes, 2 strawberries, and a piece of string.",
-                "I will grant you a reward if you do.",
-                "You can find those ingredients throughout the world, just look around."
+                "哦，你好，别介意我屋里莫名其妙的帐篷。",
+                "我一直在等我孙女给我带食材来，",
+                "可那都是几个月前的事了。你能帮帮我吗？",
+                "我只要 2 个番茄、2 个草莓和一段细绳。",
+                "带来的话，我会给你奖励。",
+                "这些东西到处都有，四处找找就行。"
             ],
-            "completedText": ["Please bring me 2 tomatoes, 2 strawberries, and a piece of string."]
+            "completedText": ["请给我带 2 个番茄、2 个草莓和一段细绳。"]
         },
         "2": {
             "task": "talk",
             "npc": "oldlady",
             "hasItemText": [
-                "Thank you so much young one. You're so helpful.",
-                "Unlike that granddaughter of mine.",
-                "Here, take this gold as a reward for your troubles."
+                "太感谢你了，年轻人，你真是帮了大忙。",
+                "不像我那个孙女。",
+                "来，这些金币给你，辛苦了。"
             ],
             "itemRequirements": [
                 {
@@ -60,8 +60,8 @@
                 }
             ],
             "popup": {
-                "title": "Quest completed!",
-                "text": "@green@You have just finished @crimson@Scavenger@green@. You've been awarded @crimson@7500@green@ gold coins!",
+                "title": "任务完成！",
+                "text": "@green@你完成了任务@crimson@拾荒者@green@，获得了@crimson@7500@green@ 金币！",
                 "colour": "#33cc33"
             }
         }

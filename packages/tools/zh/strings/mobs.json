@@ -1,0 +1,714 @@
+{
+    "rat/name": {
+        "name": "Rat"
+    },
+    "rat/description": {
+        "en": "Ah yes, this rat is made out of rat.",
+        "zh": "没错，这只老鼠是用老鼠做的。"
+    },
+    "bat/name": {
+        "name": "Batterfly"
+    },
+    "bat/description": {
+        "en": "A bat that is also a butterfly, what a strange creature.",
+        "zh": "既是蝙蝠又是蝴蝶，真是奇怪的生物。"
+    },
+    "crab/name": {
+        "name": "Crab"
+    },
+    "crab/description": {
+        "en": "I wonder if I can eat this.",
+        "zh": "不知道这个能不能吃。"
+    },
+    "wizard/name": {
+        "name": "Wizard"
+    },
+    "wizard/description": {
+        "en": "Why does every MMORPG have one of these things?",
+        "zh": "为什么每个网游里都有这种家伙？"
+    },
+    "goblin/name": {
+        "name": "Goblin"
+    },
+    "goblin/description": {
+        "en": "Didn't I see this same style of goblin in RuneScape?",
+        "zh": "这造型的哥布林，我是不是在别的游戏里见过？"
+    },
+    "skeleton/name": {
+        "name": "Spooky Skeleton"
+    },
+    "skeleton/description": {
+        "en": "I wonder if this skeleton is made out of bones.",
+        "zh": "不知道这具骷髅是不是骨头做的。"
+    },
+    "ogre/name": {
+        "name": "Ogre"
+    },
+    "ogre/description": {
+        "en": "I really feel like the developers had to include generic fantasy creatures.",
+        "zh": "我真觉得开发者是非得凑齐这些奇幻生物不可。"
+    },
+    "skeleton2/name": {
+        "name": "Scary Skeleton"
+    },
+    "skeleton2/description": {
+        "en": "Ah yes, it's not spooky, this one is scary.",
+        "zh": "对，它不阴森，这一只是吓人。"
+    },
+    "snek/name": {
+        "name": "Snek"
+    },
+    "snek/description": {
+        "en": "Snek, where you going? Snek, stahp!",
+        "zh": "蛇蛇，你去哪儿？蛇蛇，站住！"
+    },
+    "spectre/name": {
+        "name": "Spectre"
+    },
+    "spectre/description": {
+        "en": "Has a scythe and looks like it's floating.",
+        "zh": "拿着镰刀，看起来在飘。"
+    },
+    "lavaslime/name": {
+        "name": "Lava Slime"
+    },
+    "lavaslime/description": {
+        "en": "A cute little slime made out of molten rock.",
+        "zh": "用熔岩做成的可爱小史莱姆。"
+    },
+    "eye/name": {
+        "name": "Eye"
+    },
+    "eye/description/0": {
+        "en": "Must have really poor depth perception when you think about it.",
+        "zh": "仔细想想，它判断远近肯定很差。"
+    },
+    "eye/description/1": {
+        "en": "Eye really can't seem to figure out how that thing works.",
+        "zh": "只有一只眼睛，它到底是怎么看路的？"
+    },
+    "deathknight/name": {
+        "name": "Death Knight"
+    },
+    "deathknight/description": {
+        "en": "Seriously, who comes up with the names for these things?",
+        "zh": "说真的，这些名字到底是谁起的？"
+    },
+    "adherer/name": {
+        "name": "Dark Mage"
+    },
+    "adherer/description": {
+        "en": "I heard that these things drop roses that I can then use to hit things with.",
+        "zh": "听说这东西会掉玫瑰，捡来还能拿去打人。"
+    },
+    "regionhenchman/name": {
+        "name": "Dark Region Henchman"
+    },
+    "regionhenchman/description": {
+        "en": "I heard that these things drop roses that I can then use to hit things with.",
+        "zh": "听说这东西会掉玫瑰，捡来还能拿去打人。"
+    },
+    "angel/name": {
+        "name": "Angel"
+    },
+    "angel/description": {
+        "en": "Holy moly, this is nothing like how they're described in the bible.",
+        "zh": "天哪，跟书里描写的天使完全不一样。"
+    },
+    "ant/name": {
+        "name": "Worker Ant"
+    },
+    "ant/description": {
+        "en": "A hardworking small itty bitty ant!",
+        "zh": "勤劳的小不点蚂蚁！"
+    },
+    "beetle/name": {
+        "name": "Beetle"
+    },
+    "beetle/description": {
+        "en": "Ever heard of a Dung Beetle, well I'm better!",
+        "zh": "听说过屎壳郎吗？我可比它强！"
+    },
+    "card/name": {
+        "name": "Poker Card"
+    },
+    "card/description": {
+        "en": "What's it gonna do, gamble me to death?",
+        "zh": "它能怎么样，赌到我倾家荡产？"
+    },
+    "card2/name": {
+        "name": "Another Card"
+    },
+    "card2/description": {
+        "en": "Okay but like, how does this even make sense as a mob?",
+        "zh": "好吧，可是一张牌怎么能算怪物？"
+    },
+    "cowwarrior/name": {
+        "name": "Cow Warrior"
+    },
+    "cowwarrior/description": {
+        "en": "The cows are rising up!",
+        "zh": "奶牛们起义了！"
+    },
+    "rooster/name": {
+        "name": "Angry Rooster"
+    },
+    "rooster/description": {
+        "en": "It's a sleeping rooster that attacks you...",
+        "zh": "一只会打你的瞌睡公鸡……"
+    },
+    "pirateskeleton/name": {
+        "name": "Pirate Skeleton"
+    },
+    "greenpirateskeleton/name": {
+        "name": "Green Pirate Skeleton"
+    },
+    "greenpirateskeleton/description": {
+        "en": "Isn't this just a skeleton but wearing a pirate hat?",
+        "zh": "这不就是戴了海盗帽的骷髅吗？"
+    },
+    "redpirateskeleton/name": {
+        "name": "Red Pirate Skeleton"
+    },
+    "blackpirateskeleton/name": {
+        "name": "Blue Pirate Skeleton"
+    },
+    "blackpirateskeleton/description": {
+        "en": "Isn't this just a skeleton but wearing a pirate hat?",
+        "zh": "这不就是戴了海盗帽的骷髅吗？"
+    },
+    "piratecaptain/name": {
+        "name": "Pirate Captain"
+    },
+    "blackwizard/name": {
+        "name": "Dark Wizard"
+    },
+    "blackwizard/description": {
+        "en": "They don't look all that different from the other ones.",
+        "zh": "看起来跟其他几个也没多大区别。"
+    },
+    "icewizard/name": {
+        "name": "Ice Wizard"
+    },
+    "icewizard/description": {
+        "en": "It's like similar to some other type of wizard I've encountered before.",
+        "zh": "好像跟我之前遇到的某种巫师差不多。"
+    },
+    "babyspider/name": {
+        "name": "Baby Spooder"
+    },
+    "babyspider/description": {
+        "en": "It's cute now but give it a while...",
+        "zh": "现在还挺可爱，过阵子就不好说了……"
+    },
+    "spider/name": {
+        "name": "Spooder"
+    },
+    "poisonspider/name": {
+        "name": "Poison Spooder"
+    },
+    "poisonspider/description": {
+        "en": "I swear this thing is gonna poison me as soon as I engage it.",
+        "zh": "我敢打赌，一动手它就会给我下毒。"
+    },
+    "firespider/name": {
+        "name": "Fire Spooder"
+    },
+    "firespider/description": {
+        "en": "Damn, that is one hot spider.",
+        "zh": "天，这蜘蛛可真火辣。"
+    },
+    "blazespider/name": {
+        "name": "Blaze Spooder"
+    },
+    "blazespider/description": {
+        "en": "I wonder how high this spider is...",
+        "zh": "不知道这只蜘蛛是不是有点上头……"
+    },
+    "hellspider/name": {
+        "name": "Hell Spooder"
+    },
+    "hellspider/description": {
+        "en": "Aren't all spiders technically from hell?",
+        "zh": "严格来说，蜘蛛不都是从地狱来的吗？"
+    },
+    "bluepreta/name": {
+        "name": "Blue Preta"
+    },
+    "cactus/name": {
+        "name": "Cactus"
+    },
+    "cactus/description": {
+        "en": "So it's like, a cactus, that can move?",
+        "zh": "所以这是一株会动的仙人掌？"
+    },
+    "cat/name": {
+        "name": "Cat"
+    },
+    "clam/name": {
+        "name": "Clam"
+    },
+    "clam/description": {
+        "en": "Now this would make a good stew!",
+        "zh": "这个拿来炖汤一定不错！"
+    },
+    "cobra/name": {
+        "name": "Cobra"
+    },
+    "crystalscorpion/name": {
+        "name": "Crystal Scorpion"
+    },
+    "crystalscorpion/description": {
+        "en": "It's a scorpion that is made out of crystal, that's really original.",
+        "zh": "水晶做的蝎子，真有创意。"
+    },
+    "cursedhahoemask/name": {
+        "name": "Cursed Hahoe Mask"
+    },
+    "curseddjangseung/name": {
+        "name": "Cursed Djangseung"
+    },
+    "darkogre/name": {
+        "name": "Dark Ogre"
+    },
+    "darkogre/description": {
+        "en": "It didn't get to see much sun...",
+        "zh": "平时不怎么晒太阳……"
+    },
+    "darkscorpion/name": {
+        "name": "Dark Scorpion"
+    },
+    "darkskeleton/name": {
+        "name": "Dark Skeleton"
+    },
+    "desertscorpion/name": {
+        "name": "Desert Scorpion"
+    },
+    "devilkazya/name": {
+        "name": "Devil Blox"
+    },
+    "earthworm/name": {
+        "name": "Earth Worm"
+    },
+    "earthworm/description": {
+        "en": "You know, it would make sense that earth worms are underground.",
+        "zh": "想想也是，蚯蚓当然该在地下。"
+    },
+    "flaredanceknight/name": {
+        "name": "Cursed Knight"
+    },
+    "frog/name": {
+        "name": "Frog"
+    },
+    "frog/description": {
+        "en": "Just look at it hop around and things and stuff.",
+        "zh": "看它在那儿蹦来蹦去的。"
+    },
+    "ghostrider/name": {
+        "name": "Skeleton Knight"
+    },
+    "goldgolem/name": {
+        "name": "Golden Golem"
+    },
+    "golem/name": {
+        "name": "Golem"
+    },
+    "redfish/name": {
+        "name": "Red Fesh"
+    },
+    "yellowfish/name": {
+        "name": "Yellow Fesh"
+    },
+    "greenfish/name": {
+        "name": "Green Fesh"
+    },
+    "hermitcrab/name": {
+        "name": "Hermit Crab"
+    },
+    "hobgoblin/name": {
+        "name": "Hobgoblin"
+    },
+    "hongcheol/name": {
+        "name": "Hong Chul"
+    },
+    "icegolem/name": {
+        "name": "Ice Golem"
+    },
+    "iceknight/name": {
+        "name": "Ice Knight"
+    },
+    "icevulture/name": {
+        "name": "Ice Vulture"
+    },
+    "icevulture/description": {
+        "en": "It's like a frozen version of the vicious bird I've seen before.",
+        "zh": "像是我见过的那种凶鸟的冰冻版。"
+    },
+    "infectedguard/name": {
+        "name": "Infected Guard"
+    },
+    "ironogre/name": {
+        "name": "Iron Ogre"
+    },
+    "livingarmor/name": {
+        "name": "Living armor"
+    },
+    "mantis/name": {
+        "name": "Praying Mantis"
+    },
+    "mermaid/name": {
+        "name": "Mermaid"
+    },
+    "mimic/name": {
+        "name": "Mimic"
+    },
+    "miniiceknight1/name": {
+        "name": "Mini Ice Knight"
+    },
+    "miniiceknight1/description": {
+        "en": "It's a little teeny tiny knight in a little teeny tiny suit of armor.",
+        "zh": "穿着一丁点大盔甲的一丁点大骑士。"
+    },
+    "miniiceknight2/name": {
+        "name": "Mini Ice Knight"
+    },
+    "miniiceknight2/description": {
+        "en": "It's a little teeny tiny knight in a little teeny tiny suit of armor.",
+        "zh": "穿着一丁点大盔甲的一丁点大骑士。"
+    },
+    "miniiceknight3/name": {
+        "name": "Mini Ice Knight"
+    },
+    "miniiceknight3/description": {
+        "en": "It's a little teeny tiny knight in a little teeny tiny suit of armor.",
+        "zh": "穿着一丁点大盔甲的一丁点大骑士。"
+    },
+    "miniiceknight4/name": {
+        "name": "Mini Ice Knight"
+    },
+    "miniiceknight4/description": {
+        "en": "It's a little teeny tiny knight in a little teeny tiny suit of armor.",
+        "zh": "穿着一丁点大盔甲的一丁点大骑士。"
+    },
+    "miniiceknight5/name": {
+        "name": "Mini Ice Knight"
+    },
+    "miniiceknight5/description": {
+        "en": "It's a little teeny tiny knight in a little teeny tiny suit of armor.",
+        "zh": "穿着一丁点大盔甲的一丁点大骑士。"
+    },
+    "miniknight1/name": {
+        "name": "Mini Knight"
+    },
+    "miniknight1/description": {
+        "en": "A little ferocious tiny knight that might actually hurt me.",
+        "zh": "凶巴巴的小骑士，搞不好真能伤到我。"
+    },
+    "miniknight2/name": {
+        "name": "Mini Knight"
+    },
+    "miniknight2/description": {
+        "en": "A little ferocious tiny knight that might actually hurt me.",
+        "zh": "凶巴巴的小骑士，搞不好真能伤到我。"
+    },
+    "miniknight3/name": {
+        "name": "Mini Knight"
+    },
+    "miniknight3/description": {
+        "en": "A little ferocious tiny knight that might actually hurt me.",
+        "zh": "凶巴巴的小骑士，搞不好真能伤到我。"
+    },
+    "miniknight4/name": {
+        "name": "Mini Knight"
+    },
+    "miniknight4/description": {
+        "en": "A little ferocious tiny knight that might actually hurt me.",
+        "zh": "凶巴巴的小骑士，搞不好真能伤到我。"
+    },
+    "miniknight5/name": {
+        "name": "Mini Knight"
+    },
+    "miniknight5/description": {
+        "en": "A little ferocious tiny knight that might actually hurt me.",
+        "zh": "凶巴巴的小骑士，搞不好真能伤到我。"
+    },
+    "miniknight6/name": {
+        "name": "Mini Knight"
+    },
+    "miniknight6/description": {
+        "en": "A little ferocious tiny knight that might actually hurt me.",
+        "zh": "凶巴巴的小骑士，搞不好真能伤到我。"
+    },
+    "miniemperor/name": {
+        "name": "Mini Emperor"
+    },
+    "miniemperor/description": {
+        "en": "It looks like the leader of this band of mini knights.",
+        "zh": "看样子是这帮迷你骑士的头儿。"
+    },
+    "oldogre/name": {
+        "name": "Old Ogre"
+    },
+    "oldogre/description": {
+        "en": "He's old, and balding, but still dangerous.",
+        "zh": "又老又秃，但依然危险。"
+    },
+    "orc/name": {
+        "name": "Orc"
+    },
+    "infectedvillager/name": {
+        "name": "Infected Villager"
+    },
+    "penguin/name": {
+        "name": "Penguin"
+    },
+    "pierrot/name": {
+        "name": "Clown"
+    },
+    "pinkelf/name": {
+        "name": "Pink Elf"
+    },
+    "pinkelf/description": {
+        "en": "A pink elf, it's pink, what else do you want to know.",
+        "zh": "粉色的精灵，它是粉的，你还想知道什么？"
+    },
+    "preta/name": {
+        "name": "Preta"
+    },
+    "purplepreta/name": {
+        "name": "Purple Preta"
+    },
+    "greencockroach/name": {
+        "name": "Green Cockroach"
+    },
+    "greencockroach/description": {
+        "en": "Ew, a cockroach.",
+        "zh": "呃，蟑螂。"
+    },
+    "redcockroach/name": {
+        "name": "Red Cockroach"
+    },
+    "redelf/name": {
+        "name": "Red Elf"
+    },
+    "redelf/description": {
+        "en": "It's an elf, and it is red, kinda looks like the developer ran out of assets.",
+        "zh": "是个精灵，还是红的，看来开发者素材用完了。"
+    },
+    "guardsword/name": {
+        "name": "Guard"
+    },
+    "guardmace/name": {
+        "name": "Guard"
+    },
+    "redguard/name": {
+        "name": "Bandit"
+    },
+    "redmouse/name": {
+        "name": "Red Mouse"
+    },
+    "rhaphidophoridae/name": {
+        "name": "Cricket"
+    },
+    "rudolf/name": {
+        "name": "Raindeer"
+    },
+    "santaelf/name": {
+        "name": "Santa's Elf"
+    },
+    "scorpion/name": {
+        "name": "Scorpion"
+    },
+    "skyelf/name": {
+        "name": "Sky Elf"
+    },
+    "skyelf/description": {
+        "en": "An elf that lives in the sky... What is it doing here?",
+        "zh": "住在天上的精灵……它在这儿干什么？"
+    },
+    "slime/name": {
+        "name": "Slime"
+    },
+    "slime/description": {
+        "en": "Why does every game have a slime in it?",
+        "zh": "为什么每个游戏里都有史莱姆？"
+    },
+    "smalldevil/name": {
+        "name": "Corrupted Bat"
+    },
+    "snowelf/name": {
+        "name": "Snow Elf"
+    },
+    "snowelf/description": {
+        "en": "A magical tiny elf from the snow realm.",
+        "zh": "来自冰雪国度的魔法小精灵。"
+    },
+    "snowman/name": {
+        "name": "Snowman"
+    },
+    "snowman/description": {
+        "en": "A magical snowman from the snow realm.",
+        "zh": "来自冰雪国度的魔法雪人。"
+    },
+    "snowman2/name": {
+        "name": "Snowman"
+    },
+    "snowman2/description": {
+        "en": "I wonder if it'll be resilient to fire.",
+        "zh": "不知道它耐不耐火。"
+    },
+    "rabbitman/name": {
+        "name": "The Rabbit Man"
+    },
+    "rabbitman/description": {
+        "en": "A dude... dressed as a rabbit... why?",
+        "zh": "一个大哥……穿成兔子……为什么？"
+    },
+    "snowrabbit/name": {
+        "name": "Snow Rabbit"
+    },
+    "snowwolf/name": {
+        "name": "Snow Wolf"
+    },
+    "snowwolf/description": {
+        "en": "I really expected the wolf to be made out of snow :(",
+        "zh": "我还以为这狼是雪做的呢 :("
+    },
+    "icegoblin/name": {
+        "name": "Frost Goblin"
+    },
+    "soldierant/name": {
+        "name": "Soldier Ant"
+    },
+    "soybeanbug/name": {
+        "name": "Soy Bean Bug"
+    },
+    "suicideghost/name": {
+        "name": "Ghost"
+    },
+    "vulture/name": {
+        "name": "Vulture"
+    },
+    "whitebear/name": {
+        "name": "Molar Bear"
+    },
+    "whitemouse/name": {
+        "name": "Mouse"
+    },
+    "whitetiger/name": {
+        "name": "Tiger"
+    },
+    "wolf/name": {
+        "name": "Wolf"
+    },
+    "darkwolf/name": {
+        "name": "Dark Wolf"
+    },
+    "yellowbat/name": {
+        "name": "Mutated Bat"
+    },
+    "paladin/name": {
+        "name": "Paladin"
+    },
+    "yellowmouse/name": {
+        "name": "Yellow Mouse"
+    },
+    "yellowpreta/name": {
+        "name": "Yellow Preta"
+    },
+    "zombie/name": {
+        "name": "Zombie"
+    },
+    "brownmouse/name": {
+        "name": "Brown Mouse"
+    },
+    "picklemob/name": {
+        "name": "Sea Cucumber"
+    },
+    "icerat/name": {
+        "name": "Ice Rat"
+    },
+    "icebat/name": {
+        "name": "Frozen Bat"
+    },
+    "icecrab/name": {
+        "name": "Ice Crab"
+    },
+    "skeletonking/name": {
+        "name": "Skeleton King"
+    },
+    "skeletonking/description": {
+        "en": "Here he is, the chad of r/neverbrokeabone.",
+        "zh": "就是他，从没断过骨头的硬汉。"
+    },
+    "ogrelord/name": {
+        "name": "Ogre Lord"
+    },
+    "ogrelord/description": {
+        "en": "I better keep a distance before this thing turns me into a stew!",
+        "zh": "离远点，不然它会把我炖成汤！"
+    },
+    "hellhound/name": {
+        "name": "Hellhound"
+    },
+    "hellhound/description": {
+        "en": "I better keep a distance before this thing turns me into a stew!",
+        "zh": "离远点，不然它会把我炖成汤！"
+    },
+    "windguardian/name": {
+        "name": "Wind Guardian"
+    },
+    "lightningguardian/name": {
+        "name": "Lightning Guardian"
+    },
+    "darkregion/name": {
+        "name": "Tenebris"
+    },
+    "darkregionillusion/name": {
+        "name": "Tenebris"
+    },
+    "miniseadragon/name": {
+        "name": "Mini Sea Dragon"
+    },
+    "miniseadragon/description": {
+        "en": "Aww it's a little version of something that's gonna stomp me later!",
+        "zh": "哇，是待会儿要踩扁我的那位的迷你版！"
+    },
+    "forestdragon/name": {
+        "name": "Forest Dragon"
+    },
+    "forestdragon/description": {
+        "en": "Keros' favourite pet!",
+        "zh": "克洛斯最爱的宠物！"
+    },
+    "enel/name": {
+        "name": "Lucendi"
+    },
+    "seadragon/name": {
+        "name": "Sea Dragon"
+    },
+    "minidragon/name": {
+        "name": "Mini Dragon"
+    },
+    "queenant/name": {
+        "name": "Queen Ant"
+    },
+    "skydinosaur/name": {
+        "name": "Fulgur"
+    },
+    "squid/name": {
+        "name": "Great Squid"
+    },
+    "snowlady/name": {
+        "name": "Queen of Snow"
+    },
+    "frostqueen/name": {
+        "name": "Frost Queen"
+    },
+    "eliminator/name": {
+        "name": "Eliminator"
+    },
+    "santa/name": {
+        "name": "Santa"
+    }
+}

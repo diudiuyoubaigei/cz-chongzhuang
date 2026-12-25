@@ -33,8 +33,8 @@ export default class Leaderboards extends Menu {
 
     // Search elements available (key is the search URL term, value is the name displayed).
     private searchElements: SearchElement[] = [
-        { name: 'Total Experience', key: '', type: '' },
-        { name: 'PVP Kills', key: 'pvp', type: 'pvp' }
+        { name: '总经验', key: '', type: '' },
+        { name: 'PvP 击杀', key: 'pvp', type: 'pvp' }
     ];
     private availableMobs: { [key: string]: string } = {};
 
@@ -45,7 +45,11 @@ export default class Leaderboards extends Menu {
 
         // Append all the skills to the search elements
         for (let index of Modules.SkillsOrder)
-            this.searchElements.push({ name: Modules.Skills[index], key: index, type: 'skill' });
+            this.searchElements.push({
+                name: Modules.SkillNames[index],
+                key: index,
+                type: 'skill'
+            });
 
         // Hub is not enabled, stop here.
         if (!this.app.config.hub) return;

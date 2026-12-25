@@ -1,27 +1,27 @@
 {
-    "name": "Welcome to Kaetram",
-    "description": "Teaching you the very basics of Kaetram.|This tutorial will teach you how to move around, attack, interact with objects and use ranged weapons. Follow the arrows and talk to the NPCs if you are stuck.",
-    "rewards": ["Knowledge of the game :)"],
+    "name": "欢迎来到凯特拉姆",
+    "description": "教你凯特拉姆最基本的玩法。|这个教程会教你怎么移动、攻击、和物体互动，以及使用远程武器。卡住了就跟着箭头走，找 NPC 聊聊。",
+    "rewards": ["对游戏的了解 :)"],
     "stages": {
         "0": {
             "task": "talk",
             "npc": "coder",
             "text": [
-                "Oh, hello! Welcome! Click on me again!",
-                "You're getting the hang of it, keep clicking.",
-                "Perfect, seems like you get the gist of it.",
-                "I am the coder, I created this world, and, well, you.",
-                "Listen, to me you are just a more sophisticated AI.",
-                "So I'm gonna need you to get used to this world and help me out.",
-                "You see, I created these previous AIs, but they went rogue.",
-                "They are now trying to destroy this world.",
-                "So, I created you in order to stop them and save us all.",
-                "Before we get to any of that, we need to teach you some of the basics.",
-                "You can move around by clicking, or using WASD keys, or arrow keys.",
-                "Make sure you talk to everyone you meet fully, you never know what you might learn.",
-                "Whenever you feel like you're ready, head on outside and talk to the guard."
+                "哦，你好！欢迎！再点我一下！",
+                "你开始上手了，继续点。",
+                "很好，看来你明白怎么回事了。",
+                "我是程序员，我创造了这个世界，还有，嗯，你。",
+                "听着，对我来说，你只是个更高级一点的 AI。",
+                "所以我需要你熟悉这个世界，然后帮我个忙。",
+                "是这样，之前我也造过一些 AI，可它们失控了。",
+                "现在它们想毁掉这个世界。",
+                "所以我创造了你，来阻止它们，拯救我们所有人。",
+                "在那之前，得先教你一些基础。",
+                "移动可以用鼠标点击，也可以用 WASD 或方向键。",
+                "遇到的每个人都要把话听完，说不定能学到什么。",
+                "准备好了就到外面去，找卫兵聊聊。"
             ],
-            "completedText": ["Whenever you are ready, head outside and talk to the guard."],
+            "completedText": ["准备好了就到外面去，找卫兵聊聊吧。"],
             "pointer": {
                 "type": 0,
                 "x": 134,
@@ -42,16 +42,16 @@
             "task": "talk",
             "npc": "guard",
             "text": [
-                "Oh great anot- nevermind.",
-                "Welcome to the world of Kaetram.",
-                "I'm here to teach you about skills and combat.",
-                "Skills are activities that allow you to collect items and gain experience.",
-                "You can use the experience to discover new areas and engage in more complex tasks.",
-                "Before we get to any combat-related skills, I want you to cut two trees for me.",
-                "Here, take this axe, open your inventory, and equip it."
+                "哦，真好，又来一——算了。",
+                "欢迎来到凯特拉姆的世界。",
+                "我来教你技能和战斗。",
+                "技能就是能让你收集物品、获得经验的活动。",
+                "有了经验，就能探索新区域、做更复杂的事。",
+                "学战斗技能之前，先帮我砍两棵树吧。",
+                "来，拿着这把斧头，打开背包，把它装备上。"
             ],
 
-            "completedText": ["Go on, cut two trees for me."],
+            "completedText": ["去吧，帮我砍两棵树。"],
 
             "itemRewards": [
                 {
@@ -78,11 +78,11 @@
             "npc": "guard",
 
             "text": [
-                "Okay perfect, you can use logs to make sticks.",
-                "Take this knife and use it to fletch some sticks.",
-                "Simply click on the item in your inventory and select the interact option."
+                "很好，原木可以做成木棍。",
+                "拿着这把小刀，用它削几根木棍。",
+                "点一下背包里的小刀，选择“使用”就行。"
             ],
-            "completedText": ["Go on, fletch the logs into sticks for me."],
+            "completedText": ["去吧，帮我把原木削成木棍。"],
 
             "itemRewards": [
                 {
@@ -102,12 +102,12 @@
             "npc": "guard",
 
             "hasItemText": [
-                "Awesome, just bear with me a little longer.",
-                "I know it's boring but I am obligated to teach you this.",
-                "Now take this fishing pole and go catch two shrimps for me."
+                "真棒，再忍耐我一会儿。",
+                "我知道很无聊，但教这个是我的职责。",
+                "现在拿着这根钓竿，去帮我捞两只虾。"
             ],
 
-            "completedText": ["Go on, catch two shrimps for me."],
+            "completedText": ["去吧，帮我捞两只虾。"],
 
             "itemRequirements": [
                 {
@@ -139,11 +139,11 @@
             "npc": "guard",
 
             "text": [
-                "Great, one more thing and we're done with the boring stuff.",
-                "It's as much of a chore for me as it is for you so don't worry.",
-                "Go click on that cooking pot and cook these shrimps for me."
+                "很好，再做一件事，无聊的部分就结束了。",
+                "别担心，这对我来说也一样是苦差事。",
+                "去点那口锅，帮我把这些虾煮熟。"
             ],
-            "completedText": ["Go on, cook the shrimps for me."],
+            "completedText": ["去吧，帮我把虾煮熟。"],
             "pointer": {
                 "type": 0,
                 "x": 60,
@@ -156,11 +156,11 @@
             "npc": "guard",
 
             "hasItemText": [
-                "Awesome, you're done with the boring stuff.",
-                "Head down that suspicious ladder to the left and meet me in the cave.",
-                "Don't question it, just trust me."
+                "真棒，无聊的部分结束了。",
+                "从左边那架可疑的梯子下去，到洞穴里找我。",
+                "别多问，相信我就好。"
             ],
-            "completedText": ["Head down the ladder and meet me in the cave."],
+            "completedText": ["从梯子下去，到洞穴里找我。"],
             "itemRequirements": [
                 {
                     "key": "cookedshrimp",
@@ -183,12 +183,12 @@
             "npc": "guard",
 
             "text": [
-                "Okay, now listen closely. Our budget is running low.",
-                "So we need to hurry this up. I have to teach you about combat.",
-                "Because of said budget, I can only give the very basics.",
-                "Here is a copper sword, I want you to slay 5 rats for me."
+                "好了，仔细听着，我们预算不多了，",
+                "所以得抓紧。我要教你战斗了。",
+                "因为预算有限，我只能讲最基本的。",
+                "这把铜剑给你，去替我干掉几只老鼠。"
             ],
-            "completedText": ["Go on, slay 3 rats for me."],
+            "completedText": ["去吧，替我干掉 3 只老鼠。"],
             "itemRewards": [
                 {
                     "key": "coppersword",
@@ -213,15 +213,15 @@
             "npc": "guard",
 
             "text": [
-                "Wow I actually didn't expect you to be competent.",
-                "You see how slow that was? That's because you don't have any fancy equipments.",
-                "Once you're out of here you'll be able to get better equipments.",
-                "Anyway, last thing I can teach you within my curriculum is archery.",
-                "For the sake of this tutorial, you will not need to equip any arrows.",
-                "Plus it saves us a ton of money for the arrows we don't have to give you.",
-                "So anyway, I want you to kill 2 crabs with this bow."
+                "哇，真没想到你还挺能干。",
+                "看到打得有多慢了吧？因为你还没有像样的装备。",
+                "等你离开这里，就能弄到更好的装备了。",
+                "好了，按教学大纲，最后要教你的是弓术。",
+                "在教程里，你不用装备箭。",
+                "顺便还能省下一大笔本来该给你的箭钱。",
+                "总之，用这把弓干掉 2 只螃蟹吧。"
             ],
-            "completedText": ["Go on, kill 2 crabs for me."],
+            "completedText": ["去吧，替我干掉 2 只螃蟹。"],
             "itemRewards": [
                 {
                     "key": "woodenbow",
@@ -246,12 +246,12 @@
             "npc": "guard",
 
             "text": [
-                "That will be all. The rest is up to you to discover.",
-                "You may leave the tutorial by going through the portal."
+                "就这些了，剩下的靠你自己去发现。",
+                "穿过传送门，就可以离开教程了。"
             ],
             "completedText": [
-                "That will be all. The rest is up to you to discover.",
-                "You may leave the tutorial by going through the portal."
+                "就这些了，剩下的靠你自己去发现。",
+                "穿过传送门，就可以离开教程了。"
             ],
 
             "pointer": {

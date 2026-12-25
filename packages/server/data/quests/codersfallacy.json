@@ -1,7 +1,7 @@
 {
-    "name": "Coder's Fallacy",
-    "description": "A distressed villager wants to talk to you.|Find him by the balloons desk in the village. It might be important. Might have something to do with something that someone (or perhaps you) did.",
-    "rewards": ["Key to a secret room"],
+    "name": "程序员的谬误",
+    "description": "有个愁眉苦脸的村民想找你谈谈。|到村里的气球摊旁边找他。可能是要紧事，也可能跟某个人（没准就是你）干过的某件事有关。",
+    "rewards": ["密室钥匙"],
     "questRequirements": ["codersglitch2", "anvilsechoes", "scientistspotion"],
     "skillRequirements": {
         "alchemy": 35,

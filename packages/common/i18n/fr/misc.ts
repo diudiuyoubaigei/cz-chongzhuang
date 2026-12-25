@@ -30,7 +30,7 @@ export default {
     DOOR_KEY_CRUMBLES: 'The key crumbles to dust as you pass through the door.',
     MINIMUM_PLAYERS_MINIGAME: 'There must be at least {{minimum}} players to start this minigame.',
     NEED_COMBAT: 'You must be in combat to use this ability.',
-    NEED_WAIT_ABILIY: 'You need to wait {{duration}} seconds before using this ability again.',
+    NEED_WAIT_ABILITY: 'You need to wait {{duration}} seconds before using this ability again.',
     NO_IDEA: 'I have no idea what that is.',
     NO_ARROWS: 'You do not have any arrows to shoot.',
     NO_ACHIEVEMENT_DOOR:

@@ -198,12 +198,12 @@ export default class Connection {
 
     private handleHandshake(data: HandshakePacketData): void {
         if (data.type !== 'client') {
-            this.app.updateLoader('Invalid client');
+            this.app.updateLoader('客户端无效');
 
             return;
         }
 
-        this.app.updateLoader('Connecting to server');
+        this.app.updateLoader('正在连接服务器');
 
         // Calculate the offset of timing relative to the server.
         this.game.timeOffset = ~~performance.now() - data.serverTime!;

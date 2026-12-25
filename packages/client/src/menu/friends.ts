@@ -164,7 +164,7 @@ export default class Friends extends Menu {
         this.popupActive = true;
         this.removeActive = remove;
 
-        let text = remove ? 'Friend to remove' : 'Friend to add';
+        let text = remove ? '要删除的好友' : '要添加的好友';
 
         this.input.title = text;
         this.input.placeholder = text;
@@ -218,7 +218,7 @@ export default class Friends extends Menu {
         name.innerHTML = Util.formatName(username);
 
         // Update the world information.
-        world.innerHTML = online ? `World ${serverId}` : 'Offline';
+        world.innerHTML = online ? `${serverId} 服` : '离线';
 
         // Add the name element to the friend slot element.
         element.append(name, world);
@@ -268,14 +268,14 @@ export default class Friends extends Menu {
         // If the friend is online, add the online class (makes the username green).
         if (online) {
             world.classList.add(this.player.serverId === serverId ? 'text-green' : 'text-yellow');
-            world.innerHTML = `World ${friend.serverId}`;
+            world.innerHTML = `${friend.serverId} 服`;
 
-            this.notify(`${Util.formatName(username)} has logged in.`);
+            this.notify(`${Util.formatName(username)} 上线了。`);
         } else {
             world.classList.remove('text-green', 'text-yellow');
-            world.innerHTML = 'Offline';
+            world.innerHTML = '离线';
 
-            this.notify(`${Util.formatName(username)} has logged out.`);
+            this.notify(`${Util.formatName(username)} 下线了。`);
         }
     }
 

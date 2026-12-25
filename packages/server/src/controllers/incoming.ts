@@ -100,7 +100,7 @@ export default class Incoming {
             return player?.notify(
                 data.message!,
                 'aquamarine',
-                `[To ${Utils.formatName(data.target!)}]`,
+                `[发给 ${Utils.formatName(data.target!)}]`,
                 true
             );
         }

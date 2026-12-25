@@ -1,0 +1,233 @@
+{
+    "name": {
+        "name": "Welcome to Kaetram"
+    },
+    "description": {
+        "en": "Teaching you the very basics of Kaetram.|This tutorial will teach you how to move around, attack, interact with objects and use ranged weapons. Follow the arrows and talk to the NPCs if you are stuck.",
+        "zh": "教你{Kaetram}最基本的玩法。|这个教程会教你怎么移动、攻击、和物体互动，以及使用远程武器。卡住了就跟着箭头走，找 NPC 聊聊。"
+    },
+    "rewards/0": {
+        "en": "Knowledge of the game :)",
+        "zh": "对游戏的了解 :)"
+    },
+    "stages/0/text/0": {
+        "en": "Oh, hello! Welcome! Click on me again!",
+        "zh": "哦，你好！欢迎！再点我一下！"
+    },
+    "stages/0/text/1": {
+        "en": "You're getting the hang of it, keep clicking.",
+        "zh": "你开始上手了，继续点。"
+    },
+    "stages/0/text/2": {
+        "en": "Perfect, seems like you get the gist of it.",
+        "zh": "很好，看来你明白怎么回事了。"
+    },
+    "stages/0/text/3": {
+        "en": "I am the coder, I created this world, and, well, you.",
+        "zh": "我是程序员，我创造了这个世界，还有，嗯，你。"
+    },
+    "stages/0/text/4": {
+        "en": "Listen, to me you are just a more sophisticated AI.",
+        "zh": "听着，对我来说，你只是个更高级一点的 AI。"
+    },
+    "stages/0/text/5": {
+        "en": "So I'm gonna need you to get used to this world and help me out.",
+        "zh": "所以我需要你熟悉这个世界，然后帮我个忙。"
+    },
+    "stages/0/text/6": {
+        "en": "You see, I created these previous AIs, but they went rogue.",
+        "zh": "是这样，之前我也造过一些 AI，可它们失控了。"
+    },
+    "stages/0/text/7": {
+        "en": "They are now trying to destroy this world.",
+        "zh": "现在它们想毁掉这个世界。"
+    },
+    "stages/0/text/8": {
+        "en": "So, I created you in order to stop them and save us all.",
+        "zh": "所以我创造了你，来阻止它们，拯救我们所有人。"
+    },
+    "stages/0/text/9": {
+        "en": "Before we get to any of that, we need to teach you some of the basics.",
+        "zh": "在那之前，得先教你一些基础。"
+    },
+    "stages/0/text/10": {
+        "en": "You can move around by clicking, or using WASD keys, or arrow keys.",
+        "zh": "移动可以用鼠标点击，也可以用 WASD 或方向键。"
+    },
+    "stages/0/text/11": {
+        "en": "Make sure you talk to everyone you meet fully, you never know what you might learn.",
+        "zh": "遇到的每个人都要把话听完，说不定能学到什么。"
+    },
+    "stages/0/text/12": {
+        "en": "Whenever you feel like you're ready, head on outside and talk to the guard.",
+        "zh": "准备好了就到外面去，找卫兵聊聊。"
+    },
+    "stages/0/completedText/0": {
+        "en": "Whenever you are ready, head outside and talk to the guard.",
+        "zh": "准备好了就到外面去，找卫兵聊聊吧。"
+    },
+    "stages/2/text/0": {
+        "en": "Oh great anot- nevermind.",
+        "zh": "哦，真好，又来一——算了。"
+    },
+    "stages/2/text/1": {
+        "en": "Welcome to the world of Kaetram.",
+        "zh": "欢迎来到{Kaetram}的世界。"
+    },
+    "stages/2/text/2": {
+        "en": "I'm here to teach you about skills and combat.",
+        "zh": "我来教你技能和战斗。"
+    },
+    "stages/2/text/3": {
+        "en": "Skills are activities that allow you to collect items and gain experience.",
+        "zh": "技能就是能让你收集物品、获得经验的活动。"
+    },
+    "stages/2/text/4": {
+        "en": "You can use the experience to discover new areas and engage in more complex tasks.",
+        "zh": "有了经验，就能探索新区域、做更复杂的事。"
+    },
+    "stages/2/text/5": {
+        "en": "Before we get to any combat-related skills, I want you to cut two trees for me.",
+        "zh": "学战斗技能之前，先帮我砍两棵树吧。"
+    },
+    "stages/2/text/6": {
+        "en": "Here, take this axe, open your inventory, and equip it.",
+        "zh": "来，拿着这把斧头，打开背包，把它装备上。"
+    },
+    "stages/2/completedText/0": {
+        "en": "Go on, cut two trees for me.",
+        "zh": "去吧，帮我砍两棵树。"
+    },
+    "stages/4/text/0": {
+        "en": "Okay perfect, you can use logs to make sticks.",
+        "zh": "很好，原木可以做成木棍。"
+    },
+    "stages/4/text/1": {
+        "en": "Take this knife and use it to fletch some sticks.",
+        "zh": "拿着这把小刀，用它削几根木棍。"
+    },
+    "stages/4/text/2": {
+        "en": "Simply click on the item in your inventory and select the interact option.",
+        "zh": "点一下背包里的小刀，选择“使用”就行。"
+    },
+    "stages/4/completedText/0": {
+        "en": "Go on, fletch the logs into sticks for me.",
+        "zh": "去吧，帮我把原木削成木棍。"
+    },
+    "stages/5/hasItemText/0": {
+        "en": "Awesome, just bear with me a little longer.",
+        "zh": "真棒，再忍耐我一会儿。"
+    },
+    "stages/5/hasItemText/1": {
+        "en": "I know it's boring but I am obligated to teach you this.",
+        "zh": "我知道很无聊，但教这个是我的职责。"
+    },
+    "stages/5/hasItemText/2": {
+        "en": "Now take this fishing pole and go catch two shrimps for me.",
+        "zh": "现在拿着这根钓竿，去帮我捞两只虾。"
+    },
+    "stages/5/completedText/0": {
+        "en": "Go on, catch two shrimps for me.",
+        "zh": "去吧，帮我捞两只虾。"
+    },
+    "stages/7/text/0": {
+        "en": "Great, one more thing and we're done with the boring stuff.",
+        "zh": "很好，再做一件事，无聊的部分就结束了。"
+    },
+    "stages/7/text/1": {
+        "en": "It's as much of a chore for me as it is for you so don't worry.",
+        "zh": "别担心，这对我来说也一样是苦差事。"
+    },
+    "stages/7/text/2": {
+        "en": "Go click on that cooking pot and cook these shrimps for me.",
+        "zh": "去点那口锅，帮我把这些虾煮熟。"
+    },
+    "stages/7/completedText/0": {
+        "en": "Go on, cook the shrimps for me.",
+        "zh": "去吧，帮我把虾煮熟。"
+    },
+    "stages/8/hasItemText/0": {
+        "en": "Awesome, you're done with the boring stuff.",
+        "zh": "真棒，无聊的部分结束了。"
+    },
+    "stages/8/hasItemText/1": {
+        "en": "Head down that suspicious ladder to the left and meet me in the cave.",
+        "zh": "从左边那架可疑的梯子下去，到洞穴里找我。"
+    },
+    "stages/8/hasItemText/2": {
+        "en": "Don't question it, just trust me.",
+        "zh": "别多问，相信我就好。"
+    },
+    "stages/8/completedText/0": {
+        "en": "Head down the ladder and meet me in the cave.",
+        "zh": "从梯子下去，到洞穴里找我。"
+    },
+    "stages/10/text/0": {
+        "en": "Okay, now listen closely. Our budget is running low.",
+        "zh": "好了，仔细听着，我们预算不多了，"
+    },
+    "stages/10/text/1": {
+        "en": "So we need to hurry this up. I have to teach you about combat.",
+        "zh": "所以得抓紧。我要教你战斗了。"
+    },
+    "stages/10/text/2": {
+        "en": "Because of said budget, I can only give the very basics.",
+        "zh": "因为预算有限，我只能讲最基本的。"
+    },
+    "stages/10/text/3": {
+        "en": "Here is a copper sword, I want you to slay 5 rats for me.",
+        "zh": "这把铜剑给你，去替我干掉几只老鼠。"
+    },
+    "stages/10/completedText/0": {
+        "en": "Go on, slay 3 rats for me.",
+        "zh": "去吧，替我干掉 3 只老鼠。"
+    },
+    "stages/12/text/0": {
+        "en": "Wow I actually didn't expect you to be competent.",
+        "zh": "哇，真没想到你还挺能干。"
+    },
+    "stages/12/text/1": {
+        "en": "You see how slow that was? That's because you don't have any fancy equipments.",
+        "zh": "看到打得有多慢了吧？因为你还没有像样的装备。"
+    },
+    "stages/12/text/2": {
+        "en": "Once you're out of here you'll be able to get better equipments.",
+        "zh": "等你离开这里，就能弄到更好的装备了。"
+    },
+    "stages/12/text/3": {
+        "en": "Anyway, last thing I can teach you within my curriculum is archery.",
+        "zh": "好了，按教学大纲，最后要教你的是弓术。"
+    },
+    "stages/12/text/4": {
+        "en": "For the sake of this tutorial, you will not need to equip any arrows.",
+        "zh": "在教程里，你不用装备箭。"
+    },
+    "stages/12/text/5": {
+        "en": "Plus it saves us a ton of money for the arrows we don't have to give you.",
+        "zh": "顺便还能省下一大笔本来该给你的箭钱。"
+    },
+    "stages/12/text/6": {
+        "en": "So anyway, I want you to kill 2 crabs with this bow.",
+        "zh": "总之，用这把弓干掉 2 只螃蟹吧。"
+    },
+    "stages/12/completedText/0": {
+        "en": "Go on, kill 2 crabs for me.",
+        "zh": "去吧，替我干掉 2 只螃蟹。"
+    },
+    "stages/14/text/0": {
+        "en": "That will be all. The rest is up to you to discover.",
+        "zh": "就这些了，剩下的靠你自己去发现。"
+    },
+    "stages/14/text/1": {
+        "en": "You may leave the tutorial by going through the portal.",
+        "zh": "穿过传送门，就可以离开教程了。"
+    },
+    "stages/14/completedText/0": {
+        "en": "That will be all. The rest is up to you to discover.",
+        "zh": "就这些了，剩下的靠你自己去发现。"
+    },
+    "stages/14/completedText/1": {
+        "en": "You may leave the tutorial by going through the portal.",
+        "zh": "穿过传送门，就可以离开教程了。"
+    }
+}

@@ -1,0 +1,62 @@
+{
+    "nisocrock/name": {
+        "name": "Nisoc Rock"
+    },
+    "cinnabarrock/name": {
+        "name": "Cinnabar Rock"
+    },
+    "pytharrock/name": {
+        "name": "Pythar Rock"
+    },
+    "goldrock/name": {
+        "name": "Gold Ore"
+    },
+    "iborock/name": {
+        "name": "Ibo Rock"
+    },
+    "moonrockrock/name": {
+        "name": "Moonrock Rock"
+    },
+    "topazrock/name": {
+        "name": "Topaz Rock"
+    },
+    "berylrock/name": {
+        "name": "Beryl Rock"
+    },
+    "lapislazulirock/name": {
+        "name": "Lapis Lazuli Rock"
+    },
+    "citrinerock/name": {
+        "name": "Citrine Rock"
+    },
+    "taaffeiterock/name": {
+        "name": "Taaffeite Rock"
+    },
+    "rubyrock/name": {
+        "name": "Ruby Rock"
+    },
+    "peridotrock/name": {
+        "name": "Peridot Rock"
+    },
+    "opalrock/name": {
+        "name": "Opal Rock"
+    },
+    "emeraldrock/name": {
+        "name": "Emerald Rock"
+    },
+    "amethystrock/name": {
+        "name": "Amethyst Rock"
+    },
+    "coalrock/name": {
+        "name": "Coal"
+    },
+    "copperrock/name": {
+        "name": "Copper Ore"
+    },
+    "tinrock/name": {
+        "name": "Tin Ore"
+    },
+    "ironrock/name": {
+        "name": "Iron Ore"
+    }
+}

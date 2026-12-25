@@ -1,3 +1,3 @@
 export default {
-    NOT_ENOUGH_SPACE: 'You do not have enough space in your inventory.'
+    NOT_ENOUGH_SPACE: '你的背包空间不够了。'
 };

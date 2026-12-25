@@ -129,7 +129,7 @@ export default class Socket {
 
         log.info('Connection established...');
 
-        this.game.app.updateLoader('Preparing handshake');
+        this.game.app.updateLoader('正在和服务器握手');
     }
 
     /**
@@ -144,9 +144,7 @@ export default class Socket {
         this.game.app.toggleLogin(false);
 
         this.game.app.sendError(
-            import.meta.env.DEV
-                ? `Couldn't connect to ${host}:${port}`
-                : 'Could not connect to the game server.'
+            import.meta.env.DEV ? `连不上 ${host}:${port}` : '连不上游戏服务器。'
         );
     }
 }

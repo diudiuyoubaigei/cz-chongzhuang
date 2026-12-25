@@ -76,7 +76,7 @@ if (import.meta.env.PROD)
             name: config.name,
             description,
             categories: ['entertainment', 'games'],
-            lang: 'en-US',
+            lang: 'zh-CN',
             dir: 'ltr',
             start_url: '/',
             theme_color: '#000000',

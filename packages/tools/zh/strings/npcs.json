@@ -1,0 +1,811 @@
+{
+    "king/name": {
+        "name": "King"
+    },
+    "king/text/0": {
+        "en": "Welcome to the kingdom of Kaetram!",
+        "zh": "欢迎来到{Kingdom of Kaetram}！"
+    },
+    "king/text/1": {
+        "en": "You have travelled long and far, and for that you have my respect.",
+        "zh": "你一路远道而来，我敬你是条好汉。"
+    },
+    "king2/name": {
+        "name": "King"
+    },
+    "prisoner/name": {
+        "name": "Prisoner"
+    },
+    "prisoner/text/0": {
+        "en": "Oh hey there, it's been so long since I've seen a new face.",
+        "zh": "哦，你好，我好久没见过新面孔了。"
+    },
+    "prisoner/text/1": {
+        "en": "I've been trapped here for ages.",
+        "zh": "我被关在这儿好多年了。"
+    },
+    "prisoner/text/2": {
+        "en": "But you'll probably be fine to be honest.",
+        "zh": "不过说实话，你应该没事。"
+    },
+    "prisoner/text/3": {
+        "en": "I'm guessing you did something to get in here?",
+        "zh": "我猜你是犯了什么事才进来的？"
+    },
+    "prisoner/text/4": {
+        "en": "Let me let you in on a little secret.",
+        "zh": "我跟你说个小秘密。"
+    },
+    "prisoner/text/5": {
+        "en": "This whole world is a prison.",
+        "zh": "这整个世界就是一座监狱。"
+    },
+    "prisoner/text/6": {
+        "en": "I don't even think it's real.",
+        "zh": "我甚至觉得它不是真的。"
+    },
+    "prisoner/text/7": {
+        "en": "I think it's just a simulation.",
+        "zh": "我觉得这只是一场模拟。"
+    },
+    "prisoner/text/8": {
+        "en": "I think we're all just a simulation.",
+        "zh": "我觉得我们都只是模拟出来的。"
+    },
+    "prisoner/text/9": {
+        "en": "I think I'm just a simulation.",
+        "zh": "我觉得我就是模拟出来的。"
+    },
+    "prisoner/text/10": {
+        "en": "I think you're just a simulation.",
+        "zh": "我觉得你也是模拟出来的。"
+    },
+    "prisoner/text/11": {
+        "en": "Anyway, hang in there and when your time runs out,",
+        "zh": "总之，撑住，等时间到了，"
+    },
+    "prisoner/text/12": {
+        "en": "You can just teleport back.",
+        "zh": "你直接传送回去就行。"
+    },
+    "prisoner/text/13": {
+        "en": "As for me, I'll stay here...",
+        "zh": "至于我嘛，我就留在这儿……"
+    },
+    "prisoner/text/14": {
+        "en": "Forever...",
+        "zh": "永远……"
+    },
+    "villagegirl/name": {
+        "name": "Wife"
+    },
+    "villagegirl/text/0": {
+        "en": "Please, call me Azaria.",
+        "zh": "叫我阿扎莉亚就好。"
+    },
+    "villagegirl2/name": {
+        "name": "Village Girl"
+    },
+    "villagegirl2/text/0": {
+        "en": "Hope you're having a good day!",
+        "zh": "祝你今天愉快！"
+    },
+    "villagegirl3/name": {
+        "name": "Another Village Girl"
+    },
+    "villagegirl3/text/0": {
+        "en": "How's yous doings?",
+        "zh": "最近咋样啊？"
+    },
+    "villagegirl4/name": {
+        "name": "Another Village Girl"
+    },
+    "villagegirl4/text/0": {
+        "en": "How's yous doings?",
+        "zh": "最近咋样啊？"
+    },
+    "villagegirl5/name": {
+        "name": "Yet Another Village Girl"
+    },
+    "villagegirl5/text/0": {
+        "en": "How's yous doings?",
+        "zh": "最近咋样啊？"
+    },
+    "villagegirl6/name": {
+        "name": "Just Village Girl"
+    },
+    "villagegirl6/text/0": {
+        "en": "How's yous doings?",
+        "zh": "最近咋样啊？"
+    },
+    "villagegirl7/name": {
+        "name": "Village Girl"
+    },
+    "villagegirl7/text/0": {
+        "en": "How's yous doings?",
+        "zh": "最近咋样啊？"
+    },
+    "forestnpc/name": {
+        "name": "Forester"
+    },
+    "forestnpc/text/0": {
+        "en": "Good day to you!",
+        "zh": "你好呀！"
+    },
+    "miner/name": {
+        "name": "Miner"
+    },
+    "miner/text/0": {
+        "en": "Leave me alone, I'm busy pretending to work!",
+        "zh": "别烦我，我正忙着假装干活！"
+    },
+    "miner2/name": {
+        "name": "Yet Another Miner"
+    },
+    "miner2/text/0": {
+        "en": "Leave me alone, I'm busy pretending to work!",
+        "zh": "别烦我，我正忙着假装干活！"
+    },
+    "beachnpc/name": {
+        "name": "Bubba"
+    },
+    "beachnpc/text/0": {
+        "en": "Well, thanks for the help.",
+        "zh": "嗯，多谢帮忙。"
+    },
+    "beachnpc/text/1": {
+        "en": "Not really doing much but thanks regardless.",
+        "zh": "其实你也没帮上什么，但还是谢了。"
+    },
+    "beachnpc/text/2": {
+        "en": "Though I did hear some crunbling east of here, a cave might've opened up.",
+        "zh": "不过我听到东边有东西塌下来的动静，可能露出了一个洞穴。"
+    },
+    "beachnpc/text/3": {
+        "en": "This might just be an urban legend but it is said that an entire",
+        "zh": "也许只是传说，但据说这片海滩的地底下"
+    },
+    "beachnpc/text/4": {
+        "en": "underworld exists beneath the surface of this beach.",
+        "zh": "藏着一整个地下世界。"
+    },
+    "agent/name": {
+        "name": "Secret Agent"
+    },
+    "agent/text/0": {
+        "en": "Hello there, would you be so kind as to assist me?",
+        "zh": "你好，能不能麻烦你帮我个忙？"
+    },
+    "agent/text/1": {
+        "en": "It seems I have stumbled upon this strange phenomenon.",
+        "zh": "我好像撞见了一个奇怪的现象。"
+    },
+    "agent/text/2": {
+        "en": "You see, this cave I am heavily guarding appears to be",
+        "zh": "你看，我重兵把守的这个洞穴里，似乎"
+    },
+    "agent/text/3": {
+        "en": "exhibiting a warm-hole like situation.",
+        "zh": "出现了类似虫洞的情况。"
+    },
+    "agent/text/4": {
+        "en": "Regardless, I feel its best to send a stup-",
+        "zh": "不管怎样，我觉得最好派个傻——"
+    },
+    "agent/text/5": {
+        "en": "I mean, brave adventurer in there rather than me.",
+        "zh": "我是说，派位勇敢的冒险者进去，而不是我。"
+    },
+    "nyan/name": {
+        "name": "Nyan Cat (Stale Meme)"
+    },
+    "rick/name": {
+        "name": "Rick"
+    },
+    "rick/text/0": {
+        "en": "We're no strangers to love...",
+        "zh": "来都来了，听我唱两句……"
+    },
+    "rick/text/1": {
+        "en": "You know the rules and so do I...",
+        "zh": "这个套路你懂，我也懂……"
+    },
+    "rick/text/2": {
+        "en": "A full commitment's what I'm thinking of...",
+        "zh": "我可是认真的，不是闹着玩……"
+    },
+    "rick/text/3": {
+        "en": "You wouldn't get this from any other guy...",
+        "zh": "换个人可不会这么卖力地唱给你听……"
+    },
+    "rick/text/4": {
+        "en": "I just wanna tell you how I'm feeling...",
+        "zh": "我有一肚子话想说……"
+    },
+    "rick/text/5": {
+        "en": "Gotta make you understand...",
+        "zh": "你先别走，听我说完……"
+    },
+    "rick/text/6": {
+        "en": "Never gonna give you up...",
+        "zh": "我不会丢下你不管……"
+    },
+    "rick/text/7": {
+        "en": "Never gonna let you down...",
+        "zh": "也不会让你失望……"
+    },
+    "rick/text/8": {
+        "en": "Never gonna run around and desert you...",
+        "zh": "更不会到处乱跑把你晾在一边……"
+    },
+    "rick/text/9": {
+        "en": "Never gonna make you cry...",
+        "zh": "我不会惹你掉眼泪……"
+    },
+    "rick/text/10": {
+        "en": "Never gonna say goodbye...",
+        "zh": "也不会突然说再见……"
+    },
+    "rick/text/11": {
+        "en": "Never gonna tell a lie and hurt you...",
+        "zh": "撒谎骗你这种事，我更干不出来……"
+    },
+    "rick/text/12": {
+        "en": "We've known each other for so long...",
+        "zh": "咱俩都认识这么久了……"
+    },
+    "rick/text/13": {
+        "en": "Your heart's been aching but you're too shy to say it...",
+        "zh": "你心里有话，就是不好意思开口……"
+    },
+    "rick/text/14": {
+        "en": "Inside we both know what's been going on...",
+        "zh": "其实咱们心里都清楚……"
+    },
+    "rick/text/15": {
+        "en": "We know the game and we're gonna play it...",
+        "zh": "没错，你中招了，这就是个老梗……"
+    },
+    "rick/text/16": {
+        "en": "And if you ask me how I'm feeling...",
+        "zh": "要是你问我现在什么感觉……"
+    },
+    "rick/text/17": {
+        "en": "Don't tell me you're too blind to see...",
+        "zh": "别告诉我你还没反应过来……"
+    },
+    "rick/text/18": {
+        "en": "Never gonna give you up...",
+        "zh": "我不会丢下你不管……"
+    },
+    "rick/text/19": {
+        "en": "Never gonna let you down...",
+        "zh": "也不会让你失望……"
+    },
+    "rick/text/20": {
+        "en": "Never gonna run around and desert you...",
+        "zh": "更不会到处乱跑把你晾在一边……"
+    },
+    "rick/text/21": {
+        "en": "Never gonna make you cry...",
+        "zh": "我不会惹你掉眼泪……"
+    },
+    "rick/text/22": {
+        "en": "Never gonna say goodbye...",
+        "zh": "也不会突然说再见……"
+    },
+    "rick/text/23": {
+        "en": "Never gonna tell a lie and hurt you...",
+        "zh": "撒谎骗你这种事，我更干不出来……"
+    },
+    "rick/text/24": {
+        "en": "Never gonna give you up...",
+        "zh": "我不会丢下你不管……"
+    },
+    "rick/text/25": {
+        "en": "Never gonna let you down...",
+        "zh": "也不会让你失望……"
+    },
+    "rick/text/26": {
+        "en": "Never gonna run around and desert you...",
+        "zh": "更不会到处乱跑把你晾在一边……"
+    },
+    "rick/text/27": {
+        "en": "Never gonna make you cry...",
+        "zh": "我不会惹你掉眼泪……"
+    },
+    "rick/text/28": {
+        "en": "Never gonna say goodbye...",
+        "zh": "也不会突然说再见……"
+    },
+    "rick/text/29": {
+        "en": "Never gonna tell a lie and hurt you...",
+        "zh": "撒谎骗你这种事，我更干不出来……"
+    },
+    "rick/text/30": {
+        "en": "Never gonna give, never gonna give...",
+        "zh": "不放弃，绝不放弃……"
+    },
+    "rick/text/31": {
+        "en": "(Give you up)",
+        "zh": "（不放弃你）"
+    },
+    "rick/text/32": {
+        "en": "(Ooh) Never gonna give, never gonna give...",
+        "zh": "（哦哦）不放弃，绝不放弃……"
+    },
+    "rick/text/33": {
+        "en": "(Give you up)",
+        "zh": "（不放弃你）"
+    },
+    "rick/text/34": {
+        "en": "We've known each other for so long...",
+        "zh": "咱俩都认识这么久了……"
+    },
+    "rick/text/35": {
+        "en": "Your heart's been aching but you're too shy to say it...",
+        "zh": "你心里有话，就是不好意思开口……"
+    },
+    "rick/text/36": {
+        "en": "Inside we both know what's been going on...",
+        "zh": "其实咱们心里都清楚……"
+    },
+    "rick2/name": {
+        "name": "Rick"
+    },
+    "rick2/text/0": {
+        "en": "We're no strangers to love...",
+        "zh": "来都来了，听我唱两句……"
+    },
+    "rick2/text/1": {
+        "en": "You know the rules and so do I...",
+        "zh": "这个套路你懂，我也懂……"
+    },
+    "rick2/text/2": {
+        "en": "A full commitment's what I'm thinking of...",
+        "zh": "我可是认真的，不是闹着玩……"
+    },
+    "rick2/text/3": {
+        "en": "You wouldn't get this from any other guy...",
+        "zh": "换个人可不会这么卖力地唱给你听……"
+    },
+    "rick2/text/4": {
+        "en": "I just wanna tell you how I'm feeling...",
+        "zh": "我有一肚子话想说……"
+    },
+    "rick2/text/5": {
+        "en": "Gotta make you understand...",
+        "zh": "你先别走，听我说完……"
+    },
+    "rick2/text/6": {
+        "en": "Never gonna give you up...",
+        "zh": "我不会丢下你不管……"
+    },
+    "rick2/text/7": {
+        "en": "Never gonna let you down...",
+        "zh": "也不会让你失望……"
+    },
+    "rick2/text/8": {
+        "en": "Never gonna run around and desert you...",
+        "zh": "更不会到处乱跑把你晾在一边……"
+    },
+    "rick2/text/9": {
+        "en": "Never gonna make you cry...",
+        "zh": "我不会惹你掉眼泪……"
+    },
+    "rick2/text/10": {
+        "en": "Never gonna say goodbye...",
+        "zh": "也不会突然说再见……"
+    },
+    "rick2/text/11": {
+        "en": "Never gonna tell a lie and hurt you...",
+        "zh": "撒谎骗你这种事，我更干不出来……"
+    },
+    "rick2/text/12": {
+        "en": "We've known each other for so long...",
+        "zh": "咱俩都认识这么久了……"
+    },
+    "rick2/text/13": {
+        "en": "Your heart's been aching but you're too shy to say it...",
+        "zh": "你心里有话，就是不好意思开口……"
+    },
+    "rick2/text/14": {
+        "en": "Inside we both know what's been going on...",
+        "zh": "其实咱们心里都清楚……"
+    },
+    "rick2/text/15": {
+        "en": "We know the game and we're gonna play it...",
+        "zh": "没错，你中招了，这就是个老梗……"
+    },
+    "rick2/text/16": {
+        "en": "And if you ask me how I'm feeling...",
+        "zh": "要是你问我现在什么感觉……"
+    },
+    "rick2/text/17": {
+        "en": "Don't tell me you're too blind to see...",
+        "zh": "别告诉我你还没反应过来……"
+    },
+    "rick2/text/18": {
+        "en": "Never gonna give you up...",
+        "zh": "我不会丢下你不管……"
+    },
+    "rick2/text/19": {
+        "en": "Never gonna let you down...",
+        "zh": "也不会让你失望……"
+    },
+    "rick2/text/20": {
+        "en": "Never gonna run around and desert you...",
+        "zh": "更不会到处乱跑把你晾在一边……"
+    },
+    "rick2/text/21": {
+        "en": "Never gonna make you cry...",
+        "zh": "我不会惹你掉眼泪……"
+    },
+    "rick2/text/22": {
+        "en": "Never gonna say goodbye...",
+        "zh": "也不会突然说再见……"
+    },
+    "rick2/text/23": {
+        "en": "Never gonna tell a lie and hurt you...",
+        "zh": "撒谎骗你这种事，我更干不出来……"
+    },
+    "rick2/text/24": {
+        "en": "Never gonna give you up...",
+        "zh": "我不会丢下你不管……"
+    },
+    "rick2/text/25": {
+        "en": "Never gonna let you down...",
+        "zh": "也不会让你失望……"
+    },
+    "rick2/text/26": {
+        "en": "Never gonna run around and desert you...",
+        "zh": "更不会到处乱跑把你晾在一边……"
+    },
+    "rick2/text/27": {
+        "en": "Never gonna make you cry...",
+        "zh": "我不会惹你掉眼泪……"
+    },
+    "rick2/text/28": {
+        "en": "Never gonna say goodbye...",
+        "zh": "也不会突然说再见……"
+    },
+    "rick2/text/29": {
+        "en": "Never gonna tell a lie and hurt you...",
+        "zh": "撒谎骗你这种事，我更干不出来……"
+    },
+    "rick2/text/30": {
+        "en": "Never gonna give, never gonna give...",
+        "zh": "不放弃，绝不放弃……"
+    },
+    "rick2/text/31": {
+        "en": "(Give you up)",
+        "zh": "（不放弃你）"
+    },
+    "rick2/text/32": {
+        "en": "(Ooh) Never gonna give, never gonna give...",
+        "zh": "（哦哦）不放弃，绝不放弃……"
+    },
+    "rick2/text/33": {
+        "en": "(Give you up)",
+        "zh": "（不放弃你）"
+    },
+    "rick2/text/34": {
+        "en": "We've known each other for so long...",
+        "zh": "咱俩都认识这么久了……"
+    },
+    "rick2/text/35": {
+        "en": "Your heart's been aching but you're too shy to say it...",
+        "zh": "你心里有话，就是不好意思开口……"
+    },
+    "rick2/text/36": {
+        "en": "Inside we both know what's been going on...",
+        "zh": "其实咱们心里都清楚……"
+    },
+    "priest/name": {
+        "name": "Priest"
+    },
+    "guard/name": {
+        "name": "Guard"
+    },
+    "guard/text/0": {
+        "en": "We're seriously busy at the moment.",
+        "zh": "我们现在真的很忙。"
+    },
+    "guard2/name": {
+        "name": "Royal Guard"
+    },
+    "guard2/text/0": {
+        "en": "Any form of defiance will be met with death.",
+        "zh": "任何形式的反抗，下场都是死。"
+    },
+    "scientist/name": {
+        "name": "Scientist"
+    },
+    "madscientist/name": {
+        "name": "Mad Scientisto"
+    },
+    "desertnpc/name": {
+        "name": "Billey"
+    },
+    "lavanpc/name": {
+        "name": "Dying Soldier"
+    },
+    "lavanpc/text/0": {
+        "en": "Thank you for all your help. I will perish in your absence.",
+        "zh": "谢谢你的帮助。你不在的时候，我会慢慢死去。"
+    },
+    "boxingman/name": {
+        "name": "Bike Lyson"
+    },
+    "boxingman/text/0": {
+        "en": "Woosh.",
+        "zh": "嗖。"
+    },
+    "vampire/name": {
+        "name": "Vampire"
+    },
+    "doctor/name": {
+        "name": "Doctor"
+    },
+    "doctor/text/0": {
+        "en": "I'm a doctor, not a magician.",
+        "zh": "我是医生，不是魔法师。"
+    },
+    "oddeyecat/name": {
+        "name": "Odd-Eyed Cat"
+    },
+    "sorcerer/name": {
+        "name": "Sorcerer"
+    },
+    "coder/name": {
+        "name": "Programmer"
+    },
+    "coder/text/0": {
+        "en": "Well well, hello there. Seems you managed to esca- I mean,",
+        "zh": "哎哟，你好。看来你成功逃出——我是说，"
+    },
+    "coder/text/1": {
+        "en": "find your way out of that tutorial.",
+        "zh": "从那个新手教程里找到了出路。"
+    },
+    "coder/text/2": {
+        "en": "Listen, your first task should be to discover the world around you.",
+        "zh": "听着，你的第一件事应该是去看看周围的世界。"
+    },
+    "coder/text/3": {
+        "en": "Why don't you go talk to the villagers for starters?",
+        "zh": "不如先去跟村民们聊聊？"
+    },
+    "coder/text/4": {
+        "en": "After that, maybe we can look into getting you some tasks to do.",
+        "zh": "之后嘛，也许可以给你找点活干。"
+    },
+    "villager/name": {
+        "name": "Villager"
+    },
+    "villager/text/0": {
+        "en": "Howdy!",
+        "zh": "嗨！"
+    },
+    "villager2/name": {
+        "name": "Villager"
+    },
+    "villager2/text/0": {
+        "en": "Howdy!",
+        "zh": "嗨！"
+    },
+    "villager3/name": {
+        "name": "Villager"
+    },
+    "villager3/text/0": {
+        "en": "Howdy!",
+        "zh": "嗨！"
+    },
+    "villager4/name": {
+        "name": "Villager"
+    },
+    "villager4/text/0": {
+        "en": "Howdy!",
+        "zh": "嗨！"
+    },
+    "octocat/name": {
+        "name": "Octocat"
+    },
+    "octocat/text/0": {
+        "en": "Hey there!",
+        "zh": "嘿，你好！"
+    },
+    "octocat/text/1": {
+        "en": "I am the Octocat, the programmer and I",
+        "zh": "我是章鱼猫，我和程序员"
+    },
+    "octocat/text/2": {
+        "en": "are very well acquainted.",
+        "zh": "可是老熟人了。"
+    },
+    "octocat/text/3": {
+        "en": "In case you did not know, Kaetram is completely open-source.",
+        "zh": "也许你还不知道，Kaetram 是完全开源的。"
+    },
+    "octocat/text/4": {
+        "en": "You can <a target=\"_blank\" href=\"https://github.com/Kaetram/Kaetram-Open\">check out the source on GitHub!</a>",
+        "zh": "你可以<a target=\"_blank\" href=\"https://github.com/Kaetram/Kaetram-Open\">到 GitHub 上看源代码！</a>"
+    },
+    "soldier/name": {
+        "name": "Soldier"
+    },
+    "fisherman/name": {
+        "name": "Fisherman"
+    },
+    "octopus/name": {
+        "name": "Octopus"
+    },
+    "mermaidnpc/name": {
+        "name": "Mermaid"
+    },
+    "sponge/name": {
+        "name": "Sponge"
+    },
+    "fairynpc/name": {
+        "name": "Fairy"
+    },
+    "shepherdboy/name": {
+        "name": "Shepherd Boy"
+    },
+    "zombiegf/name": {
+        "name": "Zombie Girlfriend"
+    },
+    "pirategirlnpc/name": {
+        "name": "Pirate Girl"
+    },
+    "pirategirlnpc/text/0": {
+        "en": "Hi",
+        "zh": "嗨"
+    },
+    "bluebikinigirlnpc/name": {
+        "name": "Pretzel"
+    },
+    "redbikinigirlnpc/name": {
+        "name": "Flaris"
+    },
+    "iamverycoldnpc/name": {
+        "name": "Babushka"
+    },
+    "iceelfnpc/name": {
+        "name": "Ice Elf"
+    },
+    "elfnpc/name": {
+        "name": "Elf"
+    },
+    "snowshepherdboy/name": {
+        "name": "Sherpa"
+    },
+    "snowshepherdboy/text/0": {
+        "en": "Hello dear adventurer!",
+        "zh": "你好呀，亲爱的冒险者！"
+    },
+    "snowshepherdboy/text/1": {
+        "en": "Hope you're enjoying the beautiful sights!",
+        "zh": "希望你喜欢这里的美景！"
+    },
+    "angelnpc/name": {
+        "name": "Angel"
+    },
+    "momangelnpc/name": {
+        "name": "Archangel"
+    },
+    "superiorangelnpc/name": {
+        "name": "Mentor"
+    },
+    "firstsonangelnpc/name": {
+        "name": "Angel"
+    },
+    "secondsonangelnpc/name": {
+        "name": "Superior Angel"
+    },
+    "mojojojonpc/name": {
+        "name": "Monky"
+    },
+    "ancientmanumentnpc/name": {
+        "name": "Ancient Monument"
+    },
+    "vendingmachine/name": {
+        "name": "Enchantment Vendor"
+    },
+    "redstoremannpc/name": {
+        "name": "Banker"
+    },
+    "purplestoremannpc/name": {
+        "name": "Kosmetics Vendor"
+    },
+    "bluestoremannpc/name": {
+        "name": "Clerk"
+    },
+    "royalguard/name": {
+        "name": "Royal Guard"
+    },
+    "royalguard/text/0": {
+        "en": "There shall be no trespassing!",
+        "zh": "闲人免进！"
+    },
+    "royalguard2/name": {
+        "name": "Royal Guard"
+    },
+    "royalguard2/text/0": {
+        "en": "There shall be no trespassing!",
+        "zh": "闲人免进！"
+    },
+    "royalguard3/name": {
+        "name": "Royal Guard"
+    },
+    "royalguard3/text/0": {
+        "en": "There shall be no trespassing!",
+        "zh": "闲人免进！"
+    },
+    "picklenpc/name": {
+        "name": "Sea Cucumber"
+    },
+    "guildnpc/name": {
+        "name": "Guild Master"
+    },
+    "santaelfnpc/name": {
+        "name": "Santa's Helper"
+    },
+    "santaelfnpc/text/0": {
+        "en": "What do you want? I'm busy being overworked.",
+        "zh": "你想干嘛？我正忙着加班呢。"
+    },
+    "oldlady/name": {
+        "name": "Old Lady"
+    },
+    "oldlady/text/0": {
+        "en": "Hello there dear adventurer!",
+        "zh": "你好呀，亲爱的冒险者！"
+    },
+    "oldlady/text/1": {
+        "en": "Make sure you're careful on your adventures.",
+        "zh": "冒险路上千万要小心。"
+    },
+    "oldlady2/name": {
+        "name": "Old Lady"
+    },
+    "ratnpc/name": {
+        "name": "npcs:Rat"
+    },
+    "ratnpc/text/0": {
+        "en": "Squeak!",
+        "zh": "吱吱！"
+    },
+    "blacksmith/name": {
+        "name": "Blacksmith"
+    },
+    "blacksmith/text/0": {
+        "en": "Hi!",
+        "zh": "嗨！"
+    },
+    "blacksmith2/name": {
+        "name": "Blacksmith"
+    },
+    "blacksmith2/text/0": {
+        "en": "Hi!",
+        "zh": "嗨！"
+    },
+    "herbalist/name": {
+        "name": "Herby Mc. Herb"
+    },
+    "herbalist/text/0": {
+        "en": "Hi!",
+        "zh": "嗨！"
+    },
+    "rickgf/name": {
+        "name": "Lena"
+    },
+    "rickgf/text/0": {
+        "en": "Oh, it's been so long since I've seen another soul.",
+        "zh": "哦，我好久没见到活人了。"
+    },
+    "rickgf/text/1": {
+        "en": "Have you seen my love, Rick?",
+        "zh": "你见过我的爱人{Rick}吗？"
+    }
+}

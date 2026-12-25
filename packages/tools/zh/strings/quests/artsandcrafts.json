@@ -1,0 +1,85 @@
+{
+    "name": {
+        "name": "Arts and Crafts"
+    },
+    "description": {
+        "en": "Help the old lady on the great mountai with her crafts.|The old lady on the great mountain is very cold and needs a brave adventurer to run errands for her. In exchange you will be taught how to start crafting items.",
+        "zh": "帮大山上的老奶奶做手工。|大山上的老奶奶冻得不行，需要一位勇敢的冒险者替她跑腿。作为交换，她会教你怎么制作物品。"
+    },
+    "rewards/0": {
+        "en": "Access to crafting benches",
+        "zh": "解锁制作台"
+    },
+    "stages/0/text/0": {
+        "en": "Hello there young one...",
+        "zh": "你好呀，年轻人……"
+    },
+    "stages/0/text/1": {
+        "en": "Would you be interested in learning how to craft things?",
+        "zh": "想不想学怎么做东西？"
+    },
+    "stages/0/text/2": {
+        "en": "I can teach you, but you'll need to bring me some materials first.",
+        "zh": "我可以教你，不过你得先给我带点材料来。"
+    },
+    "stages/0/text/3": {
+        "en": "I'm gonna teach you how to make pendants.",
+        "zh": "我来教你怎么做项链。"
+    },
+    "stages/0/text/4": {
+        "en": "First bring me some string, you can craft it by finding blue lilies.",
+        "zh": "先给我带点细绳来，找到蓝百合就能做。"
+    },
+    "stages/0/text/5": {
+        "en": "Secondly I will need some beryl, you can find it in various caves.",
+        "zh": "再来还需要绿柱石，很多洞穴里都有。"
+    },
+    "stages/0/text/6": {
+        "en": "You can use the crafting table to make a Beryl Pendant.",
+        "zh": "用制作台就能做出一条绿柱石项链。"
+    },
+    "stages/0/completedText/0": {
+        "en": "Bring me some string and some beryl gemstone and use it to make a pendant.",
+        "zh": "带上细绳和绿柱石，用它们做一条项链。"
+    },
+    "stages/1/hasItemText/0": {
+        "en": "Wonderful, now you can use crafting in combination with other skills",
+        "zh": "真棒，现在你可以把制作和其他技能结合起来，"
+    },
+    "stages/1/hasItemText/1": {
+        "en": "to create more complex items. Fletch a small bowl and bring it to me.",
+        "zh": "做更复杂的东西了。削一只小碗给我带来。"
+    },
+    "stages/1/completedText/0": {
+        "en": "Fletch me a small bowl and bring it to me.",
+        "zh": "给我削一只小碗带过来。"
+    },
+    "stages/2/hasItemText/0": {
+        "en": "Perfect, I'm gonna take that bowl just to annoy you. Go make another",
+        "zh": "完美，这碗我收走了，就是想气气你。再去做一只，"
+    },
+    "stages/2/hasItemText/1": {
+        "en": "one and use this tomato to make a stew using the cauldron.",
+        "zh": "然后用这个番茄在大锅里炖一锅菜。"
+    },
+    "stages/2/hasItemText/2": {
+        "en": "You may need to go find the rest of the ingredients, I'm getting old.",
+        "zh": "其余的食材你得自己去找，我年纪大啦。"
+    },
+    "stages/2/completedText/0": {
+        "en": "Try making a stew using a bowl, a tomato, and the cauldron.",
+        "zh": "试着用碗、番茄和大锅做一份炖菜。"
+    },
+    "stages/3/hasItemText/0": {
+        "en": "Wonderful, see, you're getting the hang of it.",
+        "zh": "真棒，你看，你越来越上手了。"
+    },
+    "stages/3/popup/title": {
+        "en": "Quest completed!",
+        "zh": "任务完成！"
+    },
+    "stages/3/popup/text": {
+        "en": "@green@You have just finished @crimson@Arts and Craft@green@ quest.",
+        "zh": "@green@你完成了任务@crimson@{Arts and Crafts}@green@。"
+    }
+}

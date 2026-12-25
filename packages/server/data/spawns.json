@@ -1,6 +1,6 @@
 {
     "259-435": {
-        "name": "Ancient Wizard",
+        "name": "远古巫师",
         "roaming": true,
         "miniboss": true,
         "hitPoints": 250,
@@ -10,7 +10,7 @@
     },
 
     "320-455": {
-        "name": "Hermit Crab Warrior",
+        "name": "寄居蟹战士",
         "drops": [
             {
                 "key": "flask",
@@ -40,7 +40,7 @@
     },
 
     "293-729": {
-        "name": "Water Guardian",
+        "name": "水之守护者",
         "drops": [
             {
                 "key": "ring1",
@@ -54,7 +54,7 @@
     },
 
     "387-740": {
-        "name": "Ogre Guardian",
+        "name": "食人魔守护者",
         "miniboss": true,
         "level": 32,
         "hitPoints": 650,
@@ -65,7 +65,7 @@
     },
 
     "271-731": {
-        "name": "Mimic",
+        "name": "宝箱怪",
         "achievement": "notwhatitseems",
         "drops": [
             {
@@ -96,7 +96,7 @@
     },
 
     "507-828": {
-        "name": "Mimic",
+        "name": "宝箱怪",
         "achievement": "treadcarefully",
         "drops": [
             {
@@ -127,7 +127,7 @@
     },
 
     "324-252": {
-        "name": "Mimic",
+        "name": "宝箱怪",
         "achievement": "notwhatitseems",
         "hitPoints": 1500,
         "level": 30,
@@ -161,7 +161,7 @@
     },
 
     "556-821": {
-        "name": "Mimic",
+        "name": "宝箱怪",
         "achievement": "notwhatitseems",
         "hitPoints": 2200,
         "level": 84,
@@ -187,7 +187,7 @@
     },
 
     "951-707": {
-        "name": "Mimic",
+        "name": "宝箱怪",
         "achievement": "notwhatitseems",
         "hitPoints": 2200,
         "level": 84,
@@ -209,7 +209,7 @@
     },
 
     "773-767": {
-        "name": "Mimic",
+        "name": "宝箱怪",
         "achievement": "notwhatitseems",
         "hitPoints": 2200,
         "level": 84,
@@ -231,7 +231,7 @@
     },
 
     "802-651": {
-        "name": "Mimic",
+        "name": "宝箱怪",
         "achievement": "notwhatitseems",
         "hitPoints": 1300,
         "level": 62,
@@ -253,44 +253,44 @@
     },
 
     "264-127": {
-        "name": "Old Ogre",
+        "name": "老食人魔",
         "miniboss": true
     },
 
     "355-247": {
-        "name": "Ice Guardian",
+        "name": "冰之守护者",
         "miniboss": true,
         "defenseLevel": 15,
         "level": 35
     },
 
     "356-252": {
-        "name": "Ice Guardian",
+        "name": "冰之守护者",
         "miniboss": true,
         "defenseLevel": 15,
         "level": 35
     },
 
     "398-135": {
-        "name": "Vulture",
+        "name": "秃鹫",
         "achievement": "vulture"
     },
 
     "334-144": {
-        "name": "Iron Ogre",
+        "name": "钢铁食人魔",
         "miniboss": true,
         "level": 25,
         "achievement": "pathofdeath"
     },
 
     "149-402": {
-        "name": "Baby Sea Dragon",
+        "name": "小海龙",
         "miniboss": true,
         "achievement": "babyseadragon"
     },
 
     "808-813": {
-        "name": "Ice Knight",
+        "name": "冰霜骑士",
         "miniboss": true,
         "level": 62,
         "drops": [
@@ -306,20 +306,20 @@
     },
 
     "880-772": {
-        "name": "Golden Golem",
+        "name": "黄金魔像",
         "miniboss": true,
         "achievement": "goldengolem"
     },
 
     "865-753": {
-        "name": "Big Baby Spooder",
+        "name": "大号小蛛蛛",
         "miniboss": true,
         "achievement": "webdeveloper",
         "level": 45
     },
 
     "676-851": {
-        "name": "Mermaid",
+        "name": "美人鱼",
         "miniboss": true,
         "achievement": "mermaidguard",
         "defenseLevel": 28,
@@ -327,7 +327,7 @@
     },
 
     "1112-778": {
-        "name": "Dark Wolf",
+        "name": "黑狼",
         "miniboss": true,
         "achievement": "roadtohell",
         "hitPoints": 1050,

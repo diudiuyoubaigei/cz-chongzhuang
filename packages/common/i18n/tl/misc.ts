@@ -39,7 +39,7 @@ export default {
     MINIMUM_PLAYERS_MINIGAME:
         'Dapat merong at least {{minimum}} na players upang makapag laro sa mini-game na ito.',
     NEED_COMBAT: 'Dapat ay nasa laban ka upang magamit ang abilidad na ito',
-    NEED_WAIT_ABILIY:
+    NEED_WAIT_ABILITY:
         'Kailangan mo mag hintay ng {{duration}} segundo bago gamitin ang abilidad na ito.',
     NO_IDEA: 'Di ko alam kung ano ito.',
     NO_ARROWS: 'Kailangan mo ng arrow para makapag tira.',

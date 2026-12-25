@@ -45,7 +45,7 @@ export default {
     MINIMUM_PLAYERS_MINIGAME:
         'Es müssen mindestens {{minimum}} Spieler anwesend sein, um dieses Minispiel zu starten.',
     NEED_COMBAT: 'Du musst im Kampf sein, um diese Fähigkeit zu nutzen.',
-    NEED_WAIT_ABILIY:
+    NEED_WAIT_ABILITY:
         'Du musst {{duration}} Sekunden warten, bevor du diese Fähigkeit erneut einsetzen kannst.',
     NO_IDEA: 'Ich habe keine Ahnung, was das ist.',
     NO_ARROWS: 'Du hast keine Pfeile zum Schießen.',

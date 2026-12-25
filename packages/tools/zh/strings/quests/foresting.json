@@ -1,0 +1,81 @@
+{
+    "name": {
+        "name": "Foresting"
+    },
+    "description": {
+        "en": "Help the forester with foresting stuff.|The forester needs your help with foresting-related things such as trees and axes and stuff like that. I don't know I'm just a quest description stop asking me questions.",
+        "zh": "帮{Forester}干点林子里的活。|{Forester}需要你帮忙处理林子里的事，树啊斧子啊之类的。我也不清楚，我只是一段任务说明，别问我了。"
+    },
+    "rewards/0": {
+        "en": "A Rusted Axe",
+        "zh": "一把生锈的斧头"
+    },
+    "rewards/1": {
+        "en": "Access to Forester's store",
+        "zh": "解锁{Forester}的商店"
+    },
+    "stages/0/text/0": {
+        "en": "Greetings dear adventurer!",
+        "zh": "你好呀，亲爱的冒险者！"
+    },
+    "stages/0/text/1": {
+        "en": "Please, you must help me.",
+        "zh": "拜托，你一定要帮帮我。"
+    },
+    "stages/0/text/2": {
+        "en": "I simply cannot take it much longer, I've been",
+        "zh": "我真的撑不下去了，"
+    },
+    "stages/0/text/3": {
+        "en": "cutting trees for the past few days.",
+        "zh": "这几天我一直在砍树。"
+    },
+    "stages/0/text/4": {
+        "en": "I'm rather exhausted, would you be so kind as",
+        "zh": "我累坏了，你能不能好心"
+    },
+    "stages/0/text/5": {
+        "en": "to bring me 10 logs?",
+        "zh": "给我带 10 根原木来？"
+    },
+    "stages/0/completedText/0": {
+        "en": "Please adventurer, bring me 10 logs.",
+        "zh": "拜托了冒险者，给我带 10 根原木。"
+    },
+    "stages/0/completedText/1": {
+        "en": "That's all I ask from you!",
+        "zh": "我就这一个请求！"
+    },
+    "stages/1/hasItemText/0": {
+        "en": "Oh my, dear adventurer",
+        "zh": "哎呀，亲爱的冒险者，"
+    },
+    "stages/1/hasItemText/1": {
+        "en": "These logs seem to have too many imperfections in them",
+        "zh": "这些原木的瑕疵好像太多了。"
+    },
+    "stages/1/hasItemText/2": {
+        "en": "Would you be so kind as to bring me another 10?",
+        "zh": "你能不能再给我带 10 根来？"
+    },
+    "stages/1/completedText/0": {
+        "en": "Please adventurer, I beg of you, just 10 more logs.",
+        "zh": "拜托了冒险者，求求你，再来 10 根就好。"
+    },
+    "stages/2/hasItemText/0": {
+        "en": "Ah yes, you see, these logs are suitable for my needs.",
+        "zh": "对对，你看，这些原木就合用了。"
+    },
+    "stages/2/hasItemText/1": {
+        "en": "Thank you so much dear adventurer. Please take this reward!",
+        "zh": "太感谢你了，亲爱的冒险者。请收下这份奖励！"
+    },
+    "stages/2/popup/title": {
+        "en": "Quest completed!",
+        "zh": "任务完成！"
+    },
+    "stages/2/popup/text": {
+        "en": "@green@You have just finished @crimson@Foresting@green@ quest. You have received a @crimson@Rusted Axe@green@!",
+        "zh": "@green@你完成了任务@crimson@{Foresting}@green@，获得了@crimson@生锈的斧头@green@！"
+    }
+}

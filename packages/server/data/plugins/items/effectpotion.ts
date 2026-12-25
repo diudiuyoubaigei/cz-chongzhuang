@@ -8,6 +8,13 @@ export default class EffectPotion implements Plugin {
     private effect = '';
     private duration = 60_000;
 
+    // Names of the effects as displayed to the player.
+    private names: { [effect: string]: string } = {
+        accuracy: '精准',
+        defense: '防御',
+        strength: '力量'
+    };
+
     public constructor(data: ItemData) {
         this.effect = data.effect || this.effect;
         this.duration = data.duration || this.duration;
@@ -15,12 +22,20 @@ export default class EffectPotion implements Plugin {
 
     public onUse(player: Player): boolean {
         player.status.addWithTimeout(this.getEffect(), this.duration, () => {
-            player.notify(`The effect of the ${this.effect} potion has worn off.`);
+            player.notify(`${this.getName()}药水的效果消退了。`);
         });
 
-        player.notify(`You drink the ${this.effect} potion.`);
+        player.notify(`你喝下了${this.getName()}药水。`);
 
         return true;
+    }
+
+    /**
+     * @returns The name of the effect as displayed to the player.
+     */
+
+    private getName(): string {
+        return this.names[this.effect] || this.effect;
     }
 
     /**

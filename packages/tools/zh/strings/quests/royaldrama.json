@@ -1,0 +1,101 @@
+{
+    "name": {
+        "name": "Royal Drama"
+    },
+    "description": {
+        "en": "The king of Kaetram is in need of your help.|The king of Kaetram is missing and no one knows about his whereabouts. Perhaps you should go speak to the guards and see what they might not know about him.",
+        "zh": "{Kaetram}的国王需要你的帮助。|{Kaetram}的国王失踪了，没人知道他在哪儿。也许你该去找卫兵聊聊，看看有什么是他们也不知道的。"
+    },
+    "rewards/0": {
+        "en": "Access to the castle",
+        "zh": "获准进入城堡"
+    },
+    "stages/0/text/0": {
+        "en": "Sir, please, you must help us.",
+        "zh": "先生，拜托，你一定要帮帮我们。"
+    },
+    "stages/0/text/1": {
+        "en": "We were moving the king around to this new and improved castle",
+        "zh": "我们正护送国王搬去这座全新改良版城堡，"
+    },
+    "stages/0/text/2": {
+        "en": "and then we lost him.",
+        "zh": "结果把他弄丢了。"
+    },
+    "stages/0/text/3": {
+        "en": "We were walking over the local sewers",
+        "zh": "我们当时正从本地的下水道上面走过，"
+    },
+    "stages/0/text/4": {
+        "en": "and I think he may have fallen off into the sewers.",
+        "zh": "我想他可能掉进下水道里了。"
+    },
+    "stages/0/text/5": {
+        "en": "We didn't notice until we got here, honest to god!",
+        "zh": "到了这儿我们才发现，对天发誓！"
+    },
+    "stages/0/text/6": {
+        "en": "You should try searching the sewers and see if you can find any clues.",
+        "zh": "你去下水道找找看，说不定有线索。"
+    },
+    "stages/0/completedText/0": {
+        "en": "Please, you must help us find the king.",
+        "zh": "拜托，你一定要帮我们找到国王。"
+    },
+    "stages/0/completedText/1": {
+        "en": "Look into the sewers and see if you can find any clues.",
+        "zh": "去下水道看看，找找有没有线索。"
+    },
+    "stages/1/text/0": {
+        "en": "No please don't hit me.",
+        "zh": "别，求你别打我。"
+    },
+    "stages/1/text/1": {
+        "en": "Listen I'll tell you everything I know about the king.",
+        "zh": "听着，关于国王我知道的全告诉你。"
+    },
+    "stages/1/text/2": {
+        "en": "I saw him fall into the sewers, and he went into one of these pipes.",
+        "zh": "我看见他掉进下水道，然后钻进了其中一根管道。"
+    },
+    "stages/1/text/3": {
+        "en": "I know there should be a way to get deeper into the sewers from here.",
+        "zh": "我知道从这儿应该有路能通到下水道更深处。"
+    },
+    "stages/1/text/4": {
+        "en": "That's all I know I swear!",
+        "zh": "我就知道这么多，我发誓！"
+    },
+    "stages/1/completedText/0": {
+        "en": "I'm telling you everything I know about the king!",
+        "zh": "国王的事我知道的全告诉你了！"
+    },
+    "stages/1/completedText/1": {
+        "en": "Just look deeper into the sewer.",
+        "zh": "往下水道更深处找找就行。"
+    },
+    "stages/2/text/0": {
+        "en": "Oh dear adventurer, thank you so much for finding me.",
+        "zh": "哦，亲爱的冒险者，太感谢你找到我了。"
+    },
+    "stages/2/text/1": {
+        "en": "Those filthy guards threw me in the sewers and didn't look back.",
+        "zh": "那些肮脏的卫兵把我扔进下水道，头也不回地走了。"
+    },
+    "stages/2/text/2": {
+        "en": "I will reward you greatly for your help.",
+        "zh": "你帮了我，我会重重赏你。"
+    },
+    "stages/2/text/3": {
+        "en": "Now I have to go back to the castle and get my affairs in order.",
+        "zh": "现在我得回城堡，把事情好好处理一下。"
+    },
+    "stages/2/popup/title": {
+        "en": "Quest completed!",
+        "zh": "任务完成！"
+    },
+    "stages/2/popup/text": {
+        "en": "@green@You have just finished @crimson@Royal Drama@green@. You have gained 10000 gold!",
+        "zh": "@green@你完成了任务@crimson@{Royal Drama}@green@，获得了 10000 金币！"
+    }
+}

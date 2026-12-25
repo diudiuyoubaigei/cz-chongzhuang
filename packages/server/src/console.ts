@@ -108,7 +108,7 @@ export default class Console {
                     player.sync();
 
                     log.info(
-                        `${player.username} is now a ${command === 'setadmin' ? 'admin' : 'mod'}!`
+                        `${player.username} 已成为${command === 'setadmin' ? '管理员' : '版主'}！`
                     );
 
                     break;
@@ -126,7 +126,7 @@ export default class Console {
 
                     player.setRank();
 
-                    player.notify(`Your ranks have been stripped from you.`);
+                    player.notify(`你的头衔已被取消。`);
 
                     player.sync();
 

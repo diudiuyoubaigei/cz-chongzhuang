@@ -1,0 +1,133 @@
+{
+    "name": {
+        "name": "Evil Santa"
+    },
+    "description": {
+        "en": "The young sherpa on the mountain needs your help!|Okay so here's what's happening. You know how Santa is supposed to be nice and bring you presents? Well this one throws them in your face, so he must be stopped before he goes on one of his yearly rampages again!",
+        "zh": "山上的年轻向导需要你的帮助！|事情是这样的。你知道{Santa}应该是个好人，会给你送礼物吧？可这一位是把礼物往你脸上砸，所以得在他又一次年度大暴走之前拦住他！"
+    },
+    "rewards/0": {
+        "en": "Access to the ice world!",
+        "zh": "获准进入{Ice World}！"
+    },
+    "stages/0/text/0": {
+        "en": "Oh dear adventurer, I'm so glad you're here!",
+        "zh": "哦，亲爱的冒险者，你来了真是太好了！"
+    },
+    "stages/0/text/1": {
+        "en": "I have discovered something sinister.",
+        "zh": "我发现了一件很邪恶的事。"
+    },
+    "stages/0/text/2": {
+        "en": "You see, I came up here looking for Santa.",
+        "zh": "是这样，我上山来找{Santa}。"
+    },
+    "stages/0/text/3": {
+        "en": "But while I was looking through his factory",
+        "zh": "可当我在他的工厂里到处看的时候，"
+    },
+    "stages/0/text/4": {
+        "en": "I've stumbled upon his evil plan to take over the world!",
+        "zh": "我撞见了他征服世界的邪恶计划！"
+    },
+    "stages/0/text/5": {
+        "en": "Please, you must help me defeat him.",
+        "zh": "拜托，你一定要帮我打败他。"
+    },
+    "stages/0/text/6": {
+        "en": "In exchange I will show you how to get to the hidden ice world.",
+        "zh": "作为交换，我会告诉你怎么去隐藏的{Ice World}。"
+    },
+    "stages/0/completedText/0": {
+        "en": "Please start by exploring the factory on the northern side of the mountain.",
+        "zh": "请先去山北边的工厂探查一下。"
+    },
+    "stages/0/completedText/1": {
+        "en": "Come back to me when you have found any information.",
+        "zh": "有了消息就回来找我。"
+    },
+    "stages/1/text/0": {
+        "en": "Welcome to Santa's sweatshop, how may I help you?",
+        "zh": "欢迎来到{Santa}的血汗工厂，有什么可以帮您？"
+    },
+    "stages/1/text/1": {
+        "en": "Oh, an adventurer! Please, you must try to help me!",
+        "zh": "哦，是冒险者！拜托，你一定要帮帮我！"
+    },
+    "stages/1/text/2": {
+        "en": "The other 50 of you died trying to take on Santa!",
+        "zh": "在你之前有 50 个人想挑战{Santa}，都死了！"
+    },
+    "stages/1/text/3": {
+        "en": "It's not worth it man, oh geez, just please, help me!",
+        "zh": "不值得啊兄弟，天哪，拜托，帮帮我！"
+    },
+    "stages/1/text/4": {
+        "en": "No, please, don't try to fight Santa, he's too strong!",
+        "zh": "不，拜托，别去打{Santa}，他太强了！"
+    },
+    "stages/1/text/5": {
+        "en": "But if you really insist you must first obtain a key...",
+        "zh": "不过要是你非去不可，得先弄到一把钥匙……"
+    },
+    "stages/1/completedText/0": {
+        "en": "If you really feel you can take him on, the only way",
+        "zh": "要是你真觉得打得过他，唯一的办法"
+    },
+    "stages/1/completedText/1": {
+        "en": "is by obtaining the magical key that lets you in his chamber.",
+        "zh": "就是弄到那把能进他房间的魔法钥匙。"
+    },
+    "stages/2/text/0": {
+        "en": "You have some information don't you?",
+        "zh": "你打听到消息了，对吧？"
+    },
+    "stages/2/text/1": {
+        "en": "I see, you need a magical key to get into Santa's room.",
+        "zh": "原来如此，进{Santa}的房间需要一把魔法钥匙。"
+    },
+    "stages/2/text/2": {
+        "en": "I know the elves hold the key, but it's a hit or miss",
+        "zh": "我知道精灵们身上有钥匙，不过能不能"
+    },
+    "stages/2/text/3": {
+        "en": "if you'll be able to get one out of them. I guess you can try.",
+        "zh": "从他们那儿弄到，全看运气。你可以试试。"
+    },
+    "stages/2/text/4": {
+        "en": "However I think there is a less dangerous way to get the key.",
+        "zh": "不过我觉得还有个没那么危险的办法。"
+    },
+    "stages/2/text/5": {
+        "en": "Perhaps it's worth checking out the underground factory?",
+        "zh": "也许可以去地下工厂看看？"
+    },
+    "stages/2/completedText/0": {
+        "en": "Try finding a key in the underground factory.",
+        "zh": "去地下工厂找找钥匙吧。"
+    },
+    "stages/2/completedText/1": {
+        "en": "If you manage, defeat the evil Santa and save the world!",
+        "zh": "要是成功了，就打败{Evil Santa}，拯救世界！"
+    },
+    "stages/4/text/0": {
+        "en": "Congratulations, you did it!",
+        "zh": "恭喜，你做到了！"
+    },
+    "stages/4/text/1": {
+        "en": "I will make sure to tell everyone about your heroic deeds.",
+        "zh": "我一定会把你的英勇事迹告诉所有人。"
+    },
+    "stages/4/text/2": {
+        "en": "I will open up a path for you to the ice world.",
+        "zh": "我这就为你打开通往{Ice World}的路。"
+    },
+    "stages/4/popup/title": {
+        "en": "Quest completed!",
+        "zh": "任务完成！"
+    },
+    "stages/4/popup/text": {
+        "en": "@green@You have just finished @crimson@Evil Santa@green@ quest. You can now access the @crimson@Ice World@green@",
+        "zh": "@green@你完成了任务@crimson@{Evil Santa}@green@，现在可以进入@crimson@{Ice World}@green@了。"
+    }
+}

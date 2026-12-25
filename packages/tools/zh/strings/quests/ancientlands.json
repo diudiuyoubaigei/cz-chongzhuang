@@ -1,0 +1,77 @@
+{
+    "name": {
+        "name": "Ancient Lands"
+    },
+    "description": {
+        "en": "Discover the lands that lie beyond the great mountains.|A very spooky monument lies hidden in a peculiar icy place. You can find it by exploring the caves in the swamp lands. They may or may not be guarded by some ice golems or something, but you didn't hear that from me, I wouldn't possibly want to spoil anything for you.",
+        "zh": "去探索崇山峻岭之外的土地。|一座阴森的石碑藏在一个奇怪的冰封之地，到沼泽一带的洞穴里找找就能发现它。那里也许有冰魔像之类的守着，也许没有，不过这可不是我说的，我才不想给你剧透。"
+    },
+    "rewards/0": {
+        "en": "Snow potion",
+        "zh": "抗寒药水"
+    },
+    "rewards/1": {
+        "en": "Access to the mountains beyond",
+        "zh": "通往群山之外的道路"
+    },
+    "stages/0/text/0": {
+        "en": "You seek to venture further east to the great beyond?",
+        "zh": "你想继续向东，去往那遥远的彼方？"
+    },
+    "stages/0/text/1": {
+        "en": "Adventurer, I recognize your past experience",
+        "zh": "冒险者，我认得你过去的经历。"
+    },
+    "stages/0/text/2": {
+        "en": "I was there when you first arrived in this land.",
+        "zh": "你初到这片土地时，我就在场。"
+    },
+    "stages/0/text/3": {
+        "en": "Should you know of the perils, I may not hold you back.",
+        "zh": "既然你明白其中的凶险，我便不拦你。"
+    },
+    "stages/0/text/4": {
+        "en": "But you must first complete a task to unlock the path.",
+        "zh": "但你必须先完成一项任务，才能打开道路。"
+    },
+    "stages/0/text/5": {
+        "en": "South of here lies a great maze, dark, cold, and full of perils.",
+        "zh": "南边有一座大迷宫，黑暗、寒冷、危机四伏。"
+    },
+    "stages/0/text/6": {
+        "en": "You must bring back the ancient ice sword lost within.",
+        "zh": "你必须带回遗失在里面的远古冰剑。"
+    },
+    "stages/0/text/7": {
+        "en": "In exchange, I will grant you access to the ancient lands.",
+        "zh": "作为交换，我准许你前往{Ancient Lands}。"
+    },
+    "stages/0/text/8": {
+        "en": "As well as knowledge of the snow potions, necessary for your survival beyond.",
+        "zh": "还会教你抗寒药水的知识，没有它你在那边活不下去。"
+    },
+    "stages/0/completedText/0": {
+        "en": "Find the ancient ice sword!",
+        "zh": "找到远古冰剑！"
+    },
+    "stages/1/hasItemText/0": {
+        "en": "You have returned with the ancient ice sword?",
+        "zh": "你带着远古冰剑回来了？"
+    },
+    "stages/1/hasItemText/1": {
+        "en": "I see, you have proven yourself worthy.",
+        "zh": "看来，你已经证明了自己。"
+    },
+    "stages/1/hasItemText/2": {
+        "en": "Take this knowledge of the snow potions, and the path shall be yours.",
+        "zh": "收下抗寒药水的知识吧，这条路归你了。"
+    },
+    "stages/1/popup/title": {
+        "en": "Quest completed!",
+        "zh": "任务完成！"
+    },
+    "stages/1/popup/text": {
+        "en": "@green@You have just finished @crimson@Ancient Lands@green@ quest. You have received a @crimson@Snow Potion@green@!",
+        "zh": "@green@你完成了任务@crimson@{Ancient Lands}@green@，获得@crimson@抗寒药水@green@！"
+    }
+}

@@ -120,7 +120,7 @@ export default class State extends Menu {
         this.petPickupButton.hidden = !this.player.hasPet;
 
         // Synchronize the player's general information
-        this.level.textContent = `Level ${this.player.level}`;
+        this.level.textContent = `${this.player.level} 级`;
         this.experience.textContent = `${this.player.getTotalExperience()}`;
 
         // Synchronize equipment data
@@ -218,51 +218,51 @@ export default class State extends Menu {
     private getTooltip(style: Modules.AttackStyle): string {
         switch (style) {
             case Modules.AttackStyle.Stab: {
-                return 'Stab (Accuracy EXP)';
+                return '刺击（精准经验）';
             }
 
             case Modules.AttackStyle.Slash: {
-                return 'Slash (Strength EXP)';
+                return '斩击（力量经验）';
             }
 
             case Modules.AttackStyle.Defensive: {
-                return 'Defensive (Defense EXP)';
+                return '防守（防御经验）';
             }
 
             case Modules.AttackStyle.Crush: {
-                return 'Crush (Accuracy + Strength EXP)';
+                return '钝击（精准 + 力量经验）';
             }
 
             case Modules.AttackStyle.Shared: {
-                return 'Shared (Accuracy + Strength + Defense EXP)';
+                return '均衡（精准 + 力量 + 防御经验）';
             }
 
             case Modules.AttackStyle.Hack: {
-                return 'Hack (Strength + Defense EXP)';
+                return '劈砍（力量 + 防御经验）';
             }
 
             case Modules.AttackStyle.Chop: {
-                return 'Chop (Accuracy + Defense EXP)';
+                return '砍劈（精准 + 防御经验）';
             }
 
             case Modules.AttackStyle.Accurate: {
-                return 'Accurate (Increased Accuracy)';
+                return '精确（提高精准）';
             }
 
             case Modules.AttackStyle.Fast: {
-                return 'Fast (Increased Speed)';
+                return '快速（提高速度）';
             }
 
             case Modules.AttackStyle.Focused: {
-                return 'Focused (Increased Damage)';
+                return '专注（提高伤害）';
             }
 
             case Modules.AttackStyle.LongRange: {
-                return 'Long Range';
+                return '远程';
             }
         }
 
-        return 'Create a bug report if you see this :)';
+        return '看到这行字请反馈问题 :)';
     }
 
     /**

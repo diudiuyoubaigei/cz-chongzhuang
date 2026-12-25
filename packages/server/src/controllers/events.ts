@@ -13,6 +13,14 @@ export default class Events {
 
     private events = ['double drops', '1.5x experience', 'lumberjacking', 'mining'];
 
+    // Names of the events as displayed to the player.
+    private names: { [event: string]: string } = {
+        'double drops': '双倍掉落',
+        '1.5x experience': '1.5 倍经验',
+        lumberjacking: '双倍伐木',
+        mining: '双倍采矿'
+    };
+
     // Store constants of the altered values.
     public doubleDropProbability = Modules.Constants.DROP_PROBABILITY / 2;
     public experiencePerHit = Modules.Constants.EXPERIENCE_PER_HIT * 1.5;
@@ -43,7 +51,7 @@ export default class Events {
         this.activeEvent = this.events[this.getWeekNumber() % this.events.length];
 
         // Broadcast the event to all the players.
-        this.world.globalMessage('WORLD', `The ${this.activeEvent} event has started.`);
+        this.world.globalMessage('WORLD', `${this.getName()}活动开始了！`);
 
         // Enable the double harvesting.
         if (this.activeEvent === 'lumberjacking') Utils.doubleLumberjacking = true;
@@ -55,14 +63,21 @@ export default class Events {
      */
 
     private disable(): void {
-        if (this.activeEvent)
-            this.world.globalMessage('WORLD', `The ${this.activeEvent} event has ended.`);
+        if (this.activeEvent) this.world.globalMessage('WORLD', `${this.getName()}活动结束了。`);
 
         this.activeEvent = '';
 
         // Disable the double harvesting.
         Utils.doubleLumberjacking = false;
         Utils.doubleMining = false;
+    }
+
+    /**
+     * @returns The name of the currently active event that we display to the player.
+     */
+
+    public getName(): string {
+        return this.names[this.activeEvent] || this.activeEvent;
     }
 
     /**

@@ -2,10 +2,10 @@
     "0.5.5-beta": {
         "title": "Kaetram 0.5.5-beta",
         "content": [
-            "- Add language selection menu",
-            "- Add FPS throttle option",
-            "- New quests",
-            "- Anti-cheating detection improvements"
+            "- 新增语言选择菜单",
+            "- 新增帧率限制选项",
+            "- 新任务",
+            "- 改进反作弊检测"
         ]
     }
 }

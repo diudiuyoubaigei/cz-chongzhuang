@@ -1,7 +1,7 @@
 {
-    "name": "Desert Quest",
-    "description": "Help the dying adventurer send a letter to his wife.|The adventurer is dying and is in dire need of your help with super important matters prior to his death. You can find him in the desert.",
-    "rewards": ["Secret Reward"],
+    "name": "沙漠来信",
+    "description": "帮垂死的冒险者给他妻子捎封信。|这位冒险者快不行了，临终前有几件特别要紧的事急需你帮忙。你可以在沙漠里找到他。",
+    "rewards": ["秘密奖励"],
     "hideNPCs": {
         "lavanpc": "after"
     },
@@ -10,16 +10,16 @@
             "task": "talk",
             "npc": "lavanpc",
             "text": [
-                "Please dear adventurer, beware of what lies ahead.",
-                "I am no longer able to carry on forth.",
-                "Would you please be so kind as to aid me?",
-                "I must tell my wife I will no longer be coming home.",
-                "Could you deliver this CD for me?",
-                "She lives south of the desert."
+                "拜托，亲爱的冒险者，小心前面的路。",
+                "我已经走不下去了。",
+                "你能好心帮帮我吗？",
+                "我得告诉妻子，我回不了家了。",
+                "你能帮我把这张光盘交给她吗？",
+                "她住在沙漠南边。"
             ],
             "completedText": [
-                "Please adventurer, deliver the CD.",
-                "It's my new Demo Tape, I must ensure she hears it."
+                "拜托了冒险者，把光盘送到吧。",
+                "这是我新录的小样，我一定要让她听到。"
             ],
             "itemRewards": [
                 {
@@ -31,19 +31,19 @@
         "1": {
             "task": "talk",
             "npc": "villagegirl",
-            "text": ["Hello? Why are you in my house..?"],
+            "text": ["喂？你怎么在我家里……？"],
             "hasItemText": [
-                "Who are you and why are you in my house?",
-                "Is it about my husband?",
-                "Oh my god I knew it, that bastard is cheating on me!",
-                "Wait, I can sorta read your thoughts.",
-                "Oh no, he's dying. That is super sad",
-                "He wanted me to have this CD?",
-                "That bastard is still trying to sell his",
-                "demo tape even on his death bed.",
-                "Tell him I'll take it but will probably never listen to it."
+                "你是谁，为什么在我家里？",
+                "是跟我丈夫有关吗？",
+                "天哪，我就知道，那混蛋出轨了！",
+                "等等，我好像能读到你的想法。",
+                "哦不，他快死了。真是太惨了。",
+                "他想让我收下这张光盘？",
+                "那混蛋都躺在临终的床上了，",
+                "还想着推销他的小样。",
+                "告诉他我收下了，不过大概永远不会听。"
             ],
-            "completedText": ["Go on now, tell him."],
+            "completedText": ["去吧，去告诉他。"],
             "itemRequirements": [
                 {
                     "key": "cd",
@@ -55,14 +55,14 @@
             "task": "talk",
             "npc": "lavanpc",
             "text": [
-                "Well? Did you tell her? Was she super happy?",
-                "Oh she said she'll take it?",
-                "Well, at least I can die knowing I was unloved."
+                "怎么样？你告诉她了吗？她是不是特别高兴？",
+                "哦，她说她收下了？",
+                "好吧，至少我可以明明白白地作为没人爱的人死去了。"
             ],
-            "completedText": ["Farewell adventurer, this may be the last time we meet."],
+            "completedText": ["再见了冒险者，这也许是我们最后一次见面。"],
             "popup": {
-                "title": "Quest completed!",
-                "text": "@green@You have just finished @crimson@Desert Quest@green@. You have gained nothing out of that!",
+                "title": "任务完成！",
+                "text": "@green@你完成了任务@crimson@沙漠来信@green@，什么也没得到！",
                 "colour": "#33cc33"
             }
         }

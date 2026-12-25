@@ -5,11 +5,11 @@ import '../scss/main.scss';
 
 <script src="../src/reset.ts"></script>
 
-<DefaultLayout title="Reset Password">
+<DefaultLayout title="重置密码">
     <div id="intro">
         <section id="parchment" class="slice-menu">
             <article id="reset-password">
-                <h1 class="title-decoration">Reset Password</h1>
+                <h1 class="title-decoration">重置密码</h1>
 
                 <form onsubmit={'return false'}>
                     <input
@@ -17,8 +17,8 @@ import '../scss/main.scss';
                         id="password-input"
                         class="stroke slice-input"
                         name="player-password"
-                        placeholder="Password"
-                        aria-label="Password"
+                        placeholder="密码"
+                        aria-label="密码"
                         maxlength="64"
                         autocomplete="off"
                     />
@@ -27,8 +27,8 @@ import '../scss/main.scss';
                         id="password-confirm-input"
                         class="stroke slice-input"
                         name="player-password"
-                        placeholder="Confirm Password"
-                        aria-label="Password"
+                        placeholder="确认密码"
+                        aria-label="密码"
                         maxlength="64"
                         autocomplete="off"
                     />
@@ -37,13 +37,13 @@ import '../scss/main.scss';
 
                     <div>
                         <button
-                            title="Accept Reset"
-                            aria-label="Accept Reset"
+                            title="确认重置"
+                            aria-label="确认重置"
                             type="button"
                             id="confirm-reset"
                             class="stroke slice-button"
                         >
-                            ACCEPT
+                            确认
                         </button>
                     </div>
                 </form>

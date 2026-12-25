@@ -262,7 +262,9 @@ export default class Handler {
                     ? this.player.skills.get(Utils.getSkill(door.skill)!).level
                     : this.player.level,
                 message = door.skill
-                    ? `misc:NO_SKILL_DOOR;skill=${door.skill};level=${door.level}`
+                    ? `misc:NO_SKILL_DOOR;skill=${
+                          Modules.SkillNames[Utils.getSkill(door.skill)!]
+                      };level=${door.level}`
                     : `misc:NO_COMBAT_DOOR;level=${door.level}`;
 
             if (level < door.level) return this.player.notify(message);

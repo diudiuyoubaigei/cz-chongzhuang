@@ -1,35 +1,35 @@
 {
-    "name": "Anvil's Echoes",
-    "description": "The local blacksmith has lost his hammer and needs your help.|Seriously, he was just using it and now it's gone. I'm sure he'll be offering you a very nice reward for it if you help him out. Just go talk to him, he should be located somewhere in Mudwich, like right in the centre or something.",
-    "rewards": ["Blacksmith's Boots", "420 Smithing experience", "Access to the Smithing skill"],
+    "name": "铁砧回响",
+    "description": "当地铁匠丢了锤子，需要你的帮助。|真的，他刚刚还在用，转眼就不见了。帮了他，他肯定会好好谢你。去找他聊聊吧，他应该就在泥村，大概在正中间那一带。",
+    "rewards": ["铁匠之靴", "420 点锻造经验", "解锁锻造技能"],
     "stages": {
         "0": {
             "task": "talk",
             "npc": "blacksmith",
             "text": [
-                "Dear adventurer, I have a huge problem.",
-                "My ancestral hammer has been stolen by a thief.",
-                "Without it I cannot produce some of my finest work.",
-                "I'm now stuck having to use this old hammer.",
-                "Listen, if you help me out I will give you something cool.",
-                "How about some smithing boots? They will help you smith faster.",
-                "It's definitely not some voodoo magic, I promise.",
-                "I last seen it when I was trying to smith on the beach.",
-                "I looked away for a second and it was gone.",
-                "I think you should start there and see if you can find any clues."
+                "亲爱的冒险者，我遇上大麻烦了。",
+                "我祖传的锤子被贼偷走了。",
+                "没有它，我做不出最拿手的活儿。",
+                "现在只能凑合用这把旧锤子。",
+                "听着，你要是帮我，我就送你个好东西。",
+                "锻造靴怎么样？穿上打铁更快。",
+                "绝对不是什么巫术，我保证。",
+                "我最后一次见到它，是在海滩上打铁的时候。",
+                "我才转头一秒钟，它就没了。",
+                "你可以先从那里查起，看看有没有线索。"
             ],
-            "completedText": ["Please, go check out the beach for any clues."]
+            "completedText": ["拜托了，去海滩上找找线索吧。"]
         },
         "1": {
             "task": "talk",
             "npc": "blacksmith",
-            "text": ["Please, go check out the beach for any clues."],
+            "text": ["拜托了，去海滩上找找线索吧。"],
             "hasItemText": [
-                "Oh! My wonderful hammer!",
-                "I can finally get back to break- I mean smithing.",
-                "Here, take these smithing boots as a reward.",
-                "You can also use my anvil to smith anything you want.",
-                "I'm sure you'll find it useful."
+                "哦！我心爱的锤子！",
+                "我终于可以继续砸——我是说，打铁了。",
+                "来，收下这双锻造靴当奖励。",
+                "你也可以用我的铁砧，想打什么都行。",
+                "你肯定用得上。"
             ],
             "skillRewards": [
                 {
@@ -50,8 +50,8 @@
                 }
             ],
             "popup": {
-                "title": "Quest completed!",
-                "text": "@green@You've been awarded @crimson@3000 Smithing experience@green@ and @crimson@Smithing Gloves@green@.",
+                "title": "任务完成！",
+                "text": "@green@你获得了@crimson@3000 点锻造经验@green@和@crimson@锻造手套@green@。",
                 "colour": "#33cc33"
             }
         }

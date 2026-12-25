@@ -1,30 +1,30 @@
 {
-    "name": "Foresting",
-    "description": "Help the forester with foresting stuff.|The forester needs your help with foresting-related things such as trees and axes and stuff like that. I don't know I'm just a quest description stop asking me questions.",
-    "rewards": ["A Rusted Axe", "Access to Forester's store"],
+    "name": "林务",
+    "description": "帮林务员干点林子里的活。|林务员需要你帮忙处理林子里的事，树啊斧子啊之类的。我也不清楚，我只是一段任务说明，别问我了。",
+    "rewards": ["一把生锈的斧头", "解锁林务员的商店"],
     "stages": {
         "0": {
             "task": "talk",
             "npc": "forestnpc",
             "text": [
-                "Greetings dear adventurer!",
-                "Please, you must help me.",
-                "I simply cannot take it much longer, I've been",
-                "cutting trees for the past few days.",
-                "I'm rather exhausted, would you be so kind as",
-                "to bring me 10 logs?"
+                "你好呀，亲爱的冒险者！",
+                "拜托，你一定要帮帮我。",
+                "我真的撑不下去了，",
+                "这几天我一直在砍树。",
+                "我累坏了，你能不能好心",
+                "给我带 10 根原木来？"
             ],
-            "completedText": ["Please adventurer, bring me 10 logs.", "That's all I ask from you!"]
+            "completedText": ["拜托了冒险者，给我带 10 根原木。", "我就这一个请求！"]
         },
         "1": {
             "task": "talk",
             "npc": "forestnpc",
             "hasItemText": [
-                "Oh my, dear adventurer",
-                "These logs seem to have too many imperfections in them",
-                "Would you be so kind as to bring me another 10?"
+                "哎呀，亲爱的冒险者，",
+                "这些原木的瑕疵好像太多了。",
+                "你能不能再给我带 10 根来？"
             ],
-            "completedText": ["Please adventurer, I beg of you, just 10 more logs."],
+            "completedText": ["拜托了冒险者，求求你，再来 10 根就好。"],
             "itemRequirements": [
                 {
                     "key": "logs",
@@ -36,8 +36,8 @@
             "task": "talk",
             "npc": "forestnpc",
             "hasItemText": [
-                "Ah yes, you see, these logs are suitable for my needs.",
-                "Thank you so much dear adventurer. Please take this reward!"
+                "对对，你看，这些原木就合用了。",
+                "太感谢你了，亲爱的冒险者。请收下这份奖励！"
             ],
             "itemRequirements": [
                 {
@@ -52,8 +52,8 @@
                 }
             ],
             "popup": {
-                "title": "Quest completed!",
-                "text": "@green@You have just finished @crimson@Foresting@green@ quest. You have received a @crimson@Rusted Axe@green@!",
+                "title": "任务完成！",
+                "text": "@green@你完成了任务@crimson@林务@green@，获得了@crimson@生锈的斧头@green@！",
                 "colour": "#33cc33"
             }
         }

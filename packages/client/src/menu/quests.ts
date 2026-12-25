@@ -119,7 +119,7 @@ export default class Quests extends Menu {
             Object.keys(quest.skillRequirements).length === 0 &&
             quest.questRequirements.length === 0
         ) {
-            this.requirements.innerHTML = 'None';
+            this.requirements.innerHTML = '无';
             return;
         }
 
@@ -127,24 +127,26 @@ export default class Quests extends Menu {
 
         // Iterate through the quest requirements and map the key to the quest name.
         for (let info of quest.questRequirements)
-            requirements += `Completion of ${this.player.quests[info]?.name}.<br>`;
+            requirements += `完成任务“${this.player.quests[info]?.name}”。<br>`;
 
         // Iterate through the skill requirements and add them to the requirements string.
         for (let skill in quest.skillRequirements)
-            requirements += `Your ${this.formatSkillName(skill)} level must be at least ${
+            requirements += `${this.formatSkillName(skill)}达到 ${
                 quest.skillRequirements[skill]
-            }.<br>`;
+            } 级。<br>`;
 
         this.requirements.innerHTML = requirements;
     }
 
     /**
-     * Formats the skill name for presentation in the quest log. We basically
-     * captialize the first letter of the skill name.
+     * Formats the skill name for presentation in the quest log. We use the
+     * key to find the displayed name of the skill.
      * @param key The key of the skill we are formatting.
      */
 
     private formatSkillName(key: string): string {
-        return key.charAt(0).toUpperCase() + key.slice(1);
+        let skill = (key.charAt(0).toUpperCase() + key.slice(1)) as keyof typeof Modules.Skills;
+
+        return Modules.SkillNames[Modules.Skills[skill]] || key;
     }
 }

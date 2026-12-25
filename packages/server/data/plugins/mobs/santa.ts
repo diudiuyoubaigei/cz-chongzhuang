@@ -32,7 +32,7 @@ export default class Santa extends Default {
         this.mob.heal(healAmount);
 
         // Send a message to the player.
-        this.mob.talkCallback?.(`The power of Christmas heals me!`);
+        this.mob.talkCallback?.(`圣诞的力量治愈了我！`);
     }
 
     /**

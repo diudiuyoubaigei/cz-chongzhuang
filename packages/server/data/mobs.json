@@ -1,7 +1,7 @@
 {
     "rat": {
-        "name": "Rat",
-        "description": "Ah yes, this rat is made out of rat.",
+        "name": "老鼠",
+        "description": "没错，这只老鼠是用老鼠做的。",
         "drops": [
             {
                 "key": "petrat",
@@ -45,8 +45,8 @@
     },
 
     "bat": {
-        "name": "Batterfly",
-        "description": "A bat that is also a butterfly, what a strange creature.",
+        "name": "蝙蝶",
+        "description": "既是蝙蝠又是蝴蝶，真是奇怪的生物。",
         "dropTables": ["ordinary"],
         "hitPoints": 65,
         "level": 4,
@@ -78,8 +78,8 @@
     },
 
     "crab": {
-        "name": "Crab",
-        "description": "I wonder if I can eat this.",
+        "name": "螃蟹",
+        "description": "不知道这个能不能吃。",
         "dropTables": ["ordinary"],
         "hitPoints": 15,
         "level": 1,
@@ -110,8 +110,8 @@
     },
 
     "wizard": {
-        "name": "Wizard",
-        "description": "Why does every MMORPG have one of these things?",
+        "name": "巫师",
+        "description": "为什么每个网游里都有这种家伙？",
         "drops": [
             {
                 "key": "wizardhatblack",
@@ -191,8 +191,8 @@
     },
 
     "goblin": {
-        "name": "Goblin",
-        "description": "Didn't I see this same style of goblin in RuneScape?",
+        "name": "哥布林",
+        "description": "这造型的哥布林，我是不是在别的游戏里见过？",
         "drops": [
             {
                 "key": "tinsword",
@@ -237,8 +237,8 @@
     },
 
     "skeleton": {
-        "name": "Spooky Skeleton",
-        "description": "I wonder if this skeleton is made out of bones.",
+        "name": "阴森骷髅",
+        "description": "不知道这具骷髅是不是骨头做的。",
         "drops": [
             {
                 "key": "bronzespear",
@@ -286,8 +286,8 @@
     },
 
     "ogre": {
-        "name": "Ogre",
-        "description": "I really feel like the developers had to include generic fantasy creatures.",
+        "name": "食人魔",
+        "description": "我真觉得开发者是非得凑齐这些奇幻生物不可。",
         "drops": [
             {
                 "key": "ironspear",
@@ -333,8 +333,8 @@
     },
 
     "skeleton2": {
-        "name": "Scary Skeleton",
-        "description": "Ah yes, it's not spooky, this one is scary.",
+        "name": "吓人骷髅",
+        "description": "对，它不阴森，这一只是吓人。",
         "drops": [
             {
                 "key": "bronzespear",
@@ -380,8 +380,8 @@
     },
 
     "snek": {
-        "name": "Snek",
-        "description": "Snek, where you going? Snek, stahp!",
+        "name": "蛇蛇",
+        "description": "蛇蛇，你去哪儿？蛇蛇，站住！",
         "dropTables": ["ordinary"],
         "hitPoints": 85,
         "level": 16,
@@ -414,8 +414,8 @@
     },
 
     "spectre": {
-        "name": "Spectre",
-        "description": "Has a scythe and looks like it's floating.",
+        "name": "幽魂",
+        "description": "拿着镰刀，看起来在飘。",
         "drops": [
             {
                 "key": "ironscythe",
@@ -457,8 +457,8 @@
     },
 
     "lavaslime": {
-        "name": "Lava Slime",
-        "description": "A cute little slime made out of molten rock.",
+        "name": "熔岩史莱姆",
+        "description": "用熔岩做成的可爱小史莱姆。",
         "dropTables": ["ordinary", "shards"],
         "hitPoints": 270,
         "level": 32,
@@ -490,10 +490,10 @@
     },
 
     "eye": {
-        "name": "Eye",
+        "name": "眼魔",
         "description": [
-            "Must have really poor depth perception when you think about it.",
-            "Eye really can't seem to figure out how that thing works."
+            "仔细想想，它判断远近肯定很差。",
+            "只有一只眼睛，它到底是怎么看路的？"
         ],
         "drops": [
             {
@@ -531,8 +531,8 @@
     },
 
     "deathknight": {
-        "name": "Death Knight",
-        "description": "Seriously, who comes up with the names for these things?",
+        "name": "死亡骑士",
+        "description": "说真的，这些名字到底是谁起的？",
         "dropTables": ["ordinary", "unusual", "shards"],
         "hitPoints": 185,
         "level": 40,
@@ -564,8 +564,8 @@
     },
 
     "adherer": {
-        "name": "Dark Mage",
-        "description": "I heard that these things drop roses that I can then use to hit things with.",
+        "name": "黑暗法师",
+        "description": "听说这东西会掉玫瑰，捡来还能拿去打人。",
         "drops": [
             {
                 "key": "darkmagehood",
@@ -609,8 +609,8 @@
     },
 
     "regionhenchman": {
-        "name": "Dark Region Henchman",
-        "description": "I heard that these things drop roses that I can then use to hit things with.",
+        "name": "暗域爪牙",
+        "description": "听说这东西会掉玫瑰，捡来还能拿去打人。",
         "dropTables": ["ordinary", "unusual", "shards"],
         "hitPoints": 200,
         "level": 38,
@@ -644,8 +644,8 @@
     },
 
     "angel": {
-        "name": "Angel",
-        "description": "Holy moly, this is nothing like how they're described in the bible.",
+        "name": "天使",
+        "description": "天哪，跟书里描写的天使完全不一样。",
         "hitPoints": 1200,
         "level": 98,
         "aggroRange": 6,
@@ -676,8 +676,8 @@
     },
 
     "ant": {
-        "name": "Worker Ant",
-        "description": "A hardworking small itty bitty ant!",
+        "name": "工蚁",
+        "description": "勤劳的小不点蚂蚁！",
         "dropTables": ["ordinary", "fruits", "mushrooms", "vegetables"],
         "hitPoints": 300,
         "level": 46,
@@ -709,8 +709,8 @@
     },
 
     "beetle": {
-        "name": "Beetle",
-        "description": "Ever heard of a Dung Beetle, well I'm better!",
+        "name": "甲虫",
+        "description": "听说过屎壳郎吗？我可比它强！",
         "hitPoints": 600,
         "level": 45,
         "aggroRange": 1,
@@ -741,8 +741,8 @@
     },
 
     "card": {
-        "name": "Poker Card",
-        "description": "What's it gonna do, gamble me to death?",
+        "name": "扑克牌",
+        "description": "它能怎么样，赌到我倾家荡产？",
         "hitPoints": 1300,
         "level": 104,
         "aggroRange": 1,
@@ -773,8 +773,8 @@
     },
 
     "card2": {
-        "name": "Another Card",
-        "description": "Okay but like, how does this even make sense as a mob?",
+        "name": "又一张牌",
+        "description": "好吧，可是一张牌怎么能算怪物？",
         "hitPoints": 1300,
         "level": 102,
         "aggroRange": 1,
@@ -805,8 +805,8 @@
     },
 
     "cowwarrior": {
-        "name": "Cow Warrior",
-        "description": "The cows are rising up!",
+        "name": "奶牛战士",
+        "description": "奶牛们起义了！",
         "dropTables": ["ordinary", "shards", "unusual", "fruits", "mushrooms", "vegetables"],
         "hitPoints": 800,
         "level": 54,
@@ -838,8 +838,8 @@
     },
 
     "rooster": {
-        "name": "Angry Rooster",
-        "description": "It's a sleeping rooster that attacks you...",
+        "name": "暴躁公鸡",
+        "description": "一只会打你的瞌睡公鸡……",
         "drops": [
             {
                 "key": "pytharring",
@@ -877,7 +877,7 @@
     },
 
     "pirateskeleton": {
-        "name": "Pirate Skeleton",
+        "name": "海盗骷髅",
         "drops": [
             {
                 "key": "scimitar",
@@ -915,8 +915,8 @@
     },
 
     "greenpirateskeleton": {
-        "name": "Green Pirate Skeleton",
-        "description": "Isn't this just a skeleton but wearing a pirate hat?",
+        "name": "绿衣海盗骷髅",
+        "description": "这不就是戴了海盗帽的骷髅吗？",
         "dropTables": ["ordinary", "shards", "unusual"],
         "hitPoints": 585,
         "level": 64,
@@ -948,7 +948,7 @@
     },
 
     "redpirateskeleton": {
-        "name": "Red Pirate Skeleton",
+        "name": "红衣海盗骷髅",
         "dropTables": ["ordinary", "shards", "unusual"],
         "hitPoints": 640,
         "level": 69,
@@ -980,8 +980,8 @@
     },
 
     "blackpirateskeleton": {
-        "name": "Blue Pirate Skeleton",
-        "description": "Isn't this just a skeleton but wearing a pirate hat?",
+        "name": "蓝衣海盗骷髅",
+        "description": "这不就是戴了海盗帽的骷髅吗？",
         "dropTables": ["ordinary", "shards", "unusual"],
         "hitPoints": 625,
         "level": 70,
@@ -1013,7 +1013,7 @@
     },
 
     "piratecaptain": {
-        "name": "Pirate Captain",
+        "name": "海盗船长",
         "hitPoints": 4750,
         "level": 175,
         "aggroRange": 10,
@@ -1047,8 +1047,8 @@
     },
 
     "blackwizard": {
-        "name": "Dark Wizard",
-        "description": "They don't look all that different from the other ones.",
+        "name": "黑暗巫师",
+        "description": "看起来跟其他几个也没多大区别。",
         "dropTables": ["ordinary", "shards", "unusual"],
         "hitPoints": 170,
         "level": 32,
@@ -1082,8 +1082,8 @@
     },
 
     "icewizard": {
-        "name": "Ice Wizard",
-        "description": "It's like similar to some other type of wizard I've encountered before.",
+        "name": "冰霜巫师",
+        "description": "好像跟我之前遇到的某种巫师差不多。",
         "drops": [
             {
                 "key": "bluemoonstaff",
@@ -1124,8 +1124,8 @@
     },
 
     "babyspider": {
-        "name": "Baby Spooder",
-        "description": "It's cute now but give it a while...",
+        "name": "小蛛蛛",
+        "description": "现在还挺可爱，过阵子就不好说了……",
         "dropTables": ["ordinary", "unusual"],
         "hitPoints": 400,
         "level": 34,
@@ -1156,7 +1156,7 @@
     },
 
     "spider": {
-        "name": "Spooder",
+        "name": "蛛蛛",
         "dropTables": ["ordinary", "shards", "unusual"],
         "hitPoints": 650,
         "level": 47,
@@ -1189,8 +1189,8 @@
     },
 
     "poisonspider": {
-        "name": "Poison Spooder",
-        "description": "I swear this thing is gonna poison me as soon as I engage it.",
+        "name": "剧毒蛛蛛",
+        "description": "我敢打赌，一动手它就会给我下毒。",
         "dropTables": ["ordinary", "shards", "unusual"],
         "hitPoints": 990,
         "level": 49,
@@ -1223,8 +1223,8 @@
     },
 
     "firespider": {
-        "name": "Fire Spooder",
-        "description": "Damn, that is one hot spider.",
+        "name": "火焰蛛蛛",
+        "description": "天，这蜘蛛可真火辣。",
         "dropTables": ["ordinary", "shards", "unusual"],
         "hitPoints": 850,
         "level": 61,
@@ -1256,8 +1256,8 @@
     },
 
     "blazespider": {
-        "name": "Blaze Spooder",
-        "description": "I wonder how high this spider is...",
+        "name": "烈焰蛛蛛",
+        "description": "不知道这只蜘蛛是不是有点上头……",
         "dropTables": ["ordinary", "shards", "unusual"],
         "hitPoints": 1350,
         "level": 77,
@@ -1288,8 +1288,8 @@
     },
 
     "hellspider": {
-        "name": "Hell Spooder",
-        "description": "Aren't all spiders technically from hell?",
+        "name": "地狱蛛蛛",
+        "description": "严格来说，蜘蛛不都是从地狱来的吗？",
         "dropTables": ["ordinary", "shards", "unusual"],
         "hitPoints": 780,
         "level": 56,
@@ -1322,7 +1322,7 @@
     },
 
     "bluepreta": {
-        "name": "Blue Preta",
+        "name": "蓝饿鬼",
         "dropTables": ["ordinary", "shards", "unusual", "fruits", "vegetables"],
         "hitPoints": 600,
         "level": 85,
@@ -1354,8 +1354,8 @@
     },
 
     "cactus": {
-        "name": "Cactus",
-        "description": "So it's like, a cactus, that can move?",
+        "name": "仙人掌怪",
+        "description": "所以这是一株会动的仙人掌？",
         "dropTables": ["ordinary", "shards", "unusual", "vegetables", "fruits", "mushrooms"],
         "hitPoints": 160,
         "level": 16,
@@ -1389,7 +1389,7 @@
     },
 
     "cat": {
-        "name": "Cat",
+        "name": "猫",
         "hitPoints": 600,
         "level": 35,
         "aggroRange": 1,
@@ -1420,8 +1420,8 @@
     },
 
     "clam": {
-        "name": "Clam",
-        "description": "Now this would make a good stew!",
+        "name": "蛤蜊",
+        "description": "这个拿来炖汤一定不错！",
         "dropTables": ["ordinary", "shards", "unusual", "mushrooms"],
         "hitPoints": 450,
         "level": 66,
@@ -1452,7 +1452,7 @@
     },
 
     "cobra": {
-        "name": "Cobra",
+        "name": "眼镜蛇",
         "hitPoints": 1150,
         "level": 91,
         "aggroRange": 1,
@@ -1483,8 +1483,8 @@
     },
 
     "crystalscorpion": {
-        "name": "Crystal Scorpion",
-        "description": "It's a scorpion that is made out of crystal, that's really original.",
+        "name": "水晶蝎",
+        "description": "水晶做的蝎子，真有创意。",
         "dropTables": ["ordinary", "shards", "unusual"],
         "hitPoints": 1450,
         "level": 105,
@@ -1516,7 +1516,7 @@
     },
 
     "cursedhahoemask": {
-        "name": "Cursed Hahoe Mask",
+        "name": "诅咒河回面具",
         "dropTables": ["ordinary", "shards", "unusual"],
         "hitPoints": 2100,
         "level": 115,
@@ -1548,7 +1548,7 @@
     },
 
     "curseddjangseung": {
-        "name": "Cursed Djangseung",
+        "name": "诅咒长丞",
         "dropTables": ["ordinary", "shards", "unusual"],
         "hitPoints": 1900,
         "level": 110,
@@ -1580,8 +1580,8 @@
     },
 
     "darkogre": {
-        "name": "Dark Ogre",
-        "description": "It didn't get to see much sun...",
+        "name": "黑暗食人魔",
+        "description": "平时不怎么晒太阳……",
         "dropTables": ["ordinary", "shards", "unusual", "mushrooms"],
         "hitPoints": 900,
         "level": 68,
@@ -1613,7 +1613,7 @@
     },
 
     "darkscorpion": {
-        "name": "Dark Scorpion",
+        "name": "黑蝎",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 1150,
         "level": 101,
@@ -1645,7 +1645,7 @@
     },
 
     "darkskeleton": {
-        "name": "Dark Skeleton",
+        "name": "黑暗骷髅",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 740,
         "level": 76,
@@ -1677,7 +1677,7 @@
     },
 
     "desertscorpion": {
-        "name": "Desert Scorpion",
+        "name": "沙漠蝎",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 124,
         "level": 24,
@@ -1709,7 +1709,7 @@
     },
 
     "devilkazya": {
-        "name": "Devil Blox",
+        "name": "恶魔方块",
         "hitPoints": 2300,
         "level": 135,
         "aggroRange": 1,
@@ -1740,8 +1740,8 @@
     },
 
     "earthworm": {
-        "name": "Earth Worm",
-        "description": "You know, it would make sense that earth worms are underground.",
+        "name": "蚯蚓",
+        "description": "想想也是，蚯蚓当然该在地下。",
         "dropTables": ["ordinary", "shards", "unusual", "fruits", "vegetables", "mushrooms"],
         "hitPoints": 815,
         "level": 74,
@@ -1773,7 +1773,7 @@
     },
 
     "flaredanceknight": {
-        "name": "Cursed Knight",
+        "name": "诅咒骑士",
         "dropTables": ["ordinary", "shards", "unusual"],
         "hitPoints": 1000,
         "level": 65,
@@ -1804,14 +1804,14 @@
     },
 
     "frog": {
-        "name": "Frog",
+        "name": "青蛙",
         "drops": [
             {
                 "key": "froghelm",
                 "chance": 5000
             }
         ],
-        "description": "Just look at it hop around and things and stuff.",
+        "description": "看它在那儿蹦来蹦去的。",
         "dropTables": ["ordinary", "shards", "unusual", "vegetables", "fruits", "mushrooms"],
         "hitPoints": 788,
         "level": 56,
@@ -1843,7 +1843,7 @@
     },
 
     "ghostrider": {
-        "name": "Skeleton Knight",
+        "name": "骷髅骑士",
         "hitPoints": 700,
         "level": 19,
         "aggroRange": 1,
@@ -1874,7 +1874,7 @@
     },
 
     "goldgolem": {
-        "name": "Golden Golem",
+        "name": "黄金魔像",
         "dropTables": ["ordinary", "shards", "unusual"],
         "hitPoints": 1200,
         "level": 75,
@@ -1906,7 +1906,7 @@
     },
 
     "golem": {
-        "name": "Golem",
+        "name": "魔像",
         "drops": [
             {
                 "key": "golemsmace",
@@ -1944,7 +1944,7 @@
     },
 
     "redfish": {
-        "name": "Red Fesh",
+        "name": "红鱼鱼",
         "dropTables": ["ordinary", "shards", "unusual"],
         "hitPoints": 100,
         "level": 46,
@@ -1975,7 +1975,7 @@
     },
 
     "yellowfish": {
-        "name": "Yellow Fesh",
+        "name": "黄鱼鱼",
         "dropTables": ["ordinary", "shards", "unusual"],
         "hitPoints": 135,
         "level": 44,
@@ -2006,7 +2006,7 @@
     },
 
     "greenfish": {
-        "name": "Green Fesh",
+        "name": "绿鱼鱼",
         "dropTables": ["ordinary", "shards", "unusual"],
         "hitPoints": 200,
         "level": 45,
@@ -2037,7 +2037,7 @@
     },
 
     "hermitcrab": {
-        "name": "Hermit Crab",
+        "name": "寄居蟹",
         "dropTables": ["ordinary", "unusual"],
         "hitPoints": 155,
         "level": 15,
@@ -2068,7 +2068,7 @@
     },
 
     "hobgoblin": {
-        "name": "Hobgoblin",
+        "name": "大哥布林",
         "dropTables": ["ordinary", "shards", "unusual", "vegetables", "fruits", "mushrooms"],
         "hitPoints": 260,
         "level": 42,
@@ -2100,7 +2100,7 @@
     },
 
     "hongcheol": {
-        "name": "Hong Chul",
+        "name": "洪哲",
         "hitPoints": 1550,
         "level": 100,
         "aggroRange": 1,
@@ -2130,7 +2130,7 @@
     },
 
     "icegolem": {
-        "name": "Ice Golem",
+        "name": "冰魔像",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 700,
         "level": 46,
@@ -2165,7 +2165,7 @@
     },
 
     "iceknight": {
-        "name": "Ice Knight",
+        "name": "冰霜骑士",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 550,
         "level": 37,
@@ -2197,8 +2197,8 @@
     },
 
     "icevulture": {
-        "name": "Ice Vulture",
-        "description": "It's like a frozen version of the vicious bird I've seen before.",
+        "name": "冰秃鹫",
+        "description": "像是我见过的那种凶鸟的冰冻版。",
         "drops": [
             {
                 "key": "feather",
@@ -2236,7 +2236,7 @@
     },
 
     "infectedguard": {
-        "name": "Infected Guard",
+        "name": "感染卫兵",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 750,
         "level": 61,
@@ -2268,7 +2268,7 @@
     },
 
     "ironogre": {
-        "name": "Iron Ogre",
+        "name": "钢铁食人魔",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 300,
         "level": 20,
@@ -2300,7 +2300,7 @@
     },
 
     "livingarmor": {
-        "name": "Living armor",
+        "name": "活铠甲",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 340,
         "level": 45,
@@ -2332,7 +2332,7 @@
     },
 
     "mantis": {
-        "name": "Praying Mantis",
+        "name": "螳螂",
         "dropTables": ["ordinary", "shards", "unusual", "vegetables", "fruits", "mushrooms", "arrows"],
         "hitPoints": 1000,
         "level": 56,
@@ -2364,7 +2364,7 @@
     },
 
     "mermaid": {
-        "name": "Mermaid",
+        "name": "美人鱼",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 150,
         "level": 40,
@@ -2395,7 +2395,7 @@
     },
 
     "mimic": {
-        "name": "Mimic",
+        "name": "宝箱怪",
         "dropTables": ["ordinary", "shards", "unusual", "mushrooms", "vegetables", "fruits", "arrows"],
         "hitPoints": 1200,
         "level": 25,
@@ -2429,8 +2429,8 @@
     },
 
     "miniiceknight1": {
-        "name": "Mini Ice Knight",
-        "description": "It's a little teeny tiny knight in a little teeny tiny suit of armor.",
+        "name": "迷你冰霜骑士",
+        "description": "穿着一丁点大盔甲的一丁点大骑士。",
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
         "hitPoints": 1100,
         "level": 144,
@@ -2462,8 +2462,8 @@
     },
 
     "miniiceknight2": {
-        "name": "Mini Ice Knight",
-        "description": "It's a little teeny tiny knight in a little teeny tiny suit of armor.",
+        "name": "迷你冰霜骑士",
+        "description": "穿着一丁点大盔甲的一丁点大骑士。",
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
         "hitPoints": 1100,
         "level": 144,
@@ -2495,8 +2495,8 @@
     },
 
     "miniiceknight3": {
-        "name": "Mini Ice Knight",
-        "description": "It's a little teeny tiny knight in a little teeny tiny suit of armor.",
+        "name": "迷你冰霜骑士",
+        "description": "穿着一丁点大盔甲的一丁点大骑士。",
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
         "hitPoints": 1100,
         "level": 144,
@@ -2528,8 +2528,8 @@
     },
 
     "miniiceknight4": {
-        "name": "Mini Ice Knight",
-        "description": "It's a little teeny tiny knight in a little teeny tiny suit of armor.",
+        "name": "迷你冰霜骑士",
+        "description": "穿着一丁点大盔甲的一丁点大骑士。",
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
         "hitPoints": 1100,
         "level": 144,
@@ -2561,8 +2561,8 @@
     },
 
     "miniiceknight5": {
-        "name": "Mini Ice Knight",
-        "description": "It's a little teeny tiny knight in a little teeny tiny suit of armor.",
+        "name": "迷你冰霜骑士",
+        "description": "穿着一丁点大盔甲的一丁点大骑士。",
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
         "hitPoints": 1100,
         "level": 144,
@@ -2594,8 +2594,8 @@
     },
 
     "miniknight1": {
-        "name": "Mini Knight",
-        "description": "A little ferocious tiny knight that might actually hurt me.",
+        "name": "迷你骑士",
+        "description": "凶巴巴的小骑士，搞不好真能伤到我。",
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
         "hitPoints": 950,
         "level": 116,
@@ -2627,8 +2627,8 @@
     },
 
     "miniknight2": {
-        "name": "Mini Knight",
-        "description": "A little ferocious tiny knight that might actually hurt me.",
+        "name": "迷你骑士",
+        "description": "凶巴巴的小骑士，搞不好真能伤到我。",
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
         "hitPoints": 950,
         "level": 116,
@@ -2660,8 +2660,8 @@
     },
 
     "miniknight3": {
-        "name": "Mini Knight",
-        "description": "A little ferocious tiny knight that might actually hurt me.",
+        "name": "迷你骑士",
+        "description": "凶巴巴的小骑士，搞不好真能伤到我。",
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
         "hitPoints": 950,
         "level": 116,
@@ -2693,8 +2693,8 @@
     },
 
     "miniknight4": {
-        "name": "Mini Knight",
-        "description": "A little ferocious tiny knight that might actually hurt me.",
+        "name": "迷你骑士",
+        "description": "凶巴巴的小骑士，搞不好真能伤到我。",
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
         "hitPoints": 950,
         "level": 116,
@@ -2726,8 +2726,8 @@
     },
 
     "miniknight5": {
-        "name": "Mini Knight",
-        "description": "A little ferocious tiny knight that might actually hurt me.",
+        "name": "迷你骑士",
+        "description": "凶巴巴的小骑士，搞不好真能伤到我。",
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
         "hitPoints": 950,
         "level": 116,
@@ -2759,8 +2759,8 @@
     },
 
     "miniknight6": {
-        "name": "Mini Knight",
-        "description": "A little ferocious tiny knight that might actually hurt me.",
+        "name": "迷你骑士",
+        "description": "凶巴巴的小骑士，搞不好真能伤到我。",
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
         "hitPoints": 950,
         "level": 116,
@@ -2792,8 +2792,8 @@
     },
 
     "miniemperor": {
-        "name": "Mini Emperor",
-        "description": "It looks like the leader of this band of mini knights.",
+        "name": "迷你皇帝",
+        "description": "看样子是这帮迷你骑士的头儿。",
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
         "hitPoints": 3950,
         "level": 316,
@@ -2826,8 +2826,8 @@
     },
 
     "oldogre": {
-        "name": "Old Ogre",
-        "description": "He's old, and balding, but still dangerous.",
+        "name": "老食人魔",
+        "description": "又老又秃，但依然危险。",
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
         "hitPoints": 256,
         "level": 23,
@@ -2859,7 +2859,7 @@
     },
 
     "orc": {
-        "name": "Orc",
+        "name": "兽人",
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
         "hitPoints": 275,
         "level": 47,
@@ -2891,7 +2891,7 @@
     },
 
     "infectedvillager": {
-        "name": "Infected Villager",
+        "name": "感染村民",
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
         "hitPoints": 1550,
         "level": 73,
@@ -2923,7 +2923,7 @@
     },
 
     "penguin": {
-        "name": "Penguin",
+        "name": "企鹅",
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
         "hitPoints": 526,
         "level": 41,
@@ -2954,7 +2954,7 @@
     },
 
     "pierrot": {
-        "name": "Clown",
+        "name": "小丑",
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
         "hitPoints": 150,
         "level": 12,
@@ -2985,8 +2985,8 @@
     },
 
     "pinkelf": {
-        "name": "Pink Elf",
-        "description": "A pink elf, it's pink, what else do you want to know.",
+        "name": "粉精灵",
+        "description": "粉色的精灵，它是粉的，你还想知道什么？",
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
         "hitPoints": 925,
         "level": 123,
@@ -3018,7 +3018,7 @@
     },
 
     "preta": {
-        "name": "Preta",
+        "name": "饿鬼",
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
         "hitPoints": 495,
         "level": 36,
@@ -3050,7 +3050,7 @@
     },
 
     "purplepreta": {
-        "name": "Purple Preta",
+        "name": "紫饿鬼",
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
         "hitPoints": 431,
         "level": 31,
@@ -3082,8 +3082,8 @@
     },
 
     "greencockroach": {
-        "name": "Green Cockroach",
-        "description": "Ew, a cockroach.",
+        "name": "绿蟑螂",
+        "description": "呃，蟑螂。",
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
         "hitPoints": 785,
         "level": 55,
@@ -3114,7 +3114,7 @@
     },
 
     "redcockroach": {
-        "name": "Red Cockroach",
+        "name": "红蟑螂",
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
         "hitPoints": 669,
         "level": 44,
@@ -3145,8 +3145,8 @@
     },
 
     "redelf": {
-        "name": "Red Elf",
-        "description": "It's an elf, and it is red, kinda looks like the developer ran out of assets.",
+        "name": "红精灵",
+        "description": "是个精灵，还是红的，看来开发者素材用完了。",
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
         "hitPoints": 850,
         "level": 110,
@@ -3178,7 +3178,7 @@
     },
 
     "guardsword": {
-        "name": "Guard",
+        "name": "卫兵",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 625,
         "level": 47,
@@ -3210,7 +3210,7 @@
     },
 
     "guardmace": {
-        "name": "Guard",
+        "name": "卫兵",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 625,
         "level": 45,
@@ -3242,7 +3242,7 @@
     },
 
     "redguard": {
-        "name": "Bandit",
+        "name": "强盗",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 335,
         "level": 44,
@@ -3274,7 +3274,7 @@
     },
 
     "redmouse": {
-        "name": "Red Mouse",
+        "name": "红鼠",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 160,
         "level": 24,
@@ -3305,7 +3305,7 @@
     },
 
     "rhaphidophoridae": {
-        "name": "Cricket",
+        "name": "蟋蟀",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 3500,
         "level": 93,
@@ -3336,7 +3336,7 @@
     },
 
     "rudolf": {
-        "name": "Raindeer",
+        "name": "驯鹿",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 5550,
         "level": 129,
@@ -3368,7 +3368,7 @@
     },
 
     "santaelf": {
-        "name": "Santa's Elf",
+        "name": "圣诞精灵",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 610,
         "level": 136,
@@ -3400,7 +3400,7 @@
     },
 
     "scorpion": {
-        "name": "Scorpion",
+        "name": "蝎子",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 2700,
         "level": 80,
@@ -3432,8 +3432,8 @@
     },
 
     "skyelf": {
-        "name": "Sky Elf",
-        "description": "An elf that lives in the sky... What is it doing here?",
+        "name": "天空精灵",
+        "description": "住在天上的精灵……它在这儿干什么？",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 1000,
         "level": 134,
@@ -3465,8 +3465,8 @@
     },
 
     "slime": {
-        "name": "Slime",
-        "description": "Why does every game have a slime in it?",
+        "name": "史莱姆",
+        "description": "为什么每个游戏里都有史莱姆？",
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits"],
         "hitPoints": 694,
         "level": 48,
@@ -3501,7 +3501,7 @@
     },
 
     "smalldevil": {
-        "name": "Corrupted Bat",
+        "name": "腐化蝙蝠",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 100,
         "level": 13,
@@ -3533,8 +3533,8 @@
     },
 
     "snowelf": {
-        "name": "Snow Elf",
-        "description": "A magical tiny elf from the snow realm.",
+        "name": "雪精灵",
+        "description": "来自冰雪国度的魔法小精灵。",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 920,
         "level": 99,
@@ -3566,8 +3566,8 @@
     },
 
     "snowman": {
-        "name": "Snowman",
-        "description": "A magical snowman from the snow realm.",
+        "name": "雪人",
+        "description": "来自冰雪国度的魔法雪人。",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 750,
         "level": 43,
@@ -3598,8 +3598,8 @@
     },
 
     "snowman2": {
-        "name": "Snowman",
-        "description": "I wonder if it'll be resilient to fire.",
+        "name": "雪人",
+        "description": "不知道它耐不耐火。",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 850,
         "level": 93,
@@ -3630,8 +3630,8 @@
     },
 
     "rabbitman": {
-        "name": "The Rabbit Man",
-        "description": "A dude... dressed as a rabbit... why?",
+        "name": "兔人",
+        "description": "一个大哥……穿成兔子……为什么？",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 385,
         "level": 37,
@@ -3663,7 +3663,7 @@
     },
 
     "snowrabbit": {
-        "name": "Snow Rabbit",
+        "name": "雪兔",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 340,
         "level": 29,
@@ -3695,8 +3695,8 @@
     },
 
     "snowwolf": {
-        "name": "Snow Wolf",
-        "description": "I really expected the wolf to be made out of snow :(",
+        "name": "雪狼",
+        "description": "我还以为这狼是雪做的呢 :(",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 1185,
         "level": 55,
@@ -3728,7 +3728,7 @@
     },
 
     "icegoblin": {
-        "name": "Frost Goblin",
+        "name": "冰霜哥布林",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 475,
         "level": 28,
@@ -3759,7 +3759,7 @@
     },
 
     "soldierant": {
-        "name": "Soldier Ant",
+        "name": "兵蚁",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 526,
         "level": 60,
@@ -3791,7 +3791,7 @@
     },
 
     "soybeanbug": {
-        "name": "Soy Bean Bug",
+        "name": "豆虫",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 3500,
         "level": 103,
@@ -3823,7 +3823,7 @@
     },
 
     "suicideghost": {
-        "name": "Ghost",
+        "name": "幽灵",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 750,
         "level": 62,
@@ -3855,7 +3855,7 @@
     },
 
     "vulture": {
-        "name": "Vulture",
+        "name": "秃鹫",
         "drops": [
             {
                 "key": "feather",
@@ -3893,7 +3893,7 @@
     },
 
     "whitebear": {
-        "name": "Molar Bear",
+        "name": "大白熊",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 1300,
         "level": 42,
@@ -3925,7 +3925,7 @@
     },
 
     "whitemouse": {
-        "name": "Mouse",
+        "name": "小鼠",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 750,
         "level": 45,
@@ -3956,7 +3956,7 @@
     },
 
     "whitetiger": {
-        "name": "Tiger",
+        "name": "老虎",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 3350,
         "level": 98,
@@ -3987,7 +3987,7 @@
         }
     },
     "wolf": {
-        "name": "Wolf",
+        "name": "狼",
         "drops": [
             {
                 "key": "wolfhelmet",
@@ -4025,7 +4025,7 @@
     },
 
     "darkwolf": {
-        "name": "Dark Wolf",
+        "name": "黑狼",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 850,
         "level": 118,
@@ -4057,7 +4057,7 @@
     },
 
     "yellowbat": {
-        "name": "Mutated Bat",
+        "name": "变异蝙蝠",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 650,
         "level": 60,
@@ -4088,7 +4088,7 @@
     },
 
     "paladin": {
-        "name": "Paladin",
+        "name": "圣骑士",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 350,
         "level": 16,
@@ -4119,7 +4119,7 @@
     },
 
     "yellowmouse": {
-        "name": "Yellow Mouse",
+        "name": "黄鼠",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 750,
         "level": 39,
@@ -4150,7 +4150,7 @@
     },
 
     "yellowpreta": {
-        "name": "Yellow Preta",
+        "name": "黄饿鬼",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 526,
         "level": 39,
@@ -4182,7 +4182,7 @@
     },
 
     "zombie": {
-        "name": "Zombie",
+        "name": "僵尸",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 1250,
         "level": 69,
@@ -4214,7 +4214,7 @@
     },
 
     "brownmouse": {
-        "name": "Brown Mouse",
+        "name": "棕鼠",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 140,
         "level": 22,
@@ -4245,7 +4245,7 @@
     },
 
     "picklemob": {
-        "name": "Sea Cucumber",
+        "name": "海参",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 1250,
         "level": 88,
@@ -4279,7 +4279,7 @@
     },
 
     "icerat": {
-        "name": "Ice Rat",
+        "name": "冰鼠",
         "drops": [
             {
                 "key": "rathatpet",
@@ -4316,7 +4316,7 @@
     },
 
     "icebat": {
-        "name": "Frozen Bat",
+        "name": "冰冻蝙蝠",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 825,
         "level": 86,
@@ -4348,7 +4348,7 @@
     },
 
     "icecrab": {
-        "name": "Ice Crab",
+        "name": "冰蟹",
         "dropTables": ["ordinary", "shards", "unusual", "arrows"],
         "hitPoints": 860,
         "level": 89,
@@ -4379,8 +4379,8 @@
     },
 
     "skeletonking": {
-        "name": "Skeleton King",
-        "description": "Here he is, the chad of r/neverbrokeabone.",
+        "name": "骷髅王",
+        "description": "就是他，从没断过骨头的硬汉。",
         "drops": [
             {
                 "key": "goldshield",
@@ -4433,8 +4433,8 @@
     },
 
     "ogrelord": {
-        "name": "Ogre Lord",
-        "description": "I better keep a distance before this thing turns me into a stew!",
+        "name": "食人魔领主",
+        "description": "离远点，不然它会把我炖成汤！",
         "drops": [
             {
                 "key": "firesword",
@@ -4483,8 +4483,8 @@
     },
 
     "hellhound": {
-        "name": "Hellhound",
-        "description": "I better keep a distance before this thing turns me into a stew!",
+        "name": "地狱犬",
+        "description": "离远点，不然它会把我炖成汤！",
         "drops": [
             {
                 "key": "hellhoundfang",
@@ -4550,7 +4550,7 @@
     },
 
     "windguardian": {
-        "name": "Wind Guardian",
+        "name": "风之守护者",
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms"],
         "hitPoints": 15000,
         "projectileName": "iceball",
@@ -4591,7 +4591,7 @@
     },
 
     "lightningguardian": {
-        "name": "Lightning Guardian",
+        "name": "雷之守护者",
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms"],
         "hitPoints": 4500,
         "level": 64,
@@ -4630,7 +4630,7 @@
     },
 
     "darkregion": {
-        "name": "Tenebris",
+        "name": "特内布里斯",
         "drops": [
             {
                 "key": "bladeofdarkness",
@@ -4675,7 +4675,7 @@
     },
 
     "darkregionillusion": {
-        "name": "Tenebris",
+        "name": "特内布里斯",
         "hitPoints": 500,
         "level": 79,
         "aggroRange": 8,
@@ -4705,8 +4705,8 @@
     },
 
     "miniseadragon": {
-        "name": "Mini Sea Dragon",
-        "description": "Aww it's a little version of something that's gonna stomp me later!",
+        "name": "迷你海龙",
+        "description": "哇，是待会儿要踩扁我的那位的迷你版！",
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms"],
         "hitPoints": 1200,
         "level": 52,
@@ -4745,8 +4745,8 @@
     },
 
     "forestdragon": {
-        "name": "Forest Dragon",
-        "description": "Keros' favourite pet!",
+        "name": "森林巨龙",
+        "description": "克洛斯最爱的宠物！",
         "drops": [
             {
                 "key": "dragonscale",
@@ -4795,7 +4795,7 @@
     },
 
     "enel": {
-        "name": "Lucendi",
+        "name": "卢森迪",
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms"],
         "hitPoints": 25000,
         "level": 256,
@@ -4828,7 +4828,7 @@
     },
 
     "seadragon": {
-        "name": "Sea Dragon",
+        "name": "海龙",
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms"],
         "hitPoints": 100,
         "level": 485,
@@ -4860,7 +4860,7 @@
     },
 
     "minidragon": {
-        "name": "Mini Dragon",
+        "name": "迷你龙",
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms"],
         "hitPoints": 380,
         "level": 77,
@@ -4894,7 +4894,7 @@
     },
 
     "queenant": {
-        "name": "Queen Ant",
+        "name": "蚁后",
         "drops": [
             {
                 "key": "helmofliberty",
@@ -4944,7 +4944,7 @@
     },
 
     "skydinosaur": {
-        "name": "Fulgur",
+        "name": "弗尔古",
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms"],
         "hitPoints": 50000,
         "level": 435,
@@ -4984,7 +4984,7 @@
     },
 
     "squid": {
-        "name": "Great Squid",
+        "name": "巨型乌贼",
         "drops": [
             {
                 "key": "twilightgreataxe",
@@ -5031,7 +5031,7 @@
     },
 
     "snowlady": {
-        "name": "Queen of Snow",
+        "name": "雪之女王",
         "drops": [
             {
                 "key": "swashbuckler",
@@ -5076,7 +5076,7 @@
     },
 
     "frostqueen": {
-        "name": "Frost Queen",
+        "name": "霜之女王",
         "drops": [
             {
                 "key": "timelessglaive",
@@ -5120,7 +5120,7 @@
     },
 
     "eliminator": {
-        "name": "Eliminator",
+        "name": "歼灭者",
         "drops": [
             {
                 "key": "executionershammer",
@@ -5158,7 +5158,7 @@
     },
 
     "santa": {
-        "name": "Santa",
+        "name": "圣诞老人",
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms"],
         "hitPoints": 7500,
         "level": 240,

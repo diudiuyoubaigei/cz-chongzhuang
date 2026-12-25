@@ -1,57 +1,57 @@
 {
     "firstrock": {
-        "name": "First Rock",
-        "description": "Mine your first rock!"
+        "name": "第一块矿",
+        "description": "挖到你的第一块矿！"
     },
     "firstfish": {
-        "name": "First Fish",
-        "description": "Catch your first fish!"
+        "name": "第一条鱼",
+        "description": "钓到你的第一条鱼！"
     },
     "ratinfestation": {
-        "name": "Generic Task 1",
-        "description": "Bulk Bogan needs you to defeat 20 rats!",
-        "region": "Mudwich",
+        "name": "普通任务 1",
+        "description": "帮大块头博根消灭 20 只老鼠！",
+        "region": "泥村",
         "npc": "forestnpc",
         "dialogueHidden": [
-            "Hello there fellow adventurer!",
-            "Please...",
-            "Please help me with these rats!",
-            "If you slay 20 of them, I'll su-",
-            "Reward you with something special!"
+            "你好呀，冒险者同行！",
+            "拜托……",
+            "拜托帮我收拾这些老鼠！",
+            "你要是消灭 20 只，我肯定——",
+            "送你一份特别的奖励！"
         ],
-        "dialogueStarted": ["Please, those rats are really annoying!", "They won't let me be."],
+        "dialogueStarted": ["拜托，这些老鼠真的烦死了！", "它们就是不肯放过我。"],
         "mob": ["rat", "icerat"],
         "mobCount": 20,
         "rewardSkill": "strength",
         "rewardExperience": 369
     },
     "examiner10": {
-        "name": "Examiner",
-        "description": "Inspect 10 random things around the world."
+        "name": "观察员",
+        "description": "随便查看世界上的 10 样东西。"
     },
     "lumberjacking10": {
-        "name": "Lumberjacker",
-        "description": "Chop down 10 trees."
+        "name": "伐木工",
+        "description": "砍倒 10 棵树。"
     },
     "mining10": {
-        "name": "Miner Man",
-        "description": "Acquire 10 rocks."
+        "name": "采矿人",
+        "description": "挖到 10 块矿。"
     },
     "fishing10": {
-        "name": "Fisherman",
-        "description": "Catch 10 fishies."
+        "name": "捕鱼人",
+        "description": "钓到 10 条小鱼。"
     },
     "boxingman": {
-        "name": "Generic Task 2",
-        "description": "Talk to Bike Lyson in Mudwich about beating stuff up",
-        "region": "Mudwich",
+        "name": "普通任务 2",
+        "description": "去泥村找拜克·莱森聊聊揍东西的事",
+        "region": "泥村",
         "npc": "boxingman",
         "dialogueHidden": [
-            "Hey there, you look like you can take a punch!",
-            "I'm looking for someone to beat up some stuff for me.",
-            "If you go and beat up 25 snakes, I have a special reward for you!"
+            "嘿，看你的样子挺能挨揍啊！",
+            "我正找人替我揍点东西。",
+            "你要是去揍翻 25 条蛇，我有特别奖励给你！"
         ],
-        "dialogueStarted": ["Beat up 25 sneks for me!", "I'll show you something special if you do!"],
+        "dialogueStarted": ["替我揍翻 25 条蛇蛇！", "办到了，我给你看点特别的！"],
         "mob": ["snek"],
         "mobCount": 25,
         "rewardAbility": "run",
@@ -59,436 +59,436 @@
         "rewardExperience": 2000
     },
     "ahiddenpath": {
-        "name": "Hidden Path",
-        "description": "Discover the hidden path.",
-        "region": "Mudwich"
+        "name": "隐秘小径",
+        "description": "发现那条隐秘小径。",
+        "region": "泥村"
     },
     "hiddenreward": {
-        "name": "Hidden Reward",
-        "description": "Kill some secret spooky skeletons somewhere.",
-        "region": "Mudwich"
+        "name": "隐藏奖励",
+        "description": "在某个地方干掉几只神秘的阴森骷髅。",
+        "region": "泥村"
     },
     "wormholes": {
-        "name": "Wormholes",
-        "description": "Investigate the spooky occurrence in Mudwich.",
-        "region": "Mudwich",
+        "name": "虫洞",
+        "description": "调查泥村的诡异事件。",
+        "region": "泥村",
         "hidden": true,
         "rewardAbility": "precognition"
     },
     "ancientwizard": {
-        "name": "Ancient Wizard",
-        "description": "Defeat the ancient wizard in Mudwich!"
+        "name": "远古巫师",
+        "description": "打败泥村的远古巫师！"
     },
     "crabproblem": {
-        "name": "Oh Crab!",
-        "description": "Help Bubba by defeating 10 crabs!",
-        "region": "Mudwich",
+        "name": "螃蟹来袭！",
+        "description": "帮巴巴打败 10 只螃蟹！",
+        "region": "泥村",
         "hidden": true,
         "npc": "beachnpc",
         "dialogueHidden": [
-            "Wassup man!",
-            "Listen, could you lend me a hand?",
-            "I see you're pretty good with the killing stuff.",
-            "Mind killing 10 crabs for me?"
+            "哟，兄弟！",
+            "听着，能搭把手吗？",
+            "看得出来，你很擅长打打杀杀。",
+            "帮我干掉 10 只螃蟹怎么样？"
         ],
-        "dialogueStarted": ["C'mon man, please kill me 10 crabs."],
+        "dialogueStarted": ["别这样嘛兄弟，帮我干掉 10 只螃蟹吧。"],
         "mob": ["crab", "hermitcrab"],
         "mobCount": 10,
         "rewardSkill": "accuracy",
         "rewardExperience": 696
     },
     "warriorcrab": {
-        "name": "Warrior Crab",
-        "description": "Defeat the Hermit Crab Warrior hidden on the beach.",
-        "region": "Mudwich"
+        "name": "螃蟹战士",
+        "description": "打败藏在海滩上的寄居蟹战士。",
+        "region": "泥村"
     },
     "sandtreasure": {
-        "name": "Sand Treasure",
-        "description": "Find the treasure hidden somewhere on the beach.",
-        "region": "Mudwich"
+        "name": "沙中宝藏",
+        "description": "找到藏在海滩某处的宝藏。",
+        "region": "泥村"
     },
     "waterguardian": {
-        "name": "Water Guardian",
-        "description": "Defeat the Water Guardian!",
-        "region": "Mudwich",
+        "name": "水之守护者",
+        "description": "打败水之守护者！",
+        "region": "泥村",
         "hidden": true
     },
     "mermaidguard": {
-        "name": "Mermaid Guard",
-        "description": "Defeat the mermaid guarding the Sea Cucumber!",
-        "region": "Under the Sea",
+        "name": "美人鱼守卫",
+        "description": "打败守护海参的美人鱼！",
+        "region": "海底",
         "hidden": true
     },
     "pirates": {
-        "name": "Pirates",
-        "description": "There's skeleton pirates under the sea?",
-        "region": "Under the Sea"
+        "name": "海盗",
+        "description": "海底居然有骷髅海盗？",
+        "region": "海底"
     },
     "piratestreasure": {
-        "name": "Pirate's Treasure",
-        "description": "Find the treasure hidden in the pirate's ship.",
-        "region": "Under the Sea",
+        "name": "海盗宝藏",
+        "description": "找到藏在海盗船里的宝藏。",
+        "region": "海底",
         "hidden": true
     },
     "zombielovers": {
-        "name": "Zombie Lovers",
-        "description": "The worried zombie girlfriend needs your help!",
-        "region": "Under the Sea",
+        "name": "僵尸恋人",
+        "description": "忧心忡忡的僵尸女友需要你的帮助！",
+        "region": "海底",
         "npc": "zombiegf",
         "dialogueHidden": [
-            "You! Please, you need to help me!",
-            "My boyfriend went down in that mine below and got stuck!",
-            "He looks just like one of those zombies!",
-            "Slay 20 of them just to make sure they're not my boyfriend.",
-            "What? I gotta give you a task, isn't that why you talked to me?"
+            "你！拜托，你得帮帮我！",
+            "我男朋友下到底下那个矿洞里，被困住了！",
+            "他长得跟那些僵尸一模一样！",
+            "干掉 20 个，确认一下它们不是我男朋友。",
+            "什么？总得给你派个任务吧，你找我不就是为了这个吗？"
         ],
-        "dialogueStarted": ["Please, slay 20 zombies for me!"],
+        "dialogueStarted": ["拜托，替我干掉 20 个僵尸！"],
         "mob": ["zombie"],
         "mobCount": 20,
         "rewardSkill": "strength",
         "rewardExperience": 4269
     },
     "babyseadragon": {
-        "name": "Baby Sea Dragon",
-        "description": "Defeat the baby sea dragon guardian!",
-        "region": "Under the Sea"
+        "name": "小海龙",
+        "description": "打败守卫小海龙！",
+        "region": "海底"
     },
     "underwatertreasure": {
-        "name": "Water Chest",
-        "description": "Find the treasure hidden underwater.",
-        "region": "Under the Sea"
+        "name": "水下宝箱",
+        "description": "找到藏在水下的宝藏。",
+        "region": "海底"
     },
     "patsow": {
-        "name": "Patsow Pleateau",
-        "description": "Arrive at Patsow plateau!",
-        "region": "Patsow",
+        "name": "帕索高原",
+        "description": "到达帕索高原！",
+        "region": "帕索",
         "hidden": true
     },
     "ogreguardian": {
-        "name": "Ogre Guardian",
-        "description": "Defeat the Ogre Guardian!",
-        "region": "Patsow",
+        "name": "食人魔守护者",
+        "description": "打败食人魔守护者！",
+        "region": "帕索",
         "rewardExperience": 1420
     },
     "pathofdeath": {
-        "name": "Path of Death",
-        "description": "Defeat the ogre defending the ogre lord.",
-        "region": "Patsow",
+        "name": "死亡之路",
+        "description": "打败保护食人魔领主的食人魔。",
+        "region": "帕索",
         "hidden": true
     },
     "treadcarefully": {
-        "name": "Tread Carefully",
-        "description": "I literally said to tread carefully.",
-        "region": "Patsow",
+        "name": "步步小心",
+        "description": "我都说了要小心脚下。",
+        "region": "帕索",
         "hidden": true
     },
     "goldengolem": {
-        "name": "Golden Golem",
-        "description": "Defeat the Golden Golem!",
-        "region": "Patsow"
+        "name": "黄金魔像",
+        "description": "打败黄金魔像！",
+        "region": "帕索"
     },
     "skeletonking": {
-        "name": "Skeleton King",
-        "description": "Defeat the Skeleton King!",
-        "region": "Patsow",
+        "name": "骷髅王",
+        "description": "打败骷髅王！",
+        "region": "帕索",
         "hidden": true,
         "rewardSkill": "strength",
         "rewardExperience": 12560
     },
     "ogrelord": {
-        "name": "Ogre Lord",
-        "description": "Defeat the Ogre Lord!",
-        "region": "Patsow",
+        "name": "食人魔领主",
+        "description": "打败食人魔领主！",
+        "region": "帕索",
         "hidden": true,
         "rewardSkill": "strength",
         "rewardExperience": 12560
     },
     "queenant": {
-        "name": "Queen Ant",
-        "description": "Defeat the Queen Ant!",
-        "region": "Crullfeld",
+        "name": "蚁后",
+        "description": "打败蚁后！",
+        "region": "克鲁菲尔德",
         "hidden": true,
         "rewardSkill": "health",
         "rewardExperience": 33560
     },
     "notwhatitseems": {
-        "name": "Spooky Look-alike",
-        "description": "Discover a mimic.",
+        "name": "诡异的替身",
+        "description": "发现一只宝箱怪。",
         "hidden": true,
         "rewardSkill": "health",
         "rewardExperience": 240
     },
     "webdeveloper": {
-        "name": "Web Developer",
-        "description": "Spiders are developing webs left and right!",
-        "region": "Lakesworld"
+        "name": "网页开发者",
+        "description": "蜘蛛们到处织网，个个都是网页开发者！",
+        "region": "湖境"
     },
     "vulture": {
-        "name": "Vulture",
-        "description": "Defeat a vulture!",
-        "region": "Crullfeld",
+        "name": "秃鹫",
+        "description": "打败一只秃鹫！",
+        "region": "克鲁菲尔德",
         "hidden": true
     },
     "ogresgateway": {
-        "name": "Ogre's Gateway",
-        "description": "Discover the secret portal after defeating ogres.",
-        "region": "Crullfeld"
+        "name": "食人魔传送门",
+        "description": "打败食人魔后，发现秘密传送门。",
+        "region": "克鲁菲尔德"
     },
     "frozentundra": {
-        "name": "Frozen Tundra",
-        "description": "Gain access to icelands by defeating the guardians.",
-        "region": "Lakesworld",
+        "name": "冰封苔原",
+        "description": "打败守护者，获准进入冰原。",
+        "region": "湖境",
         "hidden": true
     },
     "iceworld": {
-        "name": "Ice World",
-        "description": "Gain access into the ice world!",
-        "region": "Yontil Pass",
+        "name": "冰雪世界",
+        "description": "获准进入冰雪世界！",
+        "region": "永蒂尔山口",
         "hidden": true
     },
     "forestdragon": {
-        "name": "Forest Dragon",
-        "description": "Defeat the dragon laying dormant under Mudwich.",
-        "region": "Mudwich",
+        "name": "森林巨龙",
+        "description": "打败沉睡在泥村地下的巨龙。",
+        "region": "泥村",
         "hidden": true,
         "rewardSkill": "health",
         "rewardExperience": 52600
     },
     "getmaxlevel": {
-        "name": "Get Max Level!",
-        "description": "Receive max amount of experience if you talk to this inhabitant in hell.",
-        "region": "Kingdom of Kaetram",
+        "name": "直接满级！",
+        "description": "在地狱里跟这位居民聊聊，经验直接拉满。",
+        "region": "凯特拉姆王国",
         "npc": "rick"
     },
     "roadtohell": {
-        "name": "Road to Hell",
-        "description": "Defeat the Dark Wolf guarding the entrance to the Hellhound.",
-        "region": "Kingdom of Kaetram",
+        "name": "地狱之路",
+        "description": "打败把守地狱犬入口的黑狼。",
+        "region": "凯特拉姆王国",
         "hidden": true,
         "rewardSkill": "health",
         "rewardExperience": 4000
     },
     "hellhound": {
-        "name": "Hellhound",
-        "description": "Defeat the hellhound in the hell dungeon!",
-        "region": "Kingdom of Kaetram",
+        "name": "地狱犬",
+        "description": "打败地狱地牢里的地狱犬！",
+        "region": "凯特拉姆王国",
         "hidden": true,
         "rewardSkill": "strength",
         "rewardExperience": 25600
     },
     "miniemperor": {
-        "name": "Mini Emperor",
-        "description": "Defeat the mini emperor in the mini knight's land!",
-        "region": "Chymos",
+        "name": "迷你皇帝",
+        "description": "在迷你骑士的地盘上打败迷你皇帝！",
+        "region": "凯莫斯",
         "hidden": true,
         "rewardSkill": "loitering",
         "rewardExperience": 3000
     },
     "examiner25": {
-        "name": "Examiner",
-        "description": "Inspect 25 random things around the world.",
+        "name": "观察员",
+        "description": "随便查看世界上的 25 样东西。",
         "secret": true
     },
     "examiner50": {
-        "name": "Examiner",
-        "description": "Inspect 50 random things around the world.",
+        "name": "观察员",
+        "description": "随便查看世界上的 50 样东西。",
         "secret": true
     },
     "lumberjacking50": {
-        "name": "Lumberjacker",
-        "description": "Cut down 50 trees.",
+        "name": "伐木工",
+        "description": "砍倒 50 棵树。",
         "secret": true
     },
     "lumberjacking100": {
-        "name": "Lumberjacker",
-        "description": "Cut down 100 trees.",
+        "name": "伐木工",
+        "description": "砍倒 100 棵树。",
         "secret": true
     },
     "lumberjacking500": {
-        "name": "Lumberjacker",
-        "description": "Cut down 500 trees.",
+        "name": "伐木工",
+        "description": "砍倒 500 棵树。",
         "secret": true
     },
     "lumberjacking1000": {
-        "name": "Lumberjacker",
-        "description": "Cut down 1000 trees.",
+        "name": "伐木工",
+        "description": "砍倒 1000 棵树。",
         "secret": true
     },
     "lumberjacking5000": {
-        "name": "Lumberjacker",
-        "description": "Cut down 5000 trees.",
+        "name": "伐木工",
+        "description": "砍倒 5000 棵树。",
         "secret": true
     },
     "lumberjacking10000": {
-        "name": "Lumberjacker",
-        "description": "Cut down 10000 trees.",
+        "name": "伐木工",
+        "description": "砍倒 10000 棵树。",
         "secret": true
     },
     "mining50": {
-        "name": "Miner Man",
-        "description": "Acquire 50 ores.",
+        "name": "采矿人",
+        "description": "挖到 50 块矿石。",
         "secret": true
     },
     "mining100": {
-        "name": "Miner Man",
-        "description": "Acquire 100 ores.",
+        "name": "采矿人",
+        "description": "挖到 100 块矿石。",
         "secret": true
     },
     "mining500": {
-        "name": "Miner Man",
-        "description": "Acquire 500 ores.",
+        "name": "采矿人",
+        "description": "挖到 500 块矿石。",
         "secret": true
     },
     "mining1000": {
-        "name": "Miner Man",
-        "description": "Acquire 1000 ores.",
+        "name": "采矿人",
+        "description": "挖到 1000 块矿石。",
         "secret": true
     },
     "mining5000": {
-        "name": "Miner Man",
-        "description": "Acquire 5000 ores.",
+        "name": "采矿人",
+        "description": "挖到 5000 块矿石。",
         "secret": true
     },
     "mining10000": {
-        "name": "Miner Man",
-        "description": "Acquire 10000 ores.",
+        "name": "采矿人",
+        "description": "挖到 10000 块矿石。",
         "secret": true
     },
     "fishing50": {
-        "name": "Fisherman",
-        "description": "Catch 50 fishies.",
+        "name": "捕鱼人",
+        "description": "钓到 50 条小鱼。",
         "secret": true
     },
     "fishing100": {
-        "name": "Fisherman",
-        "description": "Catch 100 fishies.",
+        "name": "捕鱼人",
+        "description": "钓到 100 条小鱼。",
         "secret": true
     },
     "fishing500": {
-        "name": "Fisherman",
-        "description": "Catch 500 fishies.",
+        "name": "捕鱼人",
+        "description": "钓到 500 条小鱼。",
         "secret": true
     },
     "fishing1000": {
-        "name": "Fisherman",
-        "description": "Catch 1000 fishies.",
+        "name": "捕鱼人",
+        "description": "钓到 1000 条小鱼。",
         "secret": true
     },
     "fishing5000": {
-        "name": "Fisherman",
-        "description": "Catch 5000 fishies.",
+        "name": "捕鱼人",
+        "description": "钓到 5000 条小鱼。",
         "secret": true
     },
     "fishing10000": {
-        "name": "Fisherman",
-        "description": "Catch 10000 fishies.",
+        "name": "捕鱼人",
+        "description": "钓到 10000 条小鱼。",
         "secret": true
     },
     "gravemystery": {
-        "name": "Grave Mystery",
-        "description": "Discovered a cryptic set of gravestones.",
+        "name": "墓碑之谜",
+        "description": "发现了一组神秘的墓碑。",
         "secret": true
     },
     "kaetramdungeon": {
-        "name": "Kaetram's Dungeon",
-        "description": "Discovered the secret ladder to enter Kaetram's dungeon!",
+        "name": "凯特拉姆地牢",
+        "description": "发现了通往凯特拉姆地牢的秘密梯子！",
         "secret": true
     },
 
     "masterofcrafts": {
-        "name": "Master of Crafts",
-        "description": "Craft 100 items.",
+        "name": "制作大师",
+        "description": "制作 100 件物品。",
         "secret": true
     },
     "gildedhands": {
-        "name": "Gilded Hands",
-        "description": "Craft 500 gold items.",
+        "name": "点金之手",
+        "description": "制作 500 件黄金物品。",
         "secret": true
     },
     "traveller15": {
-        "name": "Globe Trotter",
-        "description": "Travel to 15 different locations.",
+        "name": "环游四方",
+        "description": "到访 15 个不同的地点。",
         "secret": true
     },
     "traveller50": {
-        "name": "Seasoned Explorer",
-        "description": "Travel to 50 different locations.",
+        "name": "资深探险家",
+        "description": "到访 50 个不同的地点。",
         "secret": true
     },
     "treasurehunter": {
-        "name": "Treasure Hunter",
-        "description": "Find 50 hidden treasures.",
+        "name": "宝藏猎人",
+        "description": "找到 50 处隐藏的宝藏。",
         "secret": true
     },
     "cultbuster": {
-        "name": "Cult Buster",
-        "description": "Disband 5 dark cults.",
-        "region": "Hellgate Marsh"
+        "name": "邪教克星",
+        "description": "捣毁 5 个黑暗教团。",
+        "region": "地狱门沼泽"
     },
     "darkruins": {
-        "name": "Ruins Explorer",
-        "description": "Discover the ancient ruins of Zanrik.",
-        "region": "Zanrik Plains"
+        "name": "遗迹探索者",
+        "description": "发现赞里克的远古遗迹。",
+        "region": "赞里克平原"
     },
     "arenamaster": {
-        "name": "Arena Master",
-        "description": "Win 20 arena battles.",
+        "name": "竞技场大师",
+        "description": "在竞技场赢下 20 场战斗。",
         "secret": true
     },
     "potionmaster": {
-        "name": "Potion Master",
-        "description": "Craft 1000 potions.",
+        "name": "药水大师",
+        "description": "制作 1000 瓶药水。",
         "secret": true
     },
     "bookworm": {
-        "name": "Bookworm",
-        "description": "Read 100 books in the world.",
+        "name": "书虫",
+        "description": "读完世界上的 100 本书。",
         "secret": true
     },
     "ancientsecrets": {
-        "name": "Ancient Secrets",
-        "description": "Decipher 5 ancient scrolls.",
-        "region": "Valus Temples",
+        "name": "远古秘密",
+        "description": "破译 5 张远古卷轴。",
+        "region": "瓦鲁斯神庙",
         "hidden": true
     },
     "darkhorse": {
-        "name": "Dark Horse",
-        "description": "Tame the elusive Shadowmare.",
-        "region": "Mystic Woods"
+        "name": "黑马",
+        "description": "驯服神出鬼没的影马。",
+        "region": "秘林"
     },
     "merchantprince": {
-        "name": "Merchant Prince",
-        "description": "Trade goods worth 100,000 gold coins.",
+        "name": "商业王子",
+        "description": "交易价值 100,000 金币的货物。",
         "secret": true
     },
     "merchantlord": {
-        "name": "Merchant Lord",
-        "description": "Trade goods worth 1,000,000 gold coins.",
+        "name": "商业领主",
+        "description": "交易价值 1,000,000 金币的货物。",
         "secret": true
     },
     "craigslist": {
-        "name": "Craigslist",
-        "description": "Trade with 10 different players.",
+        "name": "二手交易",
+        "description": "和 10 名不同的玩家交易。",
         "secret": true
     },
     "socialite": {
-        "name": "Socialite",
-        "description": "Interact with 500 different players.",
+        "name": "社交达人",
+        "description": "和 500 名不同的玩家互动。",
         "secret": true
     },
     "errandboy": {
-        "name": "Errand Boy",
-        "description": "Complete 10 quests.",
+        "name": "跑腿小弟",
+        "description": "完成 10 个任务。",
         "secret": true
     },
     "questmaster": {
-        "name": "Quest Master",
-        "description": "Complete all quests in Kaetram.",
+        "name": "任务大师",
+        "description": "完成凯特拉姆的所有任务。",
         "secret": true
     },
     "dungeoncrawler": {
-        "name": "Dungeon Crawler",
-        "description": "Complete 50 different dungeons.",
+        "name": "地牢行者",
+        "description": "通关 50 个不同的地牢。",
         "secret": true
     }
 }

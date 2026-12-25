@@ -7,7 +7,6 @@
             }
         ]
     },
-
     "ordinary": {
         "drops": [
             {
@@ -44,7 +43,6 @@
             }
         ]
     },
-
     "arrows": {
         "drops": [
             {
@@ -85,7 +83,6 @@
             }
         ]
     },
-
     "unusual": {
         "drops": [
             {
@@ -110,7 +107,6 @@
             }
         ]
     },
-
     "shards": {
         "drops": [
             {
@@ -135,7 +131,6 @@
             }
         ]
     },
-
     "vegetables": {
         "drops": [
             {
@@ -156,7 +151,6 @@
             }
         ]
     },
-
     "fruits": {
         "drops": [
             {
@@ -201,7 +195,6 @@
             }
         ]
     },
-
     "mushrooms": {
         "drops": [
             {
@@ -230,7 +223,6 @@
             }
         ]
     },
-
     "manafruits": {
         "drops": [
             {
@@ -280,6 +272,90 @@
             {
                 "key": "zephyrsgaleblade",
                 "chance": 5000
+            }
+        ]
+    },
+    "souls1": {
+        "drops": [
+            {
+                "key": "soul",
+                "chance": 40000
+            }
+        ]
+    },
+    "souls2": {
+        "drops": [
+            {
+                "key": "soul",
+                "chance": 45000
+            },
+            {
+                "key": "spirit",
+                "chance": 35000
+            }
+        ]
+    },
+    "souls3": {
+        "drops": [
+            {
+                "key": "soul",
+                "chance": 45000
+            },
+            {
+                "key": "spirit",
+                "chance": 40000
+            },
+            {
+                "key": "essence",
+                "chance": 25000
+            }
+        ]
+    },
+    "souls4": {
+        "drops": [
+            {
+                "key": "soul",
+                "chance": 45000
+            },
+            {
+                "key": "spirit",
+                "chance": 40000
+            },
+            {
+                "key": "essence",
+                "chance": 30000
+            },
+            {
+                "key": "psyche",
+                "chance": 12000
+            }
+        ]
+    },
+    "souls5": {
+        "drops": [
+            {
+                "key": "spirit",
+                "chance": 60000
+            },
+            {
+                "key": "essence",
+                "chance": 45000
+            },
+            {
+                "key": "psyche",
+                "chance": 30000
+            },
+            {
+                "key": "ethos",
+                "chance": 20000
+            },
+            {
+                "key": "pneuma",
+                "chance": 8000
+            },
+            {
+                "key": "puresoul",
+                "chance": 2000
             }
         ]
     }

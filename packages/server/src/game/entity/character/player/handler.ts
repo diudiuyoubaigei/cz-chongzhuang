@@ -127,6 +127,7 @@ export default class Handler {
     public startUpdateInterval(): void {
         this.updateInterval = setInterval(() => {
             if (this.isTickInterval(4)) this.detectAggro();
+            if (this.isTickInterval(5)) this.player.divinity.drain();
             if (this.isTickInterval(8)) this.player.recover();
             if (this.isTickInterval(32)) {
                 this.player.loiter();
@@ -145,6 +146,7 @@ export default class Handler {
         this.player.dead = true;
         this.player.status.clear();
         this.player.loseHardcore();
+        this.player.divinity.stop();
 
         if (attacker) {
             attacker.clearTarget();

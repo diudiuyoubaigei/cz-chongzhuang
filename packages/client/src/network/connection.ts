@@ -42,6 +42,7 @@ import type {
     ExperiencePacketData,
     HealPacketData,
     ModePacketData,
+    DivinityPacketData,
     MovementPacketData,
     NotificationPacketData,
     NPCPacketData,
@@ -159,6 +160,7 @@ export default class Connection {
         this.messages.onTrade(this.handleTrade.bind(this));
         this.messages.onEnchant(this.handleEnchant.bind(this));
         this.messages.onGuild(this.handleGuild.bind(this));
+        this.messages.onDivinity(this.handleDivinity.bind(this));
         this.messages.onMode(this.handleMode.bind(this));
         this.messages.onDaily((_opcode, info) => this.menu.getDaily().handle(info));
         this.messages.onParty(this.menu.getParty().handle.bind(this.menu.getParty()));
@@ -741,6 +743,20 @@ export default class Connection {
 
             this.audio.playSound('npctalk', entity);
         }
+    }
+
+    /**
+     * Updates the divinity points and the active ability, or opens the menu of an altar.
+     * @param opcode What we are receiving.
+     * @param info Contains either the points or the items that can be offered.
+     */
+
+    private handleDivinity(opcode: Opcodes.Divinity, info: DivinityPacketData): void {
+        if (opcode === Opcodes.Divinity.Altar)
+            return this.menu.getAltar().handle(info.offerings || []);
+
+        this.game.player.setDivinity(info.points!, info.maxPoints!, info.active!);
+        this.menu.getDivinity().synchronize();
     }
 
     /**

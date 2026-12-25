@@ -22,6 +22,11 @@
                 "price": 85
             },
             {
+                "key": "divinityflask",
+                "count": 500,
+                "price": 250
+            },
+            {
                 "key": "burger",
                 "count": 100,
                 "price": 450

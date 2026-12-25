@@ -53,13 +53,13 @@
             "count": [25, 50],
             "rewards": [
                 {
-                    "key": "gold",
-                    "count": [500, 1500],
+                    "key": "spirit",
+                    "count": [30, 90],
                     "chance": 100
                 },
                 {
-                    "key": "shardt1",
-                    "count": [1, 2],
+                    "key": "essence",
+                    "count": [10, 30],
                     "chance": 30
                 },
                 {
@@ -110,13 +110,13 @@
             "count": [40, 80],
             "rewards": [
                 {
-                    "key": "gold",
-                    "count": [2000, 5000],
+                    "key": "essence",
+                    "count": [30, 60],
                     "chance": 100
                 },
                 {
-                    "key": "shardt2",
-                    "count": [1, 3],
+                    "key": "psyche",
+                    "count": [10, 30],
                     "chance": 30
                 },
                 {
@@ -163,13 +163,13 @@
             "count": [60, 100],
             "rewards": [
                 {
-                    "key": "gold",
-                    "count": [4000, 8000],
+                    "key": "psyche",
+                    "count": [20, 40],
                     "chance": 100
                 },
                 {
-                    "key": "shardt3",
-                    "count": [3, 7],
+                    "key": "ethos",
+                    "count": [10, 20],
                     "chance": 20
                 },
                 {
@@ -178,7 +178,7 @@
                     "chance": 20
                 },
                 {
-                    "key": "bigmanaflask",
+                    "key": "bigdivinityflask",
                     "count": [15, 50],
                     "chance": 30
                 },
@@ -205,18 +205,18 @@
             "count": [80, 150],
             "rewards": [
                 {
-                    "key": "gold",
-                    "count": [8000, 20000],
+                    "key": "ethos",
+                    "count": [20, 60],
                     "chance": 100
                 },
                 {
-                    "key": "goldbar",
+                    "key": "pneuma",
                     "count": [7, 30],
                     "chance": 15
                 },
                 {
-                    "key": "iboore",
-                    "count": [30, 70],
+                    "key": "puresoul",
+                    "count": [3, 7],
                     "chance": 10
                 },
                 {
@@ -247,18 +247,18 @@
             "count": [150, 200],
             "rewards": [
                 {
-                    "key": "gold",
-                    "count": [8000, 20000],
+                    "key": "ethos",
+                    "count": [20, 60],
                     "chance": 100
                 },
                 {
-                    "key": "goldbar",
+                    "key": "pneuma",
                     "count": [7, 30],
                     "chance": 15
                 },
                 {
-                    "key": "iboore",
-                    "count": [30, 70],
+                    "key": "puresoul",
+                    "count": [3, 7],
                     "chance": 10
                 },
                 {

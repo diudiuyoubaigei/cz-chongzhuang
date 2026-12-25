@@ -23,6 +23,7 @@ import type { EquipmentData } from '@kaetram/common/network/impl/equipment';
 type AbilityCallback = (key: string, level: number, quickSlot: number) => void;
 type PoisonCallback = (status: boolean) => void;
 type StaminaCallback = () => void;
+type DivinityCallback = () => void;
 type ManaCallback = (mana: number, maxMana: number) => void;
 
 export default class Player extends Character {
@@ -77,6 +78,11 @@ export default class Player extends Character {
     private abilityCallback?: AbilityCallback;
     private manaCallback?: ManaCallback;
     private staminaCallback?: StaminaCallback;
+
+    // Points for the abilities of divinity and the one that's switched on.
+    public divinity = { points: 0, maxPoints: 0, active: '' };
+
+    private divinityCallback?: DivinityCallback;
 
     public constructor(instance: string, game: Game) {
         super(instance, Modules.EntityType.Player, game);
@@ -1127,6 +1133,28 @@ export default class Player extends Character {
 
     public onMana(callback: ManaCallback): void {
         this.manaCallback = callback;
+    }
+
+    /**
+     * Updates the divinity points and the active ability.
+     * @param points How many points we have left.
+     * @param maxPoints The most points that we can have.
+     * @param active The key of the active ability, empty if there is none.
+     */
+
+    public setDivinity(points: number, maxPoints: number, active: string): void {
+        this.divinity = { points, maxPoints, active };
+
+        this.divinityCallback?.();
+    }
+
+    /**
+     * Callback for when the divinity points change, or an ability is switched on or off.
+     * @param callback Has no parameters, all the information is part of the player.
+     */
+
+    public onDivinity(callback: DivinityCallback): void {
+        this.divinityCallback = callback;
     }
 
     /**

@@ -26,6 +26,7 @@ import type {
     PartyPacketCallback,
     DailyPacketCallback,
     ModePacketCallback,
+    DivinityPacketCallback,
     HandshakePacketCallback,
     HealPacketCallback,
     InterfacePacketCallback,
@@ -95,6 +96,7 @@ export default class Messages {
     private partyCallback?: PartyPacketCallback;
     private dailyCallback?: DailyPacketCallback;
     private modeCallback?: ModePacketCallback;
+    private divinityCallback?: DivinityPacketCallback;
     private pointerCallback?: PointerPacketCallback;
     private pvpCallback?: PVPPacketCallback;
     private poisonCallback?: PoisonPacketCallback;
@@ -159,6 +161,7 @@ export default class Messages {
         this.messages[Packets.Party] = () => this.partyCallback;
         this.messages[Packets.Daily] = () => this.dailyCallback;
         this.messages[Packets.Mode] = () => this.modeCallback;
+        this.messages[Packets.Divinity] = () => this.divinityCallback;
         this.messages[Packets.Pointer] = () => this.pointerCallback;
         this.messages[Packets.PVP] = () => this.pvpCallback;
         this.messages[Packets.Poison] = () => this.poisonCallback;
@@ -459,6 +462,10 @@ export default class Messages {
 
     public onDaily(callback: DailyPacketCallback): void {
         this.dailyCallback = callback;
+    }
+
+    public onDivinity(callback: DivinityPacketCallback): void {
+        this.divinityCallback = callback;
     }
 
     public onMode(callback: ModePacketCallback): void {

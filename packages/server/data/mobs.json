@@ -8,7 +8,7 @@
                 "chance": 5
             }
         ],
-        "dropTables": ["ordinary"],
+        "dropTables": ["ordinary", "souls1"],
         "hitPoints": 20,
         "level": 1,
         "aggroRange": 1,
@@ -47,7 +47,7 @@
     "bat": {
         "name": "蝙蝶",
         "description": "既是蝙蝠又是蝴蝶，真是奇怪的生物。",
-        "dropTables": ["ordinary"],
+        "dropTables": ["ordinary", "souls1"],
         "hitPoints": 65,
         "level": 4,
         "aggroRange": 1,
@@ -80,7 +80,7 @@
     "crab": {
         "name": "螃蟹",
         "description": "不知道这个能不能吃。",
-        "dropTables": ["ordinary"],
+        "dropTables": ["ordinary", "souls1"],
         "hitPoints": 15,
         "level": 1,
         "aggroRange": 1,
@@ -158,7 +158,7 @@
                 "chance": 10000
             }
         ],
-        "dropTables": ["ordinary", "unusual"],
+        "dropTables": ["ordinary", "unusual", "souls1"],
         "hitPoints": 130,
         "level": 11,
         "aggroRange": 3,
@@ -207,7 +207,7 @@
                 "chance": 10000
             }
         ],
-        "dropTables": ["ordinary", "arrows", "unusual", "vegetables", "fruits", "mushrooms"],
+        "dropTables": ["ordinary", "arrows", "unusual", "vegetables", "fruits", "mushrooms", "souls1"],
         "hitPoints": 90,
         "level": 7,
         "aggroRange": 1,
@@ -255,7 +255,7 @@
                 "status": "started"
             }
         ],
-        "dropTables": ["ordinary", "arrows"],
+        "dropTables": ["ordinary", "arrows", "souls1"],
         "hitPoints": 140,
         "level": 14,
         "aggroRange": 1,
@@ -302,7 +302,7 @@
                 "chance": 10000
             }
         ],
-        "dropTables": ["ordinary", "unusual", "vegetables", "fruits", "mushrooms"],
+        "dropTables": ["ordinary", "unusual", "vegetables", "fruits", "mushrooms", "souls1"],
         "hitPoints": 150,
         "level": 18,
         "aggroRange": 1,
@@ -349,7 +349,7 @@
                 "chance": 10000
             }
         ],
-        "dropTables": ["ordinary", "shards", "arrows", "unusual"],
+        "dropTables": ["ordinary", "shards", "arrows", "unusual", "souls2"],
         "hitPoints": 375,
         "level": 30,
         "aggroRange": 2,
@@ -382,7 +382,7 @@
     "snek": {
         "name": "蛇蛇",
         "description": "蛇蛇，你去哪儿？蛇蛇，站住！",
-        "dropTables": ["ordinary"],
+        "dropTables": ["ordinary", "souls1"],
         "hitPoints": 85,
         "level": 16,
         "aggroRange": 1,
@@ -426,7 +426,7 @@
                 "chance": 100
             }
         ],
-        "dropTables": ["ordinary", "shards", "unusual"],
+        "dropTables": ["ordinary", "shards", "unusual", "souls2"],
         "hitPoints": 270,
         "level": 32,
         "aggroRange": 1,
@@ -459,7 +459,7 @@
     "lavaslime": {
         "name": "熔岩史莱姆",
         "description": "用熔岩做成的可爱小史莱姆。",
-        "dropTables": ["ordinary", "shards"],
+        "dropTables": ["ordinary", "shards", "souls2"],
         "hitPoints": 270,
         "level": 32,
         "aggroRange": 1,
@@ -501,7 +501,7 @@
                 "chance": 1000
             }
         ],
-        "dropTables": ["ordinary", "unusual", "shards"],
+        "dropTables": ["ordinary", "unusual", "shards", "souls2"],
         "hitPoints": 160,
         "level": 33,
         "aggroRange": 1,
@@ -533,7 +533,7 @@
     "deathknight": {
         "name": "死亡骑士",
         "description": "说真的，这些名字到底是谁起的？",
-        "dropTables": ["ordinary", "unusual", "shards"],
+        "dropTables": ["ordinary", "unusual", "shards", "souls2"],
         "hitPoints": 185,
         "level": 40,
         "aggroRange": 4,
@@ -576,7 +576,7 @@
                 "chance": 20
             }
         ],
-        "dropTables": ["ordinary", "unusual", "shards"],
+        "dropTables": ["ordinary", "unusual", "shards", "souls2"],
         "hitPoints": 200,
         "level": 38,
         "aggroRange": 6,
@@ -611,7 +611,7 @@
     "regionhenchman": {
         "name": "暗域爪牙",
         "description": "听说这东西会掉玫瑰，捡来还能拿去打人。",
-        "dropTables": ["ordinary", "unusual", "shards"],
+        "dropTables": ["ordinary", "unusual", "shards", "souls2"],
         "hitPoints": 200,
         "level": 38,
         "aggroRange": 6,
@@ -678,7 +678,7 @@
     "ant": {
         "name": "工蚁",
         "description": "勤劳的小不点蚂蚁！",
-        "dropTables": ["ordinary", "fruits", "mushrooms", "vegetables"],
+        "dropTables": ["ordinary", "fruits", "mushrooms", "vegetables", "souls2"],
         "hitPoints": 300,
         "level": 46,
         "aggroRange": 1,
@@ -807,7 +807,7 @@
     "cowwarrior": {
         "name": "奶牛战士",
         "description": "奶牛们起义了！",
-        "dropTables": ["ordinary", "shards", "unusual", "fruits", "mushrooms", "vegetables"],
+        "dropTables": ["ordinary", "shards", "unusual", "fruits", "mushrooms", "vegetables", "souls3"],
         "hitPoints": 800,
         "level": 54,
         "aggroRange": 1,
@@ -846,7 +846,7 @@
                 "chance": 3000
             }
         ],
-        "dropTables": ["ordinary", "shards", "unusual", "fruits", "mushrooms", "vegetables"],
+        "dropTables": ["ordinary", "shards", "unusual", "fruits", "mushrooms", "vegetables", "souls3"],
         "hitPoints": 320,
         "level": 54,
         "aggroRange": 1,
@@ -884,7 +884,7 @@
                 "chance": 2500
             }
         ],
-        "dropTables": ["ordinary", "shards", "unusual"],
+        "dropTables": ["ordinary", "shards", "unusual", "souls3"],
         "hitPoints": 460,
         "level": 54,
         "aggroRange": 4,
@@ -917,7 +917,7 @@
     "greenpirateskeleton": {
         "name": "绿衣海盗骷髅",
         "description": "这不就是戴了海盗帽的骷髅吗？",
-        "dropTables": ["ordinary", "shards", "unusual"],
+        "dropTables": ["ordinary", "shards", "unusual", "souls3"],
         "hitPoints": 585,
         "level": 64,
         "aggroRange": 1,
@@ -949,7 +949,7 @@
 
     "redpirateskeleton": {
         "name": "红衣海盗骷髅",
-        "dropTables": ["ordinary", "shards", "unusual"],
+        "dropTables": ["ordinary", "shards", "unusual", "souls3"],
         "hitPoints": 640,
         "level": 69,
         "aggroRange": 1,
@@ -982,7 +982,7 @@
     "blackpirateskeleton": {
         "name": "蓝衣海盗骷髅",
         "description": "这不就是戴了海盗帽的骷髅吗？",
-        "dropTables": ["ordinary", "shards", "unusual"],
+        "dropTables": ["ordinary", "shards", "unusual", "souls3"],
         "hitPoints": 625,
         "level": 70,
         "aggroRange": 1,
@@ -1049,7 +1049,7 @@
     "blackwizard": {
         "name": "黑暗巫师",
         "description": "看起来跟其他几个也没多大区别。",
-        "dropTables": ["ordinary", "shards", "unusual"],
+        "dropTables": ["ordinary", "shards", "unusual", "souls2"],
         "hitPoints": 170,
         "level": 32,
         "aggroRange": 6,
@@ -1090,7 +1090,7 @@
                 "chance": 5000
             }
         ],
-        "dropTables": ["ordinary", "shards", "unusual"],
+        "dropTables": ["ordinary", "shards", "unusual", "souls4"],
         "hitPoints": 470,
         "level": 92,
         "aggroRange": 6,
@@ -1126,7 +1126,7 @@
     "babyspider": {
         "name": "小蛛蛛",
         "description": "现在还挺可爱，过阵子就不好说了……",
-        "dropTables": ["ordinary", "unusual"],
+        "dropTables": ["ordinary", "unusual", "souls2"],
         "hitPoints": 400,
         "level": 34,
         "aggroRange": 1,
@@ -1157,7 +1157,7 @@
 
     "spider": {
         "name": "蛛蛛",
-        "dropTables": ["ordinary", "shards", "unusual"],
+        "dropTables": ["ordinary", "shards", "unusual", "souls2"],
         "hitPoints": 650,
         "level": 47,
         "aggroRange": 1,
@@ -1191,7 +1191,7 @@
     "poisonspider": {
         "name": "剧毒蛛蛛",
         "description": "我敢打赌，一动手它就会给我下毒。",
-        "dropTables": ["ordinary", "shards", "unusual"],
+        "dropTables": ["ordinary", "shards", "unusual", "souls2"],
         "hitPoints": 990,
         "level": 49,
         "aggroRange": 1,
@@ -1225,7 +1225,7 @@
     "firespider": {
         "name": "火焰蛛蛛",
         "description": "天，这蜘蛛可真火辣。",
-        "dropTables": ["ordinary", "shards", "unusual"],
+        "dropTables": ["ordinary", "shards", "unusual", "souls3"],
         "hitPoints": 850,
         "level": 61,
         "aggroRange": 1,
@@ -1258,7 +1258,7 @@
     "blazespider": {
         "name": "烈焰蛛蛛",
         "description": "不知道这只蜘蛛是不是有点上头……",
-        "dropTables": ["ordinary", "shards", "unusual"],
+        "dropTables": ["ordinary", "shards", "unusual", "souls3"],
         "hitPoints": 1350,
         "level": 77,
         "aggroRange": 1,
@@ -1290,7 +1290,7 @@
     "hellspider": {
         "name": "地狱蛛蛛",
         "description": "严格来说，蜘蛛不都是从地狱来的吗？",
-        "dropTables": ["ordinary", "shards", "unusual"],
+        "dropTables": ["ordinary", "shards", "unusual", "souls3"],
         "hitPoints": 780,
         "level": 56,
         "aggroRange": 1,
@@ -1323,7 +1323,7 @@
 
     "bluepreta": {
         "name": "蓝饿鬼",
-        "dropTables": ["ordinary", "shards", "unusual", "fruits", "vegetables"],
+        "dropTables": ["ordinary", "shards", "unusual", "fruits", "vegetables", "souls3"],
         "hitPoints": 600,
         "level": 85,
         "aggroRange": 1,
@@ -1356,7 +1356,7 @@
     "cactus": {
         "name": "仙人掌怪",
         "description": "所以这是一株会动的仙人掌？",
-        "dropTables": ["ordinary", "shards", "unusual", "vegetables", "fruits", "mushrooms"],
+        "dropTables": ["ordinary", "shards", "unusual", "vegetables", "fruits", "mushrooms", "souls1"],
         "hitPoints": 160,
         "level": 16,
         "aggroRange": 2,
@@ -1422,7 +1422,7 @@
     "clam": {
         "name": "蛤蜊",
         "description": "这个拿来炖汤一定不错！",
-        "dropTables": ["ordinary", "shards", "unusual", "mushrooms"],
+        "dropTables": ["ordinary", "shards", "unusual", "mushrooms", "souls3"],
         "hitPoints": 450,
         "level": 66,
         "aggroRange": 1,
@@ -1485,7 +1485,7 @@
     "crystalscorpion": {
         "name": "水晶蝎",
         "description": "水晶做的蝎子，真有创意。",
-        "dropTables": ["ordinary", "shards", "unusual"],
+        "dropTables": ["ordinary", "shards", "unusual", "souls4"],
         "hitPoints": 1450,
         "level": 105,
         "aggroRange": 1,
@@ -1517,7 +1517,7 @@
 
     "cursedhahoemask": {
         "name": "诅咒河回面具",
-        "dropTables": ["ordinary", "shards", "unusual"],
+        "dropTables": ["ordinary", "shards", "unusual", "souls4"],
         "hitPoints": 2100,
         "level": 115,
         "aggroRange": 1,
@@ -1549,7 +1549,7 @@
 
     "curseddjangseung": {
         "name": "诅咒长丞",
-        "dropTables": ["ordinary", "shards", "unusual"],
+        "dropTables": ["ordinary", "shards", "unusual", "souls4"],
         "hitPoints": 1900,
         "level": 110,
         "aggroRange": 1,
@@ -1582,7 +1582,7 @@
     "darkogre": {
         "name": "黑暗食人魔",
         "description": "平时不怎么晒太阳……",
-        "dropTables": ["ordinary", "shards", "unusual", "mushrooms"],
+        "dropTables": ["ordinary", "shards", "unusual", "mushrooms", "souls3"],
         "hitPoints": 900,
         "level": 68,
         "aggroRange": 1,
@@ -1614,7 +1614,7 @@
 
     "darkscorpion": {
         "name": "黑蝎",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls4"],
         "hitPoints": 1150,
         "level": 101,
         "aggroRange": 1,
@@ -1646,7 +1646,7 @@
 
     "darkskeleton": {
         "name": "黑暗骷髅",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls3"],
         "hitPoints": 740,
         "level": 76,
         "aggroRange": 1,
@@ -1678,7 +1678,7 @@
 
     "desertscorpion": {
         "name": "沙漠蝎",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls1"],
         "hitPoints": 124,
         "level": 24,
         "aggroRange": 1,
@@ -1742,7 +1742,7 @@
     "earthworm": {
         "name": "蚯蚓",
         "description": "想想也是，蚯蚓当然该在地下。",
-        "dropTables": ["ordinary", "shards", "unusual", "fruits", "vegetables", "mushrooms"],
+        "dropTables": ["ordinary", "shards", "unusual", "fruits", "vegetables", "mushrooms", "souls3"],
         "hitPoints": 815,
         "level": 74,
         "aggroRange": 1,
@@ -1774,7 +1774,7 @@
 
     "flaredanceknight": {
         "name": "诅咒骑士",
-        "dropTables": ["ordinary", "shards", "unusual"],
+        "dropTables": ["ordinary", "shards", "unusual", "souls3"],
         "hitPoints": 1000,
         "level": 65,
         "aggroRange": 1,
@@ -1812,7 +1812,7 @@
             }
         ],
         "description": "看它在那儿蹦来蹦去的。",
-        "dropTables": ["ordinary", "shards", "unusual", "vegetables", "fruits", "mushrooms"],
+        "dropTables": ["ordinary", "shards", "unusual", "vegetables", "fruits", "mushrooms", "souls3"],
         "hitPoints": 788,
         "level": 56,
         "aggroRange": 1,
@@ -1875,7 +1875,7 @@
 
     "goldgolem": {
         "name": "黄金魔像",
-        "dropTables": ["ordinary", "shards", "unusual"],
+        "dropTables": ["ordinary", "shards", "unusual", "souls3"],
         "hitPoints": 1200,
         "level": 75,
         "aggroRange": 1,
@@ -1913,7 +1913,7 @@
                 "chance": 250
             }
         ],
-        "dropTables": ["ordinary", "shards", "unusual"],
+        "dropTables": ["ordinary", "shards", "unusual", "souls2"],
         "hitPoints": 350,
         "level": 38,
         "aggroRange": 1,
@@ -1945,7 +1945,7 @@
 
     "redfish": {
         "name": "红鱼鱼",
-        "dropTables": ["ordinary", "shards", "unusual"],
+        "dropTables": ["ordinary", "shards", "unusual", "souls2"],
         "hitPoints": 100,
         "level": 46,
         "aggroRange": 1,
@@ -1976,7 +1976,7 @@
 
     "yellowfish": {
         "name": "黄鱼鱼",
-        "dropTables": ["ordinary", "shards", "unusual"],
+        "dropTables": ["ordinary", "shards", "unusual", "souls2"],
         "hitPoints": 135,
         "level": 44,
         "aggroRange": 1,
@@ -2007,7 +2007,7 @@
 
     "greenfish": {
         "name": "绿鱼鱼",
-        "dropTables": ["ordinary", "shards", "unusual"],
+        "dropTables": ["ordinary", "shards", "unusual", "souls2"],
         "hitPoints": 200,
         "level": 45,
         "aggroRange": 1,
@@ -2038,7 +2038,7 @@
 
     "hermitcrab": {
         "name": "寄居蟹",
-        "dropTables": ["ordinary", "unusual"],
+        "dropTables": ["ordinary", "unusual", "souls1"],
         "hitPoints": 155,
         "level": 15,
         "aggroRange": 1,
@@ -2069,7 +2069,7 @@
 
     "hobgoblin": {
         "name": "大哥布林",
-        "dropTables": ["ordinary", "shards", "unusual", "vegetables", "fruits", "mushrooms"],
+        "dropTables": ["ordinary", "shards", "unusual", "vegetables", "fruits", "mushrooms", "souls2"],
         "hitPoints": 260,
         "level": 42,
         "aggroRange": 1,
@@ -2131,7 +2131,7 @@
 
     "icegolem": {
         "name": "冰魔像",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls2"],
         "hitPoints": 700,
         "level": 46,
         "aggroRange": 5,
@@ -2166,7 +2166,7 @@
 
     "iceknight": {
         "name": "冰霜骑士",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls2"],
         "hitPoints": 550,
         "level": 37,
         "aggroRange": 1,
@@ -2205,7 +2205,7 @@
                 "chance": 25000
             }
         ],
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls4"],
         "hitPoints": 300,
         "level": 96,
         "aggroRange": 1,
@@ -2237,7 +2237,7 @@
 
     "infectedguard": {
         "name": "感染卫兵",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls3"],
         "hitPoints": 750,
         "level": 61,
         "aggroRange": 1,
@@ -2269,7 +2269,7 @@
 
     "ironogre": {
         "name": "钢铁食人魔",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls1"],
         "hitPoints": 300,
         "level": 20,
         "aggroRange": 1,
@@ -2301,7 +2301,7 @@
 
     "livingarmor": {
         "name": "活铠甲",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls2"],
         "hitPoints": 340,
         "level": 45,
         "aggroRange": 1,
@@ -2333,7 +2333,7 @@
 
     "mantis": {
         "name": "螳螂",
-        "dropTables": ["ordinary", "shards", "unusual", "vegetables", "fruits", "mushrooms", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "vegetables", "fruits", "mushrooms", "arrows", "souls3"],
         "hitPoints": 1000,
         "level": 56,
         "aggroRange": 1,
@@ -2365,7 +2365,7 @@
 
     "mermaid": {
         "name": "美人鱼",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls2"],
         "hitPoints": 150,
         "level": 40,
         "aggroRange": 1,
@@ -2396,7 +2396,7 @@
 
     "mimic": {
         "name": "宝箱怪",
-        "dropTables": ["ordinary", "shards", "unusual", "mushrooms", "vegetables", "fruits", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "mushrooms", "vegetables", "fruits", "arrows", "souls2"],
         "hitPoints": 1200,
         "level": 25,
         "aggroRange": 1,
@@ -2431,7 +2431,7 @@
     "miniiceknight1": {
         "name": "迷你冰霜骑士",
         "description": "穿着一丁点大盔甲的一丁点大骑士。",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables", "souls5"],
         "hitPoints": 1100,
         "level": 144,
         "aggroRange": 1,
@@ -2464,7 +2464,7 @@
     "miniiceknight2": {
         "name": "迷你冰霜骑士",
         "description": "穿着一丁点大盔甲的一丁点大骑士。",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables", "souls5"],
         "hitPoints": 1100,
         "level": 144,
         "aggroRange": 1,
@@ -2497,7 +2497,7 @@
     "miniiceknight3": {
         "name": "迷你冰霜骑士",
         "description": "穿着一丁点大盔甲的一丁点大骑士。",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables", "souls5"],
         "hitPoints": 1100,
         "level": 144,
         "aggroRange": 1,
@@ -2530,7 +2530,7 @@
     "miniiceknight4": {
         "name": "迷你冰霜骑士",
         "description": "穿着一丁点大盔甲的一丁点大骑士。",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables", "souls5"],
         "hitPoints": 1100,
         "level": 144,
         "aggroRange": 1,
@@ -2563,7 +2563,7 @@
     "miniiceknight5": {
         "name": "迷你冰霜骑士",
         "description": "穿着一丁点大盔甲的一丁点大骑士。",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables", "souls5"],
         "hitPoints": 1100,
         "level": 144,
         "aggroRange": 1,
@@ -2596,7 +2596,7 @@
     "miniknight1": {
         "name": "迷你骑士",
         "description": "凶巴巴的小骑士，搞不好真能伤到我。",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables", "souls4"],
         "hitPoints": 950,
         "level": 116,
         "aggroRange": 1,
@@ -2629,7 +2629,7 @@
     "miniknight2": {
         "name": "迷你骑士",
         "description": "凶巴巴的小骑士，搞不好真能伤到我。",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables", "souls4"],
         "hitPoints": 950,
         "level": 116,
         "aggroRange": 1,
@@ -2662,7 +2662,7 @@
     "miniknight3": {
         "name": "迷你骑士",
         "description": "凶巴巴的小骑士，搞不好真能伤到我。",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables", "souls4"],
         "hitPoints": 950,
         "level": 116,
         "aggroRange": 1,
@@ -2695,7 +2695,7 @@
     "miniknight4": {
         "name": "迷你骑士",
         "description": "凶巴巴的小骑士，搞不好真能伤到我。",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables", "souls4"],
         "hitPoints": 950,
         "level": 116,
         "aggroRange": 1,
@@ -2728,7 +2728,7 @@
     "miniknight5": {
         "name": "迷你骑士",
         "description": "凶巴巴的小骑士，搞不好真能伤到我。",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables", "souls4"],
         "hitPoints": 950,
         "level": 116,
         "aggroRange": 1,
@@ -2761,7 +2761,7 @@
     "miniknight6": {
         "name": "迷你骑士",
         "description": "凶巴巴的小骑士，搞不好真能伤到我。",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables", "souls4"],
         "hitPoints": 950,
         "level": 116,
         "aggroRange": 1,
@@ -2794,7 +2794,7 @@
     "miniemperor": {
         "name": "迷你皇帝",
         "description": "看样子是这帮迷你骑士的头儿。",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables", "souls5"],
         "hitPoints": 3950,
         "level": 316,
         "aggroRange": 1,
@@ -2828,7 +2828,7 @@
     "oldogre": {
         "name": "老食人魔",
         "description": "又老又秃，但依然危险。",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables", "souls1"],
         "hitPoints": 256,
         "level": 23,
         "aggroRange": 1,
@@ -2860,7 +2860,7 @@
 
     "orc": {
         "name": "兽人",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables", "souls2"],
         "hitPoints": 275,
         "level": 47,
         "aggroRange": 1,
@@ -2892,7 +2892,7 @@
 
     "infectedvillager": {
         "name": "感染村民",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables", "souls3"],
         "hitPoints": 1550,
         "level": 73,
         "aggroRange": 1,
@@ -2924,7 +2924,7 @@
 
     "penguin": {
         "name": "企鹅",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables", "souls2"],
         "hitPoints": 526,
         "level": 41,
         "aggroRange": 1,
@@ -2955,7 +2955,7 @@
 
     "pierrot": {
         "name": "小丑",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables", "souls1"],
         "hitPoints": 150,
         "level": 12,
         "aggroRange": 1,
@@ -2987,7 +2987,7 @@
     "pinkelf": {
         "name": "粉精灵",
         "description": "粉色的精灵，它是粉的，你还想知道什么？",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables", "souls4"],
         "hitPoints": 925,
         "level": 123,
         "aggroRange": 1,
@@ -3019,7 +3019,7 @@
 
     "preta": {
         "name": "饿鬼",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables", "souls2"],
         "hitPoints": 495,
         "level": 36,
         "aggroRange": 1,
@@ -3051,7 +3051,7 @@
 
     "purplepreta": {
         "name": "紫饿鬼",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables", "souls2"],
         "hitPoints": 431,
         "level": 31,
         "aggroRange": 1,
@@ -3084,7 +3084,7 @@
     "greencockroach": {
         "name": "绿蟑螂",
         "description": "呃，蟑螂。",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables", "souls3"],
         "hitPoints": 785,
         "level": 55,
         "aggroRange": 1,
@@ -3115,7 +3115,7 @@
 
     "redcockroach": {
         "name": "红蟑螂",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables", "souls2"],
         "hitPoints": 669,
         "level": 44,
         "aggroRange": 1,
@@ -3147,7 +3147,7 @@
     "redelf": {
         "name": "红精灵",
         "description": "是个精灵，还是红的，看来开发者素材用完了。",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "mushrooms", "fruits", "vegetables", "souls4"],
         "hitPoints": 850,
         "level": 110,
         "aggroRange": 1,
@@ -3179,7 +3179,7 @@
 
     "guardsword": {
         "name": "卫兵",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls2"],
         "hitPoints": 625,
         "level": 47,
         "aggroRange": 1,
@@ -3211,7 +3211,7 @@
 
     "guardmace": {
         "name": "卫兵",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls2"],
         "hitPoints": 625,
         "level": 45,
         "aggroRange": 1,
@@ -3243,7 +3243,7 @@
 
     "redguard": {
         "name": "强盗",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls2"],
         "hitPoints": 335,
         "level": 44,
         "aggroRange": 1,
@@ -3275,7 +3275,7 @@
 
     "redmouse": {
         "name": "红鼠",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls1"],
         "hitPoints": 160,
         "level": 24,
         "aggroRange": 1,
@@ -3306,7 +3306,7 @@
 
     "rhaphidophoridae": {
         "name": "蟋蟀",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls4"],
         "hitPoints": 3500,
         "level": 93,
         "aggroRange": 1,
@@ -3337,7 +3337,7 @@
 
     "rudolf": {
         "name": "驯鹿",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls4"],
         "hitPoints": 5550,
         "level": 129,
         "aggroRange": 1,
@@ -3369,7 +3369,7 @@
 
     "santaelf": {
         "name": "圣诞精灵",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls4"],
         "hitPoints": 610,
         "level": 136,
         "aggroRange": 1,
@@ -3401,7 +3401,7 @@
 
     "scorpion": {
         "name": "蝎子",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls3"],
         "hitPoints": 2700,
         "level": 80,
         "aggroRange": 1,
@@ -3434,7 +3434,7 @@
     "skyelf": {
         "name": "天空精灵",
         "description": "住在天上的精灵……它在这儿干什么？",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls4"],
         "hitPoints": 1000,
         "level": 134,
         "aggroRange": 1,
@@ -3467,7 +3467,7 @@
     "slime": {
         "name": "史莱姆",
         "description": "为什么每个游戏里都有史莱姆？",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "souls2"],
         "hitPoints": 694,
         "level": 48,
         "aggroRange": 3,
@@ -3502,7 +3502,7 @@
 
     "smalldevil": {
         "name": "腐化蝙蝠",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls1"],
         "hitPoints": 100,
         "level": 13,
         "aggroRange": 2,
@@ -3535,7 +3535,7 @@
     "snowelf": {
         "name": "雪精灵",
         "description": "来自冰雪国度的魔法小精灵。",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls4"],
         "hitPoints": 920,
         "level": 99,
         "aggroRange": 1,
@@ -3568,7 +3568,7 @@
     "snowman": {
         "name": "雪人",
         "description": "来自冰雪国度的魔法雪人。",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls2"],
         "hitPoints": 750,
         "level": 43,
         "aggroRange": 1,
@@ -3600,7 +3600,7 @@
     "snowman2": {
         "name": "雪人",
         "description": "不知道它耐不耐火。",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls4"],
         "hitPoints": 850,
         "level": 93,
         "aggroRange": 1,
@@ -3632,7 +3632,7 @@
     "rabbitman": {
         "name": "兔人",
         "description": "一个大哥……穿成兔子……为什么？",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls2"],
         "hitPoints": 385,
         "level": 37,
         "aggroRange": 1,
@@ -3664,7 +3664,7 @@
 
     "snowrabbit": {
         "name": "雪兔",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls2"],
         "hitPoints": 340,
         "level": 29,
         "aggroRange": 1,
@@ -3697,7 +3697,7 @@
     "snowwolf": {
         "name": "雪狼",
         "description": "我还以为这狼是雪做的呢 :(",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls3"],
         "hitPoints": 1185,
         "level": 55,
         "aggroRange": 1,
@@ -3729,7 +3729,7 @@
 
     "icegoblin": {
         "name": "冰霜哥布林",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls2"],
         "hitPoints": 475,
         "level": 28,
         "aggroRange": 1,
@@ -3760,7 +3760,7 @@
 
     "soldierant": {
         "name": "兵蚁",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls3"],
         "hitPoints": 526,
         "level": 60,
         "aggroRange": 1,
@@ -3792,7 +3792,7 @@
 
     "soybeanbug": {
         "name": "豆虫",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls4"],
         "hitPoints": 3500,
         "level": 103,
         "aggroRange": 1,
@@ -3824,7 +3824,7 @@
 
     "suicideghost": {
         "name": "幽灵",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls3"],
         "hitPoints": 750,
         "level": 62,
         "aggroRange": 1,
@@ -3862,7 +3862,7 @@
                 "chance": 25000
             }
         ],
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls1"],
         "hitPoints": 100,
         "level": 16,
         "aggroRange": 1,
@@ -3894,7 +3894,7 @@
 
     "whitebear": {
         "name": "大白熊",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls2"],
         "hitPoints": 1300,
         "level": 42,
         "aggroRange": 2,
@@ -3926,7 +3926,7 @@
 
     "whitemouse": {
         "name": "小鼠",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls2"],
         "hitPoints": 750,
         "level": 45,
         "aggroRange": 1,
@@ -3957,7 +3957,7 @@
 
     "whitetiger": {
         "name": "老虎",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls4"],
         "hitPoints": 3350,
         "level": 98,
         "aggroRange": 1,
@@ -3994,7 +3994,7 @@
                 "chance": 5000
             }
         ],
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls2"],
         "hitPoints": 350,
         "level": 45,
         "aggroRange": 1,
@@ -4026,7 +4026,7 @@
 
     "darkwolf": {
         "name": "黑狼",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls4"],
         "hitPoints": 850,
         "level": 118,
         "aggroRange": 1,
@@ -4058,7 +4058,7 @@
 
     "yellowbat": {
         "name": "变异蝙蝠",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls3"],
         "hitPoints": 650,
         "level": 60,
         "aggroRange": 1,
@@ -4089,7 +4089,7 @@
 
     "paladin": {
         "name": "圣骑士",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls1"],
         "hitPoints": 350,
         "level": 16,
         "aggroRange": 1,
@@ -4120,7 +4120,7 @@
 
     "yellowmouse": {
         "name": "黄鼠",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls2"],
         "hitPoints": 750,
         "level": 39,
         "aggroRange": 1,
@@ -4151,7 +4151,7 @@
 
     "yellowpreta": {
         "name": "黄饿鬼",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls2"],
         "hitPoints": 526,
         "level": 39,
         "aggroRange": 1,
@@ -4183,7 +4183,7 @@
 
     "zombie": {
         "name": "僵尸",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls3"],
         "hitPoints": 1250,
         "level": 69,
         "aggroRange": 1,
@@ -4215,7 +4215,7 @@
 
     "brownmouse": {
         "name": "棕鼠",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls1"],
         "hitPoints": 140,
         "level": 22,
         "aggroRange": 1,
@@ -4246,7 +4246,7 @@
 
     "picklemob": {
         "name": "海参",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls3"],
         "hitPoints": 1250,
         "level": 88,
         "aggroRange": 4,
@@ -4286,7 +4286,7 @@
                 "chance": 3
             }
         ],
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls3"],
         "hitPoints": 710,
         "level": 80,
         "aggroRange": 1,
@@ -4317,7 +4317,7 @@
 
     "icebat": {
         "name": "冰冻蝙蝠",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls3"],
         "hitPoints": 825,
         "level": 86,
         "aggroRange": 1,
@@ -4349,7 +4349,7 @@
 
     "icecrab": {
         "name": "冰蟹",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls3"],
         "hitPoints": 860,
         "level": 89,
         "aggroRange": 1,
@@ -4391,7 +4391,7 @@
                 "chance": 2000
             }
         ],
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms", "souls3"],
         "hitPoints": 1850,
         "level": 32,
         "aggroRange": 5,
@@ -4441,7 +4441,7 @@
                 "chance": 1000
             }
         ],
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms", "souls3"],
         "hitPoints": 2850,
         "level": 44,
         "aggroRange": 12,
@@ -4507,7 +4507,7 @@
                 "chance": 400
             }
         ],
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms", "souls5"],
         "hitPoints": 4550,
         "level": 344,
         "aggroRange": 12,
@@ -4551,7 +4551,7 @@
 
     "windguardian": {
         "name": "风之守护者",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms", "souls5"],
         "hitPoints": 15000,
         "projectileName": "iceball",
         "level": 195,
@@ -4592,7 +4592,7 @@
 
     "lightningguardian": {
         "name": "雷之守护者",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms", "souls3"],
         "hitPoints": 4500,
         "level": 64,
         "aggroRange": 6,
@@ -4637,7 +4637,7 @@
                 "chance": 2000
             }
         ],
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms", "souls3"],
         "hitPoints": 4000,
         "level": 79,
         "aggroRange": 5,
@@ -4707,7 +4707,7 @@
     "miniseadragon": {
         "name": "迷你海龙",
         "description": "哇，是待会儿要踩扁我的那位的迷你版！",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms", "souls3"],
         "hitPoints": 1200,
         "level": 52,
         "aggroRange": 6,
@@ -4753,7 +4753,7 @@
                 "chance": 1500
             }
         ],
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms", "souls5"],
         "hitPoints": 6942,
         "level": 258,
         "aggroRange": 8,
@@ -4796,7 +4796,7 @@
 
     "enel": {
         "name": "卢森迪",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms", "souls5"],
         "hitPoints": 25000,
         "level": 256,
         "aggroRange": 2,
@@ -4829,7 +4829,7 @@
 
     "seadragon": {
         "name": "海龙",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms", "souls5"],
         "hitPoints": 100,
         "level": 485,
         "aggroRange": 4,
@@ -4861,7 +4861,7 @@
 
     "minidragon": {
         "name": "迷你龙",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms", "souls3"],
         "hitPoints": 380,
         "level": 77,
         "aggroRange": 5,
@@ -4901,7 +4901,7 @@
                 "chance": 2000
             }
         ],
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms", "souls4"],
         "hitPoints": 4200,
         "level": 94,
         "aggroRange": 14,
@@ -4945,7 +4945,7 @@
 
     "skydinosaur": {
         "name": "弗尔古",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms", "souls5"],
         "hitPoints": 50000,
         "level": 435,
         "aggroRange": 4,
@@ -4991,7 +4991,7 @@
                 "chance": 2500
             }
         ],
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms", "souls5"],
         "hitPoints": 3800,
         "level": 171,
         "aggroRange": 7,
@@ -5043,7 +5043,7 @@
                 "chance": 1500
             }
         ],
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms", "souls5"],
         "hitPoints": 2800,
         "level": 180,
         "aggroRange": 7,
@@ -5087,7 +5087,7 @@
                 "chance": 40
             }
         ],
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms", "souls5"],
         "hitPoints": 2800,
         "level": 180,
         "aggroRange": 7,
@@ -5127,7 +5127,7 @@
                 "chance": 1000
             }
         ],
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms", "souls3"],
         "hitPoints": 2000,
         "level": 65,
         "aggroRange": 7,
@@ -5159,7 +5159,7 @@
 
     "santa": {
         "name": "圣诞老人",
-        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms"],
+        "dropTables": ["ordinary", "shards", "unusual", "arrows", "vegetables", "fruits", "mushrooms", "souls5"],
         "hitPoints": 7500,
         "level": 240,
         "aggroRange": 18,

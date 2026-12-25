@@ -6,6 +6,7 @@ import Regions from './regions';
 import Tiles from './tiles';
 
 import dailies from '../../../data/dailies.json';
+import altarData from '../../../data/altars.json';
 
 import type World from '../world';
 import type Areas from './areas/areas';
@@ -21,13 +22,42 @@ const QUESTBOARD_TILE = 4153;
 
 let questboards = new Set(dailies.boards.map(({ x, y }) => y * map.width + x));
 
-// Clients store the map, a different version is what makes them load the questboards.
+// Clients store the map, a different version is what makes them load what we have added.
 let version = map.version;
 
-for (let index of questboards) {
+/**
+ * Places a tile on top of those that the map already has at a position.
+ * @param index The index of the position.
+ * @param tile The id of the tile.
+ */
+
+function placeTile(index: number, tile: number): void {
     version += index;
-    map.data[index] = [map.data[index], QUESTBOARD_TILE].flat() as number[];
+    map.data[index] = [map.data[index], tile].flat() as number[];
 }
+
+for (let index of questboards) placeTile(index, QUESTBOARD_TILE);
+
+/**
+ * The same goes for altars, they are a statue between two candles. The coordinates are
+ * those of the pedestal, the upper half of the altar is one tile above.
+ */
+
+let altars = new Set<number>();
+
+for (let { x, y } of altarData.altars)
+    for (let [row, tiles] of altarData.tiles.entries())
+        for (let [column, tile] of tiles.entries()) {
+            let index = (y + row - 1) * map.width + x + column - 1;
+
+            placeTile(index, tile);
+
+            // Candles can be walked behind, the statue is as tall as the player.
+            if (row === 1 || column === 1) altars.add(index);
+        }
+
+// These tiles aren't used for anything else, players interact with them like they do with signs.
+map.objects.push(...altarData.tiles[1], altarData.tiles[0][1]);
 
 export default class Map {
     // Map versioning and information
@@ -275,6 +305,26 @@ export default class Map {
     /**
      * @param x Grid x coordinate we are checking.
      * @param y Grid y coordinate we are checking.
+     * @returns Whether there's (a part of) an altar at the coordinates.
+     */
+
+    public isAltar(x: number, y: number): boolean {
+        return altars.has(this.coordToIndex(x, y));
+    }
+
+    /**
+     * @param x Grid x coordinate of the player.
+     * @param y Grid y coordinate of the player.
+     * @returns Whether there's an altar that can be reached from the coordinates.
+     */
+
+    public isNearAltar(x: number, y: number): boolean {
+        return this.isNear(altars, x, y);
+    }
+
+    /**
+     * @param x Grid x coordinate we are checking.
+     * @param y Grid y coordinate we are checking.
      * @returns Whether there's a questboard at the coordinates.
      */
 
@@ -289,9 +339,20 @@ export default class Map {
      */
 
     public isNearQuestboard(x: number, y: number): boolean {
+        return this.isNear(questboards, x, y);
+    }
+
+    /**
+     * @param indexes The positions of the objects that we are looking for.
+     * @param x Grid x coordinate of the player.
+     * @param y Grid y coordinate of the player.
+     * @returns Whether any of the objects is close enough for the player to use it.
+     */
+
+    private isNear(indexes: Set<number>, x: number, y: number): boolean {
         for (let offsetY = -2; offsetY <= 2; offsetY++)
             for (let offsetX = -2; offsetX <= 2; offsetX++)
-                if (this.isQuestboard(x + offsetX, y + offsetY)) return true;
+                if (indexes.has(this.coordToIndex(x + offsetX, y + offsetY))) return true;
 
         return false;
     }

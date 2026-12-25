@@ -1,0 +1,72 @@
+@use '../../abstracts/media';
+
+#abilities-divinity,
+#altar {
+    height: 20em;
+
+    @media (--portrait) {
+        height: 32em;
+    }
+}
+
+#divinity-info,
+#altar-info {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 0.75em;
+
+    h2 {
+        font-size: 1.3em;
+        color: #8ffbe8;
+    }
+
+    .slice-button-green {
+        padding: 0.4em 0.8em;
+
+        &:disabled {
+            cursor: default;
+            filter: grayscale(1);
+        }
+    }
+}
+
+#divinity-list,
+#altar-list {
+    flex: 1.4;
+
+    .slice-list-item {
+        cursor: pointer;
+        gap: 0.5em;
+        align-items: center;
+
+        &.active {
+            color: #8ffbe8;
+        }
+
+        &.locked {
+            opacity: 0.5;
+        }
+    }
+}
+
+.divinity-image {
+    flex-shrink: 0;
+
+    width: 1.5em;
+    height: 1.5em;
+
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+
+    image-rendering: pixelated;
+}
+
+.divinity-text-container {
+    flex: 1;
+
+    small {
+        color: #bbb;
+    }
+}

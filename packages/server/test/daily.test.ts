@@ -134,7 +134,7 @@ describe('daily quests', () => {
         let received = { ...bank },
             { opcode, data } = packets.at(-1)!;
 
-        assert.ok(received.gold >= 500 && received.gold <= 1500);
+        assert.ok(received.spirit >= 30 && received.spirit <= 90);
         assert.equal(opcode, Opcodes.Daily.Claim);
         assert.equal(data.received!.length, Object.keys(received).length);
         assert.equal(data.progress, 0);
@@ -164,8 +164,8 @@ describe('daily quests', () => {
             daily.claim();
 
             assert.deepEqual(bank, {});
-            assert.ok(inventory.gold >= 500);
-            assert.ok(Object.keys(inventory).every((key) => ['gold', 'shardt1'].includes(key)));
+            assert.ok(inventory.spirit >= 30);
+            assert.ok(Object.keys(inventory).every((key) => ['spirit', 'essence'].includes(key)));
         }
     });
 

@@ -1,3 +1,5 @@
+import { Divinities } from '@kaetram/common/util/divinities';
+
 import type Player from '../entity/character/player/player';
 
 /**
@@ -11,22 +13,26 @@ export default class Header {
     private health: HTMLElement = document.querySelector('#health')!; // The health bar container element
     private mana: HTMLElement = document.querySelector('#mana')!; // The mana bar container element
     private stamina: HTMLElement = document.querySelector('#stamina')!; // The stamina bar, clicking it toggles running.
+    private divinity: HTMLElement = document.querySelector('#divinity')!; // Clicking the divinity bar opens the abilities.
 
     // Masks used to display remaining hit points and mana.
     private healthMask: HTMLElement = document.querySelector('#health-mask')!; // The red element within the health bar.
     private manaMask: HTMLElement = document.querySelector('#mana-mask')!;
     private staminaMask: HTMLElement = document.querySelector('#stamina-mask')!;
+    private divinityMask: HTMLElement = document.querySelector('#divinity-mask')!;
 
     // Text properties for the health and mana bars.
     private healthText: HTMLElement = this.health.querySelector('.health-text')!; // Numerical value of the health bar.
     private manaText: HTMLElement = this.mana.querySelector('.mana-text')!;
     private staminaText: HTMLElement = this.stamina.querySelector('.stamina-text')!;
+    private divinityText: HTMLElement = this.divinity.querySelector('.divinity-text')!;
 
     public constructor(private player: Player) {
         this.player.onHitPoints(this.handleHitPoints.bind(this));
         this.player.onMana(this.handleMana.bind(this));
         this.player.onPoison(this.handlePoison.bind(this));
         this.player.onStamina(this.handleStamina.bind(this));
+        this.player.onDivinity(this.handleDivinity.bind(this));
     }
 
     /**
@@ -71,6 +77,21 @@ export default class Header {
     }
 
     /**
+     * Updates the divinity bar on the game screen, it's highlighted while an ability is active.
+     */
+
+    public handleDivinity(): void {
+        let { points, maxPoints, active } = this.player.divinity;
+
+        this.setPoints(this.divinity, this.divinityMask, this.divinityText, points, maxPoints);
+
+        this.divinity.classList.toggle('active', !!active);
+        this.divinity.title = active
+            ? `正在使用${Divinities[active].name}，点一下看所有增益（V）`
+            : '神性点数，点一下看所有增益（V）';
+    }
+
+    /**
      * Callback for when the player clicks on the stamina bar.
      * @param callback Toggles between walking and running.
      */
@@ -97,6 +118,7 @@ export default class Header {
         this.handleHitPoints(this.player.hitPoints, this.player.maxHitPoints);
         this.handleMana(this.player.mana, this.player.maxMana);
         this.handleStamina();
+        this.handleDivinity();
     }
 
     /**

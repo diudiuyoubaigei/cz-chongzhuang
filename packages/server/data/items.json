@@ -8306,6 +8306,30 @@
         "plugin": "healingitem",
         "manaAmount": 95
     },
+    "divinityflask": {
+        "type": "object",
+        "name": "神性药瓶",
+        "description": "出门在外也能祈祷！+50 神性点数！",
+        "storeCount": 10,
+        "price": 250,
+        "stackable": true,
+        "edible": true,
+        "maxStackSize": 30,
+        "plugin": "healingitem",
+        "divinityAmount": 50
+    },
+    "bigdivinityflask": {
+        "type": "object",
+        "name": "大神性药瓶",
+        "description": "一大口虔诚下肚！+125 神性点数！",
+        "storeCount": 10,
+        "price": 700,
+        "stackable": true,
+        "edible": true,
+        "maxStackSize": 10,
+        "plugin": "healingitem",
+        "divinityAmount": 125
+    },
     "firepotion": {
         "type": "object",
         "name": "火焰药水",
@@ -9506,5 +9530,61 @@
             "magic": 12
         },
         "projectileName": "iboarrow"
+    },
+    "soul": {
+        "type": "object",
+        "name": "灵魂",
+        "description": "弱小怪物留下的一缕灵魂。在祭坛献上，每个得 8 点神性经验。",
+        "price": 2,
+        "stackable": true,
+        "divinity": 8
+    },
+    "spirit": {
+        "type": "object",
+        "name": "精魂",
+        "description": "比普通灵魂亮一点，摸起来凉凉的。在祭坛献上，每个得 20 点神性经验。",
+        "price": 5,
+        "stackable": true,
+        "divinity": 20
+    },
+    "essence": {
+        "type": "object",
+        "name": "精华",
+        "description": "凝在一起的灵魂，会自己发光。在祭坛献上，每个得 55 点神性经验。",
+        "price": 13,
+        "stackable": true,
+        "divinity": 55
+    },
+    "psyche": {
+        "type": "object",
+        "name": "心魄",
+        "description": "强大怪物的意念，盯久了会听见低语。在祭坛献上，每个得 256 点神性经验。",
+        "price": 64,
+        "stackable": true,
+        "divinity": 256
+    },
+    "ethos": {
+        "type": "object",
+        "name": "神髓",
+        "description": "只有真正的强敌才会留下。在祭坛献上，每个得 455 点神性经验。",
+        "price": 113,
+        "stackable": true,
+        "divinity": 455
+    },
+    "pneuma": {
+        "type": "object",
+        "name": "灵息",
+        "description": "像还在呼吸一样，一明一暗。在祭坛献上，每个得 965 点神性经验。",
+        "price": 241,
+        "stackable": true,
+        "divinity": 965
+    },
+    "puresoul": {
+        "type": "object",
+        "name": "纯净之魂",
+        "description": "没有一点杂质的灵魂，极其少见。在祭坛献上，每个得 2500 点神性经验。",
+        "price": 625,
+        "stackable": true,
+        "divinity": 2500
     }
 }

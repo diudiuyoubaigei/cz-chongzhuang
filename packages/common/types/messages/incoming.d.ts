@@ -85,6 +85,12 @@ export interface GuildPacket {
     username?: string;
 }
 
+export interface DivinityPacket {
+    opcode: Opcodes.Divinity;
+    key?: string; // The ability to switch on or off.
+    index?: number; // The slot in the inventory to offer, everything if there is none.
+}
+
 export interface ModePacket {
     mode: number; // Combination of `Modules.GameModes`.
 }

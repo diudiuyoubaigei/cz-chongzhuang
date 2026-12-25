@@ -48,6 +48,7 @@ export interface PlayerInfo {
     pet: string;
     daily?: SerializedDaily;
     mode?: number;
+    divinity?: number;
     resetToken?: ResetToken;
 }
 
@@ -334,6 +335,7 @@ export default class Creator {
             pet: player.pet ? player.pet.key : '',
             daily: player.daily.serialize(),
             mode: player.mode,
+            divinity: player.divinity.serialize(),
             resetToken: undefined // Save token as undefined to prevent it from being saved.
         };
     }

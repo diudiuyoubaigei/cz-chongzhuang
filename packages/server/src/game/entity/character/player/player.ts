@@ -9,6 +9,7 @@ import Inventory from './containers/impl/inventory';
 import Equipments from './equipments';
 import Statistics from './statistics';
 import Daily from './daily';
+import Divinity from './divinity';
 import Trade from './trade';
 import Incoming from './incoming';
 
@@ -104,6 +105,7 @@ export default class Player extends Character {
     public stamina: Stamina;
     public statistics: Statistics;
     public daily: Daily = new Daily(this);
+    public divinity: Divinity = new Divinity(this);
     public friends: Friends;
     public trade: Trade;
 
@@ -285,6 +287,7 @@ export default class Player extends Character {
 
         this.friends.load(data.friends);
         this.daily.load(data.daily);
+        this.divinity.load(data.divinity);
 
         // Players that joined before there were any modes play the regular game.
         this.mode = data.mode ?? Modules.GameModes.None;
@@ -549,6 +552,8 @@ export default class Player extends Character {
 
                 // Use the eating level to increase the healing amount.
                 healAmount += this.skills.get(Modules.Skills.Eating).level / 10;
+
+                healAmount *= this.divinity.getRegeneration();
 
                 super.heal(Math.ceil(healAmount));
 
@@ -1107,6 +1112,12 @@ export default class Player extends Character {
 
         if (this.map.isQuestboard(objectX, objectY)) {
             if (this.map.isNearQuestboard(this.x, this.y)) this.daily.open();
+
+            return;
+        }
+
+        if (this.map.isAltar(objectX, objectY)) {
+            if (this.map.isNearAltar(this.x, this.y)) this.divinity.openAltar();
 
             return;
         }
@@ -2902,6 +2913,38 @@ export default class Player extends Character {
         if (this.isArcher()) return this.getArcheryLevel();
 
         return this.getStrengthLevel();
+    }
+
+    /**
+     * Override for the accuracy modifier, which depends on the type of weapon.
+     * @returns The multiplier for the accuracy level and bonus.
+     */
+
+    public override getAccuracyModifier(): number {
+        if (this.isMagic()) return this.divinity.getModifier('magic');
+        if (this.isArcher()) return this.divinity.getModifier('archery');
+
+        return this.divinity.getModifier('accuracy');
+    }
+
+    /**
+     * Override for the damage modifier, which depends on the type of weapon as well.
+     * @returns The multiplier for the maximum damage.
+     */
+
+    public override getDamageModifier(): number {
+        if (this.isMagic()) return this.divinity.getModifier('magic');
+        if (this.isArcher()) return this.divinity.getModifier('archery');
+
+        return this.divinity.getModifier('strength');
+    }
+
+    public override getDefenseModifier(): number {
+        return this.divinity.getModifier('defense');
+    }
+
+    public override getProtection(attacker: Character): number {
+        return this.divinity.getProtection(attacker);
     }
 
     /**

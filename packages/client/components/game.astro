@@ -48,6 +48,10 @@
                             按 <strong>Shift</strong> 或点左上角的<strong>黄条</strong>切换走路和跑步。
                         </span>
 
+                        <span>
+                            打怪会掉<strong>灵魂</strong>，拿到祭坛献上就能练神性，按 <strong>V</strong> 开增益。
+                        </span>
+
                         <div class="welcome-controls">
                             <div id="controls-wasd"></div>
                             <div id="controls-arrows"></div>
@@ -93,6 +97,10 @@
             <div id="stamina" class="safari-only" role="button">
                 <div id="stamina-mask"></div>
                 <div class="stamina-text stroke"></div>
+            </div>
+            <div id="divinity" class="safari-only" role="button">
+                <div id="divinity-mask"></div>
+                <div class="divinity-text stroke"></div>
             </div>
         </div>
 
@@ -955,6 +963,33 @@
             </div>
 
             <ul id="daily-rewards" class="slice-list stroke"></ul>
+        </div>
+
+        <div id="abilities-divinity" class="slice-container">
+            <div id="close-divinity" class="close-container"></div>
+
+            <div id="divinity-info" class="stroke">
+                <h2>神性</h2>
+                <p id="divinity-level"></p>
+                <p>同一时间只能开一个增益，开着的时候每 3 秒扣一次点数。</p>
+                <p>点数不会自己恢复，要去祭坛祈祷，或者喝神性药水。</p>
+                <p>把怪物掉的灵魂献给祭坛就能升级。泥村墓地、艾诺尔传送点旁边和冰雪世界入口都有祭坛。</p>
+            </div>
+
+            <ul id="divinity-list" class="slice-list stroke"></ul>
+        </div>
+
+        <div id="altar" class="slice-container">
+            <div id="close-altar" class="close-container"></div>
+
+            <div id="altar-info" class="stroke">
+                <h2>祭坛</h2>
+                <p>把灵魂献给祭坛，换取神性经验。</p>
+                <p id="altar-total"></p>
+                <button id="altar-offer" class="slice-button-green">全部献上</button>
+            </div>
+
+            <ul id="altar-list" class="slice-list stroke"></ul>
         </div>
 
         <div id="guilds" class="slice-container">

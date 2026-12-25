@@ -261,3 +261,10 @@ export enum Daily {
     Claim,
     Notify
 }
+
+export enum Divinity {
+    Sync,
+    Toggle,
+    Altar,
+    Offer
+}

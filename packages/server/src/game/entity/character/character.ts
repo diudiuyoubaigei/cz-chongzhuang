@@ -638,6 +638,39 @@ export default abstract class Character extends Entity {
     }
 
     /**
+     * @returns The multiplier for the accuracy level and the accuracy bonus.
+     */
+
+    public getAccuracyModifier(): number {
+        return 1;
+    }
+
+    /**
+     * @returns The multiplier for the maximum damage.
+     */
+
+    public getDamageModifier(): number {
+        return 1;
+    }
+
+    /**
+     * @returns The multiplier for the defense level.
+     */
+
+    public getDefenseModifier(): number {
+        return 1;
+    }
+
+    /**
+     * @param _attacker The character that deals the damage.
+     * @returns The multiplier for the damage of that particular attacker.
+     */
+
+    public getProtection(_attacker: Character): number {
+        return 1;
+    }
+
+    /**
      * Default implementation for the character's attack style. This is used
      * by the player subclass when the player changes their attack style.
      * @returns The attack style of the character.

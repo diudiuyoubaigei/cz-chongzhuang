@@ -96,4 +96,5 @@
 @include sprite.sheet($image: 'skills/eating', $selectors: '.skill-image-eating');
 @include sprite.sheet($image: 'skills/loitering', $selectors: '.skill-image-loitering');
 @include sprite.sheet($image: 'skills/athletics', $selectors: '.skill-image-athletics');
+@include sprite.sheet($image: 'skills/divinity', $selectors: '.skill-image-divinity');
 @include sprite.sheet($image: 'skills/alchemy', $selectors: '.skill-image-alchemy');

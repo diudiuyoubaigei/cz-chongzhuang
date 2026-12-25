@@ -8,10 +8,12 @@ export default class HealingItem implements Plugin {
     private healAmount = 0;
     private healPercent = 0;
     private manaAmount = 0;
+    private divinityAmount = 0;
 
     public constructor(data: ItemData) {
         this.healAmount = data.healAmount || 0;
         this.manaAmount = data.manaAmount || 0;
+        this.divinityAmount = data.divinityAmount || 0;
         this.healPercent = (data.healPercent || 0) / 100;
     }
 
@@ -23,6 +25,15 @@ export default class HealingItem implements Plugin {
             }
 
             player.heal(this.manaAmount, 'mana');
+        }
+
+        if (this.divinityAmount) {
+            if (player.divinity.isFull()) {
+                player.notify(`你的神性点数已经满了。`);
+                return false;
+            }
+
+            player.divinity.restore(this.divinityAmount);
         }
 
         if (this.healAmount || this.healPercent) {

@@ -36,6 +36,7 @@ import type {
     PartyPacket,
     DailyPacket,
     ModePacket,
+    DivinityPacket,
     CraftingPacket,
     PetPacket,
     LootBagPacket
@@ -124,6 +125,9 @@ export default class Incoming {
                     }
                     case Packets.Guild: {
                         return this.handleGuild(message);
+                    }
+                    case Packets.Divinity: {
+                        return this.handleDivinity(message);
                     }
                     case Packets.Mode: {
                         return this.player.chooseMode((message as ModePacket).mode);
@@ -280,6 +284,7 @@ export default class Incoming {
         if (this.player.isDead()) this.player.deathCallback?.();
 
         this.player.welcome();
+        this.player.divinity.sync();
         this.player.askMode();
 
         // A secondary check after the player has fully loaded in.
@@ -724,6 +729,25 @@ export default class Incoming {
                 this.world.guilds.kick(this.player, packet.username!);
 
                 break;
+            }
+        }
+    }
+
+    /**
+     * Switches abilities on and off, and handles the buttons of the altar.
+     * @param packet Contains either the ability or what the player is offering.
+     */
+
+    private handleDivinity({ opcode, key, index }: DivinityPacket): void {
+        switch (opcode) {
+            case Opcodes.Divinity.Toggle: {
+                return this.player.divinity.toggle(`${key}`);
+            }
+
+            case Opcodes.Divinity.Offer: {
+                if (!this.world.map.isNearAltar(this.player.x, this.player.y)) return;
+
+                return this.player.divinity.offer(index);
             }
         }
     }

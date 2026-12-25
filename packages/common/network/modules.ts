@@ -68,7 +68,9 @@ export enum Interfaces {
     Lootbag,
     Equipments,
     Welcome,
-    Daily
+    Daily,
+    Divinity,
+    Altar
 }
 
 export enum AbilityType {
@@ -242,7 +244,8 @@ export enum Skills {
     Eating,
     Loitering,
     Alchemy,
-    Athletics
+    Athletics,
+    Divinity
 }
 
 // It's easier to define and swap order around here.
@@ -263,6 +266,7 @@ export let SkillsOrder = [
     Skills.Smithing,
     Skills.Alchemy,
     Skills.Eating,
+    Skills.Divinity,
     Skills.Athletics,
     Skills.Loitering
 ];
@@ -563,6 +567,10 @@ export let SkillExpColours = {
     [Skills.Athletics]: {
         fill: 'rgb(255, 160, 90)',
         stroke: 'rgb(200, 100, 40)'
+    },
+    [Skills.Divinity]: {
+        fill: 'rgb(110, 240, 220)',
+        stroke: 'rgb(30, 130, 120)'
     }
 };
 
@@ -626,7 +634,8 @@ export let SkillNames: { [key in Skills]: string } = {
     [Skills.Eating]: '进食',
     [Skills.Loitering]: '闲逛',
     [Skills.Alchemy]: '炼金',
-    [Skills.Athletics]: '体能'
+    [Skills.Athletics]: '体能',
+    [Skills.Divinity]: '神性'
 };
 
 // Names of the enchantments as displayed to the player.
@@ -744,6 +753,10 @@ export const Constants = {
     RUNNING_COST: 2, // Stamina that is used every two steps while running
     MODE_UNDECIDED: -1, // The player has yet to choose a game mode.
     IRONMAN_DAMAGE_SHARE: 0.98, // How much of a mob's health an ironman has to deal to receive its drops.
+    DIVINITY_POINTS: 10, // Divinity points that the player has per level.
+    PROTECTION_PLAYER: 0.5, // Damage taken while being protected by divinity, depending on who attacks.
+    PROTECTION_BOSS: 0.2,
+    PROTECTION_MOB: 0.1,
     ATHLETICS_STEPS: 30, // Every how many steps the player receives athletics experience
     ATHLETICS_EXPERIENCE: 10,
     TELEPORT_TIMEOUT: 5000, // 5 seconds before we assume that the client missed a teleport

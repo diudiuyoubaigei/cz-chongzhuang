@@ -19,6 +19,8 @@ import Guilds from '../menu/guilds';
 import Party from '../menu/party';
 import Daily from '../menu/daily';
 import Mode from '../menu/mode';
+import Divinity from '../menu/divinity';
+import Altar from '../menu/altar';
 import Crafting from '../menu/crafting';
 import LootBag from '../menu/lootbag';
 import Welcome from '../menu/welcome';
@@ -52,6 +54,8 @@ export default class MenuController {
     private party: Party;
     private daily: Daily;
     private mode: Mode;
+    private divinity: Divinity;
+    private altar: Altar;
     private lootBag: LootBag;
     private welcome: Welcome;
     private quest: Quest;
@@ -81,6 +85,8 @@ export default class MenuController {
         this.party = new Party(game);
         this.daily = new Daily(game);
         this.mode = new Mode(game);
+        this.divinity = new Divinity(game);
+        this.altar = new Altar(game);
         this.lootBag = new LootBag(this.inventory);
         this.welcome = new Welcome(game);
         this.quest = new Quest(game.player);
@@ -106,7 +112,9 @@ export default class MenuController {
             lootBag: this.lootBag,
             welcome: this.welcome,
             quest: this.quest,
-            daily: this.daily
+            daily: this.daily,
+            divinity: this.divinity,
+            altar: this.altar
         };
 
         this.inventory.onSelect(this.handleInventorySelect.bind(this));
@@ -312,6 +320,22 @@ export default class MenuController {
 
     public getParty(): Party {
         return this.party;
+    }
+
+    /**
+     * @returns The list of divinity abilities.
+     */
+
+    public getDivinity(): Divinity {
+        return this.divinity;
+    }
+
+    /**
+     * @returns The menu for offering souls.
+     */
+
+    public getAltar(): Altar {
+        return this.altar;
     }
 
     /**

@@ -78,6 +78,7 @@ export default class Item extends Entity {
 
     public exists = true;
     public undroppable = false;
+    public divinity = 0; // Experience for offering it at an altar.
 
     private respawnDelay = Modules.ItemDefaults.RESPAWN_DELAY;
     private despawnDuration = Modules.ItemDefaults.DESPAWN_DURATION;
@@ -144,6 +145,7 @@ export default class Item extends Entity {
         this.mining = this.data.mining || this.mining;
         this.fishing = this.data.fishing || this.fishing;
         this.undroppable = this.data.undroppable || this.undroppable;
+        this.divinity = this.data.divinity || this.divinity;
         this.respawnDelay = this.data.respawnDelay || this.respawnDelay;
         this.attackRange = this.data.attackRange || this.getDefaultAttackRange();
         this.projectileName = this.data.projectileName || this.projectileName;

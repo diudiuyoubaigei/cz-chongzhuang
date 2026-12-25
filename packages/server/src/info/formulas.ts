@@ -24,10 +24,10 @@ export default {
      */
 
     getDamage(attacker: Character, target: Character, critical = false): number {
-        let accuracyBonus = attacker.getAccuracyBonus(),
-            accuracyLevel = attacker.getAccuracyLevel(),
+        let accuracyBonus = attacker.getAccuracyBonus() * attacker.getAccuracyModifier(),
+            accuracyLevel = attacker.getAccuracyLevel() * attacker.getAccuracyModifier(),
             accuracyModifier = this.getAccuracyWeight(attacker, target),
-            defenseLevel = target.getDefenseLevel(),
+            defenseLevel = target.getDefenseLevel() * target.getDefenseModifier(),
             maxDamage = this.getMaxDamage(attacker, critical),
             accuracy: number = Modules.Constants.MAX_ACCURACY;
 
@@ -78,7 +78,7 @@ export default {
         accuracy += accuracyBonus > 70 ? 0 : 1 - accuracyBonus / 70;
 
         // Append the accuracy level bonus, we use a 1.75 modifier since skill level matters more.
-        accuracy += (Modules.Constants.MAX_LEVEL - accuracyLevel + 1) * 0.01;
+        accuracy += Math.max(Modules.Constants.MAX_LEVEL - accuracyLevel + 1, 0) * 0.01;
 
         // Append the defense level of the target to the accuracy modifier.
         accuracy += defenseLevel * 0.0175;
@@ -135,7 +135,7 @@ export default {
         if (attacker.status.has(Modules.Effects.Terror)) accuracy += 1;
 
         // We apply the damage absoprtion onto the max damage. See `getDamageReduction` for more information.
-        maxDamage *= target.getDamageReduction();
+        maxDamage *= target.getDamageReduction() * target.getProtection(attacker);
 
         // We use the weighted randomInt distribution to determine the damage.
         let randomDamage = Utils.randomWeightedInt(0, maxDamage, accuracy);
@@ -192,6 +192,8 @@ export default {
 
         // Apply 15% damage boost if the character has the super strength potion effect.
         if (character.status.has(Modules.Effects.StrengthSuperBuff)) damage *= 1.15;
+
+        damage *= character.getDamageModifier();
 
         // Ensure the damage is not negative.
         if (damage < 0) damage = 0;

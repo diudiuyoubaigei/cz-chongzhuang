@@ -15,6 +15,7 @@ import Foraging from './skill/impl/foraging';
 import Eating from './skill/impl/eating';
 import Loitering from './skill/impl/loitering';
 import Athletics from './skill/impl/athletics';
+import DivinitySkill from './skill/impl/divinity';
 import Alchemy from './skill/impl/alchemy';
 
 import Formulas from '../../../../info/formulas';
@@ -47,6 +48,7 @@ export default class Skills {
     private loitering: Loitering = new Loitering();
     private alchemy: Alchemy = new Alchemy();
     private athletics: Athletics = new Athletics();
+    private divinity: DivinitySkill = new DivinitySkill();
 
     private skills: { [key: string]: Skill } = {
         [Modules.Skills.Accuracy]: this.accuracy,
@@ -67,7 +69,8 @@ export default class Skills {
         [Modules.Skills.Eating]: this.eating,
         [Modules.Skills.Loitering]: this.loitering,
         [Modules.Skills.Alchemy]: this.alchemy,
-        [Modules.Skills.Athletics]: this.athletics
+        [Modules.Skills.Athletics]: this.athletics,
+        [Modules.Skills.Divinity]: this.divinity
     };
 
     private loadCallback?: () => void;
@@ -187,6 +190,9 @@ export default class Skills {
 
             // The player is well rested after gaining a level.
             if (type === Modules.Skills.Athletics) this.player.stamina.reset();
+
+            // There are more points now, and possibly a new ability.
+            if (type === Modules.Skills.Divinity) this.player.divinity.restore();
 
             // Some quests require a certain level, the new one may make them available.
             this.player.updateEntities();

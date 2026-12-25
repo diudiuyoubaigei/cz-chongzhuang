@@ -119,6 +119,7 @@ export default class Player extends Character {
     // Player info
     public username = '';
     public password = '';
+    public passwordStored = false; // Whether the database already has the hashed password.
     public email = '';
     public userAgent = '';
     public guild = '';

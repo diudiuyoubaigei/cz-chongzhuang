@@ -90,8 +90,24 @@ export default class Creator {
     private saveInfo(player: Player): void {
         let collection = this.database.collection('player_info');
 
+        /**
+         * Hashing is deliberately slow (~65ms of blocked event loop), so doing it for every
+         * player on every save freezes the server for seconds when it's busy. The password
+         * can't change while playing, so we only hash it until it's stored in the database.
+         */
+        if (player.passwordStored) {
+            let info: Partial<PlayerInfo> = Creator.serialize(player);
+
+            delete info.password;
+
+            this.updateCollection(collection, player.username, info);
+            return;
+        }
+
         this.getPlayerWithHash(player, (playerInfo: PlayerInfo) => {
-            this.updateCollection(collection, player.username, playerInfo);
+            this.updateCollection(collection, player.username, playerInfo, () => {
+                player.passwordStored = true;
+            });
         });
     }
 
@@ -210,12 +226,21 @@ export default class Creator {
      * @param data The data that we are saving.
      */
 
-    private updateCollection<S>(collection: Collection, username: string, data: S) {
+    private updateCollection<S>(
+        collection: Collection,
+        username: string,
+        data: S,
+        callback?: () => void
+    ) {
         collection
             .updateOne({ username }, { $set: data }, { upsert: true })
             .then((result) => {
                 if (!result)
-                    log.error(`Unable to save ${collection.collectionName} for ${username}.`);
+                    return log.error(
+                        `Unable to save ${collection.collectionName} for ${username}.`
+                    );
+
+                callback?.();
             })
             .catch((error) => {
                 log.error(

@@ -108,6 +108,7 @@ export default class MongoDB {
 
                     // Successfully passed login checks, we can send packets now.
                     player.authenticated = true;
+                    player.passwordStored = true;
 
                     // Login successful, load player data.
                     player.load(info);

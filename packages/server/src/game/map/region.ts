@@ -1,10 +1,12 @@
 import type Area from './areas/area';
 import type Entity from '../entity/entity';
 import type Light from '../globals/impl/light';
+import type Mob from '../entity/character/mob/mob';
 import type Player from '../entity/character/player/player';
 
 export default class Region {
     private entities: { [instance: string]: Entity } = {};
+    private mobs: Set<Mob> = new Set(); // Checked on every step a player takes, hence separate.
     private players: string[] = []; // A list of instance ids for players.
     private joining: Entity[] = []; // Used for sending spawn positions.
     private dynamicAreas: Area[] = [];
@@ -44,6 +46,8 @@ export default class Region {
 
     public addEntity(entity: Entity): void {
         this.entities[entity.instance] = entity;
+
+        if (entity.isMob()) this.mobs.add(entity);
     }
 
     /**
@@ -53,6 +57,8 @@ export default class Region {
 
     public removeEntity(entity: Entity): void {
         delete this.entities[entity.instance];
+
+        if (entity.isMob()) this.mobs.delete(entity);
     }
 
     /**
@@ -200,6 +206,15 @@ export default class Region {
 
     public forEachEntity(callback: (entity: Entity) => void): void {
         for (let entity of Object.values(this.entities)) callback(entity);
+    }
+
+    /**
+     * Iterates through all the mobs in the region.
+     * @param callback Contains the mob being iterated.
+     */
+
+    public forEachMob(callback: (mob: Mob) => void): void {
+        for (let mob of this.mobs) callback(mob);
     }
 
     /**

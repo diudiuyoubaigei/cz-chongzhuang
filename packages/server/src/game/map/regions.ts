@@ -304,15 +304,24 @@ export default class Regions {
 
     public sendJoining(region: number): void {
         this.regions[region].forEachJoining((entity: Entity) => {
-            this.world.push(Modules.PacketType.Regions, {
-                region,
-                ignore: entity.isPlayer() ? entity.instance : '',
-                packet: new SpawnPacket(entity)
-            });
-        });
+            let packet = new SpawnPacket(entity);
 
-        // Synchronizes the display info for each entity and updates the list of entities.
-        this.regions[region].forEachPlayer((player: Player) => this.sendDisplayInfo(player));
+            this.forEachSurroundingRegion(region, (surroundingRegion: number) => {
+                this.regions[surroundingRegion].forEachPlayer((player: Player) => {
+                    if (player.instance === entity.instance) return;
+
+                    // Things such as the colour of the mob's name depend on the player's progress.
+                    player.send(
+                        entity.isMob() && entity.hasDisplayInfo(player)
+                            ? new SpawnPacket(entity, player)
+                            : packet
+                    );
+                });
+            });
+
+            // Synchronizes the display info of the entities around the new location of a player.
+            if (entity.isPlayer()) this.sendDisplayInfo(entity);
+        });
     }
 
     /**
@@ -491,7 +500,7 @@ export default class Regions {
 
     private getDisplayInfo(player: Player): EntityDisplayInfo[] {
         let entityData: EntityDisplayInfo[] = [],
-            instances: string[] = []; // Used for preventing duplicates.
+            instances: Set<string> = new Set(); // Used for preventing duplicates.
 
         this.forEachSurroundingRegion(player.region, (surroundingRegion: number) => {
             let region = this.get(surroundingRegion);
@@ -502,14 +511,12 @@ export default class Regions {
                 );
 
             region.forEachEntity((entity: Entity) => {
-                if (!entity.hasDisplayInfo(player)) return;
+                // Prevents duplicate entity data, entities are a part of all the regions around them.
+                if (instances.has(entity.instance)) return;
 
-                // Prevents duplicate entity data.
-                if (instances.includes(entity.instance)) return;
+                instances.add(entity.instance);
 
-                entityData.push(entity.getDisplayInfo(player));
-
-                instances.push(entity.instance);
+                if (entity.hasDisplayInfo(player)) entityData.push(entity.getDisplayInfo(player));
             });
         });
 

@@ -175,6 +175,9 @@ export default class Skills {
 
             // Update the player's level if they have gained a level in a combat skill.
             this.sync();
+
+            // Some quests require a certain level, the new one may make them available.
+            this.player.updateEntities();
         }
 
         if (withInfo)

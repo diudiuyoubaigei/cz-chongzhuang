@@ -1,3 +1,5 @@
+import { setTimeout as sleep } from 'node:timers/promises';
+
 import Globals from './globals/globals';
 import Map from './map/map';
 import Minigames from './minigames/minigames';
@@ -98,7 +100,7 @@ export default class World {
             this.map.regions.parse();
         }, config.updateTime);
 
-        setInterval(() => this.save(), config.saveInterval);
+        setInterval(() => this.autosave(), config.saveInterval);
     }
 
     /**
@@ -243,6 +245,26 @@ export default class World {
 
     public save(): void {
         this.entities.forEachPlayer((player: Player) => player.save());
+
+        log.debug(`${config.name} ${config.serverId} has successfully saved.`);
+    }
+
+    /**
+     * Saves all the players every once in a while. With lots of players online the game would noticeably
+     * freeze if we did so all at once, instead we save a few of them at a time.
+     */
+
+    private async autosave(): Promise<void> {
+        let players: Player[] = [];
+
+        this.entities.forEachPlayer((player: Player) => players.push(player));
+
+        while (players.length > 0) {
+            // Players that have left in the meantime were saved as they logged out.
+            for (let player of players.splice(0, 5)) if (!player.connection.closed) player.save();
+
+            await sleep(20);
+        }
 
         log.debug(`${config.name} ${config.serverId} has successfully saved.`);
     }

@@ -23,6 +23,7 @@ import {
 import type Player from './player';
 import type NPC from '../../npc/npc';
 import type Entity from '../../entity';
+import type Mob from '../mob/mob';
 import type Map from '../../../map/map';
 import type World from '../../../world';
 import type Character from '../character';
@@ -907,12 +908,9 @@ export default class Handler {
     private detectAggro(): void {
         let region = this.map.regions.get(this.player.region);
 
-        region.forEachEntity((entity: Entity) => {
-            // Ignore non-mob entities.
-            if (!entity.isMob()) return;
-
-            // Check if the mob can aggro the player and initiate the combat.
-            if (entity.canAggro(this.player)) entity.combat.attack(this.player);
+        // Check if the mob can aggro the player and initiate the combat.
+        region.forEachMob((mob: Mob) => {
+            if (mob.canAggro(this.player)) mob.combat.attack(this.player);
         });
     }
 

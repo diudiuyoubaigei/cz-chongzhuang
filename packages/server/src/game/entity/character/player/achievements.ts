@@ -9,12 +9,28 @@ import { AchievementPacket } from '@kaetram/common/network/impl';
 import type { Modules } from '@kaetram/common/network';
 import type {
     AchievementData,
+    RawAchievement,
     SerializedAchievement
 } from '@kaetram/common/network/impl/achievement';
 import type { PopupData } from '@kaetram/common/types/popup';
 import type NPC from '../../npc/npc';
 import type Mob from '../mob/mob';
 import type Player from './player';
+
+/**
+ * The achievements that each mob and NPC is a part of, by the key of the entity. We look for those
+ * all the time in order to display names in the right colour, most entities don't have any.
+ */
+
+const mobAchievements: Map<string, string[]> = new Map(),
+    npcAchievements: Map<string, string[]> = new Map();
+
+for (let [key, { mob, npc }] of Object.entries(achievements as { [key: string]: RawAchievement })) {
+    for (let mobKey of [mob || []].flat())
+        mobAchievements.set(mobKey, [...(mobAchievements.get(mobKey) || []), key]);
+
+    if (npc) npcAchievements.set(npc, [...(npcAchievements.get(npc) || []), key]);
+}
 
 export default class Achievements {
     private achievements: { [key: string]: Achievement } = {};
@@ -150,15 +166,20 @@ export default class Achievements {
      */
 
     public getAchievementFromEntity(entity: NPC | Mob): Achievement | undefined {
+        let isMob = entity.isMob(),
+            keys = (isMob ? mobAchievements : npcAchievements).get(entity.key);
+
+        if (!keys) return undefined;
+
         let achievement;
 
-        this.forEachAchievement((a: Achievement) => {
-            if (a.isFinished()) return;
-            if (entity.isNPC() && !a.hasNPC(entity)) return;
-            if (entity.isMob() && (!a.hasMob(entity) || !a.isStarted())) return;
+        for (let key of keys) {
+            let a = this.achievements[key];
+
+            if (a.isFinished() || (isMob && !a.isStarted())) continue;
 
             achievement = a;
-        });
+        }
 
         return achievement;
     }

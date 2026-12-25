@@ -24,16 +24,21 @@ export default class Quests {
     private loadCallback?: () => void;
 
     public constructor(private player: Player) {
+        let progress = this.handleProgress.bind(this),
+            pointer = this.handlePointer.bind(this),
+            popup = this.handlePopup.bind(this),
+            start = this.handleInterface.bind(this);
+
         // Iterates through the quest indices and initializes them.
         for (let key in QuestIndex) {
             let quest = new QuestIndex[key as keyof typeof QuestIndex](key);
 
             this.quests[key] = quest;
 
-            quest.onProgress(this.handleProgress.bind(this));
-            quest.onPointer(this.handlePointer.bind(this));
-            quest.onPopup(this.handlePopup.bind(this));
-            quest.onStart((key: string) => this.handleInterface(key));
+            quest.onProgress(progress);
+            quest.onPointer(pointer);
+            quest.onPopup(popup);
+            quest.onStart(start);
         }
     }
 

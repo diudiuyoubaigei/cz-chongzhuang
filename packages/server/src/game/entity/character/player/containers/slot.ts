@@ -6,6 +6,15 @@ import type Item from '../../../objects/item';
 import type { SlotData } from '@kaetram/common/types/slot';
 import type { Bonuses, Enchantments, Stats } from '@kaetram/common/types/item';
 
+/**
+ * Every player has hundreds of slots (mostly for the bank) and nearly all of them are empty, so
+ * they share these instead of each having its own copy. The stats of an item are assigned as
+ * a whole and never modified, freezing them makes sure that it stays that way.
+ */
+
+const EMPTY_STATS: Stats = Object.freeze(Utils.getEmptyStats()),
+    EMPTY_BONUSES: Bonuses = Object.freeze(Utils.getEmptyBonuses());
+
 export default class Slot {
     public edible = false;
     public interactable = false;
@@ -13,9 +22,9 @@ export default class Slot {
 
     public name = '';
     public description = '';
-    public attackStats: Stats = Utils.getEmptyStats();
-    public defenseStats: Stats = Utils.getEmptyStats();
-    public bonuses: Bonuses = Utils.getEmptyBonuses();
+    public attackStats: Stats = EMPTY_STATS;
+    public defenseStats: Stats = EMPTY_STATS;
+    public bonuses: Bonuses = EMPTY_BONUSES;
 
     // Max amount of an item we can put in a slot.
     public maxStackSize = Modules.Constants.MAX_STACK;
@@ -102,9 +111,9 @@ export default class Slot {
 
         this.name = '';
         this.description = '';
-        this.attackStats = Utils.getEmptyStats();
-        this.defenseStats = Utils.getEmptyStats();
-        this.bonuses = Utils.getEmptyBonuses();
+        this.attackStats = EMPTY_STATS;
+        this.defenseStats = EMPTY_STATS;
+        this.bonuses = EMPTY_BONUSES;
     }
 
     /**

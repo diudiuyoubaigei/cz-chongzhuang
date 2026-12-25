@@ -1154,7 +1154,7 @@ export default class Commands {
 
                 this.player.notify(`${this.world.map.isColliding(x, y)} - index: ${index}`);
 
-                log.debug(`Data: ${this.world.map.data[index]}`);
+                log.debug(`Data: ${this.world.map.tiles.get(index).data}`);
 
                 break;
             }

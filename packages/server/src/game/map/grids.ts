@@ -7,21 +7,21 @@ import type Effect from '../entity/objects/effect';
  * of the map's width and height, and we store entity positions in there.
  */
 export default class Grids {
-    private entityGrid: { [instance: string]: Entity }[][] = [];
+    // Only positions that have an entity are stored since nearly all of the map is empty.
+    private entityGrid: Map<number, { [instance: string]: Entity }> = new Map();
 
-    public constructor(
-        private width: number,
-        private height: number
-    ) {
-        /**
-         * Create the two-dimensional grids.
-         */
+    public constructor(private width: number) {}
 
-        for (let y = -1; y < this.height; y++) {
-            this.entityGrid[y] = [];
+    /**
+     * Converts a position to the key that we use for storing its entities. Entities that
+     * haven't been placed yet are at -1, so we account for one extra row and column.
+     * @param x The grid x coordinate.
+     * @param y The grid y coordinate.
+     * @returns A unique number for the position.
+     */
 
-            for (let x = -1; x < this.width; x++) this.entityGrid[y][x] = {};
-        }
+    private getIndex(x: number, y: number): number {
+        return (y + 1) * (this.width + 1) + x + 1;
     }
 
     /**
@@ -65,7 +65,11 @@ export default class Grids {
      */
 
     public addToEntityGrid(entity: Entity): void {
-        this.entityGrid[entity.y][entity.x][entity.instance] = entity;
+        let index = this.getIndex(entity.x, entity.y),
+            entities = this.entityGrid.get(index);
+
+        if (entities) entities[entity.instance] = entity;
+        else this.entityGrid.set(index, { [entity.instance]: entity });
     }
 
     /**
@@ -76,7 +80,15 @@ export default class Grids {
      */
 
     public removeFromEntityGrid(entity: Entity, x = entity.x, y = entity.y): void {
-        delete this.entityGrid[y][x][entity.instance];
+        let index = this.getIndex(x, y),
+            entities = this.entityGrid.get(index);
+
+        if (!entities) return;
+
+        delete entities[entity.instance];
+
+        // Get rid of the position once the last entity leaves it.
+        if (Object.keys(entities).length === 0) this.entityGrid.delete(index);
     }
 
     /**
@@ -87,7 +99,7 @@ export default class Grids {
      */
 
     public hasEntityAt(x: number, y: number): boolean {
-        return !!this.entityGrid[y]?.[x];
+        return this.entityGrid.has(this.getIndex(x, y));
     }
 
     /**
@@ -98,7 +110,9 @@ export default class Grids {
      */
 
     public forEachEntityAt(x: number, y: number, callback: (entity: Entity) => void): void {
-        for (let instance in this.entityGrid[y][x]) callback(this.entityGrid[y][x][instance]);
+        let entities = this.entityGrid.get(this.getIndex(x, y));
+
+        for (let instance in entities) callback(entities[instance]);
     }
 
     /**
@@ -117,7 +131,6 @@ export default class Grids {
         radius = 1
     ): void {
         for (let i = x - radius; i <= x + radius; i++)
-            for (let j = y - radius; j <= y + radius; j++)
-                if (this.entityGrid[j]?.[i]) this.forEachEntityAt(i, j, callback);
+            for (let j = y - radius; j <= y + radius; j++) this.forEachEntityAt(i, j, callback);
     }
 }

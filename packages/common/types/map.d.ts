@@ -28,11 +28,6 @@ export interface RegionData {
     [regionId: number]: RegionTileData[];
 }
 
-export interface RegionCache {
-    data: RegionData;
-    version: number;
-}
-
 // Map data information
 export type OverlayType = 'none' | 'inside' | 'freezing' | 'lockX' | 'lockY' | 'player';
 

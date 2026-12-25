@@ -1,8 +1,7 @@
 import config from '@kaetram/common/config';
 import log from '@kaetram/common/util/log';
-import { Client, IntentsBitField } from 'discord.js';
 
-import type { Message, TextChannel } from 'discord.js';
+import type { Client, Message, TextChannel } from 'discord.js';
 
 /**
  * It is important that the bot has the correct permissions in the Discord server
@@ -17,6 +16,17 @@ export default class Discord {
 
     public constructor(skip = false) {
         if (!config.discordEnabled || skip) return;
+
+        this.connect();
+    }
+
+    /**
+     * Connects to the Discord server. The library takes up quite a bit of memory
+     * so we only load it once we know that it's going to be used.
+     */
+
+    private async connect(): Promise<void> {
+        let { Client, IntentsBitField } = await import('discord.js');
 
         this.client = new Client({
             intents: [

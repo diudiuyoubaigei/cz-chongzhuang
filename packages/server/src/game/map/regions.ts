@@ -1,11 +1,8 @@
-import fs from 'node:fs';
-
 import Region from './region';
 
 import Character from '../entity/character/character';
 
 import log from '@kaetram/common/util/log';
-import config from '@kaetram/common/config';
 import { Modules, Opcodes } from '@kaetram/common/network';
 import { ListPacket, MapPacket, SpawnPacket, UpdatePacket } from '@kaetram/common/network/impl';
 
@@ -16,7 +13,7 @@ import type Entity from '../entity/entity';
 import type Dynamic from './areas/impl/dynamic';
 import type Player from '../entity/character/player/player';
 import type { EntityDisplayInfo } from '@kaetram/common/types/entity';
-import type { RegionCache, RegionData, RegionTileData, Tile } from '@kaetram/common/types/map';
+import type { RegionData, RegionTileData } from '@kaetram/common/types/map';
 
 /**
  * Class responsible for chunking up the map.
@@ -88,9 +85,6 @@ export default class Regions {
 
         // Number of regions per side.
         this.sideLength = this.map.width / this.divisionSize;
-
-        // Begin the region cache loading if the config allows it.
-        if (config.regionCache) this.loadRegionCache();
     }
 
     /**
@@ -111,78 +105,6 @@ export default class Regions {
             if (region === -1) log.error(`[ID: ${area.id}] Dynamic area could not be processed.`);
             else this.regions[region].addDynamicArea(area);
         });
-    }
-
-    /**
-     * We check for the region cache and load it into each individual region data if it exists.
-     * If no region cache is found, we create it and save it locally in the server `cache` directory.
-     * We save a local version of the region cache since it is a lot quicker for subsequent server starts
-     * to load from a local file rather than generate the data from scratch each boot up.
-     * @param update Whether or not to bypass the cache and generate the region data from scratch.
-     */
-
-    private loadRegionCache(update = false): void {
-        let cache: RegionCache = {
-                data: {},
-                version: this.map.version
-            },
-            path = './cache/regions.json';
-
-        // Firstly check if the region cache exists.
-        if (fs.existsSync(path) && !update) {
-            // Asynchronously read data from the file and parse it.
-            fs.readFile(path, 'utf8', (error, info) => {
-                if (error) throw error;
-
-                // Parse the JSON information from the cache file.
-                cache = JSON.parse(info);
-
-                // Map data has been updated, we need to regenerate the region cache.
-                if (cache.version !== this.map.version) return this.loadRegionCache(true);
-
-                // Iterate through all the regions and assign the data to them according to their index.
-                this.forEachRegion(
-                    (region: Region, index: number) => (region.data = cache.data[index])
-                );
-
-                log.debug(
-                    `Successfully loaded ${Object.keys(cache.data).length} regions from cache.`
-                );
-            });
-
-            return;
-        }
-
-        if (update) log.notice(`Map data has been updated, regenerating region cache...`);
-        else log.notice(`No region cache found, generating region cache...`);
-
-        /**
-         * Iterate through all the regions and create region tile data for each. We assign
-         * that data to both the `data` local variable and assign it to the region itself.
-         */
-
-        log.debug(`There are currently ${this.regions.length} regions in the world.`);
-
-        let start = Date.now();
-
-        this.forEachRegion((region: Region, index: number) => {
-            log.debug(`Generating region data for region: ${index}`);
-            cache.data[index] = region.data = this.getRegionTileData(region);
-        });
-
-        // Create the directory first.
-        fs.mkdir('./cache', { recursive: true }, (error) => {
-            if (error) return log.error(error);
-
-            // Create the cache file for regions and write the stringified data to it.
-            fs.writeFile(path, JSON.stringify(cache), (error) => {
-                if (error) throw error;
-            });
-        });
-
-        log.debug(`Region cache generation took ${Date.now() - start}ms.`);
-
-        log.notice(`Region cache has been successfully created.`);
     }
 
     /**
@@ -480,9 +402,9 @@ export default class Regions {
      */
 
     public getRegion(x: number, y: number): number {
-        return this.regions.findIndex((region: Region) => {
-            return region.inRegion(x, y);
-        });
+        if (this.map.isOutOfBounds(x, y)) return -1;
+
+        return ~~(y / this.divisionSize) * this.sideLength + ~~(x / this.divisionSize);
     }
 
     /**
@@ -514,9 +436,7 @@ export default class Regions {
 
             // We skip if the region is loaded and we are not forcing static data.
             if (!player.hasLoadedRegion(surroundingRegion) || force) {
-                data[surroundingRegion].push(
-                    ...(config.regionCache ? region.data : this.getRegionTileData(region))
-                );
+                data[surroundingRegion].push(...this.getRegionTileData(region));
 
                 player.loadRegion(surroundingRegion);
             }
@@ -602,47 +522,12 @@ export default class Regions {
      * whether it's colliding, an object, or has any cursor data.
      * @param x The x grid position of the tile in the grid space.
      * @param y The y grid position of the tile in the grid space.
-     * @param index Optional parameter if we want to skip calculating the index ourselves.
-     * @param data Optional tile data parameter used to skip grabbing the tile data if we already have it.
+     * @param index Optional parameter if we want to use the tile of a different position.
      * @returns Returns a `TileInfo` object based on the coordinates.
      */
 
-    private buildTile(x: number, y: number, index?: number, data?: Tile): RegionTileData {
-        // Use the specified index if not undefined or calculate it.
-        index ||= this.map.coordToIndex(x, y);
-
-        // Use the provided data parameter or obtain it from the map file if not specified.
-        data ||= this.map.data[index];
-
-        if (!data || (data as number[])?.length === 0) return { x, y, data: 0 };
-
-        let tile: RegionTileData = {
-            x,
-            y,
-            data
-        };
-
-        /**
-         * We use this function to prevent iterating through the tile array
-         * multiple times. Since collisions, objects, and cursors all call
-         * the `forEachTile` function, we can just do it in a batch here.
-         */
-
-        this.map.forEachTile(data as Tile, (tileId: number) => {
-            // Remove the tile bitmasks to get the actual tile id.
-            if (this.map.isFlippedTileId(tileId)) tileId = this.map.getFlippedTileId(tileId);
-
-            if (this.map.objects.includes(tileId)) {
-                tile.o = true;
-                tile.c = true;
-            } else if (this.map.collisions.includes(tileId)) tile.c = true;
-
-            let cursor = this.map.cursors[tileId];
-
-            if (cursor) tile.cur = cursor;
-        });
-
-        return tile;
+    private buildTile(x: number, y: number, index = this.map.coordToIndex(x, y)): RegionTileData {
+        return { x, y, ...this.map.tiles.get(index) };
     }
 
     /**
@@ -678,8 +563,9 @@ export default class Regions {
          * in any way.
          */
         if (mappedAnimationTile)
-            tile.animation =
-                this.map.data[this.map.coordToIndex(mappedAnimationTile.x, mappedAnimationTile.y)];
+            tile.animation = this.map.tiles.get(
+                this.map.coordToIndex(mappedAnimationTile.x, mappedAnimationTile.y)
+            ).data;
 
         return tile;
     }

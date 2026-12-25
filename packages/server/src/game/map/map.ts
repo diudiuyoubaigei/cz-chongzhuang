@@ -1,18 +1,18 @@
+import fs from 'node:fs';
+
 import AreasIndex from './areas';
 import Grids from './grids';
 import Regions from './regions';
-
-import mapData from '../../../data/map/world.json';
-
-import { Modules } from '@kaetram/common/network';
+import Tiles from './tiles';
 
 import type World from '../world';
 import type Areas from './areas/areas';
 import type Player from '../entity/character/player/player';
-import type { ProcessedArea, ProcessedDoor, ProcessedMap, Tile } from '@kaetram/common/types/map';
+import type { ProcessedArea, ProcessedDoor, ProcessedMap } from '@kaetram/common/types/map';
 import type Entity from '../entity/entity';
 
-let map = mapData as ProcessedMap;
+// Read at startup rather than bundled with the code, otherwise a second copy stays in memory.
+let map: ProcessedMap = JSON.parse(fs.readFileSync('./data/map/world.json', 'utf8'));
 
 export default class Map {
     // Map versioning and information
@@ -23,16 +23,13 @@ export default class Map {
 
     // Map handlers
     public regions: Regions;
-    public grids: Grids = new Grids(this.width, this.height);
+    public grids: Grids = new Grids(this.width);
 
     // Map data and collisions
-    public data: (number | number[])[] = map.data;
-    public collisions: number[] = map.collisions || [];
+    public tiles: Tiles = new Tiles(map);
     private entities: { [tileId: number]: string } = map.entities;
 
     public plateau: { [index: number]: number } = map.plateau;
-    public objects: number[] = map.objects;
-    public cursors: { [tileId: number]: string } = map.cursors;
     public doors: { [index: number]: ProcessedDoor } = {};
     public warps: ProcessedArea[] = map.areas.warps || [];
     public lights: ProcessedArea[] = map.areas.lights || [];
@@ -44,6 +41,9 @@ export default class Map {
     private areas: { [name: string]: Areas } = {};
 
     public constructor(public world: World) {
+        // The tiles are stored in a compact form, we don't need the raw data any longer.
+        map.data = [];
+
         this.loadAreas();
         this.loadDoors();
 
@@ -137,16 +137,6 @@ export default class Map {
     }
 
     /**
-     * Checks whether a tileId is flipped or not by comparing
-     * the value against the lowest flipped bitflag.
-     * @param tileId The tileId we are checking.
-     */
-
-    public isFlippedTileId(tileId: number): boolean {
-        return tileId > (Modules.MapFlags.DIAGONAL_FLAG as number);
-    }
-
-    /**
      * Grabs the x and y cooridnates specified and checks
      * the tileIndex against the array of doors in the world.
      * @param x The grid x coordinate we are checking.
@@ -168,43 +158,6 @@ export default class Map {
 
     public isOutOfBounds(x: number, y: number): boolean {
         return x < 0 || x >= this.width || y < 0 || y >= this.height;
-    }
-
-    /**
-     * Checks if the tile data is a collision.
-     * @param data Contains tile information.
-     * @returns Whether or not the tile is a collision.
-     */
-
-    public isCollision(data: Tile): boolean {
-        let collision = false;
-
-        this.forEachTile(data, (tile: number) => {
-            // Remove the tile transformation flags if they exist.
-            if (this.isFlippedTileId(tile)) tile = this.getFlippedTileId(tile);
-
-            if (this.collisions.includes(tile)) collision = true;
-        });
-
-        return collision;
-    }
-
-    /**
-     * Checks if the tileIndex exists in the map collisions. We check against
-     * tile ids instead of indexes because indexes will scale exponentially as
-     * more map content is added. Think of it as this; you are more likely to add
-     * more tiles into the map than add more tilesets.
-     * @param index Tile index to check.
-     * @returns If the array of collision indexes contains the tileIndex.
-     */
-
-    public isCollisionIndex(index: number): boolean {
-        let data = this.data[index];
-
-        // Empty data means the tile is a collision.
-        if (!data) return true;
-
-        return this.isCollision(data);
     }
 
     /**
@@ -251,23 +204,7 @@ export default class Map {
             });
 
         // Check the collision at a specified index.
-        return hasEntity || this.isCollisionIndex(index);
-    }
-
-    /**
-     * Checks the tile data on whether or not it contains an object tile.
-     * @param data The tile data (number or number array) we are checking.
-     * @returns Boolean conditional if the tile data contains an object.
-     */
-
-    public isObject(data: Tile): boolean {
-        let isObject = false;
-
-        this.forEachTile(data, (tileId: number) => {
-            if (this.objects.includes(tileId)) isObject = true;
-        });
-
-        return isObject;
+        return hasEntity || this.tiles.isColliding(index);
     }
 
     /**
@@ -311,20 +248,13 @@ export default class Map {
     }
 
     /**
-     * Given the index we try to obtain the tile data and look through
-     * it to see if it contains a cursor name.
-     * @param data The tile data we are checking.
+     * Given the index we grab the cursor of the tile at that position.
+     * @param index The index of the position we are checking.
      * @returns The cursor name if it exists.
      */
 
     public getCursor(index: number): string {
-        let cursor = '';
-
-        this.forEachTile(this.data[index], (tileId: number) => {
-            if (tileId in this.cursors) cursor = this.cursors[tileId];
-        });
-
-        return cursor;
+        return this.tiles.get(index).cur || '';
     }
 
     /**
@@ -344,24 +274,6 @@ export default class Map {
     }
 
     /**
-     * Extracts the original tileId from a flipped tile. We are essentially unbitmasking
-     * the tileId to get the original tileId.
-     * @param tileId The flipped tile id we are extracting.
-     * @returns The original tile id (used for collision checking).
-     */
-
-    public getFlippedTileId(tileId: number): number {
-        return (
-            tileId &
-            ~(
-                Modules.MapFlags.DIAGONAL_FLAG |
-                Modules.MapFlags.VERTICAL_FLAG |
-                Modules.MapFlags.HORIZONTAL_FLAG
-            )
-        );
-    }
-
-    /**
      * A callback function used to iterate through all the areas in the map.
      * Specifically used in the player's handler, it is used to check
      * various activities within the areas.
@@ -376,19 +288,6 @@ export default class Map {
 
             callback(this.areas[name], name);
         }
-    }
-
-    /**
-     * Iterates through all the tiles at a given index if it's an array, otherwise we just return
-     * the number contained at that location. This is used to speed up code when trying to handle
-     * logic for multiple tiles at a location.
-     * @param data The raw tile data (generally contained in the umodified map) at an index.
-     * @param callback The tile id and index of the tile currently being iterated.
-     */
-
-    public forEachTile(data: Tile, callback: (tileId: number, index?: number) => void): void {
-        if (Array.isArray(data)) for (let index in data) callback(data[index], parseInt(index));
-        else callback(data);
     }
 
     /**

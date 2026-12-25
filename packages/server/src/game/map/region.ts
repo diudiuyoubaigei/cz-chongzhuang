@@ -2,11 +2,8 @@ import type Area from './areas/area';
 import type Entity from '../entity/entity';
 import type Light from '../globals/impl/light';
 import type Player from '../entity/character/player/player';
-import type { RegionTileData } from '@kaetram/common/types/map';
 
 export default class Region {
-    public data: RegionTileData[] = [];
-
     private entities: { [instance: string]: Entity } = {};
     private players: string[] = []; // A list of instance ids for players.
     private joining: Entity[] = []; // Used for sending spawn positions.

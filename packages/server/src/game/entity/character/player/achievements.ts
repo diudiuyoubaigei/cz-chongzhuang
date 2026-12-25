@@ -22,15 +22,19 @@ export default class Achievements {
     private loadCallback?: () => void;
 
     public constructor(private player: Player) {
+        let finish = this.handleFinish.bind(this),
+            progress = this.handleProgress.bind(this),
+            popup = this.handlePopup.bind(this);
+
         // Iterates through the raw achievement information from the JSON.
         for (let key in achievements) {
             let achievement = new Achievement(key, achievements[key as keyof typeof achievements]);
 
             this.achievements[key] = achievement;
 
-            achievement.onFinish(this.handleFinish.bind(this));
-            achievement.onProgress(this.handleProgress.bind(this));
-            achievement.onPopup(this.handlePopup.bind(this));
+            achievement.onFinish(finish);
+            achievement.onProgress(progress);
+            achievement.onPopup(popup);
         }
     }
 

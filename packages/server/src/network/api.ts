@@ -1,10 +1,6 @@
 import config from '@kaetram/common/config';
 import log from '@kaetram/common/util/log';
 import Utils from '@kaetram/common/util/utils';
-import axios from 'axios';
-import express from 'express';
-import * as Sentry from '@sentry/node';
-import * as Tracing from '@sentry/tracing';
 
 import type { Integration } from '@sentry/types';
 import type { Router, Express } from 'express';
@@ -24,15 +20,28 @@ export default class API {
     private hubConnected = false;
 
     public constructor(private world: World) {
+        this.load();
+    }
+
+    /**
+     * Sets up the API and the error reporting. Neither of them are used by default, so
+     * we only load the libraries that they depend on (and keep them in memory) if necessary.
+     */
+
+    private async load(): Promise<void> {
         let apiEnabled = config.apiEnabled || config.hubEnabled,
             app: Express | undefined,
             router: Router | undefined;
 
+        let Sentry = config.sentryDsn ? await import('@sentry/node') : undefined;
+
         // API must be initialized if the hub is enabled.
         if (apiEnabled) {
+            let { default: express } = await import('express');
+
             app = express();
 
-            if (config.sentryDsn)
+            if (Sentry)
                 app.use(Sentry.Handlers.requestHandler())
                     .use(Sentry.Handlers.tracingHandler())
                     .use(Sentry.Handlers.errorHandler());
@@ -48,9 +57,10 @@ export default class API {
             });
         }
 
-        if (!config.sentryDsn) return;
+        if (!Sentry) return;
 
-        let integrations: Integration[] = [new Sentry.Integrations.Http({ tracing: true })];
+        let Tracing = await import('@sentry/tracing'),
+            integrations: Integration[] = [new Sentry.Integrations.Http({ tracing: true })];
 
         if (app && router) integrations.push(new Tracing.Integrations.Express({ app, router }));
 
@@ -68,7 +78,7 @@ export default class API {
      * @param router Router for endpoints.
      */
 
-    private handleRouter(router: express.Router): void {
+    private handleRouter(router: Router): void {
         router.get('/', (_request, response) => {
             response.json({
                 name: config.name,
@@ -95,8 +105,8 @@ export default class API {
                 username
             };
 
-        axios
-            .post(url, data)
+        import('axios')
+            .then(({ default: axios }) => axios.post(url, data))
             .then(({ data }) => callback(data.online))
             .catch(() => log.error('Could not send `isOnline` to hub.'));
     }

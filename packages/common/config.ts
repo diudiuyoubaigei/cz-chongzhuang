@@ -53,7 +53,6 @@ export interface Config {
     updateTime: number;
     gver: string;
     minor: string;
-    regionCache: boolean;
     saveInterval: number;
     messageLimit: number;
 

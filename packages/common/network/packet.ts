@@ -11,24 +11,17 @@ export default class Packet {
     public constructor(
         public id: Packets,
         public opcode?: number,
-        public data?: unknown,
-        private bufferSize?: number
+        public data?: unknown
     ) {}
 
     /**
      * Serializes a packet and transforms it into an array that is sent
      * to the client. An opcode is included only if it exists.
      * @returns An array containing the packetId, opcode (if present),
-     * data, and bufferSize (which may or may not exist).
+     * and data.
      */
 
     public serialize(): unknown {
-        let packet =
-            this.opcode === undefined ? [this.id, this.data] : [this.id, this.opcode, this.data];
-
-        // Append the buffer size for compression only if it exists.
-        if (this.bufferSize) packet.push(this.bufferSize);
-
-        return packet;
+        return this.opcode === undefined ? [this.id, this.data] : [this.id, this.opcode, this.data];
     }
 }

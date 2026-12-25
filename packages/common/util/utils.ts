@@ -249,16 +249,6 @@ export default {
     },
 
     /**
-     * We get the data size in bytes of `data`. This will be send to the
-     * client as a buffer size variable to decompress the data.
-     * @param data The data to calculate the size of, will be stringified.
-     */
-
-    getBufferSize(data: unknown): number {
-        return encodeURI(JSON.stringify(data)).split(/%..|./).length - 1;
-    },
-
-    /**
      * Takes a string position (from Constants) and converts it to
      * a type Position object.
      * @param position String position format of `231,41`.

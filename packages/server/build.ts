@@ -8,7 +8,8 @@ await esbuild.build({
     sourcemap: true,
     format: 'esm',
     platform: 'node',
-    external: ['uws', 'discord.js'],
+    // Libraries that are only loaded when they're enabled stay out of the bundle.
+    external: ['uws', 'discord.js', 'express', 'axios', '@sentry/node', '@sentry/tracing'],
     banner: {
         js: `
             import { createRequire as topLevelCreateRequire } from 'module';

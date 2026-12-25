@@ -1119,6 +1119,9 @@ export default class Renderer {
 
         // Handle additional player rank and crown logic.
         if (entity.isPlayer()) {
+            if (entity.mode & Modules.GameModes.Hardcore) colour = '#ff5c5c';
+            else if (entity.mode & Modules.GameModes.Ironman) colour = '#b4b4b4';
+
             if (entity.hasRank()) colour = Modules.RankColours[entity.rank];
 
             if (drawNames && entity.hasCrown()) this.drawCrown(entity.getCrownKey(), x, nameY);
@@ -1135,7 +1138,15 @@ export default class Renderer {
         if (entity.nameColour) colour = entity.nameColour;
 
         // Draw the name if we're drawing names.
-        if (drawNames) this.drawText(entity.name, x, nameY, true, true, colour);
+        if (drawNames)
+            this.drawText(
+                entity.isPlayer() ? entity.getDisplayName() : entity.name,
+                x,
+                nameY,
+                true,
+                true,
+                colour
+            );
 
         // Draw the level if we're drawing levels.
         if (drawLevels && entity.level) this.drawText(levelText, x, levelY, true, true, colour);
@@ -1152,7 +1163,7 @@ export default class Renderer {
 
         if (this.drawNames) {
             this.drawText(
-                entity.name,
+                entity.getDisplayName(),
                 this.camera.borderOffsetWidth / 2 + 8 * this.camera.zoomFactor,
                 this.camera.borderOffsetHeight / 2 - nameOffset * this.camera.zoomFactor,
                 true,

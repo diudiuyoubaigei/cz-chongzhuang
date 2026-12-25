@@ -30,6 +30,7 @@ export default class Parties {
 
     public create(player: Player): void {
         if (player.party) return player.notify('你已经在队伍里了。');
+        if (player.isSelfReliant()) return player.notifySelfReliant();
 
         new Party(player);
     }
@@ -46,6 +47,8 @@ export default class Parties {
 
         if (target === player) return player.notify('不能邀请自己。');
 
+        if (player.isSelfReliant()) return player.notifySelfReliant();
+
         if (player.party && player.party.leader !== player)
             return player.notify('只有队长可以邀请别人。');
 
@@ -61,6 +64,7 @@ export default class Parties {
         if (target.inCombat()) return player.notify(`${name} 正在战斗，等一下再邀请。`);
 
         if (target.party) return player.notify(`${name} 已经在队伍里了。`);
+        if (target.isSelfReliant()) return target.refuse(player, '组队');
         if (!target.partyInvites) return player.notify(`${name} 不接受组队邀请。`);
 
         let invites = this.getInvites(target),

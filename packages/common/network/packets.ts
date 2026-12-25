@@ -64,7 +64,8 @@ enum Packets {
     AdminSync,
 
     Party,
-    Daily
+    Daily,
+    Mode
 }
 
 export default Packets;

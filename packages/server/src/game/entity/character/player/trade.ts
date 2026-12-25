@@ -227,6 +227,11 @@ export default class Trade {
 
         if (target.isCheater()) return this.player.notify('misc:CANNOT_TRADE_CHEATER_OTHER');
 
+        // Ironmen don't trade with anyone.
+        if (this.player.isSelfReliant()) return this.player.notifySelfReliant();
+
+        if (target.isSelfReliant()) return target.refuse(this.player, '交易');
+
         if (target.trade.lastRequest === this.player.instance) return this.open(target);
 
         this.lastRequest = target.instance;

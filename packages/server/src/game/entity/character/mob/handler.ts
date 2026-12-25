@@ -104,7 +104,8 @@ export default class Handler {
                 entity.killCallback?.(this.mob);
 
                 // Drop the mob's loot and pass the owner's username.
-                this.mob.drop(entity as Player);
+                if (this.mob.canLoot(entity as Player)) this.mob.drop(entity as Player);
+                else (entity as Player).notify('有别人帮忙打了这只怪，铁人拿不到掉落。');
             }
         }
 

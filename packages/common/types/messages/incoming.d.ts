@@ -85,6 +85,10 @@ export interface GuildPacket {
     username?: string;
 }
 
+export interface ModePacket {
+    mode: number; // Combination of `Modules.GameModes`.
+}
+
 export interface DailyPacket {
     opcode: Opcodes.Daily;
     notify?: boolean;

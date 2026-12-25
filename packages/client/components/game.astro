@@ -493,6 +493,44 @@
             </dialog>
         </div>
 
+        <div id="mode" class="slice-dialog stroke">
+            <h2>选择游戏模式</h2>
+
+            <label>
+                <input type="radio" name="mode" value="0" data-name="普通模式" checked />
+                <span><strong>普通模式</strong>：没有限制，可以交易、组队。</span>
+            </label>
+
+            <label>
+                <input type="radio" name="mode" value="1" data-name="铁人" />
+                <span><strong>铁人</strong>：不能交易，不能组队，不能拿别人的东西。怪要几乎全靠自己打，才有掉落。</span>
+            </label>
+
+            <label>
+                <input type="radio" name="mode" value="3" data-name="终极铁人" />
+                <span><strong>终极铁人</strong>：铁人的规则，再加上不能用银行。</span>
+            </label>
+
+            <label>
+                <input type="radio" name="mode" value="5" data-name="和平铁人" />
+                <span><strong>和平铁人</strong>：铁人的规则，再加上打架没有战斗经验。要打架的任务会直接跳过。</span>
+            </label>
+
+            <label>
+                <input type="radio" name="mode" value="7" data-name="终极和平铁人" />
+                <span><strong>终极和平铁人</strong>：上面两种的规则都要遵守。</span>
+            </label>
+
+            <label>
+                <input type="checkbox" id="mode-hardcore" />
+                <span><strong>硬核</strong>：给铁人再加一条，死一次就失去硬核称号。</span>
+            </label>
+
+            <p id="mode-hint">选好以后不能再改。</p>
+
+            <button id="mode-confirm" class="slice-button-green"></button>
+        </div>
+
         <div id="party-prompt" class="slice-dialog stroke">
             <p id="party-prompt-text"></p>
 

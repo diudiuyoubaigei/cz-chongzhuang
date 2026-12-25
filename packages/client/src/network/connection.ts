@@ -41,6 +41,7 @@ import type {
     EquipmentPacketData,
     ExperiencePacketData,
     HealPacketData,
+    ModePacketData,
     MovementPacketData,
     NotificationPacketData,
     NPCPacketData,
@@ -158,6 +159,7 @@ export default class Connection {
         this.messages.onTrade(this.handleTrade.bind(this));
         this.messages.onEnchant(this.handleEnchant.bind(this));
         this.messages.onGuild(this.handleGuild.bind(this));
+        this.messages.onMode(this.handleMode.bind(this));
         this.messages.onDaily((_opcode, info) => this.menu.getDaily().handle(info));
         this.messages.onParty(this.menu.getParty().handle.bind(this.menu.getParty()));
         this.messages.onPointer(this.handlePointer.bind(this));
@@ -727,6 +729,7 @@ export default class Connection {
         let { name, rank, x, y } = entity;
 
         if (rank !== Modules.Ranks.None) name = `[${Modules.RankTitles[rank]}] ${name}`;
+        else if (entity.isPlayer()) name = entity.getDisplayName();
 
         // Add to the chatbox, if global, we prefix it to the entity's name.
         this.input.chatHandler.add(name, info.message, info.colour);
@@ -738,6 +741,19 @@ export default class Connection {
 
             this.audio.playSound('npctalk', entity);
         }
+    }
+
+    /**
+     * Updates the game mode of our own player, or asks them to choose
+     * one if they have yet to do so.
+     * @param data Contains the game mode.
+     */
+
+    private handleMode({ mode }: ModePacketData): void {
+        if (mode === Modules.Constants.MODE_UNDECIDED) return this.menu.getMode().show();
+
+        this.game.player.mode = mode;
+        this.menu.getMode().hide();
     }
 
     /**

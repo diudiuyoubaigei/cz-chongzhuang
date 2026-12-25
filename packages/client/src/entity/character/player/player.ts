@@ -58,6 +58,8 @@ export default class Player extends Character {
     public maxStamina = 0;
     public running = false;
 
+    public mode: number = Modules.GameModes.None;
+
     protected override attackAnimationSpeed = 120;
     protected override walkAnimationSpeed = 160;
 
@@ -127,6 +129,8 @@ export default class Player extends Character {
         this.setHitPoints(data.hitPoints!, data.maxHitPoints);
 
         this.setMana(data.mana!, data.maxMana);
+
+        this.mode = data.mode || Modules.GameModes.None;
 
         // Only included for our own player.
         if (data.stamina !== undefined) this.setStamina(data.stamina, data.maxStamina);
@@ -707,6 +711,18 @@ export default class Player extends Character {
         if (maxMana) this.maxMana = maxMana;
 
         this.manaCallback?.(this.mana, maxMana || this.maxMana);
+    }
+
+    /**
+     * Ironmen have a title in front of their name such that everyone knows what they're up to.
+     * @returns The name of the player as it's displayed above them.
+     */
+
+    public getDisplayName(): string {
+        if (this.mode & Modules.GameModes.Hardcore) return `[硬核] ${this.name}`;
+        if (this.mode & Modules.GameModes.Ironman) return `[铁人] ${this.name}`;
+
+        return this.name;
     }
 
     /**

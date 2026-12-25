@@ -23,6 +23,9 @@ import type World from '../../world';
 export default class LootBag extends Entity {
     private container: { [index: number]: Item | undefined } = {};
 
+    // The player that the items came from, it doesn't change when the loot bag becomes available to others.
+    public source: string;
+
     private emptyCallback?: () => void;
 
     private blinkTimeout?: NodeJS.Timeout | undefined;
@@ -37,6 +40,8 @@ export default class LootBag extends Entity {
         private sharedWith: string[] = []
     ) {
         super(Utils.createInstance(Modules.EntityType.LootBag), 'lootbag', x, y);
+
+        this.source = owner;
 
         // Iterate through the items and add them to the loot bag.
         for (let i = 0; i < items.length; i++) this.container[i] = items[i];
@@ -119,6 +124,8 @@ export default class LootBag extends Entity {
             return log.warning(
                 `Player ${player.username} tried to take an item from a loot bag without opening it.`
             );
+
+        if (!player.canTakeFrom(this.source)) return player.notifySelfReliant();
 
         // Double check that the player has access to the loot bag.
         if (!this.isOwner(player.username)) return player.notify(`item:CANNOT_ACCESS_LOOTBAG`);

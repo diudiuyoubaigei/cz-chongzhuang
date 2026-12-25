@@ -290,6 +290,22 @@ export default class Mob extends Character {
     }
 
     /**
+     * Ironmen only receive drops if nobody has helped them, which is why the first hit
+     * of someone else doesn't matter but anything beyond that does.
+     * @param player The player that dealt the most damage to the mob.
+     * @returns Whether the player gets the drops of the mob.
+     */
+
+    public canLoot(player: Player): boolean {
+        if (!player.isIronman()) return true;
+
+        return (
+            this.damageTable[player.instance] >=
+            this.hitPoints.getMaxHitPoints() * Modules.Constants.IRONMAN_DAMAGE_SHARE
+        );
+    }
+
+    /**
      * Places items on the ground, they are put into a loot bag if there's more than one.
      * @param drops The items that we want to place on the ground.
      * @param owner The username of the player that the items belong to.

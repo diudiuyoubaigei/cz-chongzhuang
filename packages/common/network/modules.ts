@@ -267,6 +267,16 @@ export let SkillsOrder = [
     Skills.Loitering
 ];
 
+// Rules that players put on themselves when they create their character, these are bit flags
+// since they can be combined. All of the others are only available together with ironman.
+export enum GameModes {
+    None = 0,
+    Ironman = 1, // No trading, no parties, and no loot unless they've dealt the damage on their own.
+    Ultimate = 2, // Cannot use the bank.
+    Pacifist = 4, // Doesn't receive combat experience, quests that require fighting are skipped.
+    Hardcore = 8 // Lost upon dying once.
+}
+
 export enum Enchantment {
     Bloodsucking,
     Critical,
@@ -732,6 +742,8 @@ export const Constants = {
     SPEED_TIMEOUT: 3000, // 3 seconds for the client to learn about its new movement speed
     RUNNING_SPEED: 0.8, // Running makes each step take 20% less time
     RUNNING_COST: 2, // Stamina that is used every two steps while running
+    MODE_UNDECIDED: -1, // The player has yet to choose a game mode.
+    IRONMAN_DAMAGE_SHARE: 0.98, // How much of a mob's health an ironman has to deal to receive its drops.
     ATHLETICS_STEPS: 30, // Every how many steps the player receives athletics experience
     ATHLETICS_EXPERIENCE: 10,
     TELEPORT_TIMEOUT: 5000, // 5 seconds before we assume that the client missed a teleport

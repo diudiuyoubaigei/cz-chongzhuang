@@ -27,6 +27,8 @@ export interface PlayerData extends EntityData {
     stamina?: number;
     maxStamina?: number;
 
+    mode?: number; // Combination of `Modules.GameModes`, left out for regular players.
+
     equipments: EquipmentData[];
 }
 

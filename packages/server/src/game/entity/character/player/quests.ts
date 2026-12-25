@@ -93,6 +93,9 @@ export default class Quests {
 
         this.player.updateEntities();
         this.player.save();
+
+        // The end of the tutorial is when players choose a game mode.
+        if (key === 'tutorial') this.player.askMode();
     }
 
     /**
@@ -190,6 +193,23 @@ export default class Quests {
         });
 
         return quest;
+    }
+
+    /**
+     * Finishes all of the quests that cannot be completed without fighting. There's no reward
+     * for doing so, but the places that they lead to become available.
+     */
+
+    public skipFights(): void {
+        this.forEachQuest((quest: Quest) => {
+            if (quest.requiresFighting() && !quest.isFinished()) quest.skip();
+        });
+
+        this.player.send(new QuestPacket(Opcodes.Quest.Batch, this.serialize(true)));
+
+        // Doors and tiles may depend on the quests.
+        this.player.updateRegion();
+        this.player.updateEntities();
     }
 
     /**

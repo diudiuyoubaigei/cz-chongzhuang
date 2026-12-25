@@ -94,13 +94,18 @@ export default class Achievements {
             let item = new Item(itemKey, -1, -1, true, itemCount);
 
             // Check if we can add to the inventory, then the bank, and if both fail just drop the item.
-            if (this.player.inventory.add(item) < 1 && this.player.bank.add(item) < 1)
+            if (
+                this.player.inventory.add(item) < 1 &&
+                (!this.player.canUseBank() || this.player.bank.add(item) < 1)
+            )
                 this.player.world.entities.spawnItem(
                     itemKey,
                     this.player.x,
                     this.player.y,
                     true,
-                    itemCount
+                    itemCount,
+                    {},
+                    this.player.username
                 );
         }
 

@@ -35,6 +35,7 @@ import type {
     GuildPacket,
     PartyPacket,
     DailyPacket,
+    ModePacket,
     CraftingPacket,
     PetPacket,
     LootBagPacket
@@ -123,6 +124,9 @@ export default class Incoming {
                     }
                     case Packets.Guild: {
                         return this.handleGuild(message);
+                    }
+                    case Packets.Mode: {
+                        return this.player.chooseMode((message as ModePacket).mode);
                     }
                     case Packets.Daily: {
                         return this.handleDaily(message);
@@ -276,6 +280,7 @@ export default class Incoming {
         if (this.player.isDead()) this.player.deathCallback?.();
 
         this.player.welcome();
+        this.player.askMode();
 
         // A secondary check after the player has fully loaded in.
         this.world.api.isPlayerOnline(this.player.username, (online: boolean) => {

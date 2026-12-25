@@ -83,6 +83,9 @@ export default class Item extends Entity {
     private despawnDuration = Modules.ItemDefaults.DESPAWN_DURATION;
     private blinkDelay = Modules.ItemDefaults.BLINK_DELAY;
 
+    // The player that the item came from, unlike the owner it remains when the item starts blinking.
+    public source: string;
+
     private blinkTimeout: NodeJS.Timeout | null = null;
     private despawnTimeout: NodeJS.Timeout | null = null;
 
@@ -101,6 +104,8 @@ export default class Item extends Entity {
         public sharedWith: string[] = []
     ) {
         super(Utils.createInstance(Modules.EntityType.Item), key, x, y);
+
+        this.source = owner;
 
         // Prevent invalid count values.
         this.count = Utils.sanitizeNumber(this.count);

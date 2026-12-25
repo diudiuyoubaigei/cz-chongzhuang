@@ -144,6 +144,7 @@ export default class Handler {
     private handleDeath(attacker?: Character): void {
         this.player.dead = true;
         this.player.status.clear();
+        this.player.loseHardcore();
 
         if (attacker) {
             attacker.clearTarget();
@@ -563,6 +564,9 @@ export default class Handler {
         if (drop && !this.player.isCheater() && !this.player.isHollowAdmin()) {
             let item = new Item(key, this.player.x, this.player.y, true, count, enchantments);
 
+            // Anyone is able to take the item, except for those that don't accept help.
+            item.source = this.player.username;
+
             // Pets spawn an entity, and items spawn in the world.
             if (item.isPetItem()) {
                 if (this.player.hasPet()) return this.player.notify('misc:ALREADY_HAVE_PET');
@@ -739,6 +743,12 @@ export default class Handler {
 
         switch (npc.role) {
             case 'banker': {
+                if (!this.player.canUseBank()) {
+                    this.player.canAccessContainer = false;
+
+                    return this.player.notify('终极铁人不能使用银行，所有东西都得带在身上。');
+                }
+
                 this.player.send(new NPCPacket(Opcodes.NPC.Bank, this.player.bank.serialize(true)));
                 return;
             }

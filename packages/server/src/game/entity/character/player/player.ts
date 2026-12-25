@@ -31,6 +31,7 @@ import {
     GuildPacket,
     HealPacket,
     MovementPacket,
+    ModePacket,
     MusicPacket,
     NetworkPacket,
     NotificationPacket,
@@ -46,6 +47,7 @@ import {
     WelcomePacket
 } from '@kaetram/common/network/impl';
 
+import type LootBag from '../../objects/lootbag';
 import type Pet from '../pet/pet';
 import type NPC from '../../npc/npc';
 import type Skill from './skill/skill';
@@ -180,6 +182,9 @@ export default class Player extends Character {
     // Minigame status of the player.
     public minigame?: Opcodes.Minigame;
 
+    // The rules that the player has chosen for their character, see `Modules.GameModes`.
+    public mode: number = Modules.Constants.MODE_UNDECIDED;
+
     // Party information
     public party?: Party;
     public partyInvites = true; // Whether other players can invite us to their party.
@@ -280,6 +285,9 @@ export default class Player extends Character {
 
         this.friends.load(data.friends);
         this.daily.load(data.daily);
+
+        // Players that joined before there were any modes play the regular game.
+        this.mode = data.mode ?? Modules.GameModes.None;
 
         this.loadSkills();
         this.loadEquipment();
@@ -573,6 +581,158 @@ export default class Player extends Character {
     }
 
     /**
+     * Lets the player choose a game mode once they have finished the tutorial. The client
+     * keeps the question on the screen until it's answered.
+     */
+
+    public askMode(): void {
+        // Guests aren't saved, so there's nothing to commit to.
+        if (this.isGuest) this.mode = Modules.GameModes.None;
+
+        if (!this.isUndecided() || !this.quests.isTutorialFinished()) return;
+
+        this.send(new ModePacket({ mode: this.mode }));
+    }
+
+    /**
+     * Chooses the game mode, which the player isn't able to change afterwards.
+     * @param mode A combination of the available modes.
+     */
+
+    public chooseMode(mode: number): void {
+        if (!this.isUndecided() || !this.quests.isTutorialFinished()) return;
+
+        let { None, Ironman, Ultimate, Pacifist, Hardcore } = Modules.GameModes;
+
+        // Either there are no rules at all, or it's ironman with any of the additional ones.
+        if (mode !== (None as number) && !(mode & Ironman)) return;
+        if (!Number.isInteger(mode) || mode & ~(Ironman | Ultimate | Pacifist | Hardcore)) return;
+
+        this.mode = mode;
+
+        if (this.hasMode(Pacifist)) this.quests.skipFights();
+
+        this.syncMode();
+        this.save();
+
+        if (this.isIronman())
+            this.notify(`你现在是${this.getModeName()}了，祝你好运！`, 'yellow', '', true);
+    }
+
+    /**
+     * Hardcore players only have a single life, afterwards they
+     * continue with the remaining rules that they have chosen.
+     */
+
+    public loseHardcore(): void {
+        // Dying in a minigame is part of the fun.
+        if (!this.hasMode(Modules.GameModes.Hardcore) || this.inMinigame()) return;
+
+        this.mode &= ~Modules.GameModes.Hardcore;
+        this.syncMode();
+
+        this.notify(
+            `你死了一次，硬核模式到此结束。从现在起你是${this.getModeName()}。`,
+            'crimson',
+            '',
+            true
+        );
+    }
+
+    /**
+     * Updates the title above the player. Syncing only informs the others,
+     * the player itself has to be notified separately.
+     */
+
+    private syncMode(): void {
+        this.sync();
+        this.send(new ModePacket({ mode: this.mode }));
+    }
+
+    /**
+     * Informs the player about why they aren't able to accept something from others.
+     */
+
+    public notifySelfReliant(): void {
+        this.notify(
+            this.isUndecided()
+                ? '先选好游戏模式，才能和别的玩家交易、组队或者拿他们的东西。'
+                : '铁人只能靠自己，不能拿别人的东西，也不能交易和组队。'
+        );
+    }
+
+    /**
+     * Informs another player about why this one isn't able to join them.
+     * @param player The player that has asked.
+     * @param action What they have asked for.
+     */
+
+    public refuse(player: Player, action: string): void {
+        let name = Utils.formatName(this.username);
+
+        player.notify(
+            this.isUndecided()
+                ? `${name} 还没选好游戏模式，现在不能${action}。`
+                : `${name} 是铁人，不能${action}。`
+        );
+    }
+
+    /**
+     * @param mode The game mode that we are checking for.
+     * @returns Whether the player has to follow the rules of the mode.
+     */
+
+    public hasMode(mode: Modules.GameModes): boolean {
+        return !this.isUndecided() && (this.mode & mode) !== 0;
+    }
+
+    public isIronman(): boolean {
+        return this.hasMode(Modules.GameModes.Ironman);
+    }
+
+    private isUndecided(): boolean {
+        return this.mode === Modules.Constants.MODE_UNDECIDED;
+    }
+
+    /**
+     * Whether the player has to do everything on their own. This is also the case for players that
+     * haven't decided yet, otherwise they'd gather items from their friends prior to doing so.
+     * @returns True if the player isn't allowed to trade or to be in a party.
+     */
+
+    public isSelfReliant(): boolean {
+        return this.isIronman() || this.isUndecided();
+    }
+
+    /**
+     * @param source The username of the player that an item came from, if there's any.
+     * @returns Whether the player is allowed to take the item.
+     */
+
+    public canTakeFrom(source: string): boolean {
+        return !source || source === this.username || !this.isSelfReliant();
+    }
+
+    public canUseBank(): boolean {
+        return !this.hasMode(Modules.GameModes.Ultimate);
+    }
+
+    /**
+     * @returns The name of the game mode as displayed to the player.
+     */
+
+    private getModeName(): string {
+        let { Ultimate, Pacifist, Hardcore } = Modules.GameModes,
+            name = '铁人';
+
+        if (this.hasMode(Pacifist)) name = `和平${name}`;
+        if (this.hasMode(Ultimate)) name = `终极${name}`;
+        if (this.hasMode(Hardcore)) name = `硬核${name}`;
+
+        return name;
+    }
+
+    /**
      * Loitering occurs when the player is in a region for over 90 seconds. This will
      * trigger the loitering skill which will give the player a small amount of experience
      * every 20 seconds. The experience received is proportional to the player's loitering skill.
@@ -857,6 +1017,7 @@ export default class Player extends Character {
 
             case Modules.ContainerType.Bank: {
                 if (!this.canAccessContainer) return this.notify(`misc:CANNOT_DO_THAT`);
+                if (!this.canUseBank()) return this.notify('终极铁人不能使用银行。');
 
                 let from =
                         fromContainer === Modules.ContainerType.Bank ? this.bank : this.inventory,
@@ -1056,6 +1217,9 @@ export default class Player extends Character {
      */
 
     private addHitExperience(experience: number, attacker: Player): void {
+        // Pacifists are allowed to fight, but they don't learn anything from it.
+        if (this.hasMode(Modules.GameModes.Pacifist)) return;
+
         let weapon = attacker.equipment.getWeapon();
 
         /**
@@ -1394,6 +1558,43 @@ export default class Player extends Character {
     }
 
     /**
+     * Opens the loot bag that the player has stopped on.
+     * @param lootBag The loot bag we are attempting to open.
+     */
+
+    private openLootBag(lootBag: LootBag): void {
+        // Prevent access to the loot bag by other players.
+        if (!lootBag.isOwner(this.username))
+            return this.notify(`这个战利品袋属于 ${Utils.formatName(lootBag.owner)}。`);
+
+        if (!this.canTakeFrom(lootBag.source)) return this.notifySelfReliant();
+
+        lootBag.open(this);
+    }
+
+    /**
+     * Picks up the item that the player has stopped on.
+     * @param item The item we are attempting to pick up.
+     */
+
+    private pickUp(item: Item): void {
+        // Prevent cheaters from picking up item
+        if (this.isCheater()) return;
+
+        // Ironmen don't accept anything from others, even if it's free for all by now.
+        if (!this.canTakeFrom(item.source)) return this.notifySelfReliant();
+
+        // Prevent picking up dropped items that belong to other players.
+        if (!item.isOwner(this.username))
+            return this.notify(`misc:CANNOT_PICK_UP_ITEM;username=${Utils.formatName(item.owner)}`);
+
+        // Items that still have an owner are drops that belong to us (or our party).
+        if (item.owner) this.statistics.addDrop(item.key, item.count);
+
+        this.inventory.add(item);
+    }
+
+    /**
      * Handles the player coming to a stop after movement has finished.
      * @param x The player's x coordinate as reported by the client.
      * @param y The player's y coordinate as reported by the client.
@@ -1413,31 +1614,8 @@ export default class Player extends Character {
         // Update orientation
         this.setOrientation(orientation);
 
-        // Player has stopped on top of a loot bag.
-        if (entity?.isLootBag()) {
-            // Prevent access to the loot bag by other players.
-            if (!entity.isOwner(this.username))
-                return this.notify(`这个战利品袋属于 ${Utils.formatName(entity.owner)}。`);
-
-            entity.open(this);
-        }
-
-        // Player has stopped on top of an item.
-        if (entity?.isItem()) {
-            // Prevent cheaters from picking up item
-            if (this.isCheater()) return;
-
-            // Prevent picking up dropped items that belong to other players.
-            if (!entity.isOwner(this.username))
-                return this.notify(
-                    `misc:CANNOT_PICK_UP_ITEM;username=${Utils.formatName(entity.owner)}`
-                );
-
-            // Items that still have an owner are drops that belong to us (or our party).
-            if (entity.owner) this.statistics.addDrop(entity.key, entity.count);
-
-            this.inventory.add(entity);
-        }
+        if (entity?.isLootBag()) this.openLootBag(entity);
+        if (entity?.isItem()) this.pickUp(entity);
 
         // Update the player's position.
         this.setPosition(x, y);
@@ -2430,6 +2608,13 @@ export default class Player extends Character {
 
         let name = Utils.formatName(this.username);
 
+        if (this.isIronman()) {
+            let hardcore = this.hasMode(Modules.GameModes.Hardcore);
+
+            name = `[${hardcore ? '硬核' : '铁人'}] ${name}`;
+            colour = hardcore ? '#ff5c5c' : '#b4b4b4';
+        }
+
         if (this.rank !== Modules.Ranks.None) {
             name = `[${Modules.RankTitles[this.rank]}] ${name}`;
             colour = global ? 'rgba(191, 161, 63, 1.0)' : Modules.RankColours[this.rank];
@@ -2580,6 +2765,8 @@ export default class Player extends Character {
             data.stamina = this.stamina.getStamina();
             data.maxStamina = this.stamina.getMaxStamina();
         }
+
+        if (this.isIronman()) data.mode = this.mode;
 
         return data;
     }

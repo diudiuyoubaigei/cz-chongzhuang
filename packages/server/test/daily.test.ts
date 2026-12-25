@@ -16,9 +16,10 @@ import type { DailyPacketData } from '@kaetram/common/network/impl/daily';
  * Creates a daily quest for a player that only exists as much as the quest requires them to.
  */
 
-function create(level = 1, slots = 100) {
+function create(level = 1, slots = 100, canUseBank = true) {
     let packets: { opcode: Opcodes.Daily; data: DailyPacketData }[] = [],
         bank: { [key: string]: number } = {},
+        inventory: { [key: string]: number } = {},
         popups: string[] = [],
         messages: string[] = [],
         player = {
@@ -27,13 +28,18 @@ function create(level = 1, slots = 100) {
                 getEmptySlots: () => slots,
                 add: ({ key, count }: Item) => (bank[key] = (bank[key] || 0) + count)
             },
+            inventory: {
+                getEmptySlots: () => slots,
+                add: ({ key, count }: Item) => (inventory[key] = (inventory[key] || 0) + count)
+            },
+            canUseBank: () => canUseBank,
             popup: (title: string) => popups.push(title),
             notify: (message: string) => messages.push(message),
             send: (packet: { opcode: Opcodes.Daily; data: DailyPacketData }) => packets.push(packet)
         },
         daily = new Daily(player as unknown as Player);
 
-    return { daily, player, packets, bank, popups, messages };
+    return { daily, player, packets, bank, inventory, popups, messages };
 }
 
 /** Kills everything that's necessary for the task. */
@@ -147,6 +153,20 @@ describe('daily quests', () => {
         assert.deepEqual(bank, {});
         assert.equal(messages.length, 1);
         assert.equal(daily.serialize()!.progress, daily.serialize()!.count);
+    });
+
+    it('gives players without a bank what fits into their inventory', () => {
+        for (let i = 0; i < 20; i++) {
+            let { daily, bank, inventory } = create(1, 2, false);
+
+            daily.open();
+            finish(daily);
+            daily.claim();
+
+            assert.deepEqual(bank, {});
+            assert.ok(inventory.gold >= 500);
+            assert.ok(Object.keys(inventory).every((key) => ['gold', 'shardt1'].includes(key)));
+        }
     });
 
     it('replaces tasks on the next day unless the player has started', () => {

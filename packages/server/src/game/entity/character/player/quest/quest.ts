@@ -530,7 +530,23 @@ export default abstract class Quest {
     }
 
     /**
-     * @returns Whether or not the current stage is a kill task.
+     * Finishes the quest without any of its rewards.
+     */
+
+    public skip(): void {
+        this.setStage(this.stageCount, 0, false);
+    }
+
+    /**
+     * @returns Whether there's a stage about killing mobs anywhere in the quest.
+     */
+
+    public requiresFighting(): boolean {
+        return Object.values(this.stages).some(({ task }) => task === 'kill');
+    }
+
+    /**
+     * @returns Whether the current stage is about killing mobs.
      */
 
     public isKillTask(): boolean {

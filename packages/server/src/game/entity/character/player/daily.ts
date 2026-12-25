@@ -89,9 +89,17 @@ export default class Daily {
 
         let { rewards } = this.getTier(this.task.tier);
 
+        let useBank = this.player.canUseBank(),
+            container = useBank ? this.player.bank : this.player.inventory;
+
+        // Without a bank there's no room for resources, they'd need a slot for every single piece.
+        if (!useBank) rewards = rewards.filter(({ key }) => new Item(key, -1, -1).stackable);
+
         // Every reward may need a slot of its own, resources don't take up more since the bank stacks them.
-        if (this.player.bank.getEmptySlots() < rewards.length)
-            return this.player.notify(`银行里至少要留 ${rewards.length} 个空位才能领奖。`);
+        if (container.getEmptySlots() < rewards.length)
+            return this.player.notify(
+                `${useBank ? '银行' : '背包'}里至少要留 ${rewards.length} 个空位才能领奖。`
+            );
 
         let received = [];
 
@@ -100,7 +108,7 @@ export default class Daily {
 
             let item = new Item(key, -1, -1, false, Utils.randomInt(count[0], count[1]));
 
-            this.player.bank.add(item);
+            container.add(item);
 
             received.push({ name: item.name, count: item.count });
         }

@@ -35,6 +35,7 @@ export type { RespawnPacketData, RespawnPacketCallback } from '../../network/imp
 export type { TradePacketData, TradePacketCallback } from '../../network/impl/trade';
 export type { EnchantPacketData, EnchantPacketCallback } from '../../network/impl/enchant';
 export type { GuildPacketData, GuildPacketCallback } from '../../network/impl/guild';
+export type { ModePacketData, ModePacketCallback } from '../../network/impl/mode';
 export type { DailyPacketData, DailyPacketCallback } from '../../network/impl/daily';
 export type { PartyPacketData, PartyPacketCallback } from '../../network/impl/party';
 export type { PointerPacketData, PointerPacketCallback } from '../../network/impl/pointer';

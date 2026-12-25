@@ -47,6 +47,7 @@ export interface PlayerInfo {
     guild: string;
     pet: string;
     daily?: SerializedDaily;
+    mode?: number;
     resetToken?: ResetToken;
 }
 
@@ -332,6 +333,7 @@ export default class Creator {
             guild: player.guild,
             pet: player.pet ? player.pet.key : '',
             daily: player.daily.serialize(),
+            mode: player.mode,
             resetToken: undefined // Save token as undefined to prevent it from being saved.
         };
     }

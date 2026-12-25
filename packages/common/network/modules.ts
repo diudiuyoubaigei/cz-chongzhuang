@@ -712,6 +712,7 @@ export const Constants = {
     COLD_EFFECT_DAMAGE: 10,
     BURNING_EFFECT_DAMAGE: 20,
     ATTACKER_TIMEOUT: 20_000, // 20 seconds
+    TELEPORT_TIMEOUT: 5000, // 5 seconds before we assume that the client missed a teleport
     MAX_GUILD_MEMBERS: 50, // Maximum number of members in a guild
     EVENTS_CHECK_INTERVAL: 3_600_000 // Every 1 hour
 };

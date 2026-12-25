@@ -108,7 +108,8 @@ export default class Player extends Character {
     public canTalk = true;
     public noclip = false;
     public questsLoaded = false;
-    public invalidateMovement = false;
+    // When we last teleported the player, 0 once the client is known to have caught up with it.
+    private lastTeleport = 0;
     public achievementsLoaded = false;
     public displayedManaWarning = false;
     public bypassAntiCheat = false;
@@ -651,6 +652,8 @@ export default class Player extends Character {
      */
 
     private sendTeleportPacket(x: number, y: number, withAnimation = false): void {
+        this.lastTeleport = Date.now();
+
         this.sendToRegions(
             new TeleportPacket({
                 instance: this.instance,
@@ -1123,6 +1126,8 @@ export default class Player extends Character {
      */
 
     public handleMovementRequest(x: number, y: number, target: string): void {
+        if (this.isOutdatedMovement(x, y)) return;
+
         // Immediately clear the target to prevent combat from sticking to previous target.
         if (target !== this.target?.instance) this.target = undefined;
 
@@ -1141,17 +1146,38 @@ export default class Player extends Character {
 
         // No-clip detection if the difference is greater than 2 tiles.
         if (diffX > 2 || diffY > 2) {
-            this.notify(`检测到穿墙，位置 ${this.x}(${x})，${this.y}(${y})。请重新登录。`);
+            this.incrementCheatScore(
+                `${this.username} has no-clipped from ${this.x}(${x}), ${this.y}(${y}).`
+            );
 
-            this.cheatScore++;
-
-            log.bug(`${this.username} has no-clipped from ${this.x}(${x}), ${this.y}(${y}).`);
-
-            this.teleport(this.oldX, this.oldY, false);
-
-            this.invalidateMovement = true;
-            return;
+            // Bring the client back to where the player is according to us.
+            this.teleport(this.x, this.y);
         }
+    }
+
+    /**
+     * It takes a moment for the client to find out that it has been teleported. Until then the player
+     * may still be walking around the old location, neither is that cheating nor should it move
+     * the player back there, so we ignore movement that takes place away from the new location.
+     * @param x The player's x coordinate as reported by the client.
+     * @param y The player's y coordinate as reported by the client.
+     * @returns Whether the movement took place before the client received the teleport.
+     */
+
+    private isOutdatedMovement(x: number, y: number): boolean {
+        if (!this.lastTeleport) return false;
+
+        // The client is at the new location, from here on we expect the movement to be valid.
+        if (Math.abs(this.x - x) <= 2 && Math.abs(this.y - y) <= 2) {
+            this.lastTeleport = 0;
+            return false;
+        }
+
+        // No connection is this slow, the client must've missed it so we send it again.
+        if (Date.now() - this.lastTeleport > Modules.Constants.TELEPORT_TIMEOUT)
+            this.sendTeleportPacket(this.x, this.y);
+
+        return true;
     }
 
     /**
@@ -1165,6 +1191,8 @@ export default class Player extends Character {
      */
 
     public handleMovementStarted(x: number, y: number, speed: number, target: string): void {
+        if (this.isOutdatedMovement(x, y)) return;
+
         // Stop the movement if the client is reporting a different position.
         let diffX = Math.abs(this.x - x),
             diffY = Math.abs(this.y - y);
@@ -1203,6 +1231,8 @@ export default class Player extends Character {
         nextY: number,
         timestamp = Date.now()
     ): void {
+        if (this.isOutdatedMovement(x, y)) return;
+
         // Increment cheat score if the player is moving while stunned.
         if (this.isStunned()) {
             this.incrementCheatScore(`[${this.username}] Movement while stunned.`);
@@ -1243,6 +1273,8 @@ export default class Player extends Character {
      */
 
     public handleMovementStop(x: number, y: number, target: string, orientation: number): void {
+        if (this.isOutdatedMovement(x, y)) return;
+
         // Ignore movements that don't follow the packet order.
         if (!this.moving)
             return this.incrementCheatScore('Did not receive movement started packet.');
@@ -1585,7 +1617,7 @@ export default class Player extends Character {
      */
 
     public override setPosition(x: number, y: number, forced = false, skip = false): void {
-        if (this.dead || this.verifyCollision(x, y) || this.invalidateMovement) return;
+        if (this.dead || this.verifyCollision(x, y)) return;
 
         let hasMoved = this.x !== x || this.y !== y;
 

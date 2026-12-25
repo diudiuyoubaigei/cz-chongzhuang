@@ -254,3 +254,9 @@ export enum Interface {
     Open,
     Close
 }
+
+export enum Daily {
+    Open,
+    Claim,
+    Notify
+}

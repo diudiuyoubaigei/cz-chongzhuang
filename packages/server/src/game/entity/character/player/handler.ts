@@ -769,6 +769,9 @@ export default class Handler {
         // Add the mob kill to the player's statistics.
         this.player.statistics.addMobKill(character.key);
 
+        // The mob may be part of the daily quest.
+        this.player.daily.kill(character.key);
+
         /**
          * Special mobs (such as minibosses and bosses) have achievements
          * associated with them. Upon killing them, we complete the achievement.

@@ -63,7 +63,8 @@ enum Packets {
     // Hub <-> Admin
     AdminSync,
 
-    Party
+    Party,
+    Daily
 }
 
 export default Packets;

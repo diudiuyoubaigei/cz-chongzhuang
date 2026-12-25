@@ -84,6 +84,11 @@ export interface GuildPacket {
     username?: string;
 }
 
+export interface DailyPacket {
+    opcode: Opcodes.Daily;
+    notify?: boolean;
+}
+
 export interface PartyPacket {
     opcode: Opcodes.Party;
     username?: string; // Player that we are inviting, kicking, or promoting.

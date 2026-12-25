@@ -17,6 +17,7 @@ import Interact from '../menu/interact';
 import Leaderboards from '../menu/leaderboards';
 import Guilds from '../menu/guilds';
 import Party from '../menu/party';
+import Daily from '../menu/daily';
 import Crafting from '../menu/crafting';
 import LootBag from '../menu/lootbag';
 import Welcome from '../menu/welcome';
@@ -48,6 +49,7 @@ export default class MenuController {
     private leaderboards: Leaderboards;
     private guilds: Guilds;
     private party: Party;
+    private daily: Daily;
     private lootBag: LootBag;
     private welcome: Welcome;
     private quest: Quest;
@@ -75,6 +77,7 @@ export default class MenuController {
         this.leaderboards = new Leaderboards(game.app);
         this.guilds = new Guilds(game);
         this.party = new Party(game);
+        this.daily = new Daily(game);
         this.lootBag = new LootBag(this.inventory);
         this.welcome = new Welcome(game);
         this.quest = new Quest(game.player);
@@ -99,7 +102,8 @@ export default class MenuController {
             crafting: this.crafting,
             lootBag: this.lootBag,
             welcome: this.welcome,
-            quest: this.quest
+            quest: this.quest,
+            daily: this.daily
         };
 
         this.inventory.onSelect(this.handleInventorySelect.bind(this));
@@ -305,6 +309,14 @@ export default class MenuController {
 
     public getParty(): Party {
         return this.party;
+    }
+
+    /**
+     * @returns The questboard menu object.
+     */
+
+    public getDaily(): Daily {
+        return this.daily;
     }
 
     /**

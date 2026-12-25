@@ -891,6 +891,26 @@
             <div id="craft-button" class="stroke">制作</div>
         </div>
 
+        <div id="daily" class="slice-container">
+            <div id="close-daily" class="close-container"></div>
+
+            <div id="daily-task" class="stroke">
+                <h2 id="daily-tier"></h2>
+                <p id="daily-objective"></p>
+                <div id="daily-bar"><div></div></div>
+                <p id="daily-progress"></p>
+                <button id="daily-claim" class="slice-button-green">领取奖励</button>
+                <p id="daily-received" hidden></p>
+                <label>
+                    <input type="checkbox" id="daily-notify" />
+                    打够了提醒我
+                </label>
+                <p id="daily-hint">奖励会直接存进银行，要先留 7 个空位。还没开始打的任务，每天 0 点会换一个。</p>
+            </div>
+
+            <ul id="daily-rewards" class="slice-list stroke"></ul>
+        </div>
+
         <div id="guilds" class="slice-container">
             <div id="close-guilds" class="close-container"></div>
 

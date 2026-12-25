@@ -8366,7 +8366,7 @@
     },
     "gold": {
         "type": "object",
-        "name": "金",
+        "name": "金币",
         "stackable": true,
         "description": "一种很有用的闪亮金属，不知为何大家都爱拿它换东西。"
     },

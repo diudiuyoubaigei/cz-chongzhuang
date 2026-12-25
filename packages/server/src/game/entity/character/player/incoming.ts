@@ -34,6 +34,7 @@ import type {
     EnchantPacket,
     GuildPacket,
     PartyPacket,
+    DailyPacket,
     CraftingPacket,
     PetPacket,
     LootBagPacket
@@ -122,6 +123,9 @@ export default class Incoming {
                     }
                     case Packets.Guild: {
                         return this.handleGuild(message);
+                    }
+                    case Packets.Daily: {
+                        return this.handleDaily(message);
                     }
                     case Packets.Party: {
                         return this.handleParty(message);
@@ -710,6 +714,25 @@ export default class Incoming {
                 this.world.guilds.kick(this.player, packet.username!);
 
                 break;
+            }
+        }
+    }
+
+    /**
+     * Handles the buttons of the questboard.
+     * @param packet Contains which button was pressed.
+     */
+
+    private handleDaily({ opcode, notify }: DailyPacket): void {
+        if (!this.world.map.isNearQuestboard(this.player.x, this.player.y)) return;
+
+        switch (opcode) {
+            case Opcodes.Daily.Claim: {
+                return this.player.daily.claim();
+            }
+
+            case Opcodes.Daily.Notify: {
+                return this.player.daily.setNotify(!!notify);
             }
         }
     }

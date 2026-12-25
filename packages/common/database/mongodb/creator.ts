@@ -3,6 +3,7 @@ import Utils from '@kaetram/common/util/utils';
 import config from '@kaetram/common/config';
 
 import type Player from '@kaetram/server/src/game/entity/character/player/player';
+import type { SerializedDaily } from '@kaetram/server/src/game/entity/character/player/daily';
 import type { Collection, Db } from 'mongodb';
 import type { Modules } from '@kaetram/common/network';
 import type { GuildData } from '@kaetram/common/network/impl/guild';
@@ -44,6 +45,7 @@ export interface PlayerInfo {
     lastGlobalChat: number;
     guild: string;
     pet: string;
+    daily?: SerializedDaily;
     resetToken?: ResetToken;
 }
 
@@ -327,6 +329,7 @@ export default class Creator {
             lastGlobalChat: player.lastGlobalChat,
             guild: player.guild,
             pet: player.pet ? player.pet.key : '',
+            daily: player.daily.serialize(),
             resetToken: undefined // Save token as undefined to prevent it from being saved.
         };
     }

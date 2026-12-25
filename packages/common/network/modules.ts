@@ -67,7 +67,8 @@ export enum Interfaces {
     Book,
     Lootbag,
     Equipments,
-    Welcome
+    Welcome,
+    Daily
 }
 
 export enum AbilityType {
@@ -722,6 +723,7 @@ export const Constants = {
     BURNING_EFFECT_DAMAGE: 20,
     ATTACKER_TIMEOUT: 20_000, // 20 seconds
     TELEPORT_TIMEOUT: 5000, // 5 seconds before we assume that the client missed a teleport
+    DAY_OFFSET: 28_800_000, // Days begin at midnight in UTC+8, no matter where the server is.
     MAX_GUILD_MEMBERS: 50, // Maximum number of members in a guild
     MAX_PARTY_MEMBERS: 10, // Maximum number of members in a party
     PARTY_INVITE_DISTANCE: 16, // How close a player has to be in order to be invited

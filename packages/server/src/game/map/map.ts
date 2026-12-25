@@ -5,6 +5,8 @@ import Grids from './grids';
 import Regions from './regions';
 import Tiles from './tiles';
 
+import dailies from '../../../data/dailies.json';
+
 import type World from '../world';
 import type Areas from './areas/areas';
 import type Player from '../entity/character/player/player';
@@ -14,9 +16,22 @@ import type Entity from '../entity/entity';
 // Read at startup rather than bundled with the code, otherwise a second copy stays in memory.
 let map: ProcessedMap = JSON.parse(fs.readFileSync('./data/map/world.json', 'utf8'));
 
+// The map doesn't have any questboards of its own, so we place signs next to the bankers.
+const QUESTBOARD_TILE = 4153;
+
+let questboards = new Set(dailies.boards.map(({ x, y }) => y * map.width + x));
+
+// Clients store the map, a different version is what makes them load the questboards.
+let version = map.version;
+
+for (let index of questboards) {
+    version += index;
+    map.data[index] = [map.data[index], QUESTBOARD_TILE].flat() as number[];
+}
+
 export default class Map {
     // Map versioning and information
-    public version = map.version;
+    public version = version;
     public width = map.width;
     public height = map.height;
     public tileSize = map.tileSize;
@@ -255,6 +270,30 @@ export default class Map {
 
     public getCursor(index: number): string {
         return this.tiles.get(index).cur || '';
+    }
+
+    /**
+     * @param x Grid x coordinate we are checking.
+     * @param y Grid y coordinate we are checking.
+     * @returns Whether there's a questboard at the coordinates.
+     */
+
+    public isQuestboard(x: number, y: number): boolean {
+        return questboards.has(this.coordToIndex(x, y));
+    }
+
+    /**
+     * @param x Grid x coordinate of the player.
+     * @param y Grid y coordinate of the player.
+     * @returns Whether there's a questboard that can be reached from the coordinates.
+     */
+
+    public isNearQuestboard(x: number, y: number): boolean {
+        for (let offsetY = -2; offsetY <= 2; offsetY++)
+            for (let offsetX = -2; offsetX <= 2; offsetX++)
+                if (this.isQuestboard(x + offsetX, y + offsetY)) return true;
+
+        return false;
     }
 
     /**

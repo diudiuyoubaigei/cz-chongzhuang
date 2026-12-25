@@ -1,0 +1,287 @@
+{
+    "boards": [
+        {
+            "x": 700,
+            "y": 581
+        },
+        {
+            "x": 706,
+            "y": 607
+        },
+        {
+            "x": 668,
+            "y": 622
+        },
+        {
+            "x": 348,
+            "y": 678
+        },
+        {
+            "x": 122,
+            "y": 882
+        },
+        {
+            "x": 366,
+            "y": 889
+        },
+        {
+            "x": 280,
+            "y": 895
+        }
+    ],
+    "tiers": {
+        "beginner": {
+            "name": "初级",
+            "mobs": [
+                "rat",
+                "crab",
+                "bat",
+                "goblin",
+                "wizard",
+                "smalldevil",
+                "skeleton",
+                "cactus",
+                "snek",
+                "ogre",
+                "desertscorpion",
+                "spectre",
+                "blackwizard",
+                "eye",
+                "golem",
+                "hobgoblin"
+            ],
+            "count": [25, 50],
+            "rewards": [
+                {
+                    "key": "gold",
+                    "count": [500, 1500],
+                    "chance": 100
+                },
+                {
+                    "key": "shardt1",
+                    "count": [1, 2],
+                    "chance": 30
+                },
+                {
+                    "key": "mushroom1",
+                    "count": [50, 150],
+                    "chance": 80
+                },
+                {
+                    "key": "copperore",
+                    "count": [40, 100],
+                    "chance": 80
+                },
+                {
+                    "key": "tinore",
+                    "count": [40, 100],
+                    "chance": 80
+                },
+                {
+                    "key": "bronzebar",
+                    "count": [15, 45],
+                    "chance": 80
+                },
+                {
+                    "key": "coal",
+                    "count": [15, 45],
+                    "chance": 80
+                }
+            ]
+        },
+        "intermediate": {
+            "name": "中级",
+            "mobs": [
+                "golem",
+                "hobgoblin",
+                "wolf",
+                "ant",
+                "orc",
+                "slime",
+                "poisonspider",
+                "rooster",
+                "cowwarrior",
+                "greencockroach",
+                "frog",
+                "mantis",
+                "yellowbat",
+                "soldierant"
+            ],
+            "count": [40, 80],
+            "rewards": [
+                {
+                    "key": "gold",
+                    "count": [2000, 5000],
+                    "chance": 100
+                },
+                {
+                    "key": "shardt2",
+                    "count": [1, 3],
+                    "chance": 30
+                },
+                {
+                    "key": "coal",
+                    "count": [45, 95],
+                    "chance": 80
+                },
+                {
+                    "key": "pytharore",
+                    "count": [15, 50],
+                    "chance": 30
+                },
+                {
+                    "key": "palmlogs",
+                    "count": [50, 200],
+                    "chance": 30
+                },
+                {
+                    "key": "cinnabarore",
+                    "count": [30, 90],
+                    "chance": 30
+                },
+                {
+                    "key": "flask",
+                    "count": [10, 20],
+                    "chance": 30
+                }
+            ]
+        },
+        "advanced": {
+            "name": "高级",
+            "mobs": [
+                "cowwarrior",
+                "mantis",
+                "frog",
+                "yellowbat",
+                "soldierant",
+                "darkskeleton",
+                "minidragon",
+                "cobra",
+                "darkscorpion",
+                "darkwolf"
+            ],
+            "count": [60, 100],
+            "rewards": [
+                {
+                    "key": "gold",
+                    "count": [4000, 8000],
+                    "chance": 100
+                },
+                {
+                    "key": "shardt3",
+                    "count": [3, 7],
+                    "chance": 20
+                },
+                {
+                    "key": "shardt4",
+                    "count": [3, 7],
+                    "chance": 20
+                },
+                {
+                    "key": "bigmanaflask",
+                    "count": [15, 50],
+                    "chance": 30
+                },
+                {
+                    "key": "coal",
+                    "count": [95, 150],
+                    "chance": 80
+                },
+                {
+                    "key": "ironore",
+                    "count": [30, 75],
+                    "chance": 60
+                },
+                {
+                    "key": "pytharore",
+                    "count": [30, 90],
+                    "chance": 30
+                }
+            ]
+        },
+        "elite": {
+            "name": "精英",
+            "mobs": ["darkskeleton", "minidragon", "cobra", "darkscorpion", "darkwolf"],
+            "count": [80, 150],
+            "rewards": [
+                {
+                    "key": "gold",
+                    "count": [8000, 20000],
+                    "chance": 100
+                },
+                {
+                    "key": "goldbar",
+                    "count": [7, 30],
+                    "chance": 15
+                },
+                {
+                    "key": "iboore",
+                    "count": [30, 70],
+                    "chance": 10
+                },
+                {
+                    "key": "shardt4",
+                    "count": [4, 10],
+                    "chance": 20
+                },
+                {
+                    "key": "shardt5",
+                    "count": [4, 10],
+                    "chance": 20
+                },
+                {
+                    "key": "bigflask",
+                    "count": [30, 100],
+                    "chance": 20
+                },
+                {
+                    "key": "coal",
+                    "count": [185, 300],
+                    "chance": 80
+                }
+            ]
+        },
+        "master": {
+            "name": "大师",
+            "mobs": ["darkskeleton", "minidragon", "darkscorpion", "darkwolf"],
+            "count": [150, 200],
+            "rewards": [
+                {
+                    "key": "gold",
+                    "count": [8000, 20000],
+                    "chance": 100
+                },
+                {
+                    "key": "goldbar",
+                    "count": [7, 30],
+                    "chance": 15
+                },
+                {
+                    "key": "iboore",
+                    "count": [30, 70],
+                    "chance": 10
+                },
+                {
+                    "key": "shardt4",
+                    "count": [4, 10],
+                    "chance": 20
+                },
+                {
+                    "key": "shardt5",
+                    "count": [4, 10],
+                    "chance": 20
+                },
+                {
+                    "key": "bigflask",
+                    "count": [30, 100],
+                    "chance": 20
+                },
+                {
+                    "key": "coal",
+                    "count": [185, 300],
+                    "chance": 80
+                }
+            ]
+        }
+    }
+}

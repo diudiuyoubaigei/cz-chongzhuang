@@ -158,6 +158,7 @@ export default class Connection {
         this.messages.onTrade(this.handleTrade.bind(this));
         this.messages.onEnchant(this.handleEnchant.bind(this));
         this.messages.onGuild(this.handleGuild.bind(this));
+        this.messages.onDaily((_opcode, info) => this.menu.getDaily().handle(info));
         this.messages.onParty(this.menu.getParty().handle.bind(this.menu.getParty()));
         this.messages.onPointer(this.handlePointer.bind(this));
         this.messages.onPVP(this.handlePVP.bind(this));

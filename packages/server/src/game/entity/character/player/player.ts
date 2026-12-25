@@ -8,6 +8,7 @@ import Bank from './containers/impl/bank';
 import Inventory from './containers/impl/inventory';
 import Equipments from './equipments';
 import Statistics from './statistics';
+import Daily from './daily';
 import Trade from './trade';
 import Incoming from './incoming';
 
@@ -98,6 +99,7 @@ export default class Player extends Character {
     public equipment: Equipments;
     public mana: Mana;
     public statistics: Statistics;
+    public daily: Daily = new Daily(this);
     public friends: Friends;
     public trade: Trade;
 
@@ -267,6 +269,7 @@ export default class Player extends Character {
         this.mana.updateMana(data.mana);
 
         this.friends.load(data.friends);
+        this.daily.load(data.daily);
 
         this.loadSkills();
         this.loadEquipment();
@@ -922,6 +925,15 @@ export default class Player extends Character {
 
         // If the entity is a forageable plant we use the foraging skill to handle the interaction.
         if (entity?.isForaging()) this.skills.getForaging().harvest(this, entity);
+
+        // The questboards are objects on the map like signs, they display the daily quest.
+        let [objectX, objectY] = instance.split('-').map(Number);
+
+        if (this.map.isQuestboard(objectX, objectY)) {
+            if (this.map.isNearQuestboard(this.x, this.y)) this.daily.open();
+
+            return;
+        }
 
         // Attempt to find a sign first.
         let sign = this.world.globals.getSigns().get(instance);

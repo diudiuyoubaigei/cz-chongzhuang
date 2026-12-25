@@ -252,6 +252,7 @@ describe('divinity abilities', () => {
                     getAttackStyle: () => Modules.AttackStyle.None,
                     getDamageReduction: () => 1,
                     getAccuracyModifier: () => 1,
+                    getSpellDamage: () => 0,
                     getDamageModifier: () => 1,
                     getDefenseModifier: () => 1,
                     getProtection: () => 1,

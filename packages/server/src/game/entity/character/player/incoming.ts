@@ -38,6 +38,7 @@ import type {
     ModePacket,
     DivinityPacket,
     LampPacket,
+    SpellPacket,
     CraftingPacket,
     PetPacket,
     LootBagPacket
@@ -126,6 +127,9 @@ export default class Incoming {
                     }
                     case Packets.Guild: {
                         return this.handleGuild(message);
+                    }
+                    case Packets.Spell: {
+                        return this.player.selectSpell((message as SpellPacket).key);
                     }
                     case Packets.Lamp: {
                         let { experience, skill } = message as LampPacket;

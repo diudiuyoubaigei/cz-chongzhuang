@@ -91,7 +91,10 @@ export default class Projectile extends Entity {
         }
 
         switch (this.sprite.key) {
-            case 'projectiles/boulder': {
+            case 'projectiles/boulder':
+            case 'projectiles/pebbleshot':
+            case 'projectiles/earthfracture':
+            case 'projectiles/boulderstrike': {
                 return Modules.Effects.Boulder;
             }
 
@@ -100,11 +103,20 @@ export default class Projectile extends Entity {
             }
 
             case 'projectiles/fireball':
+            case 'projectiles/heatwave':
+            case 'projectiles/combustion':
+            case 'projectiles/brandedburn':
+            case 'projectiles/burningblaze':
+            case 'projectiles/meteorrush':
             case 'projectiles/gift6': {
                 return Modules.Effects.Fireball;
             }
 
-            case 'projectiles/iceball': {
+            case 'projectiles/iceball':
+            case 'projectiles/dripbolt':
+            case 'projectiles/waterslice':
+            case 'projectiles/whirlpool':
+            case 'projectiles/risingwave': {
                 return Modules.Effects.Iceball;
             }
 

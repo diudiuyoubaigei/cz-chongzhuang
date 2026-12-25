@@ -195,6 +195,9 @@ export default {
 
         damage *= character.getDamageModifier();
 
+        // Spells don't depend on the skill of the player other than the level to use them.
+        damage += character.getSpellDamage();
+
         // Ensure the damage is not negative.
         if (damage < 0) damage = 0;
 

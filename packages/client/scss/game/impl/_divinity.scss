@@ -2,7 +2,8 @@
 
 #abilities-divinity,
 #altar,
-#lamp {
+#lamp,
+#spells {
     height: 20em;
 
     @media (--portrait) {
@@ -12,7 +13,8 @@
 
 #divinity-info,
 #altar-info,
-#lamp-info {
+#lamp-info,
+#spells-info {
     display: flex;
     flex: 1;
     flex-direction: column;
@@ -35,7 +37,8 @@
 
 #divinity-list,
 #altar-list,
-#lamp-list {
+#lamp-list,
+#spells-list {
     flex: 1.4;
 
     .slice-list-item {

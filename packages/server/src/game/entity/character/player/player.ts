@@ -22,6 +22,7 @@ import Formulas from '../../../../info/formulas';
 import Utils from '@kaetram/common/util/utils';
 import log from '@kaetram/common/util/log';
 import config from '@kaetram/common/config';
+import { Spells } from '@kaetram/common/util/spells';
 import { PacketType } from '@kaetram/common/network/modules';
 import { Opcodes, Modules } from '@kaetram/common/network';
 import { Team } from '@kaetram/common/api/minigame';
@@ -43,6 +44,7 @@ import {
     RankPacket,
     RespawnPacket,
     SpawnPacket,
+    SpellPacket,
     SyncPacket,
     TeleportPacket,
     WelcomePacket
@@ -62,6 +64,7 @@ import type Party from '../../../party';
 import type Entities from '../../../../controllers/entities';
 import type Packet from '@kaetram/common/network/packet';
 import type MongoDB from '@kaetram/common/database/mongodb/mongodb';
+import type { SpellInfo } from '@kaetram/common/util/spells';
 import type { EntityDisplayInfo } from '@kaetram/common/types/entity';
 import type { Bonuses, Stats } from '@kaetram/common/types/item';
 import type { ProcessedDoor } from '@kaetram/common/types/map';
@@ -121,6 +124,9 @@ export default class Player extends Character {
     private lastTeleport = 0;
     public achievementsLoaded = false;
     public displayedManaWarning = false;
+
+    // Key of the spell that the attacks with a magic weapon use, empty if there is none.
+    public spell = '';
     public bypassAntiCheat = false;
     public pickingUpPet = false; // Used to doubly ensure the player is not spamming the pickup button.
     public requestedPing = false;
@@ -2087,6 +2093,56 @@ export default class Player extends Character {
     }
 
     /**
+     * Picks the spell that is used from now on, or stops using it if it's the current one.
+     * @param key The key of the spell.
+     */
+
+    public selectSpell(key: string): void {
+        if (!Object.hasOwn(Spells, key)) return;
+
+        let { name, level } = Spells[key];
+
+        if (this.skills.get(Modules.Skills.Magic).level < level)
+            return this.notify(`魔法达到 ${level} 级才能用${name}。`);
+
+        this.spell = key === this.spell ? '' : key;
+        this.displayedManaWarning = false;
+
+        if (this.spell && !this.isMagic()) this.notify(`拿起法杖以后，${name}才会放出来。`);
+
+        // The spell changes how often the player attacks.
+        this.combat.updateLoop();
+
+        this.send(new SpellPacket({ key: this.spell }));
+    }
+
+    /**
+     * @returns The spell that goes along with the next attack, undefined if there is
+     * none or if the player doesn't have the mana for it.
+     */
+
+    public getSpell(): SpellInfo | undefined {
+        if (!this.spell || !this.isMagic()) return;
+
+        let spell = Spells[this.spell];
+
+        if (this.mana.getMana() < spell.mana + this.equipment.getWeapon().manaCost) return;
+
+        return spell;
+    }
+
+    /**
+     * Override for the damage that a spell adds, a better weapon makes the most of it.
+     * @returns The damage that is added to the most that the player is able to do.
+     */
+
+    public override getSpellDamage(): number {
+        let spell = this.getSpell();
+
+        return spell ? spell.damage + Math.floor(this.getDamageBonus() / 3) : 0;
+    }
+
+    /**
      * @returns Whether or not the player has enough mana to attack.
      */
 
@@ -3057,6 +3113,9 @@ export default class Player extends Character {
         // Use the projectile name of the arrows if the player is using ranged weapons.
         if (this.isArcher()) return this.equipment.getArrows().projectileName;
 
+        // The projectile of a spell has the same name.
+        if (this.getSpell()) return this.spell;
+
         return this.equipment.getWeapon().projectileName;
     }
 
@@ -3081,11 +3140,10 @@ export default class Player extends Character {
      */
 
     public override getAttackRate(): number {
-        // Dualists mark status effect boosts attack speed by 200 milliseconds.
-        if (this.status.has(Modules.Effects.DualistsMark))
-            return this.equipment.getWeapon().attackRate - 200;
+        let rate = this.getSpell()?.cooldown || this.equipment.getWeapon().attackRate;
 
-        return this.equipment.getWeapon().attackRate;
+        // Dualists mark status effect boosts attack speed by 200 milliseconds.
+        return this.status.has(Modules.Effects.DualistsMark) ? rate - 200 : rate;
     }
 
     /**

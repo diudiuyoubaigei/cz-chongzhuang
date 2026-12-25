@@ -2,6 +2,7 @@ import Item from '../../objects/item';
 
 import log from '@kaetram/common/util/log';
 import Utils from '@kaetram/common/util/utils';
+import { Spells } from '@kaetram/common/util/spells';
 import { Modules, Opcodes } from '@kaetram/common/network';
 import {
     AbilityPacket,
@@ -238,9 +239,19 @@ export default class Handler {
                 return;
             }
 
-            this.player.displayedManaWarning = false;
+            let spell = this.player.getSpell();
 
-            this.player.mana.decrement(manaCost);
+            // The attack goes on without the spell if there's only enough for the weapon.
+            if (this.player.spell && !spell) {
+                if (!this.player.displayedManaWarning)
+                    this.player.notify(
+                        `法力不够放${Spells[this.player.spell].name}了，先用普通攻击。`
+                    );
+
+                this.player.displayedManaWarning = true;
+            } else this.player.displayedManaWarning = false;
+
+            this.player.mana.decrement(manaCost + (spell?.mana || 0));
         }
 
         if (this.player.isArcher()) {

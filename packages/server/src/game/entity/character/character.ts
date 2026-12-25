@@ -654,6 +654,15 @@ export default abstract class Character extends Entity {
     }
 
     /**
+     * Unimplemented function for the damage that a spell adds to an attack.
+     * @returns The damage that is added on top of everything else.
+     */
+
+    public getSpellDamage(): number {
+        return 0;
+    }
+
+    /**
      * @returns The multiplier for the defense level.
      */
 

@@ -85,6 +85,10 @@ export interface GuildPacket {
     username?: string;
 }
 
+export interface SpellPacket {
+    key: string;
+}
+
 export interface LampPacket {
     experience: number; // Identifies the kind of lamp that is used.
     skill: Modules.Skills;

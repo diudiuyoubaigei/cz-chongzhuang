@@ -1,3 +1,4 @@
+import { Spells } from '@kaetram/common/util/spells';
 import { Divinities } from '@kaetram/common/util/divinities';
 
 import type Player from '../entity/character/player/player';
@@ -11,7 +12,7 @@ import type Player from '../entity/character/player/player';
 export default class Header {
     // Containers used for dimension calculations.
     private health: HTMLElement = document.querySelector('#health')!; // The health bar container element
-    private mana: HTMLElement = document.querySelector('#mana')!; // The mana bar container element
+    private mana: HTMLElement = document.querySelector('#mana')!; // Clicking the mana bar opens the spellbook.
     private stamina: HTMLElement = document.querySelector('#stamina')!; // The stamina bar, clicking it toggles running.
     private divinity: HTMLElement = document.querySelector('#divinity')!; // Clicking the divinity bar opens the abilities.
 
@@ -33,6 +34,9 @@ export default class Header {
         this.player.onPoison(this.handlePoison.bind(this));
         this.player.onStamina(this.handleStamina.bind(this));
         this.player.onDivinity(this.handleDivinity.bind(this));
+        this.player.onSpell(this.handleSpell.bind(this));
+
+        this.handleSpell();
     }
 
     /**
@@ -74,6 +78,19 @@ export default class Header {
 
         this.stamina.classList.toggle('running', running);
         this.stamina.title = running ? '正在跑步，点一下改成走路' : '点一下开始跑步（Shift）';
+    }
+
+    /**
+     * Highlights the mana bar while a spell goes along with the player's attacks.
+     */
+
+    private handleSpell(): void {
+        let { spell } = this.player;
+
+        this.mana.classList.toggle('active', !!spell);
+        this.mana.title = spell
+            ? `正在用${Spells[spell].name}，点一下打开法术书（B）`
+            : '法力，点一下打开法术书（B）';
     }
 
     /**

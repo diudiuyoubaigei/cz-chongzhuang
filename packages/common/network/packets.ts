@@ -67,7 +67,8 @@ enum Packets {
     Daily,
     Mode,
     Divinity,
-    Lamp
+    Lamp,
+    Spell
 }
 
 export default Packets;

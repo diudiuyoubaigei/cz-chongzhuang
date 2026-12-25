@@ -43,6 +43,7 @@ import type {
     HealPacketData,
     ModePacketData,
     DivinityPacketData,
+    SpellPacketData,
     MovementPacketData,
     NotificationPacketData,
     NPCPacketData,
@@ -160,6 +161,7 @@ export default class Connection {
         this.messages.onTrade(this.handleTrade.bind(this));
         this.messages.onEnchant(this.handleEnchant.bind(this));
         this.messages.onGuild(this.handleGuild.bind(this));
+        this.messages.onSpell(this.handleSpell.bind(this));
         this.messages.onLamp(({ experience }) => this.menu.getLamp().open(experience));
         this.messages.onDivinity(this.handleDivinity.bind(this));
         this.messages.onMode(this.handleMode.bind(this));
@@ -744,6 +746,16 @@ export default class Connection {
 
             this.audio.playSound('npctalk', entity);
         }
+    }
+
+    /**
+     * Updates the spell that goes along with the player's attacks.
+     * @param info Contains the key of the spell, empty if there is none.
+     */
+
+    private handleSpell({ key }: SpellPacketData): void {
+        this.game.player.setSpell(key);
+        this.menu.getSpells().synchronize();
     }
 
     /**

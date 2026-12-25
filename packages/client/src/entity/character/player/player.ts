@@ -24,6 +24,7 @@ type AbilityCallback = (key: string, level: number, quickSlot: number) => void;
 type PoisonCallback = (status: boolean) => void;
 type StaminaCallback = () => void;
 type DivinityCallback = () => void;
+type SpellCallback = () => void;
 type ManaCallback = (mana: number, maxMana: number) => void;
 
 export default class Player extends Character {
@@ -83,6 +84,11 @@ export default class Player extends Character {
     public divinity = { points: 0, maxPoints: 0, active: '' };
 
     private divinityCallback?: DivinityCallback;
+
+    // Key of the spell that goes along with magic attacks.
+    public spell = '';
+
+    private spellCallback?: SpellCallback;
 
     public constructor(instance: string, game: Game) {
         super(instance, Modules.EntityType.Player, game);
@@ -1133,6 +1139,26 @@ export default class Player extends Character {
 
     public onMana(callback: ManaCallback): void {
         this.manaCallback = callback;
+    }
+
+    /**
+     * Updates the spell that is used for magic attacks.
+     * @param spell The key of the spell, empty if there is none.
+     */
+
+    public setSpell(spell: string): void {
+        this.spell = spell;
+
+        this.spellCallback?.();
+    }
+
+    /**
+     * Callback for when the player picks another spell.
+     * @param callback Has no parameters, the spell is part of the player.
+     */
+
+    public onSpell(callback: SpellCallback): void {
+        this.spellCallback = callback;
     }
 
     /**

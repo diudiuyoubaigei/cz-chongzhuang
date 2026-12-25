@@ -6156,6 +6156,48 @@
         "offsetY": -24
     },
     {
+        "id": "projectiles/combustion",
+        "idleSpeed": 75,
+        "width": 48,
+        "height": 48,
+        "animations": {
+            "travel": {
+                "length": 8,
+                "row": 0
+            }
+        },
+        "offsetX": -24,
+        "offsetY": -24
+    },
+    {
+        "id": "projectiles/risingwave",
+        "idleSpeed": 75,
+        "width": 48,
+        "height": 48,
+        "animations": {
+            "travel": {
+                "length": 8,
+                "row": 0
+            }
+        },
+        "offsetX": -24,
+        "offsetY": -24
+    },
+    {
+        "id": "projectiles/meteorrush",
+        "idleSpeed": 75,
+        "width": 48,
+        "height": 48,
+        "animations": {
+            "travel": {
+                "length": 8,
+                "row": 0
+            }
+        },
+        "offsetX": -24,
+        "offsetY": -24
+    },
+    {
         "id": "projectiles/fireball2",
         "idleSpeed": 75,
         "width": 48,
@@ -6171,6 +6213,20 @@
     },
     {
         "id": "projectiles/iceball",
+        "idleSpeed": 75,
+        "width": 48,
+        "height": 48,
+        "animations": {
+            "travel": {
+                "length": 8,
+                "row": 0
+            }
+        },
+        "offsetX": -24,
+        "offsetY": -24
+    },
+    {
+        "id": "projectiles/windblade",
         "idleSpeed": 75,
         "width": 48,
         "height": 48,
@@ -6210,7 +6266,33 @@
         "offsetY": -17
     },
     {
+        "id": "projectiles/heatwave",
+        "width": 50,
+        "height": 50,
+        "animations": {
+            "travel": {
+                "length": 8,
+                "row": 0
+            }
+        },
+        "offsetX": -18,
+        "offsetY": -17
+    },
+    {
         "id": "projectiles/greenbolt",
+        "width": 50,
+        "height": 50,
+        "animations": {
+            "travel": {
+                "length": 8,
+                "row": 0
+            }
+        },
+        "offsetX": -18,
+        "offsetY": -17
+    },
+    {
+        "id": "projectiles/breeze",
         "width": 50,
         "height": 50,
         "animations": {
@@ -6262,7 +6344,33 @@
         "offsetY": -17
     },
     {
+        "id": "projectiles/dripbolt",
+        "width": 50,
+        "height": 48,
+        "animations": {
+            "travel": {
+                "length": 10,
+                "row": 0
+            }
+        },
+        "offsetX": -18,
+        "offsetY": -17
+    },
+    {
         "id": "projectiles/bloodball",
+        "width": 50,
+        "height": 48,
+        "animations": {
+            "travel": {
+                "length": 8,
+                "row": 0
+            }
+        },
+        "offsetX": -18,
+        "offsetY": -17
+    },
+    {
+        "id": "projectiles/pebbleshot",
         "width": 50,
         "height": 48,
         "animations": {
@@ -6288,7 +6396,46 @@
         "offsetY": -17
     },
     {
+        "id": "projectiles/waterslice",
+        "width": 50,
+        "height": 48,
+        "animations": {
+            "travel": {
+                "length": 8,
+                "row": 0
+            }
+        },
+        "offsetX": -18,
+        "offsetY": -17
+    },
+    {
+        "id": "projectiles/gust",
+        "width": 50,
+        "height": 48,
+        "animations": {
+            "travel": {
+                "length": 8,
+                "row": 0
+            }
+        },
+        "offsetX": -18,
+        "offsetY": -17
+    },
+    {
         "id": "projectiles/firearc",
+        "width": 50,
+        "height": 48,
+        "animations": {
+            "travel": {
+                "length": 8,
+                "row": 0
+            }
+        },
+        "offsetX": -18,
+        "offsetY": -17
+    },
+    {
+        "id": "projectiles/earthfracture",
         "width": 50,
         "height": 48,
         "animations": {
@@ -6315,6 +6462,18 @@
     },
     {
         "id": "projectiles/boulder",
+        "idleSpeed": 75,
+        "width": 32,
+        "height": 32,
+        "animations": {
+            "travel": {
+                "length": 8,
+                "row": 0
+            }
+        }
+    },
+    {
+        "id": "projectiles/boulderstrike",
         "idleSpeed": 75,
         "width": 32,
         "height": 32,
@@ -6462,7 +6621,63 @@
         "offsetY": -37
     },
     {
+        "id": "projectiles/burningblaze",
+        "idleSpeed": 75,
+        "width": 48,
+        "height": 64,
+        "animations": {
+            "travel": {
+                "length": 8,
+                "row": 0
+            }
+        },
+        "offsetX": -29,
+        "offsetY": -37
+    },
+    {
+        "id": "projectiles/whirlpool",
+        "idleSpeed": 75,
+        "width": 48,
+        "height": 64,
+        "animations": {
+            "travel": {
+                "length": 8,
+                "row": 0
+            }
+        },
+        "offsetX": -29,
+        "offsetY": -37
+    },
+    {
+        "id": "projectiles/gallopinggale",
+        "idleSpeed": 75,
+        "width": 48,
+        "height": 64,
+        "animations": {
+            "travel": {
+                "length": 8,
+                "row": 0
+            }
+        },
+        "offsetX": -29,
+        "offsetY": -37
+    },
+    {
         "id": "projectiles/terror",
+        "idleSpeed": 75,
+        "width": 64,
+        "height": 64,
+        "animations": {
+            "travel": {
+                "length": 8,
+                "row": 0
+            }
+        },
+        "offsetX": -32,
+        "offsetY": -32
+    },
+    {
+        "id": "projectiles/brandedburn",
         "idleSpeed": 75,
         "width": 64,
         "height": 64,

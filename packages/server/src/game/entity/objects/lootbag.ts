@@ -119,41 +119,87 @@ export default class LootBag extends Entity {
      * player is requesting to take.
      */
 
-    public take(player: Player, index: number, count = 1): void {
-        if (this.instance !== player.activeLootBag)
-            return log.warning(
+    public take(player: Player, index: number): void {
+        if (this.canTake(player)) this.give(player, index);
+    }
+
+    /**
+     * Takes as much as fits into the player's inventory.
+     * @param player The player that is taking the items.
+     */
+
+    public takeAll(player: Player): void {
+        if (!this.canTake(player)) return;
+
+        // Stop at the first item that doesn't fit, the player is told about it once.
+        for (let index in this.container) if (!this.give(player, parseInt(index))) return;
+    }
+
+    /**
+     * Checks everything that keeps a player from taking items, regardless of what's in the loot bag.
+     * @param player The player that wants to take something.
+     * @returns Whether the player is allowed to take items.
+     */
+
+    private canTake(player: Player): boolean {
+        if (this.instance !== player.activeLootBag) {
+            log.warning(
                 `Player ${player.username} tried to take an item from a loot bag without opening it.`
             );
 
-        if (!player.canTakeFrom(this.source)) return player.notifySelfReliant();
+            return false;
+        }
+
+        if (!player.canTakeFrom(this.source)) {
+            player.notifySelfReliant();
+
+            return false;
+        }
 
         // Double check that the player has access to the loot bag.
-        if (!this.isOwner(player.username)) return player.notify(`item:CANNOT_ACCESS_LOOTBAG`);
+        if (!this.isOwner(player.username)) {
+            player.notify(`item:CANNOT_ACCESS_LOOTBAG`);
+
+            return false;
+        }
 
         // Verify that the player is close enough to the lootbag.
-        if (this.getDistance(player) > 1)
-            return log.warning(
+        if (this.getDistance(player) > 1) {
+            log.warning(
                 `take(): Player ${player.username} tried to take an item from a loot bag that was too far away.`
             );
 
+            return false;
+        }
+
+        return true;
+    }
+
+    /**
+     * Moves an item from the loot bag to the player's inventory.
+     * @param player The player that receives the item.
+     * @param index The index of the item in the loot bag container.
+     * @returns Whether the player received the item.
+     */
+
+    private give(player: Player, index: number): boolean {
         let item = this.container[index];
 
         // This is to prevent taking items at the same time/that don't exist.
-        if (!item) return;
-
-        /**
-         * This is another layer of checking to prevent players from taking items
-         * from the loot bag. First and foremost we don't let players open the
-         * loot bag menu before we even get to this point. This is a failsafe.
-         */
-
-        if (!this.isOwner(player.username)) return player.notify(`item:CANNOT_ACCESS_LOOTBAG`);
+        if (!item) return false;
 
         // Ensure the player has enough space in their inventory.
-        if (!player.inventory.hasSpace()) return player.notify(`misc:NO_SPACE`);
+        if (!player.inventory.hasSpace()) {
+            player.notify(`misc:NO_SPACE`);
+
+            return false;
+        }
 
         // Removes the item from the loot bag.
         delete this.container[index];
+
+        // Items that still belong to someone are drops, just like those that lie on the ground.
+        if (this.owner) player.statistics.addDrop(item.key, item.count);
 
         // Add the item to the player's inventory.
         player.inventory.add(item);
@@ -161,6 +207,8 @@ export default class LootBag extends Entity {
         // Destroy the loot bag if it is empty.
         if (this.isEmpty()) this.destroy();
         else this.sendTakePacket(index);
+
+        return true;
     }
 
     /**

@@ -13,7 +13,10 @@
 
 #lootbag-items,
 #lootbag-inventory {
+    display: flex;
     flex: 1;
+    flex-direction: column;
+    gap: 0.5em;
 
     ul {
         overflow: hidden auto;
@@ -22,7 +25,7 @@
         gap: 0.25em;
         justify-content: space-between;
 
-        height: 100%;
+        flex: 1;
         padding-right: 0.25em;
 
         list-style-type: none;

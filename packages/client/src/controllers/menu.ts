@@ -149,6 +149,9 @@ export default class MenuController {
         this.crafting.onCraft(this.handleCraftingConfirm.bind(this));
 
         this.lootBag.onSelect(this.handleLootBagSelect.bind(this));
+        this.lootBag.onTakeAll(() =>
+            this.game.socket.send(Packets.LootBag, { opcode: Opcodes.LootBag.TakeAll })
+        );
 
         this.quest.onAccept(this.handleQuestAccept.bind(this));
 

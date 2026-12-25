@@ -9,6 +9,7 @@ import type { SlotData } from '@kaetram/common/types/slot';
 import type { LootBagPacketData } from '@kaetram/common/types/messages/outgoing';
 
 type SelectCallback = (index: number) => void;
+type TakeAllCallback = () => void;
 
 interface LootElement extends HTMLLIElement {
     index: number; // The actual index of the item on the server-side?
@@ -20,10 +21,15 @@ export default class LootBag extends Menu {
     private itemList: HTMLUListElement = document.querySelector('#lootbag-items > ul')!;
     private inventoryList: HTMLUListElement = document.querySelector('#lootbag-inventory > ul')!;
 
+    private takeAllButton: HTMLButtonElement = document.querySelector('#lootbag-take-all')!;
+
     private selectCallback?: SelectCallback;
+    private takeAllCallback?: TakeAllCallback;
 
     public constructor(private inventory: Inventory) {
         super('#lootbag', '#close-lootbag');
+
+        this.takeAllButton.addEventListener('click', () => this.takeAllCallback?.());
 
         // Create empty slots using the default inventory size.
         for (let i = 0; i < Modules.Constants.INVENTORY_SIZE; i++)
@@ -157,5 +163,14 @@ export default class LootBag extends Menu {
 
     public onSelect(callback: SelectCallback): void {
         this.selectCallback = callback;
+    }
+
+    /**
+     * Callback for when the user wants everything that's in the loot bag.
+     * @param callback Has no parameters, the server knows which loot bag is open.
+     */
+
+    public onTakeAll(callback: TakeAllCallback): void {
+        this.takeAllCallback = callback;
     }
 }

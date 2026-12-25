@@ -118,7 +118,7 @@ export default class Statistics {
      */
 
     public addDrop(key: string, count = 1): void {
-        if (!(key in this.drops)) this.drops[key] = count;
+        if (!(key in this.drops)) this.drops[key] = 0;
 
         this.drops[key] += count;
     }

@@ -965,13 +965,17 @@ export default class Incoming {
      */
 
     private handleLootBag(data: LootBagPacket): void {
+        let lootBag = this.world.entities.get(this.player.activeLootBag!) as LootBag;
+
+        if (!lootBag) return;
+
         switch (data.opcode) {
             case Opcodes.LootBag.Take: {
-                let lootBag = this.world.entities.get(this.player.activeLootBag!) as LootBag;
-
-                if (!lootBag) return;
-
                 return lootBag.take(this.player, data.index!);
+            }
+
+            case Opcodes.LootBag.TakeAll: {
+                return lootBag.takeAll(this.player);
             }
         }
     }

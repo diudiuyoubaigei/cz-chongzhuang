@@ -244,7 +244,8 @@ export enum Crafting {
 export enum LootBag {
     Open,
     Take,
-    Close
+    Close,
+    TakeAll
 }
 
 export enum Pet {

@@ -3,6 +3,7 @@ import Packet from '../packet';
 import { Packets } from '@kaetram/common/network';
 
 import type { Modules, Opcodes } from '@kaetram/common/network';
+import type { Contribution, GuildProgress } from '@kaetram/common/util/guild';
 
 export interface Member {
     username: string;
@@ -18,13 +19,12 @@ export interface Decoration {
     crest: Modules.BannerCrests;
 }
 
-export interface GuildData {
+export interface GuildData extends GuildProgress {
     identifier: string;
     name: string;
     creationDate: number;
     owner: string;
     inviteOnly: boolean;
-    experience: number;
     decoration: Decoration;
     members: Member[];
 }
@@ -41,6 +41,7 @@ export interface UpdateInfo {
 export interface ListInfo {
     name: string;
     members: number;
+    level: number;
     decoration: Decoration;
 }
 
@@ -58,6 +59,7 @@ export interface GuildPacketData {
     owner?: string;
     decoration?: Decoration;
     experience?: number;
+    contribution?: Contribution; // What the guild got the experience for.
     rank?: Modules.GuildRank;
 }
 

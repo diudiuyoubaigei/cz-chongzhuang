@@ -1,7 +1,7 @@
 import rawMobs from '../../../../../data/mobs.json';
 import rawItems from '../../../../../data/items.json';
 
-import Bestiary, { BestiaryStage } from '@kaetram/common/util/bestiary';
+import Bestiary, { BestiaryStage, bosses } from '@kaetram/common/util/bestiary';
 import { Opcodes } from '@kaetram/common/network';
 import { CollectionPacket } from '@kaetram/common/network/impl';
 
@@ -249,7 +249,7 @@ export default class Collection {
             entry: CollectionEntry = {
                 ...monster,
                 description: Array.isArray(description) ? description[0] : description,
-                difficulty: this.getDifficulty(data).name,
+                difficulty: this.getDifficulty(key).name,
                 record,
                 weakest: styles[0],
                 strongest: styles.at(-1)!,
@@ -316,13 +316,15 @@ export default class Collection {
         return Bestiary.getTasks(
             this.records[key] || this.createRecord(),
             this.getKills(key),
-            this.getDifficulty(mobs[key]),
+            this.getDifficulty(key),
             this.getOwnDrops(mobs[key]).map((drop) => drop.key)
         );
     }
 
-    private getDifficulty({ level = 1, boss, miniboss }: MobData): Difficulty {
-        return Bestiary.getDifficulty(level, boss || miniboss);
+    private getDifficulty(key: string): Difficulty {
+        let { level = 1, boss, miniboss } = mobs[key];
+
+        return Bestiary.getDifficulty(level, boss || miniboss || bosses.includes(key));
     }
 
     /**

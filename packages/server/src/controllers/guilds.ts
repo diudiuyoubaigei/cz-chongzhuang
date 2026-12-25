@@ -1,16 +1,21 @@
 import log from '@kaetram/common/util/log';
 import config from '@kaetram/common/config';
+import GuildUtil from '@kaetram/common/util/guild';
 import { Modules, Opcodes } from '@kaetram/common/network';
 import { GuildPacket } from '@kaetram/common/network/impl';
 
 import type World from '../game/world';
 import type Player from '../game/entity/character/player/player';
 import type MongoDB from '@kaetram/common/database/mongodb/mongodb';
+import type { ContributionType } from '@kaetram/common/util/guild';
 import type { GuildData, ListInfo, Member } from '@kaetram/common/network/impl/guild';
 import type { GuildPacketData } from '@kaetram/common/types/messages/outgoing';
 
 export default class Guilds {
     private database: MongoDB;
+
+    // What the players have achieved is added to their guilds one after the other.
+    private contributions: Promise<void> = Promise.resolve();
 
     public constructor(private world: World) {
         this.database = world.database;
@@ -89,7 +94,8 @@ export default class Guilds {
                 name,
                 owner: player.username,
                 members: data.members,
-                decoration: data.decoration
+                decoration: data.decoration,
+                experience: data.experience
             })
         );
 
@@ -132,7 +138,8 @@ export default class Guilds {
                 name: guild.name,
                 owner: guild.owner,
                 members: guild.members,
-                decoration: guild.decoration
+                decoration: guild.decoration,
+                experience: guild.experience
             })
         );
 
@@ -192,7 +199,8 @@ export default class Guilds {
                     name: guild!.name,
                     owner: guild!.owner,
                     members: guild!.members,
-                    decoration: guild!.decoration
+                    decoration: guild!.decoration,
+                    experience: guild!.experience
                 })
             );
 
@@ -375,31 +383,58 @@ export default class Guilds {
     }
 
     /**
-     * Adds an experience to a guild and relays the information to all the members
-     * in the guild.
-     * @param player The player that is adding the experience.
-     * @param experience The amount of experience that is being added.
+     * Called when a player achieves something that their guild may get experience for.
+     * @param player The player who has achieved something.
+     * @param type What they have achieved.
+     * @param key The boss that was defeated if it's about that.
      */
 
-    public async addExperience(player: Player, experience: number): Promise<void> {
-        if (!player.guild)
-            return log.warning(
-                `${player.username} tried to add experience to a guild that they're not in.`
-            );
+    public contribute(player: Player, type: ContributionType, key = ''): Promise<void> {
+        let { guild } = player;
 
-        let guild = await this.database.loader.loadGuild(player.guild);
+        if (!guild) return Promise.resolve();
 
-        if (!guild)
-            return log.general(
-                `Player ${player.username} tried to add experience to a guild that doesn't exist.`
-            );
+        /**
+         * A quest can finish an achievement as well. The second one has to wait for
+         * the first, otherwise both would start with the same experience.
+         */
 
-        guild.experience += experience;
+        this.contributions = this.contributions
+            .then(() => this.addExperience(player, guild, type, key))
+            .catch((error) => log.error(error));
 
-        this.database.creator.saveGuild(guild);
+        return this.contributions;
+    }
+
+    /**
+     * Adds experience to a guild and relays the information to all the members.
+     * @param player The player that the guild has to thank.
+     * @param identifier The guild that the player was in at that time.
+     * @param type What the player has achieved.
+     * @param key The boss that was defeated if it's about that.
+     */
+
+    private async addExperience(
+        player: Player,
+        identifier: string,
+        type: ContributionType,
+        key: string
+    ): Promise<void> {
+        let { username } = player,
+            guild = await this.database.loader.loadGuild(identifier);
+
+        // The player may have left, or the guild is gone.
+        if (!guild?.members.some((member) => member.username === username)) return;
+
+        let progress = GuildUtil.contribute(guild, username, type, key);
+
+        if (!progress) return;
+
+        await this.database.creator.saveGuildProgress(identifier, progress);
 
         this.synchronize(guild.members, Opcodes.Guild.Experience, {
-            experience: guild.experience
+            experience: progress.experience,
+            contribution: { type, username, experience: progress.experience - guild.experience }
         });
     }
 
@@ -575,6 +610,7 @@ export default class Guilds {
             let guilds: ListInfo[] = info.map((guild) => ({
                 name: guild.name,
                 members: guild.members.length,
+                level: GuildUtil.getLevel(guild.experience || 0),
                 decoration: guild.decoration,
                 inviteOnly: guild.inviteOnly
             }));

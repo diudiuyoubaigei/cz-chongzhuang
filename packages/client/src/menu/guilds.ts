@@ -2,11 +2,19 @@ import Menu from './menu';
 
 import Util from '../utils/util';
 
+import GuildUtil from '@kaetram/common/util/guild';
 import { Modules, Packets, Opcodes } from '@kaetram/common/network';
 
 import type Game from '../game';
 import type { ListInfo, Member } from '@kaetram/common/network/impl/guild';
 import type { GuildPacketData } from '@kaetram/common/types/messages/outgoing';
+
+const contributions = {
+    achievement: '完成了一项成就',
+    quest: '完成了一个任务',
+    skill: '的技能升到了新高度',
+    boss: '带公会第一次打败了一个 Boss'
+};
 
 export default class Guilds extends Menu {
     public override identifier: number = Modules.Interfaces.Guilds;
@@ -56,6 +64,11 @@ export default class Guilds extends Menu {
 
     private guildName: HTMLElement = document.querySelector('#guilds-name')!;
     private leaveButton: HTMLElement = document.querySelector('#guilds-leave')!;
+
+    // The level of the guild and how far it is to the next one.
+    private levelText: HTMLElement = document.querySelector('#guilds-level > p')!;
+    private experienceBar: HTMLElement = document.querySelector('#guilds-experience')!;
+    private level = 1;
 
     // List where we store players/guilds list (depending on the context).
     private guildList: HTMLUListElement = document.querySelector('#guilds-list > ul')!;
@@ -154,9 +167,7 @@ export default class Guilds extends Menu {
             }
 
             case Opcodes.Guild.Experience: {
-                console.log(info);
-
-                break;
+                return this.handleExperience(info);
             }
 
             case Opcodes.Guild.List: {
@@ -342,6 +353,8 @@ export default class Guilds extends Menu {
         // Update the leave button to disband if we're the leader.
         if (this.getUsername() === info.owner) this.leaveButton.innerHTML = '解散';
 
+        this.updateLevel(info.experience);
+
         // Update the guild members list.
         for (let member of info.members!)
             this.createElement(this.memberList, member.rank!, member.username);
@@ -362,6 +375,65 @@ export default class Guilds extends Menu {
         this.createElement(this.memberList, Modules.GuildRank.Fledgling, username);
 
         this.loadMembers([{ username, serverId }]);
+    }
+
+    /**
+     * A member has achieved something that the guild got experience for.
+     * @param info Contains the new experience and what it was for.
+     */
+
+    private handleExperience({ experience, contribution }: GuildPacketData): void {
+        let previous = this.level;
+
+        this.updateLevel(experience);
+
+        if (contribution) {
+            let { type, username, experience: amount } = contribution,
+                name = Util.formatName(username);
+
+            this.addMessage(`${name}${contributions[type]}，公会经验 +${amount}`);
+        }
+
+        if (this.level === previous) return;
+
+        let message = `公会升到 ${this.level} 级了！`;
+
+        this.addMessage(message);
+        this.game.input.chatHandler.add('公会', message, '#ffd966', true);
+    }
+
+    /**
+     * Shows the level of the guild and how much is missing for the next one.
+     * @param experience The total amount of experience that the guild has.
+     */
+
+    private updateLevel(experience = 0): void {
+        this.level = GuildUtil.getLevel(experience);
+
+        let isMaxed = this.level >= GuildUtil.MAX_LEVEL,
+            start = GuildUtil.getExperience(this.level),
+            end = GuildUtil.getExperience(this.level + 1),
+            progress = isMaxed ? 1 : (experience - start) / (end - start);
+
+        this.levelText.textContent = isMaxed
+            ? `${this.level} 级（满级）`
+            : `${this.level} 级（${experience}/${end}）`;
+
+        this.experienceBar.style.width = `${Math.floor(progress * 100)}%`;
+    }
+
+    /**
+     * Adds a line that isn't from any of the members to the chat of the guild.
+     * @param text The contents of the line.
+     */
+
+    private addMessage(text: string): void {
+        let element = document.createElement('p');
+
+        element.textContent = text;
+        element.style.color = '#ffd966';
+
+        this.chatLog.append(element);
     }
 
     /**
@@ -545,7 +617,7 @@ export default class Guilds extends Menu {
 
         // Iterate through the guilds and create a list element for each one.
         for (let guild of guilds)
-            this.createElement(this.guildList, 'guild', guild.name, guild.members);
+            this.createElement(this.guildList, 'guild', guild.name, guild.members, guild.level);
     }
 
     /**
@@ -750,13 +822,16 @@ export default class Guilds extends Menu {
      * @param list The list to append the element to.
      * @param type The type of element we are creating.
      * @param name The name to display in the element.
+     * @param count How many members the guild has.
+     * @param level The level of the guild.
      */
 
     private createElement(
         list: HTMLUListElement,
         type: Modules.GuildRank | 'guild',
         name: string,
-        count = 0
+        count = 0,
+        level = 1
     ): void {
         let element = document.createElement('li'),
             nameElement = document.createElement('span'),
@@ -785,7 +860,7 @@ export default class Guilds extends Menu {
 
                 // Add the class and inner HTML to the count element.
                 countElement.classList.add('count');
-                countElement.innerHTML = `${count}/${Modules.Constants.MAX_GUILD_MEMBERS}`;
+                countElement.innerHTML = `${level} 级 · ${count}/${Modules.Constants.MAX_GUILD_MEMBERS} 人`;
 
                 element.append(nameElement, countElement);
             }

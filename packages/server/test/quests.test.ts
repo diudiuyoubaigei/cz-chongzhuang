@@ -1,5 +1,10 @@
 import '../src/game/world';
 
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import { describe, it, mock } from 'node:test';
+
 import Player from '../src/game/entity/character/player/player';
 import Quests from '../src/game/entity/character/player/quests';
 import Inventory from '../src/game/entity/character/player/containers/impl/inventory';
@@ -15,11 +20,6 @@ import mobs from '../data/mobs.json';
 import npcs from '../data/npcs.json';
 import stores from '../data/stores.json';
 import sprites from '../../client/data/sprites.json';
-
-import assert from 'node:assert/strict';
-import fs from 'node:fs';
-import path from 'node:path';
-import { describe, it, mock } from 'node:test';
 
 import { Modules } from '@kaetram/common/network';
 
@@ -79,7 +79,8 @@ function create(finished: string[] = []) {
         updateEntities: mock.fn(),
         updateRegion: mock.fn(),
         save: mock.fn(),
-        achievements: { get: mock.fn() }
+        achievements: { get: mock.fn() },
+        world: { guilds: { contribute: mock.fn() } }
     });
 
     player.quests = new Quests(player);

@@ -7,6 +7,7 @@ import type { SerializedDaily } from '@kaetram/server/src/game/entity/character/
 import type { Collection, Db } from 'mongodb';
 import type { Modules } from '@kaetram/common/network';
 import type { GuildData } from '@kaetram/common/network/impl/guild';
+import type { GuildProgress } from '@kaetram/common/util/guild';
 import type { SerializedEffects } from '@kaetram/common/types/status';
 
 // Used for password reset
@@ -208,10 +209,20 @@ export default class Creator {
      */
 
     public saveGuild(guild: GuildData, callback?: () => void): void {
-        let collection = this.database.collection('guilds');
+        let collection = this.database.collection('guilds'),
+            info: Partial<GuildData> = { ...guild };
+
+        // The progress is saved on its own, a member may have contributed something meanwhile.
+        delete info.experience;
+        delete info.today;
+        delete info.bosses;
 
         collection
-            .updateOne({ identifier: guild.identifier }, { $set: guild }, { upsert: true })
+            .updateOne(
+                { identifier: guild.identifier },
+                { $set: info, $setOnInsert: { experience: guild.experience } },
+                { upsert: true }
+            )
             .then((result) => {
                 if (!result) log.error(`Unable to save guild ${guild.name}.`);
 
@@ -221,6 +232,16 @@ export default class Creator {
                 log.error(`An error occurred while saving guild ${guild.name}.`);
                 log.error(error);
             });
+    }
+
+    /**
+     * Saves only the experience of a guild and what belongs to it.
+     * @param identifier The identifier of the guild, nothing happens if it no longer exists.
+     * @param progress The new progress of the guild.
+     */
+
+    public async saveGuildProgress(identifier: string, progress: GuildProgress): Promise<void> {
+        await this.database.collection('guilds').updateOne({ identifier }, { $set: progress });
     }
 
     /**

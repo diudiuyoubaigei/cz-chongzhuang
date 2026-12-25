@@ -20,6 +20,7 @@ import Alchemy from './skill/impl/alchemy';
 
 import Formulas from '../../../../info/formulas';
 
+import GuildUtil from '@kaetram/common/util/guild';
 import { Modules, Opcodes } from '@kaetram/common/network';
 import { ExperiencePacket, PointsPacket, SkillPacket } from '@kaetram/common/network/impl';
 
@@ -194,6 +195,8 @@ export default class Skills {
             // There are more points now, and possibly a new ability.
             if (type === Modules.Skills.Divinity) this.player.divinity.restore();
 
+            this.contribute(type, level, experience);
+
             // Some quests require a certain level, the new one may make them available.
             this.player.updateEntities();
         }
@@ -208,6 +211,25 @@ export default class Skills {
             );
 
         this.player.send(new SkillPacket(Opcodes.Skill.Update, this.skills[type].serialize(true)));
+    }
+
+    /**
+     * Some of the levels are worth something for the guild of the player.
+     * @param type The skill that the player has gained a level in.
+     * @param level The new level.
+     * @param experience The experience that led to the new level.
+     */
+
+    private contribute(type: Modules.Skills, level: number, experience: number): void {
+        // Standing around isn't an achievement.
+        if (type === Modules.Skills.Loitering) return;
+
+        let previous = Formulas.expToLevel(this.skills[type].experience - experience);
+
+        // A lot of experience at once can lead to more than one of them.
+        for (let milestone of GuildUtil.skillLevels)
+            if (previous < milestone && level >= milestone)
+                this.player.world.guilds.contribute(this.player, 'skill');
     }
 
     /**

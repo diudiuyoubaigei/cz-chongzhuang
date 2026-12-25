@@ -2,6 +2,7 @@ import Item from '../../objects/item';
 
 import log from '@kaetram/common/util/log';
 import Utils from '@kaetram/common/util/utils';
+import { bosses } from '@kaetram/common/util/bestiary';
 import { Spells } from '@kaetram/common/util/spells';
 import { Modules, Opcodes } from '@kaetram/common/network';
 import {
@@ -820,6 +821,9 @@ export default class Handler {
         // Add the mob kill to the player's statistics.
         this.player.statistics.addMobKill(character.key);
         this.player.collection.kill(character as Mob);
+
+        if (bosses.includes(character.key))
+            this.player.world.guilds.contribute(this.player, 'boss', character.key);
 
         // The mob may be part of the daily quest.
         this.player.daily.kill(character.key);

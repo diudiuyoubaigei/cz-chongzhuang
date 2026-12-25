@@ -39,6 +39,22 @@ export enum BestiaryStage {
 }
 
 /**
+ * Not all of them are marked as bosses in the data of the monsters, since that changes the way
+ * that they fight and what their name looks like.
+ */
+
+export const bosses = [
+    'skeletonking',
+    'ogrelord',
+    'queenant',
+    'piratecaptain',
+    'santa',
+    'forestdragon',
+    'miniemperor',
+    'hellhound'
+];
+
+/**
  * The targets are those of wiki.kaetram.com/mechanics/collection-log. The monsters of the open
  * source version don't have a difficulty, which is why it depends on their level.
  */

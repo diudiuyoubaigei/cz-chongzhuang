@@ -115,6 +115,8 @@ export default class Achievements {
         // Add ability if it exists.
         if (ability) this.player.abilities.add(ability, abilityLevel!);
 
+        this.player.world.guilds.contribute(this.player, 'achievement');
+
         // Update dynamic tiles.
         this.player.updateRegion();
         this.player.save();

@@ -4,6 +4,7 @@
     "scripts": {
         "dev": "tsx watch --preserve-symlinks --clear-screen=false ./src/main.ts",
         "build": "tsc && tsx --preserve-symlinks ./build.ts",
+        "test": "tsx --test test/teleport.test.ts",
         "start": "node --max-semi-space-size=2 --heap-growing-percent=25 ./dist/main.js",
         "start:debug": "node --enable-source-maps ./dist/main.js"
     },

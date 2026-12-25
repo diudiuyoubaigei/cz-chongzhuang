@@ -17,7 +17,10 @@ export default class Network {
     private regions: Regions;
 
     private timeoutThreshold = 5000;
-    private packets: { [instance: string]: unknown[] } = {};
+    private packets: { [instance: string]: string[] } = {}; // Queues of stringified packets.
+
+    private lastPacket?: Packet;
+    private lastMessage = '';
 
     public constructor(private world: World) {
         this.database = world.database;
@@ -39,7 +42,7 @@ export default class Network {
                 let connection = this.socketHandler.get(instance);
 
                 if (connection) {
-                    connection.send(this.packets[instance]);
+                    connection.sendUTF8(`[${this.packets[instance].join(',')}]`);
 
                     this.packets[instance] = [];
                 } else this.socketHandler.remove(instance);
@@ -112,9 +115,9 @@ export default class Network {
      */
 
     public broadcast(packet: Packet): void {
-        let serializedPacket = packet.serialize();
+        let message = this.stringify(packet);
 
-        for (let queue of Object.values(this.packets)) queue.push(serializedPacket);
+        for (let queue of Object.values(this.packets)) queue.push(message);
     }
 
     /**
@@ -126,7 +129,23 @@ export default class Network {
     public send(player: Player, packet: Packet): void {
         if (!player || !(player.instance in this.packets)) return;
 
-        this.packets[player.instance].push(packet.serialize());
+        this.packets[player.instance].push(this.stringify(packet));
+    }
+
+    /**
+     * Converts a packet to a JSON string. The same packet usually goes to everyone nearby, so
+     * we hold onto the last one rather than stringifying it again for each player.
+     * @param packet The packet that we are converting.
+     * @returns The JSON string of the packet that gets sent to the client.
+     */
+
+    private stringify(packet: Packet): string {
+        if (packet !== this.lastPacket) {
+            this.lastPacket = packet;
+            this.lastMessage = JSON.stringify(packet.serialize());
+        }
+
+        return this.lastMessage;
     }
 
     /**

@@ -505,6 +505,9 @@ export default class Player extends Character {
     public override heal(amount = 1, type: Modules.HealTypes = 'passive'): void {
         switch (type) {
             case 'passive': {
+                // Runs every few seconds for everyone, nothing to do if we're at full health and mana.
+                if (this.hitPoints.isFull() && this.mana.isFull()) return;
+
                 // Increment mana by 1% of the max mana.
                 if (!this.mana.isFull())
                     this.mana.increment(Math.floor(this.mana.getMaxMana() * 0.01));
@@ -517,7 +520,11 @@ export default class Player extends Character {
 
                 super.heal(Math.ceil(healAmount));
 
-                break;
+                /**
+                 * Nearby players receive the new hit points on their own (see `handleHitPoints`),
+                 * so only our own bars have to be updated rather than relaying the entire player.
+                 */
+                return this.skills.sync();
             }
 
             case 'hitpoints':
@@ -1580,10 +1587,15 @@ export default class Player extends Character {
     public override setPosition(x: number, y: number, forced = false, skip = false): void {
         if (this.dead || this.verifyCollision(x, y) || this.invalidateMovement) return;
 
+        let hasMoved = this.x !== x || this.y !== y;
+
         // Sets the player's new position.
         super.setPosition(x, y);
 
         if (skip) return;
+
+        // The client reports the last tile twice (step and stop), nearby players only need it once.
+        if (!hasMoved && !forced) return;
 
         // Relay a packet to the nearby regions without including the player.
         this.sendToRegions(
@@ -1592,7 +1604,7 @@ export default class Player extends Character {
                 x,
                 y,
                 target: this.target?.instance,
-                forced
+                forced: forced || undefined
             }),
             true
         );
@@ -2391,7 +2403,7 @@ export default class Player extends Character {
         if (this.inTeamWar()) data.displayInfo = this.getDisplayInfo();
 
         // Include equipment only when necessary.
-        if (withEquipment) data.equipments = this.equipment.serialize(true).equipments;
+        if (withEquipment) data.equipments = this.equipment.serializeAppearance();
 
         if (withExperience) data.experience = this.getTotalExperience();
 

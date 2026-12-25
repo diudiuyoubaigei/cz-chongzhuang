@@ -383,6 +383,30 @@ export default class Equipments {
     }
 
     /**
+     * Serializes only what other players need in order to draw us. Empty slots are left out
+     * and so are the item stats, since those are only ever displayed to the owner.
+     * @returns A list containing the equipped items.
+     */
+
+    public serializeAppearance(): EquipmentData[] {
+        let equipments: EquipmentData[] = [];
+
+        this.forEachEquipment((equipment: Equipment) => {
+            if (!equipment.key) return;
+
+            let data = equipment.serialize(true);
+
+            delete data.attackStats;
+            delete data.defenseStats;
+            delete data.bonuses;
+
+            equipments.push(data);
+        });
+
+        return equipments;
+    }
+
+    /**
      * Parses through each equipment in the equipments array.
      * @param callback Calls back each individual equipment.
      */

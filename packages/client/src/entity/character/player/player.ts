@@ -122,7 +122,21 @@ export default class Player extends Character {
 
         this.setMana(data.mana!, data.maxMana);
 
-        if (data.equipments) for (let equipment of data.equipments) this.equip(equipment);
+        if (data.equipments) this.loadEquipments(data.equipments);
+    }
+
+    /**
+     * Loads the visible equipments of a player. The server only sends the
+     * slots that have an item in them, so every other slot gets emptied.
+     * @param equipments The items that the player has equipped.
+     */
+
+    private loadEquipments(equipments: EquipmentData[]): void {
+        for (let type in this.equipments)
+            if (!equipments.some((equipment) => equipment.type === parseInt(type)))
+                this.unequip(parseInt(type));
+
+        for (let equipment of equipments) this.equip(equipment);
     }
 
     /**

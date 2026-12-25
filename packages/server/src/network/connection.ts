@@ -25,6 +25,8 @@ export default class Connection {
     private verifyInterval: NodeJS.Timeout | null = null;
     private disconnectTimeout: NodeJS.Timeout | null = null;
 
+    private compressionThreshold = 128; // Messages shorter than this aren't compressed.
+
     public closed = false;
 
     private closeCallback?: () => void;
@@ -202,7 +204,8 @@ export default class Connection {
             return log.trace();
         }
 
-        this.socket.send(message);
+        // Tiny messages don't get any smaller by compressing them.
+        this.socket.send(message, false, message.length > this.compressionThreshold);
     }
 
     /**

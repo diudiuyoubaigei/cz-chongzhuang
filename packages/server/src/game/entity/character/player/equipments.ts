@@ -10,6 +10,7 @@ import WeaponSkin from './equipment/impl/weaponskin';
 import Legplates from './equipment/impl/legplates';
 import Cape from './equipment/impl/cape';
 import Boots from './equipment/impl/boots';
+import Tool from './equipment/impl/tool';
 
 import Item from '../../objects/item';
 
@@ -37,6 +38,9 @@ export default class Equipments {
     private legplates: Legplates = new Legplates();
     private cape: Cape = new Cape();
     private boots: Boots = new Boots();
+    private axe: Tool = new Tool(Modules.Equipment.Axe);
+    private pickaxe: Tool = new Tool(Modules.Equipment.Pickaxe);
+    private fishingRod: Tool = new Tool(Modules.Equipment.FishingRod);
 
     // Store all equipments for parsing.
     // Make sure these are in the order of the enum.
@@ -52,7 +56,10 @@ export default class Equipments {
         this.weaponSkin,
         this.legplates,
         this.cape,
-        this.boots
+        this.boots,
+        this.axe,
+        this.pickaxe,
+        this.fishingRod
     ];
 
     public totalAttackStats: Stats = Utils.getEmptyStats();
@@ -102,15 +109,17 @@ export default class Equipments {
      * out what equipment type it is, and updates that equipment's information.
      * @param item The item to equip.
      * @param fromIndex The index of the item in the inventory.
+     * @param wield Tools go onto the toolbelt unless the player wants to hold them.
      */
 
-    public equip(item: Item, fromIndex: number): void {
+    public equip(item: Item, fromIndex: number, wield = false): void {
         if (!item)
             return log.warning(
                 `[${this.player.username}] Attempted to equip something mysterious.`
             );
 
-        let type = item.getEquipmentType()!,
+        let toolType = wield ? undefined : item.getToolType(),
+            type = toolType ?? item.getEquipmentType()!,
             equipment = this.get(type);
 
         if (!equipment) return;
@@ -120,7 +129,11 @@ export default class Equipments {
          * need to ensure that they have enough space in their inventory before removing the shield.
          */
 
-        if (item.isTwoHanded() && !this.getShield().isEmpty()) {
+        if (
+            type === Modules.Equipment.Weapon &&
+            item.isTwoHanded() &&
+            !this.getShield().isEmpty()
+        ) {
             if (!this.player.inventory.hasSpace()) return this.player.notify('misc:NO_SPACE');
 
             this.unequip(Modules.Equipment.Shield);
@@ -157,6 +170,54 @@ export default class Equipments {
         this.equipCallback?.(equipment);
 
         this.calculateStats();
+    }
+
+    /**
+     * Finds what the player gathers a resource with. The tool in their hand comes first, then
+     * the one on the belt. If there isn't one either then the best one that they carry in the
+     * inventory goes onto the belt.
+     * @param type The slot of the toolbelt that the tool belongs to.
+     * @returns How good the tool is, alongside its key when it is not the one in their hand.
+     */
+
+    public getTool(type: Modules.Equipment): { level: number; key?: string } | undefined {
+        let weapon = this.getWeapon(),
+            tool = this.get(type) as Tool;
+
+        if (weapon.toolType === type) return { level: weapon.toolLevel };
+
+        if (tool.isEmpty()) this.takeTool(type);
+
+        if (!tool.isEmpty()) return { level: tool.level, key: tool.key };
+    }
+
+    /**
+     * Moves a tool from the inventory onto the belt.
+     * @param type The slot of the toolbelt that we are looking for a tool for.
+     */
+
+    private takeTool(type: Modules.Equipment): void {
+        let { inventory } = this.player,
+            tools: { item: Item; index: number }[] = [];
+
+        inventory.forEachSlot((slot) => {
+            if (!slot.tool) return;
+
+            let item = inventory.getItem(slot);
+
+            if (item.getToolType() === type) tools.push({ item, index: slot.index });
+        });
+
+        if (tools.length === 0) return;
+
+        tools.sort((a, b) => b.item.getToolLevel() - a.item.getToolLevel());
+
+        let tool = tools.find(({ item }) => item.canEquip(this.player, true));
+
+        // Let the player know what they need for the easiest one.
+        if (!tool) return void tools.at(-1)!.item.canEquip(this.player);
+
+        this.equip(tool.item, tool.index);
     }
 
     /**
@@ -424,8 +485,8 @@ export default class Equipments {
     }
 
     /**
-     * Serializes only what other players need in order to draw us. Empty slots are left out
-     * and so are the item stats, since those are only ever displayed to the owner.
+     * Serializes only what other players need in order to draw us. Empty slots and the toolbelt
+     * are left out and so are the item stats, since those are only ever displayed to the owner.
      * @returns A list containing the equipped items.
      */
 
@@ -433,7 +494,7 @@ export default class Equipments {
         let equipments: EquipmentData[] = [];
 
         this.forEachEquipment((equipment: Equipment) => {
-            if (!equipment.key) return;
+            if (!equipment.key || equipment instanceof Tool) return;
 
             let data = equipment.serialize(true);
 

@@ -204,6 +204,9 @@ export default class Handler {
         this.player.lastCombatActivity = Date.now();
         this.player.addAttacker(attacker);
 
+        // Nobody keeps on chopping while they're in a fight.
+        this.player.skills.stop();
+
         if (attacker.isMob()) this.player.collection.takeDamage(attacker as Mob, damage);
 
         // Prevent endless loops of thorn damage.
@@ -232,6 +235,7 @@ export default class Handler {
 
     private handleAttack(): void {
         this.player.lastCombatActivity = Date.now();
+        this.player.skills.stop();
 
         if (this.player.isMagic()) {
             let { manaCost } = this.player.equipment.getWeapon();
@@ -439,8 +443,7 @@ export default class Handler {
             })
         );
 
-        // Sync to nearby players.
-        this.player.sync();
+        this.handleEquipmentChange(equipment.type);
     }
 
     /**
@@ -452,8 +455,22 @@ export default class Handler {
     private handleUnequip(type: Modules.Equipment, count?: number): void {
         this.player.send(new EquipmentPacket(Opcodes.Equipment.Unequip, { type, count }));
 
-        // Sync to nearby players.
-        this.player.sync();
+        this.handleEquipmentChange(type);
+    }
+
+    /**
+     * Updates whatever depends on the equipment that the player just put on or took off.
+     * @param type The equipment type that changed.
+     */
+
+    private handleEquipmentChange(type: Modules.Equipment): void {
+        let isTool = Modules.Tools.includes(type);
+
+        // The player may have been gathering with it.
+        if (isTool || type === Modules.Equipment.Weapon) this.player.skills.stop();
+
+        // Sync to nearby players, they don't see what is on the belt.
+        if (!isTool) this.player.sync();
     }
 
     /**

@@ -19,6 +19,7 @@ export default class Slot {
     public edible = false;
     public interactable = false;
     public equippable = false;
+    public tool = false;
 
     public name = '';
     public description = '';
@@ -54,6 +55,7 @@ export default class Slot {
         this.edible = item.edible;
         this.interactable = item.interactable;
         this.equippable = item.isEquippable();
+        this.tool = item.isTool();
 
         this.name = item.name;
         this.description = item.description;
@@ -107,6 +109,7 @@ export default class Slot {
         this.edible = false;
         this.interactable = false;
         this.equippable = false;
+        this.tool = false;
         this.maxStackSize = Modules.Constants.MAX_STACK;
 
         this.name = '';
@@ -174,6 +177,7 @@ export default class Slot {
             data.edible = this.edible;
             data.interactable = this.interactable;
             data.equippable = this.equippable;
+            data.tool = this.tool;
             data.attackStats = this.attackStats;
             data.defenseStats = this.defenseStats;
             data.bonuses = this.bonuses;

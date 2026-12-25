@@ -11,9 +11,8 @@ export default class Weapon extends Equipment {
     public attackStyle: number = Modules.AttackStyle.None;
     public projectileName = '';
     public attackRange = 1;
-    public lumberjacking = -1;
-    public mining = -1;
-    public fishing = -1;
+    public toolType?: Modules.Equipment | undefined;
+    public toolLevel = -1;
     public manaCost = 0;
 
     // Default values for resetting variables when changing attack styles.
@@ -44,9 +43,8 @@ export default class Weapon extends Equipment {
         this.defaultAttackRange = item.attackRange;
         this.attackRate = item.attackRate;
         this.attackStyles = item.getAttackStyles();
-        this.lumberjacking = item.lumberjacking;
-        this.mining = item.mining;
-        this.fishing = item.fishing;
+        this.toolType = item.getToolType();
+        this.toolLevel = item.getToolLevel();
         this.poisonous = item.poisonous;
         this.freezing = item.freezing;
         this.burning = item.burning;
@@ -77,9 +75,8 @@ export default class Weapon extends Equipment {
         // Reset the weapon-specific properties
         this.attackStyles = [];
         this.attackRange = 1;
-        this.lumberjacking = -1;
-        this.mining = -1;
-        this.fishing = -1;
+        this.toolType = undefined;
+        this.toolLevel = -1;
         this.bow = false;
         this.archer = false;
         this.magic = false;
@@ -146,34 +143,6 @@ export default class Weapon extends Equipment {
 
     public isMagic(): boolean {
         return this.magic;
-    }
-
-    /**
-     * Checks if the item is a lumberjacking item. Lumberjacking items are
-     * defined by equipments that have a lumberjacking value greater than 0.
-     * @returns If the lumberjacking attribute is greater than 0.
-     */
-
-    public isLumberjacking(): boolean {
-        return this.lumberjacking > 0;
-    }
-
-    /**
-     * Whether or not this weapon can be used for mining.
-     * @returns Whether the mining weapon level is greater than 0.
-     */
-
-    public isMining(): boolean {
-        return this.mining > 0;
-    }
-
-    /**
-     * Whether or not the current weapon can be used for fishing.
-     * @returns Whether the fishing weapon level is greater than 0.
-     */
-
-    public isFishing(): boolean {
-        return this.fishing > 0;
     }
 
     /**

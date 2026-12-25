@@ -35,15 +35,15 @@ export default class Lumberjacking extends ResourceSkill {
      */
 
     public cut(player: Player, tree: Resource): void {
-        let weapon = player.equipment.getWeapon();
+        let tool = player.equipment.getTool(Modules.Equipment.Axe);
 
-        // Player's weapon is not a valid lumberjacking weapon.
-        if (!weapon.isLumberjacking()) return player.notify(ResourceText.INVALID_WEAPON(this.type));
+        // Player doesn't have a valid lumberjacking tool.
+        if (!tool) return player.notify(ResourceText.INVALID_WEAPON(this.type));
 
         // Player is in the tutorial, we want to prevent them from cutting trees.
         if (!player.quests.canCutTreesInTutorial()) return player.notify('resource:NO_REASON');
 
-        this.interact(player, tree, weapon.lumberjacking);
+        this.interact(player, tree, tool.level, tool.key);
     }
 
     /**

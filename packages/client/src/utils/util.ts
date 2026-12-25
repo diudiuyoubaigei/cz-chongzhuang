@@ -251,6 +251,10 @@ export default {
                 return Opcodes.Container.Select;
             }
 
+            case Modules.MenuActions.Wield: {
+                return Opcodes.Container.Wield;
+            }
+
             case Modules.MenuActions.DropOne: {
                 return Opcodes.Container.Remove;
             }

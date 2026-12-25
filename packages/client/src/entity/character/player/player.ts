@@ -69,6 +69,10 @@ export default class Player extends Character {
     // Mapping of all equipments to their type.
     public equipments: { [key: number]: Equipment } = {};
 
+    // Tool from the belt that is in the hand of the player while they're gathering.
+    private tool: Equipment = new Equipment();
+    private toolTime = 0;
+
     public skills: { [key: number]: Skill } = {};
     public abilities: { [key: string]: Ability } = {};
     public quests: { [key: string]: Task } = {};
@@ -918,6 +922,27 @@ export default class Player extends Character {
     }
 
     /**
+     * Puts a tool from the toolbelt into the hand of the player. It is drawn in place of the
+     * weapon until they walk away or stop gathering.
+     * @param key The key of the tool, or nothing to have them hold their weapon again.
+     */
+
+    public setTool(key = ''): void {
+        this.toolTime = key ? Date.now() : 0;
+
+        this.tool.update(key && `player/weapon/${key}`);
+    }
+
+    /**
+     * The server sends an animation every time the player swings the tool.
+     * @returns Whether or not they did so recently.
+     */
+
+    private isUsingTool(): boolean {
+        return Date.now() - this.toolTime < Modules.Constants.SKILL_LOOP * 2;
+    }
+
+    /**
      * An override function for the superclass `setAnimation` where we adjust the animation
      * currently performed by the player depending on the weapon they are equipping. Bows use
      * a different animation than normal melee weapons.
@@ -934,7 +959,10 @@ export default class Player extends Character {
         onEndCount?: () => void
     ): void {
         // Update the animation name if we're using a bow.
-        if (name === 'atk' && this.getWeapon().bow) name = 'bow_atk';
+        if (name === 'atk' && this.getWeapon().bow && !this.isUsingTool()) name = 'bow_atk';
+
+        // They put the tool away when they do something else.
+        if (name === 'walk') this.setTool();
 
         super.setAnimation(name, speed, count, onEndCount);
     }
@@ -1121,8 +1149,19 @@ export default class Player extends Character {
         callback: (equipment: Equipment, type?: number) => void,
         ignoreEmpty = false
     ): void {
+        let usingTool = this.isUsingTool();
+
         for (let type of this.equipmentOrder) {
             let equipment = this.equipments[type as never] as Equipment;
+
+            if (usingTool) {
+                if (type === Modules.Equipment.Weapon) {
+                    callback(this.tool, ~~type);
+                    continue;
+                }
+
+                if (type === Modules.Equipment.WeaponSkin) continue;
+            }
 
             if (!equipment.drawable) continue;
             if (ignoreEmpty && !equipment.exists()) continue;

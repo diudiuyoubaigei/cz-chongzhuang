@@ -17,6 +17,7 @@ interface SlotElement extends HTMLElement {
     edible?: boolean;
     interactable?: boolean;
     equippable?: boolean;
+    tool?: boolean;
 
     name?: string;
     count?: number;
@@ -180,6 +181,7 @@ export default class Inventory extends Menu {
         if (element.edible) actions.push(Modules.MenuActions.Eat);
         if (element.interactable) actions.push(Modules.MenuActions.Interact);
         if (element.equippable) actions.push(Modules.MenuActions.Equip);
+        if (element.tool) actions.push(Modules.MenuActions.Wield);
 
         // Push drop option as the last one.
         actions.push(Modules.MenuActions.DropOne);
@@ -256,6 +258,7 @@ export default class Inventory extends Menu {
         slotElement.edible = slot.edible!;
         slotElement.interactable = slot.interactable!;
         slotElement.equippable = slot.equippable!;
+        slotElement.tool = slot.tool!;
 
         // Add the item stats and name
         slotElement.name = slot.name!;

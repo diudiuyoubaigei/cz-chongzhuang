@@ -8,6 +8,7 @@ export interface AnimationPacketData {
     instance: string;
     action: Modules.Actions;
     resourceInstance?: string;
+    tool?: string; // Key of the tool from the belt that is used instead of the weapon.
 }
 
 export type AnimationPacketCallback = (info: AnimationPacketData) => void;

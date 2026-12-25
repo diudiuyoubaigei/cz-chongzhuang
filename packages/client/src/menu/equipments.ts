@@ -83,6 +83,12 @@ export default class Equipments extends Menu {
     private bonuses: HTMLElement = document.querySelector('#bonuses')!;
     private armourSet: HTMLElement = document.querySelector('#armour-set')!;
 
+    // Slots of the toolbelt, in the same order as the types.
+    private tools: HTMLElement[] = [...document.querySelectorAll<HTMLElement>('.tool-slot-image')];
+
+    // Items that show which tool goes into an empty slot.
+    private toolPlaceholders = ['bronzeaxe', 'bronzepickaxe', 'fishingpole'];
+
     // Class properties
     private imageOrientation: Modules.Orientation = Modules.Orientation.Down;
 
@@ -138,6 +144,9 @@ export default class Equipments extends Menu {
         );
         this.cape.addEventListener('click', () => this.unequipCallback?.(Modules.Equipment.Cape));
         this.boots.addEventListener('click', () => this.unequipCallback?.(Modules.Equipment.Boots));
+
+        for (let [index, type] of Modules.Tools.entries())
+            this.tools[index].addEventListener('click', () => this.unequipCallback?.(type));
     }
 
     /**
@@ -196,6 +205,14 @@ export default class Equipments extends Menu {
         this.boots.style.backgroundImage =
             Util.getImageURL(this.player.getBoots().key) ||
             Util.getEquipmentPlaceholderURL(Modules.Equipment.Boots);
+
+        for (let [index, type] of Modules.Tools.entries()) {
+            let { key } = this.player.equipments[type],
+                tool = this.tools[index];
+
+            tool.classList.toggle('empty', !key);
+            tool.style.backgroundImage = Util.getImageURL(key || this.toolPlaceholders[index]);
+        }
 
         // Synchronize arrow count
         let arrowCount = this.player.getArrows().count;

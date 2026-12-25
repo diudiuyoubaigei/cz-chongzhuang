@@ -252,11 +252,13 @@ export default class Item extends Entity {
     /**
      * Checks whether or not the player can equip the current item.
      * @param player The player we are checking the level of and sending notifications to.
+     * @param silent Whether to leave out the notifications.
      * @returns Whether or not the player can equip the item.
      */
 
-    public canEquip(player: Player): boolean {
-        let requirement = this.getRequirement();
+    public canEquip(player: Player, silent = false): boolean {
+        let requirement = this.getRequirement(),
+            notify = (message: string) => silent || player.notify(message);
 
         /**
          * If the item has a skill requirement we check the existence
@@ -270,7 +272,7 @@ export default class Item extends Entity {
             if (skill)
                 if (skill.level < requirement) {
                     // If the player's skill level is less than the requirement.
-                    player.notify(
+                    notify(
                         `item:SKILL_LEVEL_REQUIREMENT_EQUIP;skill=${
                             Modules.SkillNames[skill.type]
                         };level=${requirement}`
@@ -281,13 +283,13 @@ export default class Item extends Entity {
 
         // Default to using the total level for the requirement.
         if (player.level < requirement) {
-            player.notify(`item:TOTAL_LEVEL_REQUIREMENT;level=${requirement}`);
+            notify(`item:TOTAL_LEVEL_REQUIREMENT;level=${requirement}`);
             return false;
         }
 
         // Check if the item has an achievement requirement and if it is completed.
         if (this.achievement && !player.achievements.get(this.achievement)?.isFinished()) {
-            player.notify(`item:REQUIRES_ACHIEVEMENT`);
+            notify(`item:REQUIRES_ACHIEVEMENT`);
             return false;
         }
 
@@ -303,12 +305,39 @@ export default class Item extends Entity {
 
             // Check if the quest is finished.
             if (!quest.isFinished()) {
-                player.notify(`item:REQUIRES_QUEST;quest=${quest.name}`);
+                notify(`item:REQUIRES_QUEST;quest=${quest.name}`);
                 return false;
             }
         }
 
         return true;
+    }
+
+    /**
+     * Every tool has its own slot on the toolbelt.
+     * @returns Equipment type of the toolbelt slot, undefined if the item isn't a tool.
+     */
+
+    public getToolType(): Modules.Equipment | undefined {
+        if (this.lumberjacking > 0) return Modules.Equipment.Axe;
+        if (this.mining > 0) return Modules.Equipment.Pickaxe;
+        if (this.fishing > 0) return Modules.Equipment.FishingRod;
+    }
+
+    /**
+     * @returns How good the item is at gathering the resources it is made for.
+     */
+
+    public getToolLevel(): number {
+        return Math.max(this.lumberjacking, this.mining, this.fishing);
+    }
+
+    /**
+     * @returns Whether or not the item is used for gathering resources.
+     */
+
+    public isTool(): boolean {
+        return this.getToolType() !== undefined;
     }
 
     /**

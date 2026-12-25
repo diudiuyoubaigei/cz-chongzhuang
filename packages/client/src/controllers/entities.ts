@@ -307,6 +307,9 @@ export default class EntitiesController {
 
         projectile.setGridPosition(attacker.gridX, attacker.gridY);
 
+        // They fight with their weapon, not with the tool that they were using.
+        if (attacker.isPlayer()) attacker.setTool();
+
         attacker.lookAt(target);
         attacker.performAction(attacker.orientation, Modules.Actions.Attack);
         attacker.triggerHealthBar();

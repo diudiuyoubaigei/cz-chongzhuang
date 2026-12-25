@@ -61,7 +61,8 @@ export enum Container {
     Add,
     Remove,
     Select,
-    Swap
+    Swap,
+    Wield
 }
 
 export enum Ability {

@@ -38,11 +38,11 @@ export default class ResourceSkill extends Skill {
      * the correct requirements. If a loop doesn't exist, then we start one.
      * @param player The player that is interacting with the resource.
      * @param resource The resource instance that we are attempting to interact with.
-     * @param hasWeapon Whether the player is wielding the correct weapon (passed by superclass).
-     * @param weaponLevel The resource capability level of the weapon (lumberjacking for trees, mining for rocks, etc)
+     * @param toolLevel The resource capability level of the tool (lumberjacking for trees, mining for rocks, etc)
+     * @param tool The key of the tool if it comes from the toolbelt, everyone sees it in the player's hand.
      */
 
-    public interact(player: Player, resource: Resource, weaponLevel = 0): void {
+    public interact(player: Player, resource: Resource, toolLevel = 0, tool?: string): void {
         if (resource.isDepleted())
             return log.debug(
                 `${player.username} attempted to interact with an exhausted resource.`
@@ -105,12 +105,13 @@ export default class ResourceSkill extends Skill {
                 new AnimationPacket({
                     instance: player.instance,
                     resourceInstance: resource.instance,
-                    action: Modules.Actions.Attack
+                    action: Modules.Actions.Attack,
+                    tool
                 })
             );
 
             // Use probability to check if we can exhaust the resource.
-            if (this.canExhaustResource(weaponLevel, resource.data)) {
+            if (this.canExhaustResource(toolLevel, resource.data)) {
                 // Add the logs to the inventory.
                 player.inventory.add(this.getItem(resource.data.item));
 
@@ -183,7 +184,7 @@ export default class ResourceSkill extends Skill {
     public override stop(): void {
         if (!this.loop) return;
 
-        clearTimeout(this.loop);
+        clearInterval(this.loop);
 
         this.loop = undefined;
     }

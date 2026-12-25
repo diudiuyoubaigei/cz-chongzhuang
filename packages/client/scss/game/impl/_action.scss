@@ -85,6 +85,7 @@
 );
 
 // There are no icons for these, so we put a character on top of the plain button.
+.action-wield::after,
 .action-party::after,
 .action-block::after,
 .action-unblock::after {
@@ -100,6 +101,10 @@
 
 .action-block::after {
     content: '屏';
+}
+
+.action-wield::after {
+    content: '握';
 }
 
 .action-unblock::after {

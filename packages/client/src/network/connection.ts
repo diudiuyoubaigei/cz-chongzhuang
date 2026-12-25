@@ -611,6 +611,9 @@ export default class Connection {
 
         // Perform the attack animation if the damage type isn't from AOE or poison.
         if (!info.hit.aoe && !isPoison && !isFreezing && !isBurning) {
+            // They fight with their weapon, not with the tool that they were using.
+            if (attacker.isPlayer()) attacker.setTool();
+
             attacker.lookAt(target);
             attacker.performAction(attacker.orientation, Modules.Actions.Attack);
         }
@@ -656,6 +659,8 @@ export default class Connection {
 
     private handleAnimation(info: AnimationPacketData): void {
         let character = this.entities.get<Character>(info.instance);
+
+        if (character?.isPlayer()) character.setTool(info.tool);
 
         character?.performAction(character.orientation, info.action);
 

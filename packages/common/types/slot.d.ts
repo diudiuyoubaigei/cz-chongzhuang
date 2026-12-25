@@ -17,6 +17,7 @@ export interface SlotData {
     edible?: boolean;
     interactable?: boolean;
     equippable?: boolean;
+    tool?: boolean;
     price?: number;
     attackStats?: Stats;
     defenseStats?: Stats;

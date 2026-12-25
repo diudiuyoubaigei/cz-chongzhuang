@@ -24,6 +24,16 @@ export default class Actions extends Menu {
     private dropAccept: HTMLElement = document.querySelector('#action-drop .dialog-accept')!;
     private dropCancel: HTMLElement = document.querySelector('#action-drop .dialog-cancel')!;
 
+    // What the buttons do, displayed when the player points at one of them.
+    private titles: { [action in Modules.MenuActions]?: string } = {
+        [Modules.MenuActions.Equip]: '装备',
+        [Modules.MenuActions.Wield]: '拿在手上',
+        [Modules.MenuActions.Eat]: '食用',
+        [Modules.MenuActions.Interact]: '使用',
+        [Modules.MenuActions.DropOne]: '丢弃一个',
+        [Modules.MenuActions.DropMany]: '丢弃多个'
+    };
+
     private buttonCallback?: (menuAction: Modules.MenuActions) => void;
     private dropCallback?: (count: number) => void;
 
@@ -157,13 +167,14 @@ export default class Actions extends Menu {
      */
 
     public override add(menuAction: Modules.MenuActions): void {
-        let element = document.querySelector(`.action-${menuAction}`);
+        let element = document.querySelector<HTMLElement>(`.action-${menuAction}`);
 
         if (!element) {
             element = document.createElement('li');
 
             // Set the type of action to the button element
             element.classList.add('action-button', `action-${menuAction}`);
+            element.title = this.titles[menuAction] || '';
 
             this.list.append(element);
         }

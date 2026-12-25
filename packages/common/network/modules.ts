@@ -105,6 +105,7 @@ export enum Actions {
 export enum MenuActions {
     Attack = 'attack',
     Equip = 'equip',
+    Wield = 'wield',
     DropOne = 'drop-one',
     DropMany = 'drop-many',
     Eat = 'eat',
@@ -157,8 +158,15 @@ export enum Equipment {
     WeaponSkin,
     Legplates,
     Cape,
-    Boots
+    Boots,
+
+    // The slots of the toolbelt.
+    Axe,
+    Pickaxe,
+    FishingRod
 }
+
+export let Tools = [Equipment.Axe, Equipment.Pickaxe, Equipment.FishingRod];
 
 export let EquipmentRenderOrder = [
     Equipment.Cape,

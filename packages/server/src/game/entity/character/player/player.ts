@@ -1067,6 +1067,21 @@ export default class Player extends Character {
     }
 
     /**
+     * Puts a tool into the hand of the player, it'd otherwise go onto the toolbelt.
+     * @param fromIndex The index of the tool in the inventory.
+     */
+
+    public handleWield(fromIndex: number): void {
+        let slot = this.inventory.get(fromIndex);
+
+        if (!slot?.tool) return;
+
+        let item = this.inventory.getItem(slot);
+
+        if (item.canEquip(this)) this.equipment.equip(item, fromIndex, true);
+    }
+
+    /**
      * Handles the removing of an item from a container. This can be an inventory or a bank.
      * In the case of the inventory, we check that the player isn't dropping an item in front
      * of a door.

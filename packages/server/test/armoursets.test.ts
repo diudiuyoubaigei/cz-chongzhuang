@@ -26,6 +26,7 @@ function create() {
             inventory: new Inventory(25),
             status: new Status(),
             divinity: { getProtection: () => 1 },
+            skills: { stop: () => {} },
             notify: (message: string) => messages.push(message),
             sync: mock.fn(),
             isDead: () => false,

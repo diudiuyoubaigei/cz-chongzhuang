@@ -38,7 +38,7 @@ function create(level = 100, points = 1000, magic = true) {
 
     Object.assign(player, {
         spell: '',
-        skills: { get: () => ({ level }) },
+        skills: { get: () => ({ level }), stop: () => {} },
         mana: {
             getMana: () => points,
             decrement: (amount: number) => (points -= amount)

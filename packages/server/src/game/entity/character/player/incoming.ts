@@ -576,6 +576,10 @@ export default class Incoming {
                 );
             }
 
+            case Opcodes.Container.Wield: {
+                return this.player.handleWield(packet.fromIndex!);
+            }
+
             case Opcodes.Container.Remove: {
                 return this.player.handleContainerRemove(
                     packet.type,

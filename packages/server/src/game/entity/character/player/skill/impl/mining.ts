@@ -35,13 +35,13 @@ export default class Mining extends ResourceSkill {
      */
 
     public mine(player: Player, rock: Resource): void {
-        let weapon = player.equipment.getWeapon();
+        let tool = player.equipment.getTool(Modules.Equipment.Pickaxe);
 
-        // Player's weapon is not a valid mining weapon.
-        if (!weapon.isMining()) return player.notify(ResourceText.INVALID_WEAPON(this.type));
+        // Player doesn't have a valid mining tool.
+        if (!tool) return player.notify(ResourceText.INVALID_WEAPON(this.type));
 
         // Pass the info onto the super class interact function.
-        this.interact(player, rock, weapon.mining);
+        this.interact(player, rock, tool.level, tool.key);
     }
 
     /**

@@ -86,7 +86,6 @@ describe('blocking players', () => {
     beforeEach(() => {
         players = [];
         world = Object.assign(Object.create(World.prototype), {
-            discord: { sendMessage: () => {} },
             client: { send: () => {}, relay: () => {} },
             entities: {
                 forEachPlayer: (callback: (player: Player) => void) => {

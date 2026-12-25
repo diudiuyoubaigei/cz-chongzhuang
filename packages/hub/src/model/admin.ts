@@ -17,7 +17,7 @@ export default class Admin extends Model {
 
     /**
      * A broadcast message is sent to all the admins currently connected to the hub.
-     * We also want to relay an update to the Discord bot to update population
+     * We also want to keep track of the population
      * if it's a login/logout-based packet.
      * @param packet The packet that we want to broadcast to all admins.
      */

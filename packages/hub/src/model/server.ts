@@ -153,7 +153,7 @@ export default class Server extends Model {
 
     /**
      * A broadcast message is sent to all the servers currently connected to the hub.
-     * We also want to relay an update to the Discord bot to update population
+     * We also want to keep track of the population
      * if it's a login/logout-based packet.
      * @param packet The packet that we want to broadcast to all servers.
      */
@@ -228,14 +228,14 @@ export default class Server extends Model {
 
     /**
      * Handles sending a chat message between servers. THis can refer to a private message or
-     * redirecting an in-game chat to the Discord bot for logging.
+     * forwarding an in-game chat to the other servers for logging.
      * @param source The username of who is sending the message.
      * @param message The contents of the message (filtered by the server).
      * @param target (Optional) Who the message is directed towards, determines if it's a private message.
      */
 
     public message(source: string, message: string, target?: string): void {
-        // If we don't have a target then we just send the message to the Discord bot.
+        // If we don't have a target then we just send the message to the other servers.
         if (!target)
             return this.controller.messageCallback?.(source, message, `${this.name} ${this.id}`);
 

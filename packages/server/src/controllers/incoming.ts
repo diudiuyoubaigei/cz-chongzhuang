@@ -81,7 +81,7 @@ export default class Incoming {
 
     /**
      * Handles the event received from the hub about chat messages. This can be used
-     * for private messages or global messages (from the Discord bot).
+     * for private messages or global messages (from the hub).
      * @param chat Contains information about the message.
      */
 

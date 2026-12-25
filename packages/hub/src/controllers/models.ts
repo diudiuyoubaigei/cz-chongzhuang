@@ -219,7 +219,7 @@ export default class Models {
 
     /**
      * Relays a global chat message to all the servers connected to the hub.
-     * @param source Who is sending the message (generally someone on Discord).
+     * @param source Who is sending the message.
      * @param message The string contents of the message.
      * @param colour Colour of the text we are sending.
      */
@@ -230,8 +230,8 @@ export default class Models {
 
     /**
      * Handles a player logging in or out of the game. We use this
-     * to update the Discord server with the amount of players online and
-     * with the logout/login activity.
+     * to keep track of the amount of players online and of the
+     * logout/login activity.
      * @param username The username of the player.
      * @param serverId The id of the server the player is on.
      * @param logout The type of action we are performing (defaults to false)
@@ -338,8 +338,8 @@ export default class Models {
     }
 
     /**
-     * Callback for when a player logs in or out of the server. Used for updating
-     * the Discord bot with the current population.
+     * Callback for when a player logs in or out of the server. Used for
+     * keeping track of the current population.
      * @param callback Contains the username of the player, whether they are
      * logging in or out, and the total population across all servers.
      */
@@ -349,8 +349,8 @@ export default class Models {
     }
 
     /**
-     * Message for when anyone on any server sends a message. We send
-     * these messages to the Discord bot.
+     * Message for when anyone on any server sends a message. We forward
+     * these messages to the other servers.
      * @param callback Contains who sent the message and what was sent.
      */
 

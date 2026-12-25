@@ -49,6 +49,8 @@ export default class Parties {
 
         if (player.isSelfReliant()) return player.notifySelfReliant();
 
+        if (player.isBlocked(target, '组队')) return;
+
         if (player.party && player.party.leader !== player)
             return player.notify('只有队长可以邀请别人。');
 

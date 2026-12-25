@@ -30,6 +30,7 @@ function create(mode: number, username = 'player') {
         instance: username,
         isGuest: false,
         partyInvites: true,
+        friends: { hasBlocked: () => false },
         quests: { isTutorialFinished: () => true, skipFights() {} },
         inventory: { size: 25 },
         sync() {},

@@ -100,6 +100,14 @@ export default class Commands {
                 break;
             }
 
+            case 'block': {
+                return this.player.friends.block(blocks.join(' '));
+            }
+
+            case 'unblock': {
+                return this.player.friends.unblock(blocks.join(' '));
+            }
+
             case 'ping': {
                 this.player.ping();
                 break;

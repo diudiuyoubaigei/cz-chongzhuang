@@ -1548,6 +1548,7 @@ export default class Connection {
         switch (opcode) {
             case Opcodes.Friends.List: {
                 this.game.player.loadFriends(info.list!);
+                this.game.player.blocked = new Set(info.blocked);
                 break;
             }
 
@@ -1558,6 +1559,16 @@ export default class Connection {
 
             case Opcodes.Friends.Status: {
                 this.game.player.setFriendStatus(info.username!, info.status!, info.serverId!);
+                break;
+            }
+
+            case Opcodes.Friends.Block: {
+                this.game.player.blocked.add(info.username!);
+                break;
+            }
+
+            case Opcodes.Friends.Unblock: {
+                this.game.player.blocked.delete(info.username!);
                 break;
             }
         }

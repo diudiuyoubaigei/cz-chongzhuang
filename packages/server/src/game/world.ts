@@ -150,16 +150,43 @@ export default class World {
      * @param message The contents of the broadcast.
      * @param colour The message's colour.
      * @param noPrefix Whether to skip the `[Global]:` prefix or not.
+     * @param username The player who wrote the message, those who have blocked them don't get it.
      */
 
-    public globalMessage(source: string, message: string, colour = '', noPrefix = false): void {
-        this.push(Modules.PacketType.Broadcast, {
-            packet: new ChatPacket({
-                source: noPrefix ? source : `[世界] ${source}`,
-                message,
-                colour
-            })
+    public globalMessage(
+        source: string,
+        message: string,
+        colour = '',
+        noPrefix = false,
+        username = ''
+    ): void {
+        let packet = new ChatPacket({
+            source: noPrefix ? source : `[世界] ${source}`,
+            message,
+            colour
         });
+
+        this.entities.forEachPlayer((player: Player) => {
+            if (!player.friends.hasBlocked(username)) player.send(packet);
+        });
+    }
+
+    /**
+     * Lets everyone around a player know what they're saying, apart from those who have blocked them.
+     * @param player The player that is talking.
+     * @param packet The packet containing the message.
+     */
+
+    public chat(player: Player, packet: ChatPacket): void {
+        if (player.region < 0) return;
+
+        this.map.regions.forEachSurroundingRegion(
+            player.region,
+            (region: number) =>
+                this.map.regions.get(region)?.forEachPlayer((listener: Player) => {
+                    if (!listener.friends.hasBlocked(player.username)) listener.send(packet);
+                })
+        );
     }
 
     /**

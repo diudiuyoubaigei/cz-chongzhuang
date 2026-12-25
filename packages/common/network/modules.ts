@@ -114,7 +114,9 @@ export enum MenuActions {
     Follow = 'follow',
     Examine = 'examine',
     AddFriend = 'addfriend',
-    Party = 'party'
+    Party = 'party',
+    Block = 'block',
+    Unblock = 'unblock'
 }
 
 // Determines who gets the items that are dropped when a party kills a mob.
@@ -764,6 +766,7 @@ export const Constants = {
     TELEPORT_TIMEOUT: 5000, // 5 seconds before we assume that the client missed a teleport
     DAY_OFFSET: 28_800_000, // Days begin at midnight in UTC+8, no matter where the server is.
     MAX_GUILD_MEMBERS: 50, // Maximum number of members in a guild
+    MAX_BLOCKED_PLAYERS: 100, // How many players somebody is able to block.
     MAX_PARTY_MEMBERS: 10, // Maximum number of members in a party
     PARTY_INVITE_DISTANCE: 16, // How close a player has to be in order to be invited
     PARTY_INVITE_COOLDOWN: 30_000, // 30 seconds between inviting the same player

@@ -315,7 +315,10 @@ export default class Party {
     public chat(player: Player, message: string): void {
         log.debug(`[Party] [${player.username}] ${message}`);
 
-        this.send(Opcodes.Party.Chat, { username: player.username, message });
+        let packet = new PartyPacket(Opcodes.Party.Chat, { username: player.username, message });
+
+        for (let member of this.members)
+            if (!member.friends.hasBlocked(player.username)) member.send(packet);
     }
 
     /**

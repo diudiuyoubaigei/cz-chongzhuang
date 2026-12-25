@@ -504,6 +504,14 @@ export default class Guilds {
             let player = this.world.getPlayerByName(member.username),
                 packet = new GuildPacket(opcode, data);
 
+            // The member doesn't want to hear from the one who's talking.
+            if (
+                opcode === Opcodes.Guild.Chat &&
+                data?.username &&
+                player?.friends.hasBlocked(data.username)
+            )
+                continue;
+
             // Attempt to relay the packet across servers.
             if (!player) {
                 this.world.client.relay(member.username, packet);

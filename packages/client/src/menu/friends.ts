@@ -3,7 +3,7 @@ import Menu from './menu';
 import Util from '../utils/util';
 import { isLargeScreen } from '../utils/detect';
 
-import { Modules, Opcodes } from '@kaetram/common/network';
+import { Modules, Opcodes, Packets } from '@kaetram/common/network';
 
 import type Game from '../game';
 import type Player from '../entity/character/player/player';
@@ -22,7 +22,11 @@ export default class Friends extends Menu {
     private page: HTMLDivElement = document.querySelector('#friends-page')!;
 
     // List where we store all the friends.
-    private list: HTMLUListElement = document.querySelector('#friends-page > ul')!;
+    private list: HTMLUListElement = document.querySelector('#friends-list')!;
+
+    // The players that we don't want to hear from.
+    private blocked: HTMLElement = document.querySelector('#blocked')!;
+    private blockedList: HTMLUListElement = document.querySelector('#blocked-list')!;
 
     // Primary buttons (for adding and removing friends).
     private addButton: HTMLButtonElement = document.querySelector('#add-friend')!;
@@ -89,7 +93,12 @@ export default class Friends extends Menu {
                 for (let friend of Object.values(this.player.friends))
                     this.createElement(friend.username, friend.online, friend.serverId);
 
-                break;
+                return this.updateBlocked();
+            }
+
+            case Opcodes.Friends.Block:
+            case Opcodes.Friends.Unblock: {
+                return this.updateBlocked();
             }
 
             case Opcodes.Friends.Add: {
@@ -103,6 +112,33 @@ export default class Friends extends Menu {
             case Opcodes.Friends.Status: {
                 return this.updateStatus(username, status, serverId);
             }
+        }
+    }
+
+    /**
+     * Shows the players that have been blocked, the list is only there if there are any.
+     */
+
+    private updateBlocked(): void {
+        let { blocked } = this.player;
+
+        this.blocked.hidden = blocked.size === 0;
+        this.blockedList.innerHTML = '';
+
+        for (let username of blocked) {
+            let element = document.createElement('li');
+
+            element.classList.add('slice-list-item');
+            element.textContent = Util.formatName(username);
+
+            element.addEventListener('click', () =>
+                this.game.socket.send(Packets.Friends, {
+                    opcode: Opcodes.Friends.Unblock,
+                    username
+                })
+            );
+
+            this.blockedList.append(element);
         }
     }
 

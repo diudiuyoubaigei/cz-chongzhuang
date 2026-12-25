@@ -73,6 +73,7 @@ export default class Player extends Character {
     public quests: { [key: string]: Task } = {};
     public achievements: { [key: string]: Task } = {};
     public friends: { [key: string]: Friend } = {};
+    public blocked: Set<string> = new Set(); // Usernames of the players that we do not hear from.
 
     private syncCallback?: () => void;
     private poisonCallback?: PoisonCallback;
@@ -1039,6 +1040,15 @@ export default class Player extends Character {
 
     public hasKeyboardMovement(): boolean {
         return this.moveLeft || this.moveRight || this.moveUp || this.moveDown;
+    }
+
+    /**
+     * @param username The username of the player we are checking.
+     * @returns Whether we don't want to hear from the player.
+     */
+
+    public hasBlocked(username: string): boolean {
+        return this.blocked.has(username.toLowerCase());
     }
 
     /**

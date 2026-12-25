@@ -14,6 +14,24 @@
     height: 100%;
 }
 
+#friends-lists {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 0.5em;
+
+    min-width: 0;
+}
+
+#blocked-list {
+    max-height: 8em;
+    margin-top: 0.25em;
+
+    li {
+        cursor: pointer;
+    }
+}
+
 #friends-list {
     overflow: auto;
     flex: 1;

@@ -293,7 +293,7 @@ export default class Player extends Character {
         this.mana.updateMana(data.mana);
         this.stamina.updateStamina(data.stamina ?? this.stamina.getStamina());
 
-        this.friends.load(data.friends);
+        this.friends.load(data.friends, data.blocked);
         this.daily.load(data.daily);
         this.divinity.load(data.divinity);
 
@@ -688,6 +688,29 @@ export default class Player extends Character {
                 ? `${name} 还没选好游戏模式，现在不能${action}。`
                 : `${name} 是铁人，不能${action}。`
         );
+    }
+
+    /**
+     * Checks whether one of two players has blocked the other, and lets us know in that case.
+     * @param target The player that we want to do something with.
+     * @param action What we want to do with them.
+     * @returns Whether we have to leave them alone.
+     */
+
+    public isBlocked(target: Player, action: string): boolean {
+        let name = Utils.formatName(target.username);
+
+        if (this.friends.hasBlocked(target.username)) {
+            this.notify(`你屏蔽了 ${name}，先取消屏蔽才能${action}。`);
+            return true;
+        }
+
+        if (target.friends.hasBlocked(this.username)) {
+            this.notify(`${name} 不接受你的${action}。`);
+            return true;
+        }
+
+        return false;
     }
 
     /**
@@ -2643,6 +2666,11 @@ export default class Player extends Character {
             oFormattedName = Utils.formatName(playerName), // Formated username of the player receiving the message.
             formattedName = Utils.formatName(source || this.username); // Formatted username of the source
 
+        // The player has come from another server, there's nobody here who could be told about it.
+        if (source && this.friends.hasBlocked(source)) return;
+
+        if (!source && this.isBlocked(otherPlayer, '私信')) return;
+
         if (source) this.notify(message, 'aquamarine', `[来自 ${formattedName}]`, true);
         else otherPlayer.notify(message, 'aquamarine', `[来自 ${formattedName}]`, true);
 
@@ -2721,7 +2749,7 @@ export default class Player extends Character {
         // Relay the hub so that it can handle the discord relay.
         this.world.client.send(new ChatPacket({ source, message }));
 
-        if (global) return this.world.globalMessage(name, message, colour);
+        if (global) return this.world.globalMessage(name, message, colour, false, this.username);
 
         let packet = new ChatPacket({
             instance: this.instance,
@@ -2732,7 +2760,7 @@ export default class Player extends Character {
 
         log.chat(`${this.username}: ${message}`);
 
-        this.sendToRegions(packet);
+        this.world.chat(this, packet);
     }
 
     /**

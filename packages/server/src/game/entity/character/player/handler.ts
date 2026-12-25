@@ -87,6 +87,7 @@ export default class Handler {
         this.player.friends.onAdd(this.handleFriendsAdd.bind(this));
         this.player.friends.onRemove(this.handleFriendsRemove.bind(this));
         this.player.friends.onStatus(this.handleFriendsStatus.bind(this));
+        this.player.friends.onBlock(this.handleFriendsBlock.bind(this));
 
         // Equipment callbacks
         this.player.equipment.onEquip(this.handleEquip.bind(this));
@@ -686,7 +687,8 @@ export default class Handler {
     private handleFriends(): void {
         this.player.send(
             new FriendsPacket(Opcodes.Friends.List, {
-                list: this.player.friends?.getFriendsList()
+                list: this.player.friends.getFriendsList(),
+                blocked: this.player.friends.getBlocked()
             })
         );
     }
@@ -715,6 +717,18 @@ export default class Handler {
     private handleFriendsRemove(username: string): void {
         this.player.send(
             new FriendsPacket(Opcodes.Friends.Remove, {
+                username
+            })
+        );
+    }
+
+    /**
+     * Callback for when somebody has been blocked or unblocked.
+     */
+
+    private handleFriendsBlock(username: string, blocked: boolean): void {
+        this.player.send(
+            new FriendsPacket(blocked ? Opcodes.Friends.Block : Opcodes.Friends.Unblock, {
                 username
             })
         );

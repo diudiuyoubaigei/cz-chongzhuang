@@ -42,8 +42,13 @@ export default class Interact extends Menu {
             // If we don't have the player added then add the add friend action.
             if (!this.player.hasFriend(entity.name)) actions.push(Modules.MenuActions.AddFriend);
 
-            // Invite the player to our party, the server lets us know if that's not possible.
-            actions.push(Modules.MenuActions.Party);
+            actions.push(
+                // Invite the player to our party, the server lets us know if that's not possible.
+                Modules.MenuActions.Party,
+                this.player.hasBlocked(entity.name)
+                    ? Modules.MenuActions.Unblock
+                    : Modules.MenuActions.Block
+            );
         }
 
         // Add all the actions to the list.

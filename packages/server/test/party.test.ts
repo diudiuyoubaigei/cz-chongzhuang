@@ -34,6 +34,7 @@ describe('parties', () => {
             y: 100,
             dead: false,
             partyInvites: true,
+            friends: { hasBlocked: () => false },
             lastCombatActivity: Date.now(),
             notifications: [] as string[],
             packets: [] as [Opcodes.Party, PartyPacketData][],

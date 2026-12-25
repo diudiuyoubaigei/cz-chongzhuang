@@ -476,7 +476,15 @@
             </div>
 
             <div id="friends-page">
-                <ul id="friends-list" class="slice-list stroke"></ul>
+                <div id="friends-lists">
+                    <ul id="friends-list" class="slice-list stroke"></ul>
+
+                    <div id="blocked" class="stroke" hidden>
+                        <p>屏蔽名单（点名字取消屏蔽）</p>
+
+                        <ul id="blocked-list" class="slice-list"></ul>
+                    </div>
+                </div>
 
                 <div class="dialog-buttons">
                     <div id="add-friend" class="add"></div>

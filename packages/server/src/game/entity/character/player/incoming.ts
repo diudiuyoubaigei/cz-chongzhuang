@@ -915,6 +915,14 @@ export default class Incoming {
             case Opcodes.Friends.Remove: {
                 return this.player.friends.remove(data.username);
             }
+
+            case Opcodes.Friends.Block: {
+                return this.player.friends.block(data.username);
+            }
+
+            case Opcodes.Friends.Unblock: {
+                return this.player.friends.unblock(data.username);
+            }
         }
     }
 

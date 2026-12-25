@@ -41,6 +41,7 @@ export interface PlayerInfo {
     mapVersion: number;
     regionsLoaded: number[];
     friends: string[];
+    blocked?: string[];
     lastServerId: number;
     lastAddress: string;
     lastGlobalChat: number;
@@ -328,6 +329,7 @@ export default class Creator {
             mapVersion: player.mapVersion,
             regionsLoaded: player.regionsLoaded,
             friends: player.friends.serialize(),
+            blocked: player.friends.getBlocked(),
             lastServerId: config.serverId,
             lastAddress: player.connection.address,
             lastGlobalChat: player.lastGlobalChat,

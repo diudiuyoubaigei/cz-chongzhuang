@@ -227,7 +227,9 @@ export enum Friends {
     Add,
     Remove,
     Status,
-    Sync
+    Sync,
+    Block,
+    Unblock
 }
 
 export enum Player {

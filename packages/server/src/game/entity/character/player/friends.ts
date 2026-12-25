@@ -1,5 +1,6 @@
 import config from '@kaetram/common/config';
-import { Opcodes } from '@kaetram/common/network';
+import Utils from '@kaetram/common/util/utils';
+import { Modules, Opcodes } from '@kaetram/common/network';
 import { FriendsPacket } from '@kaetram/common/network/impl';
 
 import type Player from './player';
@@ -11,21 +12,28 @@ export default class Friends {
     // A friend object has a key of the username and a value of the online status
     private list: Friend = {};
 
+    // Usernames of the players that this one doesn't want to hear from.
+    private blocked: Set<string> = new Set();
+
     private loadCallback?: () => void;
     private addCallback?: SyncCallback;
     private removeCallback?: (username: string) => void;
     private statusCallback?: SyncCallback;
+    private blockCallback?: (username: string, blocked: boolean) => void;
 
     public constructor(private player: Player) {}
 
     /**
      * Loads the list of friends from an array of usernames (received from the database).
      * @param friends Array of usernames containing the friends list.
+     * @param blocked Array of usernames that the player has blocked.
      */
 
-    public load(friends: string[] = []): void {
+    public load(friends: string[] = [], blocked: string[] = []): void {
         // Nothing to load.
-        if (friends.length === 0) return;
+        if (friends.length === 0 && blocked.length === 0) return;
+
+        this.blocked = new Set(blocked);
 
         for (let username of friends) {
             let online = this.player.world.isOnline(username);
@@ -54,6 +62,8 @@ export default class Friends {
 
         // Ensure the player is not already on the list.
         if (this.hasFriend(username)) return this.player.notify('misc:FRIENDS_ALREADY_ADDED');
+
+        if (this.hasBlocked(username)) return this.player.notify('先取消屏蔽，再加为好友。');
 
         // Ensure the player exists.
         this.player.database.exists(username, (exists: boolean) => {
@@ -89,6 +99,84 @@ export default class Friends {
         delete this.list[username];
 
         this.removeCallback?.(username);
+    }
+
+    /**
+     * Stops hearing from a player. Their messages are hidden and they aren't able to invite us.
+     * @param name The username of the player, in any case.
+     */
+
+    public block(name: string): void {
+        let username = this.sanitize(name);
+
+        if (!username) return;
+
+        if (username === this.player.username.toLowerCase())
+            return this.player.notify('不能屏蔽自己。');
+
+        if (this.hasBlocked(username)) return this.player.notify('这个玩家已经在屏蔽名单里了。');
+
+        if (this.blocked.size >= Modules.Constants.MAX_BLOCKED_PLAYERS)
+            return this.player.notify(
+                `屏蔽名单满了，最多 ${Modules.Constants.MAX_BLOCKED_PLAYERS} 人。`
+            );
+
+        this.player.database.exists(username, (exists: boolean) => {
+            if (!exists) return this.player.notify('misc:FRIENDS_USER_DOES_NOT_EXIST');
+
+            // Nobody can be both.
+            if (this.hasFriend(username)) this.remove(username);
+
+            this.blocked.add(username);
+            this.blockCallback?.(username, true);
+
+            this.player.notify(
+                `已屏蔽 ${Utils.formatName(username)}，你不会再看到对方的消息和邀请。`
+            );
+        });
+    }
+
+    /**
+     * Starts hearing from a player again.
+     * @param name The username of the player, in any case.
+     */
+
+    public unblock(name: string): void {
+        let username = this.sanitize(name);
+
+        if (!this.blocked.delete(username)) return this.player.notify('屏蔽名单里没有这个玩家。');
+
+        this.blockCallback?.(username, false);
+
+        this.player.notify(`已取消屏蔽 ${Utils.formatName(username)}。`);
+    }
+
+    /**
+     * @param username The username of a player, in any case.
+     * @returns Whether we don't want to hear from them.
+     */
+
+    public hasBlocked(username: string): boolean {
+        return this.blocked.size > 0 && this.blocked.has(username.toLowerCase());
+    }
+
+    /**
+     * @returns The usernames of everyone that we have blocked.
+     */
+
+    public getBlocked(): string[] {
+        return [...this.blocked];
+    }
+
+    /**
+     * Usernames come straight from the client.
+     * @returns The username the way that it's stored, empty if it can't be one.
+     */
+
+    private sanitize(name: unknown): string {
+        if (typeof name !== 'string' || name.length > 32) return '';
+
+        return name.trim().toLowerCase();
     }
 
     /**
@@ -201,6 +289,15 @@ export default class Friends {
 
     public onStatus(callback: SyncCallback): void {
         this.statusCallback = callback;
+    }
+
+    /**
+     * Callback for when a player has been blocked or isn't any more.
+     * @param callback Contains the username and whether they are blocked now.
+     */
+
+    public onBlock(callback: (username: string, blocked: boolean) => void): void {
+        this.blockCallback = callback;
     }
 
     /**

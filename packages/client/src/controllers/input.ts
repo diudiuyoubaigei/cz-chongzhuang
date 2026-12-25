@@ -439,6 +439,18 @@ export default class InputController {
                 break;
             }
 
+            case Modules.MenuActions.Block:
+            case Modules.MenuActions.Unblock: {
+                this.game.socket.send(Packets.Friends, {
+                    opcode:
+                        menuAction === Modules.MenuActions.Block
+                            ? Opcodes.Friends.Block
+                            : Opcodes.Friends.Unblock,
+                    username: this.interactEntity.name
+                });
+                break;
+            }
+
             case Modules.MenuActions.Party: {
                 this.game.socket.send(Packets.Party, {
                     opcode: Opcodes.Party.Invite,

@@ -14,7 +14,7 @@ import tables from '../data/tables.json';
 
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
-import { describe, it } from 'node:test';
+import { describe, it, mock } from 'node:test';
 
 import { Divinities } from '@kaetram/common/util/divinities';
 import { Modules, Opcodes } from '@kaetram/common/network';
@@ -264,9 +264,18 @@ describe('divinity abilities', () => {
                     ...modifiers
                 }) as unknown as Character,
             average = (attacker: Character, target: Character) => {
-                let total = 0;
+                // Every one of them has the same luck, so that only the multipliers make a difference.
+                let total = 0,
+                    seed = 1,
+                    random = mock.method(Math, 'random', () => {
+                        seed = (seed * 48_271) % 2_147_483_647;
+
+                        return seed / 2_147_483_647;
+                    });
 
                 for (let i = 0; i < 40_000; i++) total += Formulas.getDamage(attacker, target);
+
+                random.mock.restore();
 
                 return total / 40_000;
             },
@@ -277,10 +286,15 @@ describe('divinity abilities', () => {
             Formulas.getMaxDamage(fighter()) * 1.2
         );
 
-        assert.ok(average(fighter({ getAccuracyModifier: () => 1.3 }), fighter()) > regular * 1.02);
-        assert.ok(average(fighter({ getDamageModifier: () => 1.3 }), fighter()) > regular * 1.2);
-        assert.ok(average(fighter(), fighter({ getDefenseModifier: () => 1.3 })) < regular * 0.98);
-        assert.ok(average(fighter(), fighter({ getProtection: () => 0.1 })) < regular * 0.15);
+        let accuracy = average(fighter({ getAccuracyModifier: () => 1.3 }), fighter()) / regular,
+            damage = average(fighter({ getDamageModifier: () => 1.3 }), fighter()) / regular,
+            defense = average(fighter(), fighter({ getDefenseModifier: () => 1.3 })) / regular,
+            protection = average(fighter(), fighter({ getProtection: () => 0.1 })) / regular;
+
+        assert.ok(accuracy > 1.01, `accuracy ${accuracy}`);
+        assert.ok(damage > 1.2, `damage ${damage}`);
+        assert.ok(defense < 0.98, `defense ${defense}`);
+        assert.ok(protection < 0.15, `protection ${protection}`);
     });
 });
 

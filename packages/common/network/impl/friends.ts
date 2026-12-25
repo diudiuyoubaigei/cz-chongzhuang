@@ -16,6 +16,7 @@ export interface Friend {
 
 export interface FriendsPacketData {
     list?: Friend;
+    blocked?: string[]; // Players that we don't want to hear from.
     username?: string;
     status?: boolean;
     serverId?: number;

@@ -22,6 +22,7 @@ import type Trade from '../menu/trade';
 import type Leaderboards from '../menu/leaderboards';
 import type Guilds from '../menu/guilds';
 import type Party from '../menu/party';
+import type AutoLoot from '../menu/autoloot';
 import type Tree from '../entity/objects/resource/impl/tree';
 import type Rock from '../entity/objects/resource/impl/rock';
 import type FishSpot from '../entity/objects/resource/impl/fishspot';
@@ -52,6 +53,7 @@ export default class InputController {
     private leaderboards: Leaderboards;
     private guilds: Guilds;
     private party: Party;
+    private autoLoot: AutoLoot;
     private store: Store;
 
     public selectedCellVisible = false;
@@ -95,6 +97,7 @@ export default class InputController {
         this.leaderboards = game.menu.getLeaderboards();
         this.guilds = game.menu.getGuilds();
         this.party = game.menu.getParty();
+        this.autoLoot = game.menu.getAutoLoot();
         this.store = game.menu.getStore();
 
         this.chatHandler = new Chat(game);
@@ -236,6 +239,9 @@ export default class InputController {
         // Redirect input to the party handler if the player is typing there.
         if (this.party.isInputActive()) return this.party.keyDown(event.key);
 
+        // Redirect input to the auto-loot if the player is typing there.
+        if (this.autoLoot.isInputActive()) return this.autoLoot.keyDown(event.key);
+
         // Redirect input to the chat handler if the chat input is visible.
         if (this.chatHandler.inputVisible()) return this.chatHandler.keyDown(event.key);
 
@@ -297,6 +303,11 @@ export default class InputController {
 
             case 'l': {
                 this.game.menu.getCollection().toggle();
+                return;
+            }
+
+            case 'o': {
+                this.autoLoot.toggle();
                 return;
             }
 

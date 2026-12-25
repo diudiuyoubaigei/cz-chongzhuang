@@ -352,6 +352,17 @@ export default abstract class Container {
     }
 
     /**
+     * @param item The item that we want to add.
+     * @returns Whether there is space for the item, or at least for some of it if there are many.
+     */
+
+    public canHold(item: Item): boolean {
+        let slot = this.find(item);
+
+        return !!slot;
+    }
+
+    /**
      * Checks if there are empty spaces in the container.
      * @param count Optional amount of empty slots we are looking for.
      * @returns Whether or not we can find a slot that is empty.

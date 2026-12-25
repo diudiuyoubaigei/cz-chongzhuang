@@ -69,7 +69,8 @@ enum Packets {
     Divinity,
     Lamp,
     Spell,
-    Collection
+    Collection,
+    AutoLoot
 }
 
 export default Packets;

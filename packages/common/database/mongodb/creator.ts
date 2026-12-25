@@ -8,6 +8,7 @@ import type { Collection, Db } from 'mongodb';
 import type { Modules } from '@kaetram/common/network';
 import type { GuildData } from '@kaetram/common/network/impl/guild';
 import type { GuildProgress } from '@kaetram/common/util/guild';
+import type { AutoLootSettings } from '@kaetram/common/util/autoloot';
 import type { SerializedEffects } from '@kaetram/common/types/status';
 
 // Used for password reset
@@ -43,6 +44,7 @@ export interface PlayerInfo {
     regionsLoaded: number[];
     friends: string[];
     blocked?: string[];
+    autoLoot?: AutoLootSettings;
     lastServerId: number;
     lastAddress: string;
     lastGlobalChat: number;
@@ -351,6 +353,7 @@ export default class Creator {
             regionsLoaded: player.regionsLoaded,
             friends: player.friends.serialize(),
             blocked: player.friends.getBlocked(),
+            autoLoot: player.autoLoot.serialize(),
             lastServerId: config.serverId,
             lastAddress: player.connection.address,
             lastGlobalChat: player.lastGlobalChat,

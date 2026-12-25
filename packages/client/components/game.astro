@@ -577,6 +577,8 @@
             <div id="inventory-container">
                 <ul></ul>
             </div>
+
+            <button id="autoloot-button" class="slice-button-green" title="自动拾取（O）">自动拾取</button>
         </div>
 
         <div id="bank">
@@ -893,6 +895,104 @@
             </div>
 
             <div id="collection-details" class="slice-inner-container stroke"></div>
+        </div>
+
+        <div id="autoloot" class="slice-container">
+            <div id="close-autoloot" class="close-container"></div>
+
+            <div id="autoloot-side" class="stroke">
+                <label>
+                    <input type="checkbox" id="autoloot-enabled" />
+                    打怪后自动拾取
+                </label>
+                <label>
+                    <input type="checkbox" id="autoloot-quests" />
+                    任务物品总是捡
+                </label>
+
+                <ul id="autoloot-rules" class="slice-list"></ul>
+
+                <label>
+                    规则没提到的
+                    <select id="autoloot-rest">
+                        <option value="1">捡起来</option>
+                        <option value="">留在地上</option>
+                    </select>
+                </label>
+
+                <button id="autoloot-add" class="slice-button-green">加一条规则</button>
+            </div>
+
+            <div id="autoloot-details" class="slice-inner-container stroke">
+                <form id="autoloot-form" autocomplete="off" hidden>
+                    <label>
+                        <span>碰到了就</span>
+                        <select name="loot">
+                            <option value="1">捡起来</option>
+                            <option value="">留在地上</option>
+                        </select>
+                    </label>
+                    <label>
+                        <span>特别的</span>
+                        <select name="flag">
+                            <option value="">不限</option>
+                            <option value="new">图鉴里没有的</option>
+                            <option value="untradeable">不能丢弃的</option>
+                            <option value="quest">任务物品</option>
+                        </select>
+                    </label>
+                    <label>
+                        <span>种类</span>
+                        <select name="kind">
+                            <option value="">不限</option>
+                            <option value="gear">装备</option>
+                            <option value="arrow">箭</option>
+                            <option value="food">吃喝</option>
+                            <option value="gold">金币</option>
+                            <option value="material">材料和其他</option>
+                        </select>
+                    </label>
+                    <label>
+                        <span>名字里有</span>
+                        <input name="name" class="slice-input" type="text" maxlength="40" placeholder="比如 矿石、原木" />
+                    </label>
+                    <label>
+                        <span>总价至少</span>
+                        <input name="minValue" class="slice-input" type="number" min="0" placeholder="不限" />
+                    </label>
+                    <label>
+                        <span>总价最多</span>
+                        <input name="maxValue" class="slice-input" type="number" min="0" placeholder="不限" />
+                    </label>
+                    <label>
+                        <span>概率不超过 1/</span>
+                        <input name="odds" class="slice-input" type="number" min="0" placeholder="不限" />
+                    </label>
+                    <label>
+                        <span>谁掉的</span>
+                        <select name="source">
+                            <option value="">不限</option>
+                            <option value="boss">Boss</option>
+                            <option value="regular">普通怪</option>
+                        </select>
+                    </label>
+                    <label>
+                        <span>怪物名字里有</span>
+                        <input name="mob" class="slice-input" type="text" maxlength="40" placeholder="不限" />
+                    </label>
+
+                    <p>填了的条件要同时满足。规则从上往下看，第一条合适的说了算。</p>
+
+                    <div id="autoloot-actions">
+                        <button type="button" class="slice-button" data-action="up">上移</button>
+                        <button type="button" class="slice-button" data-action="down">下移</button>
+                        <button type="button" class="slice-button" data-action="remove">删掉</button>
+                    </div>
+                </form>
+
+                <h3>这次上线以来的掉落</h3>
+                <ul id="autoloot-history"></ul>
+            </div>
         </div>
 
         <div id="quests" class="slice-container">

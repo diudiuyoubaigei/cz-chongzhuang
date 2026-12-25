@@ -24,6 +24,7 @@ import Altar from '../menu/altar';
 import Lamp from '../menu/lamp';
 import Spells from '../menu/spells';
 import Collection from '../menu/collection';
+import AutoLoot from '../menu/autoloot';
 import Crafting from '../menu/crafting';
 import LootBag from '../menu/lootbag';
 import Welcome from '../menu/welcome';
@@ -62,6 +63,7 @@ export default class MenuController {
     private lamp: Lamp;
     private spells: Spells;
     private collection: Collection;
+    private autoLoot: AutoLoot;
     private lootBag: LootBag;
     private welcome: Welcome;
     private quest: Quest;
@@ -96,6 +98,7 @@ export default class MenuController {
         this.lamp = new Lamp(game);
         this.spells = new Spells(game);
         this.collection = new Collection(game);
+        this.autoLoot = new AutoLoot(game);
         this.lootBag = new LootBag(this.inventory);
         this.welcome = new Welcome(game);
         this.quest = new Quest(game.player);
@@ -126,7 +129,8 @@ export default class MenuController {
             altar: this.altar,
             lamp: this.lamp,
             spells: this.spells,
-            collection: this.collection
+            collection: this.collection,
+            autoLoot: this.autoLoot
         };
 
         this.inventory.onSelect(this.handleInventorySelect.bind(this));
@@ -359,6 +363,14 @@ export default class MenuController {
 
     public getCollection(): Collection {
         return this.collection;
+    }
+
+    /**
+     * @returns The menu with the rules of the auto-loot.
+     */
+
+    public getAutoLoot(): AutoLoot {
+        return this.autoLoot;
     }
 
     /**

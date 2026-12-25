@@ -72,7 +72,8 @@ export enum Interfaces {
     Divinity,
     Altar,
     Lamp,
-    Collection
+    Collection,
+    AutoLoot
 }
 
 export enum AbilityType {
@@ -781,6 +782,8 @@ export const Constants = {
     PARTY_INVITE_DURATION: 60_000, // 1 minute until an invite expires
     PARTY_RULES_COOLDOWN: 2000, // 2 seconds between changing the rules
     PARTY_READY_DURATION: 30_000, // 30 seconds to respond to a ready check
+    AUTO_LOOT_DISTANCE: 32, // How far away a monster may be when it is killed
+    AUTO_LOOT_NOTICE: 60_000, // 1 minute between messages about a full inventory
     PARTY_SHARE_DISTANCE: 32, // How close members have to be in order to share a kill
     PARTY_SHARE_ACTIVITY: 120_000, // 2 minutes without combat until a member is inactive
     PARTY_EXPERIENCE_BONUS: [1, 1, 1.15, 1.3, 1.4], // Multiplier for 1, 2, 3, 4 and 5+ members

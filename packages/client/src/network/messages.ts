@@ -30,6 +30,7 @@ import type {
     LampPacketCallback,
     SpellPacketCallback,
     CollectionPacketCallback,
+    AutoLootPacketCallback,
     HandshakePacketCallback,
     HealPacketCallback,
     InterfacePacketCallback,
@@ -103,6 +104,7 @@ export default class Messages {
     private lampCallback?: LampPacketCallback;
     private spellCallback?: SpellPacketCallback;
     private collectionCallback?: CollectionPacketCallback;
+    private autoLootCallback?: AutoLootPacketCallback;
     private pointerCallback?: PointerPacketCallback;
     private pvpCallback?: PVPPacketCallback;
     private poisonCallback?: PoisonPacketCallback;
@@ -171,6 +173,7 @@ export default class Messages {
         this.messages[Packets.Lamp] = () => this.lampCallback;
         this.messages[Packets.Spell] = () => this.spellCallback;
         this.messages[Packets.Collection] = () => this.collectionCallback;
+        this.messages[Packets.AutoLoot] = () => this.autoLootCallback;
         this.messages[Packets.Pointer] = () => this.pointerCallback;
         this.messages[Packets.PVP] = () => this.pvpCallback;
         this.messages[Packets.Poison] = () => this.poisonCallback;
@@ -475,6 +478,10 @@ export default class Messages {
 
     public onCollection(callback: CollectionPacketCallback): void {
         this.collectionCallback = callback;
+    }
+
+    public onAutoLoot(callback: AutoLootPacketCallback): void {
+        this.autoLootCallback = callback;
     }
 
     public onSpell(callback: SpellPacketCallback): void {

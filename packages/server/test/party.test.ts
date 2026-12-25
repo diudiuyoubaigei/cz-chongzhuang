@@ -51,6 +51,7 @@ describe('parties', () => {
                 player.packets.push([packet.opcode, packet.data]),
             world: { getExperiencePerHit: () => 2 },
             collection: { addDrop: (_mob: unknown, key: string) => player.logged.push(key) },
+            autoLoot: { take: (_mob: unknown, drops: { key: string }[]) => drops },
             logged: [] as string[],
             equipment: { getWeapon: () => ({ attackStyle: Modules.AttackStyle.Slash }) },
             skills: {
@@ -451,6 +452,18 @@ describe('parties', () => {
             assert.deepEqual(receivers(RoundRobin, 2), ['second', 'third']);
 
             assert.match(packets(third, Opcodes.Party.Chat).at(-1)!.message!, /Third/);
+        });
+
+        it('go by the auto-loot of whoever they are for', () => {
+            // Everything that the second member gets goes straight into their inventory.
+            Object.assign(second, { autoLoot: { take: () => [] } });
+
+            assert.deepEqual(receivers(RoundRobin, 3), ['leader', 'third']);
+
+            leader.party!.lootMode = FreeForAll;
+            drops = [];
+            mob.drop(second);
+            assert.deepEqual(drops, []);
         });
 
         it('are drawn from the members that take part in the fight', () => {

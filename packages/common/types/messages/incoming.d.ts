@@ -1,4 +1,5 @@
 import type { Modules, Opcodes } from '../../network';
+import type { AutoLootSettings } from '../../util/autoloot';
 
 /**
  * Packet interfaces of data being sent from the client to the server.
@@ -83,6 +84,11 @@ export interface GuildPacket {
     crest?: Modules.BannerCrests;
     message?: string;
     username?: string;
+}
+
+export interface AutoLootPacket {
+    opcode: Opcodes.AutoLoot;
+    settings?: Partial<AutoLootSettings>;
 }
 
 export interface CollectionPacket {

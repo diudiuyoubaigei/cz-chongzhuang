@@ -12,6 +12,17 @@ export interface MobDrop {
     status?: 'started' | 'notstarted'; // Optional parameter for when to drop item given quest/achievement.
 }
 
+/**
+ * An item that a mob drops, after all the dice have been rolled.
+ */
+
+export interface ItemDrop {
+    key: string;
+    count: number;
+    quest?: boolean; // Whether it is something that a quest of the player asks for.
+    odds?: number; // The chance of getting it is 1 in this number.
+}
+
 export interface MobDropTable {
     drops: MobDrop[];
     achievement?: string; // Achievement that has to be finished to unlock the drop table.

@@ -40,6 +40,7 @@ import type {
     LampPacket,
     SpellPacket,
     CollectionPacket,
+    AutoLootPacket,
     CraftingPacket,
     PetPacket,
     LootBagPacket
@@ -128,6 +129,9 @@ export default class Incoming {
                     }
                     case Packets.Guild: {
                         return this.handleGuild(message);
+                    }
+                    case Packets.AutoLoot: {
+                        return this.handleAutoLoot(message as AutoLootPacket);
                     }
                     case Packets.Collection: {
                         return this.handleCollection(message as CollectionPacket);
@@ -992,6 +996,23 @@ export default class Incoming {
 
             case Opcodes.LootBag.TakeAll: {
                 return lootBag.takeAll(this.player);
+            }
+        }
+    }
+
+    /**
+     * Handles the player looking at the rules of the auto-loot or changing them.
+     * @param data Contains the opcode, and all of the settings if there's a change.
+     */
+
+    private handleAutoLoot({ opcode, settings }: AutoLootPacket): void {
+        switch (opcode) {
+            case Opcodes.AutoLoot.List: {
+                return this.player.autoLoot.send();
+            }
+
+            case Opcodes.AutoLoot.Update: {
+                return this.player.autoLoot.load(settings);
             }
         }
     }

@@ -11,6 +11,7 @@ import Statistics from './statistics';
 import Daily from './daily';
 import Divinity from './divinity';
 import Collection from './collection';
+import AutoLoot from './autoloot';
 import Trade from './trade';
 import Incoming from './incoming';
 
@@ -109,6 +110,7 @@ export default class Player extends Character {
     public stamina: Stamina;
     public statistics: Statistics;
     public collection: Collection = new Collection(this);
+    public autoLoot: AutoLoot = new AutoLoot(this);
     public daily: Daily = new Daily(this);
     public divinity: Divinity = new Divinity(this);
     public friends: Friends;
@@ -294,6 +296,7 @@ export default class Player extends Character {
         this.stamina.updateStamina(data.stamina ?? this.stamina.getStamina());
 
         this.friends.load(data.friends, data.blocked);
+        this.autoLoot.load(data.autoLoot);
         this.daily.load(data.daily);
         this.divinity.load(data.divinity);
 

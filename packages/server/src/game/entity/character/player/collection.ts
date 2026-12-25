@@ -86,6 +86,15 @@ export default class Collection {
     }
 
     /**
+     * @param key The key of the item.
+     * @returns Whether the player has ever owned the item.
+     */
+
+    public hasItem(key: string): boolean {
+        return key in this.items;
+    }
+
+    /**
      * Called whenever the player hits a monster.
      * @param mob The monster that got hit.
      * @param damage The amount of damage, nothing if it was a miss.

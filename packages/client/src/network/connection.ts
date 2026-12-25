@@ -161,6 +161,7 @@ export default class Connection {
         this.messages.onTrade(this.handleTrade.bind(this));
         this.messages.onEnchant(this.handleEnchant.bind(this));
         this.messages.onGuild(this.handleGuild.bind(this));
+        this.messages.onAutoLoot((_opcode, info) => this.menu.getAutoLoot().handle(info));
         this.messages.onCollection((opcode, info) =>
             this.menu.getCollection().handle(opcode, info)
         );

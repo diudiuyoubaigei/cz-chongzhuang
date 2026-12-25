@@ -26,14 +26,10 @@ import type {
     MobData,
     MobSkills,
     MobDrop,
-    MobDropTable
+    MobDropTable,
+    ItemDrop
 } from '@kaetram/common/types/mob';
 import type { EntityData, EntityDisplayInfo } from '@kaetram/common/types/entity';
-
-interface ItemDrop {
-    key: string;
-    count: number;
-}
 
 export default class Mob extends Character {
     private data: MobData;
@@ -267,6 +263,11 @@ export default class Mob extends Character {
         let receiver = player.party?.getReceiver(player) || player;
 
         for (let { key, count } of drops) receiver.collection.addDrop(this, key, count);
+
+        // Some of the items may go straight into the inventory.
+        drops = receiver.autoLoot.take(this, drops);
+
+        if (drops.length === 0) return;
 
         if (!player.party) return this.spawnDrops(drops, player.username);
 
@@ -538,7 +539,15 @@ export default class Mob extends Character {
         // If the chance is greater than the drop probability, we adjust the drop
         if (drop.chance > probability) drop.chance = probability;
 
-        return Utils.randomInt(0, probability) < drop.chance ? { key: drop.key, count } : undefined;
+        if (Utils.randomInt(0, probability) >= drop.chance) return undefined;
+
+        // Being picked out of the list is part of the chance.
+        return {
+            key: drop.key,
+            count,
+            quest: drop.status === 'started',
+            odds: (probability * items.length) / drop.chance
+        };
     }
 
     /**

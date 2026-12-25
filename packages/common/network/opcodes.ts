@@ -277,3 +277,8 @@ export enum Collection {
     List,
     Entry
 }
+
+export enum AutoLoot {
+    List,
+    Update
+}

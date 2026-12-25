@@ -3,9 +3,10 @@
         "name": "老鼠",
         "description": "没错，这只老鼠是用老鼠做的。",
         "drops": [
+            { "key": "cheese", "chance": 28000 },
             {
-                "key": "petrat",
-                "chance": 5
+                "key": "ratpet",
+                "chance": 10
             }
         ],
         "dropTables": ["ordinary", "souls1"],
@@ -47,6 +48,7 @@
     "bat": {
         "name": "蝙蝶",
         "description": "既是蝙蝠又是蝴蝶，真是奇怪的生物。",
+        "drops": [{ "key": "cheese", "chance": 10000 }],
         "dropTables": ["ordinary", "souls1"],
         "hitPoints": 65,
         "level": 4,
@@ -247,12 +249,6 @@
             {
                 "key": "bronzesword",
                 "chance": 10000
-            },
-            {
-                "key": "skeletonkingtalisman",
-                "chance": 100000,
-                "quest": "codersglitch",
-                "status": "started"
             }
         ],
         "dropTables": ["ordinary", "arrows", "souls1"],
@@ -2333,6 +2329,7 @@
 
     "mantis": {
         "name": "螳螂",
+        "drops": [{ "key": "heightpotion", "chance": 3000 }],
         "dropTables": ["ordinary", "shards", "unusual", "vegetables", "fruits", "mushrooms", "arrows", "souls3"],
         "hitPoints": 1000,
         "level": 56,
@@ -3275,6 +3272,7 @@
 
     "redmouse": {
         "name": "红鼠",
+        "drops": [{ "key": "cheeseblock", "chance": 5000 }],
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls1"],
         "hitPoints": 160,
         "level": 24,
@@ -3926,6 +3924,7 @@
 
     "whitemouse": {
         "name": "小鼠",
+        "drops": [{ "key": "cheeseblock", "chance": 5000 }],
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls2"],
         "hitPoints": 750,
         "level": 45,
@@ -4120,6 +4119,7 @@
 
     "yellowmouse": {
         "name": "黄鼠",
+        "drops": [{ "key": "cheeseblock", "chance": 5000 }],
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls2"],
         "hitPoints": 750,
         "level": 39,
@@ -4215,6 +4215,7 @@
 
     "brownmouse": {
         "name": "棕鼠",
+        "drops": [{ "key": "cheeseblock", "chance": 5000 }],
         "dropTables": ["ordinary", "shards", "unusual", "arrows", "souls1"],
         "hitPoints": 140,
         "level": 22,
@@ -4382,6 +4383,7 @@
         "name": "骷髅王",
         "description": "就是他，从没断过骨头的硬汉。",
         "drops": [
+            { "key": "skeletonkingtalisman", "chance": 100000, "quest": "codersglitch", "status": "started" },
             {
                 "key": "goldshield",
                 "chance": 2000
@@ -4436,6 +4438,7 @@
         "name": "食人魔领主",
         "description": "离远点，不然它会把我炖成汤！",
         "drops": [
+            { "key": "ogrelordtalisman", "chance": 100000, "quest": "codersglitch2", "status": "started" },
             {
                 "key": "firesword",
                 "chance": 1000
@@ -4499,7 +4502,7 @@
                 "chance": 400
             },
             {
-                "key": "hellkeeperlegs",
+                "key": "hellkeeperlegplates",
                 "chance": 400
             },
             {
@@ -4748,6 +4751,7 @@
         "name": "森林巨龙",
         "description": "克洛斯最爱的宠物！",
         "drops": [
+            { "key": "forestdragontalisman", "chance": 100000, "quest": "codersglitch2", "status": "started" },
             {
                 "key": "dragonscale",
                 "chance": 1500
@@ -4896,6 +4900,7 @@
     "queenant": {
         "name": "蚁后",
         "drops": [
+            { "key": "queenanttalisman", "chance": 100000, "quest": "codersglitch2", "status": "started" },
             {
                 "key": "helmofliberty",
                 "chance": 2000

@@ -70,7 +70,8 @@ export enum Interfaces {
     Welcome,
     Daily,
     Divinity,
-    Altar
+    Altar,
+    Lamp
 }
 
 export enum AbilityType {

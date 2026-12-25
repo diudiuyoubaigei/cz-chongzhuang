@@ -21,6 +21,7 @@ import Daily from '../menu/daily';
 import Mode from '../menu/mode';
 import Divinity from '../menu/divinity';
 import Altar from '../menu/altar';
+import Lamp from '../menu/lamp';
 import Crafting from '../menu/crafting';
 import LootBag from '../menu/lootbag';
 import Welcome from '../menu/welcome';
@@ -56,6 +57,7 @@ export default class MenuController {
     private mode: Mode;
     private divinity: Divinity;
     private altar: Altar;
+    private lamp: Lamp;
     private lootBag: LootBag;
     private welcome: Welcome;
     private quest: Quest;
@@ -87,6 +89,7 @@ export default class MenuController {
         this.mode = new Mode(game);
         this.divinity = new Divinity(game);
         this.altar = new Altar(game);
+        this.lamp = new Lamp(game);
         this.lootBag = new LootBag(this.inventory);
         this.welcome = new Welcome(game);
         this.quest = new Quest(game.player);
@@ -114,7 +117,8 @@ export default class MenuController {
             quest: this.quest,
             daily: this.daily,
             divinity: this.divinity,
-            altar: this.altar
+            altar: this.altar,
+            lamp: this.lamp
         };
 
         this.inventory.onSelect(this.handleInventorySelect.bind(this));
@@ -336,6 +340,14 @@ export default class MenuController {
 
     public getAltar(): Altar {
         return this.altar;
+    }
+
+    /**
+     * @returns The list of skills for experience lamps.
+     */
+
+    public getLamp(): Lamp {
+        return this.lamp;
     }
 
     /**

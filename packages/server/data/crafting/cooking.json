@@ -181,5 +181,18 @@
         "result": {
             "count": 1
         }
+    },
+    "cheeseblock": {
+        "level": 50,
+        "experience": 180,
+        "requirements": [
+            {
+                "key": "cheese",
+                "count": 8
+            }
+        ],
+        "result": {
+            "count": 1
+        }
     }
 }

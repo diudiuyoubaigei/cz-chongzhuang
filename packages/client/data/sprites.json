@@ -29,6 +29,7 @@
     { "id": "player/helmet/wizardhatturquoise", "offsetX": -8 },
     { "id": "player/helmet/wizardhatwhite", "offsetX": -8 },
     { "id": "player/helmet/wizardhatyellow", "offsetX": -8 },
+    { "id": "player/helmet/yellowgnomehat", "offsetX": -8 },
     { "id": "player/helmet/nighthelm", "offsetX": -8 },
     { "id": "player/helmet/wolfhelmet", "offsetX": -8 },
     { "id": "player/helmet/demoniccrystalhood", "offsetX": -8 },
@@ -48,6 +49,10 @@
     { "id": "player/helmet/rubyhelm", "offsetX": -8 },
     { "id": "player/helmet/froghelm", "offsetX": -8 },
     { "id": "player/helmet/bearhelm", "offsetX": -8 },
+    { "id": "player/helmet/mouseearsyellow", "offsetX": -8 },
+    { "id": "player/helmet/mouseearsred", "offsetX": -8 },
+    { "id": "player/helmet/mouseearsgreen", "offsetX": -8 },
+    { "id": "player/helmet/mouseearsblue", "offsetX": -8 },
     { "id": "player/helmet/darkskeletonhelm", "offsetX": -8 },
     { "id": "player/helmet/flameblackhelmet", "offsetX": -8 },
     { "id": "player/helmet/flamebluehelmet", "offsetX": -8 },
@@ -63,6 +68,7 @@
     { "id": "player/helmet/scholarshatyellow", "offsetX": -8 },
     { "id": "player/helmet/skeletonhelm", "offsetX": -8 },
     { "id": "player/helmet/slimehelmet", "offsetX": -8 },
+    { "id": "player/helmet/mummyhelmet", "offsetX": -8 },
     { "id": "player/helmet/slimekinghelmet", "offsetX": -8 },
     { "id": "player/helmet/slimekingrarehelmet", "offsetX": -8 },
     { "id": "player/helmet/slimepurplehelmet", "offsetX": -8 },
@@ -177,6 +183,7 @@
     { "id": "player/weapon/bluemoonstaff", "offsetY": -24 },
     { "id": "player/weapon/bonebonker", "offsetY": -24 },
     { "id": "player/weapon/brutishblade", "offsetY": -24 },
+    { "id": "player/weapon/cheesesword", "offsetY": -24 },
     { "id": "player/weapon/cellobello", "width": 64, "height": 64, "offsetX": -24, "offsetY": -32 },
     { "id": "player/weapon/club", "offsetY": -24 },
     { "id": "player/weapon/demonicstaff", "offsetY": -24 },
@@ -202,6 +209,7 @@
     { "id": "player/weapon/spoon", "offsetY": -24 },
     { "id": "player/weapon/sunrisegreataxe", "offsetY": -24 },
     { "id": "player/weapon/sunshinestaff", "offsetY": -24 },
+    { "id": "player/weapon/cheesestaff", "offsetY": -24 },
     { "id": "player/weapon/swashbuckler", "offsetY": -24 },
     { "id": "player/weapon/swordofliberty", "offsetY": -24 },
     { "id": "player/weapon/sycophant", "offsetY": -24 },
@@ -214,6 +222,7 @@
     { "id": "player/weapon/witchsstaffsunshine", "offsetY": -24 },
     { "id": "player/weapon/zweipiercer", "offsetY": -24 },
     { "id": "player/weapon/aquastaff", "offsetY": -20 },
+    { "id": "player/weapon/staff", "offsetY": -20 },
     { "id": "player/weapon/lightningstaff", "offsetY": -20 },
     { "id": "player/weapon/naturestaff", "offsetY": -20 },
     { "id": "player/weapon/firestaff", "offsetY": -20 },
@@ -240,6 +249,7 @@
     { "id": "player/weapon/boweggplant", "offsetX": -8, "offsetY": -32 },
     { "id": "player/weapon/bowfleshflinger", "offsetX": -8, "offsetY": -32 },
     { "id": "player/weapon/bowiceicemaybe", "offsetX": -8, "offsetY": -32 },
+    { "id": "player/weapon/frostbow", "offsetX": -8, "offsetY": -32 },
     { "id": "player/weapon/bowillmuscal", "offsetX": -8, "offsetY": -32 },
     { "id": "player/weapon/bowkelpysburden", "offsetX": -8, "offsetY": -32 },
     { "id": "player/weapon/bowmagiccool", "offsetX": -8, "offsetY": -32 },
@@ -330,6 +340,7 @@
     { "id": "npcs/secondsonangelnpc", "width": 32, "height": 32 },
     { "id": "npcs/shepherdboy", "width": 32, "height": 32 },
     { "id": "npcs/scientist", "width": 32, "height": 32 },
+    { "id": "npcs/chefgustavo", "width": 32, "height": 32 },
     { "id": "npcs/madscientist", "width": 32, "height": 32 },
     { "id": "npcs/redstoremannpc", "width": 32, "height": 32 },
     { "id": "npcs/purplestoremannpc", "width": 32, "height": 32 },
@@ -344,9 +355,11 @@
     { "id": "npcs/oddeyecat", "width": 32, "height": 32 },
     { "id": "npcs/mojojojonpc", "width": 24, "height": 24, "offsetX": -4, "offsetY": -8 },
     { "id": "npcs/mermaidnpc", "width": 32, "height": 32 },
+    { "id": "npcs/mirela", "width": 32, "height": 32 },
     { "id": "npcs/forestnpc", "width": 32, "height": 32 },
     { "id": "npcs/firstsonangelnpc", "width": 32, "height": 32 },
     { "id": "npcs/fisherman", "width": 32, "height": 32 },
+    { "id": "npcs/captainfinn", "width": 32, "height": 32 },
     { "id": "npcs/fairynpc", "width": 32, "height": 32 },
     { "id": "npcs/fairynpc2", "width": 32, "height": 32 },
     { "id": "npcs/elfnpc", "width": 32, "height": 32 },
@@ -370,11 +383,16 @@
     { "id": "npcs/iceelfnpc", "width": 32, "height": 32 },
     { "id": "npcs/guildnpc", "width": 32, "height": 32 },
     { "id": "npcs/picklenpc", "height": 24, "offsetX": -2, "offsetY": -8 },
+    { "id": "npcs/dyingcoral", "height": 24, "offsetX": -2, "offsetY": -8 },
+    { "id": "npcs/potatopete", "height": 24, "offsetX": -2, "offsetY": -8 },
     { "id": "npcs/santaelfnpc", "width": 32, "height": 32 },
+    { "id": "npcs/garygnome", "width": 32, "height": 32 },
     { "id": "npcs/king", "width": 32, "height": 32 },
+    { "id": "npcs/seaguardian", "width": 32, "height": 32 },
     { "id": "npcs/king2", "width": 32, "height": 32 },
     { "id": "npcs/lavanpc", "width": 32, "height": 32 },
     { "id": "npcs/soldier", "width": 32, "height": 32 },
+    { "id": "npcs/bowmaster", "width": 32, "height": 32 },
     { "id": "npcs/vampire", "width": 24, "height": 24, "offsetX": -4, "offsetY": -8 },
     { "id": "npcs/vendingmachine", "width": 24, "height": 24, "offsetX": -4, "offsetY": -8 },
     { "id": "npcs/villagegirl", "width": 32, "height": 32 },
@@ -396,8 +414,22 @@
     { "id": "npcs/rick", "width": 32, "height": 32 },
     { "id": "npcs/rickgf", "width": 32, "height": 32 },
     { "id": "npcs/sorcerer", "width": 32, "height": 32 },
+    { "id": "npcs/darksorcerer", "width": 32, "height": 32 },
     {
         "id": "npcs/ratnpc",
+        "width": 32,
+        "height": 32,
+        "animations": {
+            "idle_down": {
+                "length": 4,
+                "row": 0
+            }
+        },
+        "offsetX": -8,
+        "offsetY": -10
+    },
+    {
+        "id": "npcs/mrcheese",
         "width": 32,
         "height": 32,
         "animations": {
@@ -450,6 +482,41 @@
     },
     {
         "id": "pets/rat",
+        "width": 48,
+        "height": 48,
+        "animations": {
+            "death": {
+                "length": 4,
+                "row": 0
+            },
+            "walk_right": {
+                "length": 3,
+                "row": 2
+            },
+            "idle_right": {
+                "length": 2,
+                "row": 3
+            },
+            "walk_up": {
+                "length": 4,
+                "row": 5
+            },
+            "idle_up": {
+                "length": 4,
+                "row": 6
+            },
+            "walk_down": {
+                "length": 4,
+                "row": 8
+            },
+            "idle_down": {
+                "length": 4,
+                "row": 9
+            }
+        }
+    },
+    {
+        "id": "pets/cheeserat",
         "width": 48,
         "height": 48,
         "animations": {
@@ -1160,6 +1227,50 @@
     },
     {
         "id": "mobs/cat",
+        "width": 48,
+        "height": 48,
+        "animations": {
+            "atk_right": {
+                "length": 3,
+                "row": 0
+            },
+            "walk_right": {
+                "length": 6,
+                "row": 1
+            },
+            "idle_right": {
+                "length": 4,
+                "row": 2
+            },
+            "atk_up": {
+                "length": 3,
+                "row": 3
+            },
+            "walk_up": {
+                "length": 6,
+                "row": 4
+            },
+            "idle_up": {
+                "length": 4,
+                "row": 5
+            },
+            "atk_down": {
+                "length": 3,
+                "row": 6
+            },
+            "walk_down": {
+                "length": 6,
+                "row": 7
+            },
+            "idle_down": {
+                "length": 4,
+                "row": 8
+            }
+        },
+        "offsetY": -25
+    },
+    {
+        "id": "pets/cat",
         "width": 48,
         "height": 48,
         "animations": {
@@ -6923,12 +7034,18 @@
     { "id": "items/burger" },
     { "id": "items/cake" },
     { "id": "items/candykey" },
+    { "id": "items/catpet" },
     { "id": "items/cayennebowlsmall" },
     { "id": "items/cayennepepper" },
     { "id": "items/cayenneshaker" },
     { "id": "items/cd" },
     { "id": "items/cellobello" },
     { "id": "items/cheese" },
+    { "id": "items/cheeseblock" },
+    { "id": "items/cheesenecklace" },
+    { "id": "items/cheeseratpet" },
+    { "id": "items/cheesestaff" },
+    { "id": "items/cheesesword" },
     { "id": "items/chilli" },
     { "id": "items/chisel" },
     { "id": "items/cilantro" },
@@ -6958,6 +7075,7 @@
     { "id": "items/cobaltspear" },
     { "id": "items/cookedbeef" },
     { "id": "items/cookedchicken" },
+    { "id": "items/cookedeel" },
     { "id": "items/cookedpork" },
     { "id": "items/cookedsausage" },
     { "id": "items/cookedshrimp" },
@@ -7029,7 +7147,9 @@
     { "id": "items/flamecursehelmet" },
     { "id": "items/flamehelmet" },
     { "id": "items/flask" },
+    { "id": "items/forestdragontalisman" },
     { "id": "items/froghelm" },
+    { "id": "items/frostbow" },
     { "id": "items/frostring" },
     { "id": "items/galaxylilies" },
     { "id": "items/ginderpowderbowlsmall" },
@@ -7064,6 +7184,7 @@
     { "id": "items/hammer" },
     { "id": "items/harmoniccrossband" },
     { "id": "items/heavyberylpickaxe" },
+    { "id": "items/heightpotion" },
     { "id": "items/heliphatitlogs" },
     { "id": "items/hellhoundfang" },
     { "id": "items/hellkeeperboots" },
@@ -7120,6 +7241,8 @@
     { "id": "items/lanternarcan" },
     { "id": "items/lapislazuli" },
     { "id": "items/largeemptyvial" },
+    { "id": "items/largelamp" },
+    { "id": "items/largelamp2" },
     { "id": "items/lavaboots" },
     { "id": "items/lavender" },
     { "id": "items/lavenderbowlsmall" },
@@ -7144,6 +7267,9 @@
     { "id": "items/manaberry" },
     { "id": "items/manaflask" },
     { "id": "items/mango" },
+    { "id": "items/mediumlamp" },
+    { "id": "items/mediumlamp2" },
+    { "id": "items/mediumlamp3" },
     { "id": "items/midnightamethystboots" },
     { "id": "items/midnightamethystchestplate" },
     { "id": "items/midnightamethysthelm" },
@@ -7155,7 +7281,12 @@
     { "id": "items/moongreataxe" },
     { "id": "items/moonhelm" },
     { "id": "items/moonrockore" },
+    { "id": "items/mouseearsblue" },
+    { "id": "items/mouseearsgreen" },
+    { "id": "items/mouseearsred" },
+    { "id": "items/mouseearsyellow" },
     { "id": "items/mulberry" },
+    { "id": "items/mummyhelmet" },
     { "id": "items/mushroom1" },
     { "id": "items/mushroom2" },
     { "id": "items/mushroom3" },
@@ -7181,6 +7312,7 @@
     { "id": "items/nisocsword" },
     { "id": "items/null" },
     { "id": "items/oat" },
+    { "id": "items/ogrelordtalisman" },
     { "id": "items/oldmanmask" },
     { "id": "items/oldmanskin" },
     { "id": "items/oldonesblade" },
@@ -7231,11 +7363,13 @@
     { "id": "items/poisonarrow" },
     { "id": "items/potato" },
     { "id": "items/psyche" },
+    { "id": "items/purecoralessence" },
     { "id": "items/puresoul" },
     { "id": "items/pythararrow" },
     { "id": "items/pytharore" },
     { "id": "items/pytharring" },
     { "id": "items/pytharsword" },
+    { "id": "items/queenanttalisman" },
     { "id": "items/quinoa" },
     { "id": "items/raspberry" },
     { "id": "items/ratballoonpet" },
@@ -7326,6 +7460,7 @@
     { "id": "items/silverring" },
     { "id": "items/silverring2" },
     { "id": "items/skeletonhelm" },
+    { "id": "items/skeletonkingtalisman" },
     { "id": "items/skeletonskin" },
     { "id": "items/slimehelmet" },
     { "id": "items/slimekinghelmet" },
@@ -7334,6 +7469,8 @@
     { "id": "items/slimeredhelmet" },
     { "id": "items/slimetealhelmet" },
     { "id": "items/smallemptyvial" },
+    { "id": "items/smalllamp" },
+    { "id": "items/smithingboots" },
     { "id": "items/smithshammer" },
     { "id": "items/snowpotion" },
     { "id": "items/soul" },
@@ -7342,6 +7479,7 @@
     { "id": "items/spiritring" },
     { "id": "items/spoon" },
     { "id": "items/sproutring" },
+    { "id": "items/staff" },
     { "id": "items/steelboots" },
     { "id": "items/stellarcluster" },
     { "id": "items/stew" },
@@ -7411,6 +7549,7 @@
     { "id": "items/woodenbow" },
     { "id": "items/woodenshield" },
     { "id": "items/worm" },
+    { "id": "items/yellowgnomehat" },
     { "id": "items/zephyrsgaleblade" },
     { "id": "items/zoncillogs" },
     { "id": "items/zondullogs" },

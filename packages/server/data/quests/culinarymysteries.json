@@ -1,0 +1,111 @@
+{
+    "name": "料理谜题",
+    "description": "名厨古斯塔沃想还原一道老菜，卡住了。|古斯塔沃大厨的手艺远近闻名，可是一份几百年前的菜谱把他难倒了。你能帮他解开这道料理谜题吗？",
+    "rewards": ["大厨的特制菜", "1 盏中经验灯"],
+    "skillRequirements": {
+        "cooking": 20
+    },
+    "stages": {
+        "0": {
+            "task": "talk",
+            "npc": "chefgustavo",
+            "text": [
+                "啊，我闻得出来，你也是会做菜的人！",
+                "我找到一份几百年前的菜谱，想把它还原出来。",
+                "可是纸被虫蛀了，配料只认得出一半。",
+                "第一样写着“菇”。哪一种？被虫吃了。",
+                "随便带一朵蘑菇来吧，我一种一种试。"
+            ],
+            "completedText": ["蘑菇！什么样的都行。"]
+        },
+        "1": {
+            "task": "talk",
+            "npc": "chefgustavo",
+            "hasItemText": [
+                "好蘑菇！下锅……嗯，对，就是这个底味！",
+                "但还差一样香料，菜谱上只画了一片叶子。",
+                "村东头那位姑娘的奶奶以前是厨娘。",
+                "你去问问她，说不定认得。"
+            ],
+            "completedText": ["去问问村东头那位姑娘，她奶奶当过厨娘。"],
+            "itemRequirements": [
+                {
+                    "key": "mushroom1",
+                    "count": 1,
+                    "anyOf": ["mushroom2", "mushroom3", "mushroom4", "mushroom5", "mushroom6"]
+                }
+            ]
+        },
+        "2": {
+            "task": "talk",
+            "npc": "villagegirl5",
+            "text": [
+                "奶奶的香料？你是说那种硬硬的叶子？",
+                "那是月桂叶，炖菜放一片，香得邻居都来敲门。",
+                "不过奶奶把它们都留给我表姐了。",
+                "她住在西边那栋房子，你去找她吧。"
+            ],
+            "completedText": ["月桂叶在我表姐那儿，西边那栋房子。"]
+        },
+        "3": {
+            "task": "talk",
+            "npc": "villagegirl4",
+            "text": [
+                "月桂叶？有是有，晾在外面呢。",
+                "可是冰冻蝙蝠把晾架占了，我不敢出门。",
+                "你帮我赶走 15 只，我就拿给你。"
+            ],
+            "completedText": ["外面还是好多蝙蝠……"]
+        },
+        "4": {
+            "task": "kill",
+            "mob": ["icebat"],
+            "mobCountRequirement": 15
+        },
+        "5": {
+            "task": "talk",
+            "npc": "villagegirl4",
+            "text": ["终于清静了！我这就去收叶子。", "给你，这片最香。", "替我跟古斯塔沃说，菜做好了给我留一碗！"],
+            "completedText": ["菜做好了吗？记得给我留一碗！"],
+            "itemRewards": [
+                {
+                    "key": "bayleaves",
+                    "count": 1
+                }
+            ]
+        },
+        "6": {
+            "task": "talk",
+            "npc": "chefgustavo",
+            "hasItemText": [
+                "就是它！月桂叶！",
+                "放进去，盖上盖子……再等一会儿……",
+                "完美！几百年没人尝过的味道！",
+                "……尝起来就是番茄炖菜。",
+                "不管了，历史就是历史！这一碗给你，还有这盏灯。"
+            ],
+            "completedText": ["几百年前的人，吃得跟我们也差不多嘛。"],
+            "itemRequirements": [
+                {
+                    "key": "bayleaves",
+                    "count": 1
+                }
+            ],
+            "itemRewards": [
+                {
+                    "key": "stew",
+                    "count": 1
+                },
+                {
+                    "key": "mediumlamp2",
+                    "count": 1
+                }
+            ],
+            "popup": {
+                "title": "任务完成！",
+                "text": "@green@你完成了@crimson@料理谜题@green@！你获得了@crimson@番茄炖菜@green@和 @crimson@1 盏中经验灯@green@。",
+                "colour": "#33cc33"
+            }
+        }
+    }
+}

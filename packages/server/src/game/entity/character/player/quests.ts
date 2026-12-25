@@ -149,50 +149,52 @@ export default class Quests {
      */
 
     public getQuestFromNPC(npc: NPC, includeComplete = false): Quest | undefined {
-        let quest: Quest | undefined;
+        let quests: Quest[] = [];
 
-        this.forEachQuest((q: Quest) => {
-            if (q.isFinished() && !includeComplete) return;
-            if (!q.hasNPC(npc.key)) return;
-            if (!q.hasRequirements(this.player)) return;
+        this.forEachQuest((quest: Quest) => {
+            if (quest.isFinished() && !includeComplete) return;
+            if (!quest.hasNPC(npc.key)) return;
+            if (!quest.hasRequirements(this.player)) return;
 
-            // Return only the first quest found,
-            if (!quest) quest = q;
+            quests.push(quest);
         });
 
-        return quest;
+        if (includeComplete) return quests[0];
+
+        /**
+         * An NPC can be part of several quests. The one that is waiting for the player to talk to them
+         * comes first, followed by the ones that start with them and those that they have already been
+         * a part of. Otherwise the player would be stuck until they have finished a quest that they
+         * may not even know of.
+         */
+        return (
+            quests.find((quest) => quest.isStarted() && quest.isCurrentNPC(npc.key)) ||
+            quests.find((quest) => quest.isCurrentNPC(npc.key)) ||
+            quests.find((quest) => quest.isPreviousNPC(npc.key))
+        );
     }
 
     /**
      * Searches through the quests and sees if the mob passed as a parameter
-     * corresponds to a currently active quest. Returns the quest if that is the
-     * case.
+     * corresponds to the currently active quests.
      * @param mob The mob we are checking in all the quests.
-     * @returns The quest containing the mob we just killed.
+     * @returns The quests that need the mob to be killed, the same mob may count for several.
      */
 
-    public getQuestFromMob(mob: Mob): Quest | undefined {
-        let quest;
+    public getQuestsFromMob(mob: Mob): Quest[] {
+        let quests: Quest[] = [];
 
-        this.forEachQuest((q) => {
+        this.forEachQuest((quest) => {
             // Skip if the quest isn't started or if the quest is finished.
-            if (q.isFinished() || !q.isStarted()) return;
+            if (quest.isFinished() || !quest.isStarted()) return;
 
-            let stage = q.getStageData();
+            let { task, mob: mobs } = quest.getStageData();
 
-            // Skip if the stage is not to kill a mob.
-            if (stage.task !== 'kill') return;
-
-            let stageMobs = stage.mob;
-
-            // Skip if we don't have a mob for the given stage.
-            if (!stageMobs || stageMobs.length === 0) return;
-
-            // Check if the mob matches the mobs and check the array if it's an array for mob key.
-            if (stageMobs.includes(mob.key)) quest = q;
+            // Skip if the stage is not to kill a mob, or if it's about other mobs.
+            if (task === 'kill' && mobs?.includes(mob.key)) quests.push(quest);
         });
 
-        return quest;
+        return quests;
     }
 
     /**

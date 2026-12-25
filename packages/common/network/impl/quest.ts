@@ -9,6 +9,8 @@ import type { PopupData } from '../../types/popup';
 export interface QuestItem {
     key: string;
     count: number;
+    anyOf?: string[]; // Other items that are accepted instead of the one with the key.
+    keep?: boolean; // Whether the player only has to show the item.
 }
 
 export interface SkillReward {

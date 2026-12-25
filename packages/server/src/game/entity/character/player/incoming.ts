@@ -37,6 +37,7 @@ import type {
     DailyPacket,
     ModePacket,
     DivinityPacket,
+    LampPacket,
     CraftingPacket,
     PetPacket,
     LootBagPacket
@@ -125,6 +126,11 @@ export default class Incoming {
                     }
                     case Packets.Guild: {
                         return this.handleGuild(message);
+                    }
+                    case Packets.Lamp: {
+                        let { experience, skill } = message as LampPacket;
+
+                        return this.player.useLamp(experience, skill);
                     }
                     case Packets.Divinity: {
                         return this.handleDivinity(message);

@@ -51,7 +51,7 @@
             ],
             "popup": {
                 "title": "任务完成！",
-                "text": "@green@你获得了@crimson@3000 点锻造经验@green@和@crimson@锻造手套@green@。",
+                "text": "@green@你获得了@crimson@420 点锻造经验@green@和@crimson@铁匠之靴@green@。",
                 "colour": "#33cc33"
             }
         }

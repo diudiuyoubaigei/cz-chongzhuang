@@ -5580,7 +5580,7 @@
     },
     "ringbronzeberyl": {
         "type": "ring",
-        "name": "绿柱石黄金戒指",
+        "name": "绿柱石青铜戒指",
         "price": 1000,
         "skill": "accuracy",
         "level": 20,
@@ -5985,7 +5985,7 @@
     },
     "pendantbronzeberyl": {
         "type": "pendant",
-        "name": "绿柱石黄金项链",
+        "name": "绿柱石青铜项链",
         "price": 1500,
         "skill": "accuracy",
         "level": 20,
@@ -8326,7 +8326,7 @@
         "price": 700,
         "stackable": true,
         "edible": true,
-        "maxStackSize": 10,
+        "maxStackSize": 20,
         "plugin": "healingitem",
         "divinityAmount": 125
     },
@@ -8851,7 +8851,12 @@
         "type": "object",
         "name": "奶酪",
         "description": "一块奶酪，我猜是牛奶变的。",
-        "price": 100
+        "price": 5,
+        "stackable": true,
+        "maxStackSize": 4,
+        "edible": true,
+        "plugin": "healingitem",
+        "healAmount": 5
     },
     "leaf": {
         "type": "object",
@@ -9586,5 +9591,330 @@
         "price": 625,
         "stackable": true,
         "divinity": 2500
+    },
+    "smalllamp": {
+        "type": "object",
+        "name": "小经验灯",
+        "description": "擦一擦就能提升一项技能。经验是所选技能等级的 60 倍。",
+        "interactable": true,
+        "undroppable": true,
+        "plugin": "experiencelamp",
+        "lamp": 60
+    },
+    "mediumlamp": {
+        "type": "object",
+        "name": "中经验灯 v1",
+        "description": "擦一擦就能提升一项技能。经验是所选技能等级的 150 倍。",
+        "interactable": true,
+        "undroppable": true,
+        "plugin": "experiencelamp",
+        "lamp": 150
+    },
+    "mediumlamp2": {
+        "type": "object",
+        "name": "中经验灯 v2",
+        "description": "擦一擦就能提升一项技能。经验是所选技能等级的 175 倍。",
+        "interactable": true,
+        "undroppable": true,
+        "plugin": "experiencelamp",
+        "lamp": 175
+    },
+    "mediumlamp3": {
+        "type": "object",
+        "name": "中经验灯 v3",
+        "description": "擦一擦就能提升一项技能。经验是所选技能等级的 200 倍。",
+        "interactable": true,
+        "undroppable": true,
+        "plugin": "experiencelamp",
+        "lamp": 200
+    },
+    "largelamp": {
+        "type": "object",
+        "name": "大经验灯 v1",
+        "description": "擦一擦就能提升一项技能。经验是所选技能等级的 250 倍。",
+        "interactable": true,
+        "undroppable": true,
+        "plugin": "experiencelamp",
+        "lamp": 250
+    },
+    "largelamp2": {
+        "type": "object",
+        "name": "大经验灯 v2",
+        "description": "擦一擦就能提升一项技能。经验是所选技能等级的 300 倍。",
+        "interactable": true,
+        "undroppable": true,
+        "plugin": "experiencelamp",
+        "lamp": 300
+    },
+    "cheeseblock": {
+        "type": "object",
+        "name": "大奶酪",
+        "description": "整整八块奶酪压成的一大块。奶酪先生只认这个。",
+        "price": 500,
+        "stackable": true
+    },
+    "purecoralessence": {
+        "type": "object",
+        "name": "纯净珊瑚精华",
+        "description": "握在手里，好像能听见海浪声。",
+        "undroppable": true
+    },
+    "bayleaves": {
+        "type": "object",
+        "name": "月桂叶",
+        "description": "炖菜放一片，香得邻居都来敲门。",
+        "undroppable": true
+    },
+    "heightpotion": {
+        "type": "object",
+        "name": "增高药水",
+        "description": "地精加里说喝了能长高。闻起来像是过期了。",
+        "price": 100
+    },
+    "cookedeel": {
+        "type": "object",
+        "name": "烤鳗鱼",
+        "description": "外焦里嫩，芬恩船长的私藏。",
+        "price": 1000,
+        "edible": true,
+        "plugin": "healingitem",
+        "healAmount": 850
+    },
+    "frostbow": {
+        "type": "weaponarcher",
+        "name": "冰霜之弓",
+        "description": "冰在外，火在里。弓术大师的最后一件作品。",
+        "weaponType": "bow",
+        "skill": "archery",
+        "level": 50,
+        "twoHanded": true,
+        "price": 25000,
+        "attackStats": {
+            "crush": 0,
+            "slash": 0,
+            "stab": 0,
+            "archery": 150,
+            "magic": 0
+        },
+        "defenseStats": {
+            "crush": 0,
+            "slash": 0,
+            "stab": 0,
+            "archery": 0,
+            "magic": 0
+        },
+        "bonuses": {
+            "accuracy": 0,
+            "strength": 0,
+            "archery": 28,
+            "magic": 0
+        }
+    },
+    "yellowgnomehat": {
+        "type": "helmet",
+        "name": "黄色地精帽",
+        "description": "戴上能显高。地精加里就是这么干的。",
+        "price": 1000
+    },
+    "mummyhelmet": {
+        "type": "helmet",
+        "name": "土豆头套",
+        "description": "戴上它，你也是土豆家族的一员了。",
+        "price": 1000
+    },
+    "cheesesword": {
+        "type": "weapon",
+        "name": "奶酪剑",
+        "description": "老奶酪，硬得能砍人。",
+        "weaponType": "sword",
+        "skill": "accuracy",
+        "level": 20,
+        "price": 5000,
+        "attackStats": {
+            "crush": 6,
+            "slash": 10,
+            "stab": 7,
+            "archery": 0,
+            "magic": 0
+        },
+        "defenseStats": {
+            "crush": 1,
+            "slash": 1,
+            "stab": 1,
+            "archery": 0,
+            "magic": 0
+        },
+        "bonuses": {
+            "accuracy": 6,
+            "strength": 3,
+            "archery": 0,
+            "magic": 0
+        }
+    },
+    "cheesestaff": {
+        "type": "weaponmagic",
+        "name": "奶酪法杖",
+        "description": "魔法加奶酪，还能出什么错？",
+        "weaponType": "staff",
+        "skill": "magic",
+        "level": 17,
+        "price": 5000,
+        "manaCost": 6,
+        "attackStats": {
+            "crush": 2,
+            "slash": 4,
+            "stab": 4,
+            "archery": 0,
+            "magic": 36
+        },
+        "bonuses": {
+            "accuracy": 9,
+            "strength": 0,
+            "archery": 0,
+            "magic": 26
+        },
+        "attackRange": 9,
+        "projectileName": "greenbolt"
+    },
+    "cheesenecklace": {
+        "type": "pendant",
+        "name": "奶酪项链",
+        "description": "别在饿的时候戴。",
+        "skill": "strength",
+        "level": 20,
+        "price": 5000,
+        "attackStats": {
+            "crush": 2,
+            "slash": 2,
+            "stab": 3,
+            "archery": 1,
+            "magic": 1
+        },
+        "defenseStats": {
+            "crush": 3,
+            "slash": 3,
+            "stab": 3,
+            "archery": 2,
+            "magic": 2
+        },
+        "bonuses": {
+            "accuracy": 3,
+            "strength": 5,
+            "archery": 1,
+            "magic": 1
+        }
+    },
+    "mouseearsblue": {
+        "type": "helmet",
+        "name": "蓝色鼠耳",
+        "description": "戴上它，猫会多看你两眼。",
+        "price": 2500
+    },
+    "mouseearsgreen": {
+        "type": "helmet",
+        "name": "绿色鼠耳",
+        "description": "戴上它，猫会多看你两眼。",
+        "price": 2500
+    },
+    "mouseearsred": {
+        "type": "helmet",
+        "name": "红色鼠耳",
+        "description": "戴上它，猫会多看你两眼。",
+        "price": 2500
+    },
+    "mouseearsyellow": {
+        "type": "helmet",
+        "name": "黄色鼠耳",
+        "description": "戴上它，猫会多看你两眼。",
+        "price": 2500
+    },
+    "cheeseratpet": {
+        "type": "pet",
+        "name": "宠物奶酪鼠",
+        "pet": "cheeserat",
+        "description": "通体金黄，闻起来有点香。",
+        "price": 50000
+    },
+    "staff": {
+        "type": "weaponmagic",
+        "name": "魔法杖",
+        "description": "一根朴素的木杖，术士学徒人手一根。",
+        "weaponType": "staff",
+        "skill": "magic",
+        "level": 1,
+        "price": 500,
+        "manaCost": 2,
+        "attackStats": {
+            "crush": 1,
+            "slash": 1,
+            "stab": 1,
+            "archery": 0,
+            "magic": 8
+        },
+        "bonuses": {
+            "accuracy": 1,
+            "strength": 0,
+            "archery": 0,
+            "magic": 4
+        },
+        "attackRange": 8,
+        "projectileName": "greenbolt"
+    },
+    "smithingboots": {
+        "type": "boots",
+        "name": "铁匠之靴",
+        "description": "火星子溅上去也烧不穿。",
+        "price": 500,
+        "attackStats": {
+            "crush": 1,
+            "slash": 1,
+            "stab": 1,
+            "archery": 0,
+            "magic": -4
+        },
+        "defenseStats": {
+            "crush": 3,
+            "slash": 3,
+            "stab": 3,
+            "archery": 0,
+            "magic": -4
+        },
+        "bonuses": {
+            "accuracy": 0,
+            "strength": 2,
+            "archery": 0,
+            "magic": 0
+        }
+    },
+    "catpet": {
+        "type": "pet",
+        "name": "宠物小猫",
+        "pet": "cat",
+        "description": "国王亲手挑的小猫，据说是全王国最懒的一只。",
+        "price": 1000
+    },
+    "skeletonkingtalisman": {
+        "type": "object",
+        "name": "骷髅王护符",
+        "description": "骷髅王贴身戴着的护符，摸起来冰凉。",
+        "undroppable": true
+    },
+    "ogrelordtalisman": {
+        "type": "object",
+        "name": "食人魔领主护符",
+        "description": "食人魔领主的护符，有一股没洗澡的味道。",
+        "undroppable": true
+    },
+    "queenanttalisman": {
+        "type": "object",
+        "name": "蚁后护符",
+        "description": "蚁后的护符，上面沾着一点蜜。",
+        "undroppable": true
+    },
+    "forestdragontalisman": {
+        "type": "object",
+        "name": "森林巨龙护符",
+        "description": "森林巨龙的护符，里面好像有风声。",
+        "undroppable": true
     }
 }

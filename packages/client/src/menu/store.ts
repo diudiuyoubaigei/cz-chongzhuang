@@ -297,7 +297,7 @@ export default class Store extends Menu {
         // Set the text HTML values for the children elements.
         if (item.count !== -1) count.textContent = `x${item.count.toString()}`;
         name.textContent = item.name;
-        price.textContent = `${item.price.toString()}${this.currency[0]}`;
+        price.textContent = `${item.price}${this.getCurrencyName()}`;
 
         // Update the image of the element.
         image.style.backgroundImage = Util.getImageURL(item.key);
@@ -315,6 +315,24 @@ export default class Store extends Menu {
         listElement.append(slot, name, count, price);
 
         return listElement;
+    }
+
+    /**
+     * @returns What to put behind a price, short enough to fit next to the name of the item.
+     */
+
+    private getCurrencyName(): string {
+        switch (this.currency) {
+            case 'token': {
+                return '币';
+            }
+
+            case 'cheeseblock': {
+                return '奶酪';
+            }
+        }
+
+        return '金';
     }
 
     /**

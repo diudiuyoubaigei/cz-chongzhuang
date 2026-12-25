@@ -261,7 +261,8 @@ export default abstract class Quest {
             return player.notify('misc:NO_SPACE');
 
         // Iterate through the items and remove them from the player's inventory.
-        for (let item of itemRequirements!) player.inventory.removeItem(item.key, item.count);
+        for (let item of itemRequirements!)
+            if (!item.keep) player.inventory.removeItem(this.findItem(player, item)!, item.count);
 
         // If the stage contains item rewards, we give it to the player.
         if (this.hasItemToGive(stageData)) this.givePlayerRewards(player, itemRewards!);
@@ -438,12 +439,24 @@ export default abstract class Quest {
 
         // Iterate and ensure that the player has all the items.
         for (let item of items)
-            if (!player.inventory.hasItem(item.key, item.count)) {
+            if (!this.findItem(player, item)) {
                 hasItems = false;
                 break;
             }
 
         return hasItems;
+    }
+
+    /**
+     * Some of the requirements accept more than one kind of item, we use the first that
+     * the player has enough of.
+     * @param player The player whose inventory we are looking through.
+     * @param item The requirement, with the other items that are accepted.
+     * @returns The key of the item in the inventory, undefined if the player has none of them.
+     */
+
+    private findItem(player: Player, { key, anyOf = [], count }: QuestItem): string | undefined {
+        return [key, ...anyOf].find((key) => player.inventory.hasItem(key, count));
     }
 
     /**
@@ -517,6 +530,33 @@ export default abstract class Quest {
 
         // If the player has all the requirements for the stage.
         if (this.hasAllItems(player, stage.itemRequirements)) return true;
+
+        return false;
+    }
+
+    /**
+     * Whether it's an NPC that the player has to go to next, regardless
+     * of whether they already have everything that the NPC is asking for.
+     * @param key The key of the NPC we are checking.
+     * @returns Whether the NPC is part of the current stage.
+     */
+
+    public isCurrentNPC(key: string): boolean {
+        return this.stageData.npc === key || !!this.getSubStageByNPC(key);
+    }
+
+    /**
+     * Whether the player has already met the NPC in the course of the quest.
+     * @param key The key of the NPC we are checking.
+     * @returns Whether an earlier stage contains the NPC.
+     */
+
+    public isPreviousNPC(key: string): boolean {
+        for (let i = 0; i < this.stage; i++) {
+            let { npc, subStages } = this.stages[i] || {};
+
+            if (npc === key || subStages?.some((subStage) => subStage.npc === key)) return true;
+        }
 
         return false;
     }

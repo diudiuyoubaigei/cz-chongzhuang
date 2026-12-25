@@ -19,6 +19,14 @@ import ricksroll from './ricksroll';
 import codersglitch from './codersglitch';
 import codersglitch2 from './codersglitch2';
 import codersfallacy from './codersfallacy';
+import anvilsapprentice from './anvilsapprentice';
+import cheese from './cheese';
+import fishermansfeast from './fishermansfeast';
+import culinarymysteries from './culinarymysteries';
+import bowmastersrequest from './bowmastersrequest';
+import coralcrisis from './coralcrisis';
+import thenotsogreatpotato from './thenotsogreatpotato';
+import gnomemoreproblems from './gnomemoreproblems';
 
 export default {
     tutorial,
@@ -41,5 +49,13 @@ export default {
     ricksroll,
     codersglitch,
     codersglitch2,
-    codersfallacy
+    codersfallacy,
+    anvilsapprentice,
+    cheese,
+    fishermansfeast,
+    culinarymysteries,
+    bowmastersrequest,
+    coralcrisis,
+    thenotsogreatpotato,
+    gnomemoreproblems
 };

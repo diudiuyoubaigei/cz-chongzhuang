@@ -1,0 +1,111 @@
+{
+    "name": "渔夫的盛宴",
+    "description": "芬恩船长想办一场大宴，要你帮忙凑鱼。|船长芬恩夸下海口，要请全村吃一顿海鲜大餐，可是他的船漏了，网也破了。你能帮他一把吗？",
+    "rewards": ["宴席上的一点好东西", "1250 金币", "2 盏中经验灯"],
+    "stages": {
+        "0": {
+            "task": "talk",
+            "npc": "captainfinn",
+            "text": [
+                "嘿，朋友！你会钓鱼吗？会？太好了！",
+                "我跟大伙儿说今晚请客，海鲜管够。",
+                "然后我的船漏了，网破了，鱼还在海里。",
+                "能先帮我钓 5 条金枪鱼吗？生的就行。"
+            ],
+            "completedText": ["5 条生金枪鱼。这一带水里就有。"]
+        },
+        "1": {
+            "task": "talk",
+            "npc": "captainfinn",
+            "hasItemText": [
+                "好家伙，条条都比我胳膊粗！",
+                "光有鱼不够体面，还得来点稀罕的。",
+                "再帮我捞 5 只水母，做冰沙用。",
+                "别那副表情，真的好喝。"
+            ],
+            "completedText": ["5 只水母。小心，会蜇手。"],
+            "itemRequirements": [
+                {
+                    "key": "rawtuna",
+                    "count": 5
+                }
+            ]
+        },
+        "2": {
+            "task": "talk",
+            "npc": "captainfinn",
+            "hasItemText": [
+                "滑溜溜的，正合适！",
+                "对了……我忘了说，我不会做饭。",
+                "这些材料你拿着，帮我做一份金枪鱼寿司和一杯水母冰沙当样菜。",
+                "剩下的我照着学，总不会太难吧？"
+            ],
+            "completedText": ["一份金枪鱼寿司，一杯水母冰沙，做好了拿给我。"],
+            "itemRequirements": [
+                {
+                    "key": "jellyfish",
+                    "count": 5
+                }
+            ],
+            "itemRewards": [
+                {
+                    "key": "rawtuna",
+                    "count": 1
+                },
+                {
+                    "key": "kelp",
+                    "count": 1
+                },
+                {
+                    "key": "jellyfish",
+                    "count": 2
+                }
+            ]
+        },
+        "3": {
+            "task": "talk",
+            "npc": "captainfinn",
+            "hasItemText": [
+                "让我尝尝……唔！这也太好吃了！",
+                "等等，我是不是把样菜吃完了？",
+                "没事，我记住味道了。应该。",
+                "来，这条烤鳗鱼是我自己留的，给你。",
+                "还有工钱和两盏灯，今晚记得来吃席！"
+            ],
+            "completedText": ["昨晚那顿席，大伙儿到现在还在夸呢！"],
+            "itemRequirements": [
+                {
+                    "key": "tunasushi",
+                    "count": 1
+                },
+                {
+                    "key": "jellyfishsmoothie",
+                    "count": 1
+                }
+            ],
+            "itemRewards": [
+                {
+                    "key": "cookedeel",
+                    "count": 1
+                },
+                {
+                    "key": "gold",
+                    "count": 1250
+                },
+                {
+                    "key": "mediumlamp3",
+                    "count": 1
+                },
+                {
+                    "key": "mediumlamp2",
+                    "count": 1
+                }
+            ],
+            "popup": {
+                "title": "任务完成！",
+                "text": "@green@你完成了@crimson@渔夫的盛宴@green@！你获得了@crimson@烤鳗鱼@green@、@crimson@1250 金币@green@和 @crimson@2 盏中经验灯@green@。",
+                "colour": "#33cc33"
+            }
+        }
+    }
+}

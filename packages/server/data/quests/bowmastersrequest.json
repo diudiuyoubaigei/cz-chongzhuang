@@ -1,0 +1,97 @@
+{
+    "name": "弓术大师的请求",
+    "description": "帮弓术大师凑齐材料，造一把强弓！|弓术大师说，他要造一把注定成为传奇的弓。大概吧。",
+    "rewards": ["一把特别的弓", "50 支冰霜箭", "2 盏中经验灯"],
+    "skillRequirements": {
+        "fletching": 30,
+        "archery": 33
+    },
+    "stages": {
+        "0": {
+            "task": "talk",
+            "npc": "bowmaster",
+            "text": [
+                "站住。你走路的样子，像个射手。",
+                "我做了一辈子弓，还差最后一把。",
+                "它会成为传奇。大概。",
+                "弓身要用阿尔基辛木，又轻又韧。",
+                "给我带 5 根阿尔基辛原木来。"
+            ],
+            "completedText": ["5 根阿尔基辛原木。北边的林子里有。"]
+        },
+        "1": {
+            "task": "talk",
+            "npc": "bowmaster",
+            "hasItemText": [
+                "好木头。听，敲上去是空灵的一声。",
+                "现在我要闭关削弓，谁也不能打扰我。",
+                "可是这一带的野兽最爱挑这种时候来。",
+                "替我挡住 25 只：狼、冰秃鹫、感染卫兵，都算。"
+            ],
+            "completedText": ["别让它们靠近我。弓身一抖，就全毁了。"],
+            "itemRequirements": [
+                {
+                    "key": "alkythnlogs",
+                    "count": 5
+                }
+            ]
+        },
+        "2": {
+            "task": "kill",
+            "mob": ["wolf", "icevulture", "infectedguard"],
+            "mobCountRequirement": 25
+        },
+        "3": {
+            "task": "talk",
+            "npc": "bowmaster",
+            "text": [
+                "安静得能听见雪落，干得好。",
+                "弓身成了，可是它太冷，弦一上就裂。",
+                "得用火来驯它。",
+                "带 20 支火焰箭给我，怪物身上常能找到。"
+            ],
+            "completedText": ["20 支火焰箭，用来驯弓。"]
+        },
+        "4": {
+            "task": "talk",
+            "npc": "bowmaster",
+            "hasItemText": [
+                "一支、两支……退后，要起烟了。",
+                "成了！冰在外，火在里，永远不会裂。",
+                "我给它起名叫冰霜之弓。",
+                "我老了，拉不动它了。它是你的。",
+                "再拿上 50 支冰霜箭，别给它丢人。"
+            ],
+            "completedText": ["传奇不是弓，是拉弓的人。", "……不过弓也确实不错。"],
+            "itemRequirements": [
+                {
+                    "key": "firearrow",
+                    "count": 20
+                }
+            ],
+            "itemRewards": [
+                {
+                    "key": "frostbow",
+                    "count": 1
+                },
+                {
+                    "key": "icearrow",
+                    "count": 50
+                },
+                {
+                    "key": "mediumlamp2",
+                    "count": 1
+                },
+                {
+                    "key": "mediumlamp",
+                    "count": 1
+                }
+            ],
+            "popup": {
+                "title": "任务完成！",
+                "text": "@green@你完成了@crimson@弓术大师的请求@green@！你获得了@crimson@冰霜之弓@green@、@crimson@50 支冰霜箭@green@和 @crimson@2 盏中经验灯@green@。",
+                "colour": "#33cc33"
+            }
+        }
+    }
+}

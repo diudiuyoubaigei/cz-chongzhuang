@@ -78,6 +78,7 @@ export default class Item extends Entity {
 
     public exists = true;
     public undroppable = false;
+    public lamp = 0; // Experience that it gives for every level of a skill.
     public divinity = 0; // Experience for offering it at an altar.
 
     private respawnDelay = Modules.ItemDefaults.RESPAWN_DELAY;
@@ -145,6 +146,7 @@ export default class Item extends Entity {
         this.mining = this.data.mining || this.mining;
         this.fishing = this.data.fishing || this.fishing;
         this.undroppable = this.data.undroppable || this.undroppable;
+        this.lamp = this.data.lamp || this.lamp;
         this.divinity = this.data.divinity || this.divinity;
         this.respawnDelay = this.data.respawnDelay || this.respawnDelay;
         this.attackRange = this.data.attackRange || this.getDefaultAttackRange();

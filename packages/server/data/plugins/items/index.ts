@@ -7,6 +7,7 @@ import firepotion from './firepotion';
 import knife from './knife';
 import chisel from './chisel';
 import effectpotion from './effectpotion';
+import experiencelamp from './experiencelamp';
 
 import type Player from '@kaetram/server/src/game/entity/character/player/player';
 
@@ -23,5 +24,6 @@ export default {
     firepotion,
     knife,
     chisel,
-    effectpotion
+    effectpotion,
+    experiencelamp
 };

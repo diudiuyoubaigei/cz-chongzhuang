@@ -54,3 +54,4 @@ export { default as ResourcePacket } from './resource';
 export { default as DailyPacket } from './daily';
 export { default as ModePacket } from './mode';
 export { default as DivinityPacket } from './divinity';
+export { default as LampPacket } from './lamp';

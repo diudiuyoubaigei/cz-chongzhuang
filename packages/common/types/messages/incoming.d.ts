@@ -85,6 +85,11 @@ export interface GuildPacket {
     username?: string;
 }
 
+export interface LampPacket {
+    experience: number; // Identifies the kind of lamp that is used.
+    skill: Modules.Skills;
+}
+
 export interface DivinityPacket {
     opcode: Opcodes.Divinity;
     key?: string; // The ability to switch on or off.

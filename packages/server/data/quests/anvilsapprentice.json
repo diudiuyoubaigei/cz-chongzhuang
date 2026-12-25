@@ -1,0 +1,105 @@
+{
+    "name": "铁砧学徒",
+    "description": "当地铁匠想找个学徒，把铁砧上的手艺传下去。|泥村的铁匠上了年纪，锤子上的本事可一点没丢。他想找个新人，从挖矿到打铁手把手教一遍！",
+    "rewards": ["2 盏小经验灯"],
+    "questRequirements": ["anvilsechoes"],
+    "stages": {
+        "0": {
+            "task": "talk",
+            "npc": "blacksmith",
+            "text": [
+                "又是你！我的锤子最近可老实了，哪儿也没跑。",
+                "说正经的，我这把老骨头打不了几年铁了。",
+                "我一直想收个徒弟，把手艺传下去。",
+                "你愿意试试吗？管教不管饭。",
+                "先从最基本的来：去挖 12 块铜矿石和 12 块煤炭。",
+                "矿石和煤都凑齐了再来找我。"
+            ],
+            "completedText": ["12 块铜矿石，12 块煤炭，一块都不能少。"]
+        },
+        "1": {
+            "task": "talk",
+            "npc": "blacksmith",
+            "hasItemText": [
+                "不错，挺沉的吧？这就是当铁匠的第一课。",
+                "煤我收下了，给炉子当学费。",
+                "铜矿石你留着，再挖些煤，去熔炉那儿炼成 12 块铜锭。",
+                "偶尔会炼废，多备几块矿石。炼好了拿来给我瞧瞧。"
+            ],
+            "completedText": ["去熔炉把矿石炼成 12 块铜锭，再拿来给我看。"],
+            "itemRequirements": [
+                {
+                    "key": "coal",
+                    "count": 12
+                },
+                {
+                    "key": "copperore",
+                    "count": 12,
+                    "keep": true
+                }
+            ]
+        },
+        "2": {
+            "task": "talk",
+            "npc": "blacksmith",
+            "hasItemText": [
+                "嗯……颜色正，没气泡。你偷偷练过？",
+                "铜锭还你，接下来才是重头戏。",
+                "在铁砧上打一顶铜头盔、一件铜胸甲、一条铜腿甲。",
+                "三件都打好了，先别穿，放背包里拿来给我看。"
+            ],
+            "completedText": ["铜头盔、铜胸甲、铜腿甲，三件都要，放背包里带来。"],
+            "itemRequirements": [
+                {
+                    "key": "copperbar",
+                    "count": 12,
+                    "keep": true
+                }
+            ]
+        },
+        "3": {
+            "task": "talk",
+            "npc": "blacksmith",
+            "hasItemText": [
+                "让我看看……接缝平整，边角也磨过了。",
+                "我年轻那会儿第一套甲，穿上走两步就散架了。",
+                "行，从今天起你出师了！",
+                "这套甲是你自己打的，自己留着穿。",
+                "再送你两盏灯，用了能长本事。"
+            ],
+            "completedText": ["有空常来，铁砧随便用。"],
+            "itemRequirements": [
+                {
+                    "key": "copperhelmet",
+                    "count": 1,
+                    "keep": true
+                },
+                {
+                    "key": "copperchestplate",
+                    "count": 1,
+                    "keep": true
+                },
+                {
+                    "key": "copperlegplates",
+                    "count": 1,
+                    "keep": true
+                }
+            ],
+            "itemRewards": [
+                {
+                    "key": "smalllamp",
+                    "count": 1
+                },
+                {
+                    "key": "smalllamp",
+                    "count": 1
+                }
+            ],
+            "popup": {
+                "title": "任务完成！",
+                "text": "@green@你完成了@crimson@铁砧学徒@green@！你获得了 @crimson@2 盏小经验灯@green@。",
+                "colour": "#33cc33"
+            }
+        }
+    }
+}

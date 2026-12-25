@@ -160,6 +160,7 @@ export default class Connection {
         this.messages.onTrade(this.handleTrade.bind(this));
         this.messages.onEnchant(this.handleEnchant.bind(this));
         this.messages.onGuild(this.handleGuild.bind(this));
+        this.messages.onLamp(({ experience }) => this.menu.getLamp().open(experience));
         this.messages.onDivinity(this.handleDivinity.bind(this));
         this.messages.onMode(this.handleMode.bind(this));
         this.messages.onDaily((_opcode, info) => this.menu.getDaily().handle(info));

@@ -7,6 +7,7 @@ import Tiles from './tiles';
 
 import dailies from '../../../data/dailies.json';
 import altarData from '../../../data/altars.json';
+import characters from '../../../data/characters.json';
 
 import type World from '../world';
 import type Areas from './areas/areas';
@@ -401,5 +402,8 @@ export default class Map {
 
             callback(position, this.entities[index]);
         }
+
+        // Characters of quests that the map doesn't have.
+        for (let [key, position] of Object.entries(characters)) callback(position, key);
     }
 }

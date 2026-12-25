@@ -66,7 +66,8 @@ enum Packets {
     Party,
     Daily,
     Mode,
-    Divinity
+    Divinity,
+    Lamp
 }
 
 export default Packets;

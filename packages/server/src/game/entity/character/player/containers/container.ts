@@ -390,6 +390,16 @@ export default abstract class Container {
     }
 
     /**
+     * Looks for an item by what it can do rather than by its key.
+     * @param condition What the item has to fulfil.
+     * @returns The index of the first slot with such an item, -1 if there is none.
+     */
+
+    public findIndex(condition: (item: Item) => boolean): number {
+        return this.slots.findIndex((slot) => slot.key && condition(this.getItem(slot)));
+    }
+
+    /**
      * Counts the amount of an item the container contains.
      * @param key The key of the item we are counting.
      * @returns The amount of items we found.

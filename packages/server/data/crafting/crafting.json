@@ -262,7 +262,7 @@
         }
     },
 
-    "berylsilverring": {
+    "ringsilverberyl": {
         "level": 10,
         "experience": 110,
         "requirements": [
@@ -281,7 +281,7 @@
         }
     },
 
-    "berylgoldring": {
+    "ringgoldberyl": {
         "level": 20,
         "experience": 145,
         "requirements": [

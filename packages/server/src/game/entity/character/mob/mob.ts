@@ -423,10 +423,18 @@ export default class Mob extends Character {
 
     public getDrops(player: Player): ItemDrop[] {
         let drops: ItemDrop[] = [], // The items that the mob will drop
-            randomItem = this.getRandomItem(this.drops, player);
+            regular = this.drops.filter(({ status }) => status !== 'started'),
+            randomItem = this.getRandomItem(regular, player);
 
         // Add a random item from the mob's personal list of drops.
         if (randomItem) drops.push(randomItem);
+
+        // What a quest asks for doesn't compete with the other items for the only pick.
+        for (let drop of this.drops) {
+            let questItem = regular.includes(drop) ? undefined : this.getRandomItem([drop], player);
+
+            if (questItem) drops.push(questItem);
+        }
 
         // Add items from the mob's drop table.
         drops = [...drops, ...this.getDropTableItems(player)];
@@ -637,7 +645,7 @@ export default class Mob extends Character {
         if (this.miniboss) return Modules.NameColours[SpecialEntityTypes.Miniboss];
 
         if (player) {
-            if (player.quests.getQuestFromMob(this))
+            if (player.quests.getQuestsFromMob(this).length > 0)
                 return Modules.NameColours[SpecialEntityTypes.Quest];
             if (player?.achievements.getAchievementFromEntity(this))
                 return Modules.NameColours[SpecialEntityTypes.Achievement];
@@ -691,7 +699,7 @@ export default class Mob extends Character {
 
         // Check if player is provided and the mob's information against their quests/achievements.
         if (player) {
-            if (player.quests?.getQuestFromMob(this)) return true;
+            if (player.quests?.getQuestsFromMob(this).length > 0) return true;
             if (player.achievements?.getAchievementFromEntity(this)) return true;
         }
 

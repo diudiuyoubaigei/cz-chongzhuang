@@ -1569,6 +1569,30 @@ export default class Player extends Character {
     }
 
     /**
+     * Uses up an experience lamp. The experience depends on the level of the skill
+     * that the player has picked, which makes it worth keeping for a while.
+     * @param experience What the lamp gives per level, which tells us the kind of lamp.
+     * @param type The skill that the player has picked.
+     */
+
+    public useLamp(experience: number, type: Modules.Skills): void {
+        if (!experience || !Modules.SkillsOrder.includes(type)) return;
+
+        let index = this.inventory.findIndex((item) => item.lamp === experience),
+            skill = this.skills.get(type);
+
+        if (index === -1) return;
+
+        // Lamps don't get around the rules of the game mode.
+        if (skill.combat && this.hasMode(Modules.GameModes.Pacifist))
+            return this.notify('和平铁人不能提升战斗技能，换一个技能吧。');
+
+        this.inventory.remove(index, 1);
+
+        skill.addExperience(experience * skill.level);
+    }
+
+    /**
      * Opens the loot bag that the player has stopped on.
      * @param lootBag The loot bag we are attempting to open.
      */

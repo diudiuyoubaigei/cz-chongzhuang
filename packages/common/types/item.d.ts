@@ -70,6 +70,7 @@ export interface ItemData {
     healPercent?: number;
     manaAmount?: number;
     divinityAmount?: number; // Divinity points that the player gets for drinking it.
+    lamp?: number; // Experience that a lamp gives for every level of a skill.
     divinity?: number; // Experience for offering one of them at an altar.
     spriteName?: string;
     bonuses?: Bonuses;

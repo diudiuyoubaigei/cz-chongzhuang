@@ -296,5 +296,52 @@
         ],
         "refresh": 600000,
         "currency": "gold"
+    },
+    "cheesestore": {
+        "items": [
+            {
+                "key": "mouseearsblue",
+                "count": 10,
+                "price": 10
+            },
+            {
+                "key": "mouseearsgreen",
+                "count": 10,
+                "price": 10
+            },
+            {
+                "key": "mouseearsred",
+                "count": 10,
+                "price": 10
+            },
+            {
+                "key": "mouseearsyellow",
+                "count": 10,
+                "price": 10
+            },
+            {
+                "key": "cheesestaff",
+                "count": 10,
+                "price": 25
+            },
+            {
+                "key": "cheesesword",
+                "count": 10,
+                "price": 25
+            },
+            {
+                "key": "cheesenecklace",
+                "count": 10,
+                "price": 25
+            },
+            {
+                "key": "cheeseratpet",
+                "count": 10,
+                "price": 100
+            }
+        ],
+        "refresh": 30000,
+        "restricted": true,
+        "currency": "cheeseblock"
     }
 }

@@ -1,7 +1,8 @@
 @use '../../abstracts/media';
 
 #abilities-divinity,
-#altar {
+#altar,
+#lamp {
     height: 20em;
 
     @media (--portrait) {
@@ -10,7 +11,8 @@
 }
 
 #divinity-info,
-#altar-info {
+#altar-info,
+#lamp-info {
     display: flex;
     flex: 1;
     flex-direction: column;
@@ -32,7 +34,8 @@
 }
 
 #divinity-list,
-#altar-list {
+#altar-list,
+#lamp-list {
     flex: 1.4;
 
     .slice-list-item {

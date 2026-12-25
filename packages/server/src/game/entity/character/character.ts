@@ -222,8 +222,8 @@ export default abstract class Character extends Entity {
      */
 
     public handleColdDamage(): void {
-        // Only players that do not have the snow potion can be affected.
-        if (this.status.has(Modules.Effects.SnowPotion)) return;
+        // Potions and certain armour protect from the cold.
+        if (this.isImmune(Modules.Effects.Freezing)) return;
 
         // Create a hit object for cold damage and serialize it.
         let hit = new Hit(Modules.Hits.Freezing, Modules.Constants.COLD_EFFECT_DAMAGE).serialize();
@@ -247,7 +247,7 @@ export default abstract class Character extends Entity {
 
     public handleBurningDamage(): void {
         // Only players that do not have the fire potion can be affected.
-        if (this.status.has(Modules.Effects.FirePotion)) return;
+        if (this.isImmune(Modules.Effects.Burning)) return;
 
         // Create a hit object for burning damage and serialize it.
         let hit = new Hit(
@@ -1055,6 +1055,8 @@ export default abstract class Character extends Entity {
             }
 
             case Modules.Hits.Terror: {
+                if (this.isImmune(Modules.Effects.Terror)) return;
+
                 return this.status.addWithTimeout(
                     Modules.Effects.Terror,
                     Modules.Constants.TERROR_DURATION
@@ -1062,7 +1064,7 @@ export default abstract class Character extends Entity {
             }
 
             case Modules.Hits.Freezing: {
-                if (this.status.has(Modules.Effects.SnowPotion)) return;
+                if (this.isImmune(Modules.Effects.Freezing)) return;
 
                 return this.status.addWithTimeout(
                     Modules.Effects.Freezing,
@@ -1071,7 +1073,7 @@ export default abstract class Character extends Entity {
             }
 
             case Modules.Hits.Burning: {
-                if (this.status.has(Modules.Effects.FirePotion)) return;
+                if (this.isImmune(Modules.Effects.Burning)) return;
 
                 return this.status.addWithTimeout(
                     Modules.Effects.Burning,
@@ -1079,6 +1081,25 @@ export default abstract class Character extends Entity {
                 );
             }
         }
+    }
+
+    /**
+     * @param effect The effect that we are checking.
+     * @returns Whether the character is protected from the effect.
+     */
+
+    public isImmune(effect: Modules.Effects): boolean {
+        switch (effect) {
+            case Modules.Effects.Freezing: {
+                return this.status.has(Modules.Effects.SnowPotion);
+            }
+
+            case Modules.Effects.Burning: {
+                return this.status.has(Modules.Effects.FirePotion);
+            }
+        }
+
+        return false;
     }
 
     /**

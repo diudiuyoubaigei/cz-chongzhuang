@@ -17,7 +17,7 @@ import type {
 type Tab = 'monsters' | 'items' | 'statistics';
 
 const stages = ['见过', '知属性', '知掉落', '知概率'],
-    defences = { crush: '碾压', slash: '劈砍', stab: '穿刺', archery: '弓箭', magic: '魔法' };
+    defences = { crush: '钝击', slash: '斩击', stab: '刺击', archery: '弓术', magic: '魔法' };
 
 /**
  * The record book of the player: every monster they've come across, every item

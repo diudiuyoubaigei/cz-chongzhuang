@@ -3,6 +3,7 @@ import Menu from './menu';
 import log from '../lib/log';
 import Util from '../utils/util';
 
+import ArmourSets from '@kaetram/common/util/armoursets';
 import { Modules } from '@kaetram/common/network';
 
 import type { Bonuses, Stats } from '@kaetram/common/types/item';
@@ -80,6 +81,7 @@ export default class Equipments extends Menu {
     private attackStats: HTMLElement = document.querySelector('#attack-stats')!;
     private defenseStats: HTMLElement = document.querySelector('#defense-stats')!;
     private bonuses: HTMLElement = document.querySelector('#bonuses')!;
+    private armourSet: HTMLElement = document.querySelector('#armour-set')!;
 
     // Class properties
     private imageOrientation: Modules.Orientation = Modules.Orientation.Down;
@@ -284,6 +286,33 @@ export default class Equipments extends Menu {
 
             bonusElement.textContent = `${bonus} ${bonusStat > 0 ? '+' : ''}${bonusStat}`;
         }
+
+        this.loadSet();
+    }
+
+    /**
+     * Displays the armour set that the player wears, or how many of its pieces are missing.
+     */
+
+    private loadSet(): void {
+        let progress = ArmourSets.getProgress(this.player.getEquipmentKeys());
+
+        this.armourSet.hidden = !progress;
+
+        if (!progress) return;
+
+        let {
+                count,
+                set: { name, pieces, description }
+            } = progress,
+            complete = count === pieces.length;
+
+        this.armourSet.classList.toggle('active', complete);
+
+        this.armourSet.querySelector('.name')!.textContent = complete
+            ? `${name}套装`
+            : `${name}套装 ${count}/${pieces.length}`;
+        this.armourSet.querySelector('.description')!.textContent = description;
     }
 
     /**

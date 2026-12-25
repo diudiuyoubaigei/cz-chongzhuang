@@ -48,6 +48,7 @@ function create(level = 1, contents: { [key: string]: number } = {}) {
 
     Object.assign(player, {
         dead: false,
+        equipment: {},
         inventory: {
             forEachSlot: (callback: (slot: Slot) => void) => {
                 for (let slot of slots) callback(slot);
@@ -85,6 +86,7 @@ function attacker(style: string, type = 'mob', boss = false): Character {
     return {
         boss,
         isMagic: () => style === 'magic',
+        isArcher: () => style === 'archery',
         isRanged: () => style !== 'melee',
         isPlayer: () => type === 'player',
         isMob: () => type === 'mob'

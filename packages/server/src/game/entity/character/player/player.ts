@@ -1849,10 +1849,7 @@ export default class Player extends Character {
         if (this.status.has(Modules.Effects.HotSauce)) speed = Math.floor(speed * 0.8);
 
         // Apply freezing movement speed effect, make the player move 25% slower.
-        if (
-            this.status.has(Modules.Effects.Freezing) &&
-            !this.status.has(Modules.Effects.SnowPotion)
-        )
+        if (this.status.has(Modules.Effects.Freezing) && !this.isImmune(Modules.Effects.Freezing))
             speed = Math.floor(speed * 1.25);
 
         // Halve speed if the player is cheating.
@@ -3054,7 +3051,21 @@ export default class Player extends Character {
     }
 
     public override getProtection(attacker: Character): number {
-        return this.divinity.getProtection(attacker);
+        let { archery = 0, magic = 0 } = this.equipment.set?.protection || {},
+            protection = this.divinity.getProtection(attacker);
+
+        if (attacker.isMagic()) return protection * (1 - magic);
+        if (attacker.isArcher()) return protection * (1 - archery);
+
+        return protection;
+    }
+
+    /**
+     * Besides potions, an armour set can protect from an effect as well.
+     */
+
+    public override isImmune(effect: Modules.Effects): boolean {
+        return super.isImmune(effect) || this.equipment.set?.immunity === effect;
     }
 
     /**

@@ -46,6 +46,15 @@
     }
 }
 
+#armour-set {
+    opacity: 0.6;
+
+    &.active {
+        color: #ffd966;
+        opacity: 1;
+    }
+}
+
 #equipments-player-image-canvas {
     width: 8em;
     height: 4em;

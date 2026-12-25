@@ -93,8 +93,11 @@ export default class {
         for (let status of statusEffect) {
             this.effects = this.effects.filter((effect) => effect !== status);
 
-            // Remove the status effect from the list of durations.
-            if (this.durations[status]) delete this.durations[status];
+            // Stop the timeout too, otherwise it'd remove the effect if the character gets it again.
+            if (this.durations[status]) {
+                clearTimeout(this.durations[status].timeout);
+                delete this.durations[status];
+            }
 
             this.removeCallback?.(status);
         }

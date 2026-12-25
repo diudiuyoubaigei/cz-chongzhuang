@@ -15,10 +15,12 @@ import Item from '../../objects/item';
 
 import Utils from '@kaetram/common/util/utils';
 import log from '@kaetram/common/util/log';
+import ArmourSets from '@kaetram/common/util/armoursets';
 import { Modules } from '@kaetram/common/network';
 
 import type Player from './player';
 import type Equipment from './equipment/equipment';
+import type { ArmourSet } from '@kaetram/common/util/armoursets';
 import type { Bonuses, Stats } from '@kaetram/common/types/item';
 import type { EquipmentData, SerializedEquipment } from '@kaetram/common/network/impl/equipment';
 
@@ -57,6 +59,9 @@ export default class Equipments {
     public totalDefenseStats: Stats = Utils.getEmptyStats();
     public totalBonuses: Bonuses = Utils.getEmptyBonuses();
 
+    // The armour set that the player wears all the pieces of.
+    public set?: ArmourSet;
+
     private loadCallback?: () => void;
     private equipCallback?: (equipment: Equipment) => void;
     private unequipCallback?: (type: Modules.Equipment, count?: number) => void;
@@ -84,6 +89,8 @@ export default class Equipments {
         }
 
         this.loadCallback?.();
+
+        this.set = this.getSet();
 
         this.player.sync();
 
@@ -145,6 +152,8 @@ export default class Equipments {
             equipment.update(item, this.player.getLastAttackStyle(item.weaponType));
         else equipment.update(item);
 
+        this.updateSet();
+
         this.equipCallback?.(equipment);
 
         this.calculateStats();
@@ -173,6 +182,8 @@ export default class Equipments {
             item.count = equipment.count;
             equipment.update(item);
         }
+
+        this.updateSet();
 
         this.unequipCallback?.(type, equipment.count);
 
@@ -239,12 +250,14 @@ export default class Equipments {
             this.totalAttackStats.crush += equipment.attackStats.crush;
             this.totalAttackStats.slash += equipment.attackStats.slash;
             this.totalAttackStats.stab += equipment.attackStats.stab;
+            this.totalAttackStats.archery += equipment.attackStats.archery;
             this.totalAttackStats.magic += equipment.attackStats.magic;
 
             // Defense stats
             this.totalDefenseStats.crush += equipment.defenseStats.crush;
             this.totalDefenseStats.slash += equipment.defenseStats.slash;
             this.totalDefenseStats.stab += equipment.defenseStats.stab;
+            this.totalDefenseStats.archery += equipment.defenseStats.archery;
             this.totalDefenseStats.magic += equipment.defenseStats.magic;
 
             // Bonuses
@@ -253,6 +266,34 @@ export default class Equipments {
             this.totalBonuses.archery += equipment.bonuses.archery;
             this.totalBonuses.magic += equipment.bonuses.magic;
         });
+    }
+
+    /**
+     * Called whenever an item is put on or taken off. The player gets to know if that
+     * completes an armour set or breaks it.
+     */
+
+    private updateSet(): void {
+        let previous = this.set,
+            set = this.getSet();
+
+        if (set === previous) return;
+
+        this.set = set;
+
+        if (previous) this.player.notify(`${previous.name}套装不完整了，套装加成消失。`);
+
+        if (!set) return;
+
+        this.player.notify(`${set.name}套装齐了：${set.description}。`);
+
+        // Whatever the set protects from stops right away, just like with a potion.
+        if (set.immunity !== undefined && this.player.status.hasTimeout(set.immunity))
+            this.player.status.remove(set.immunity);
+    }
+
+    private getSet(): ArmourSet | undefined {
+        return ArmourSets.get(this.equipments.map(({ key }) => key));
     }
 
     /**

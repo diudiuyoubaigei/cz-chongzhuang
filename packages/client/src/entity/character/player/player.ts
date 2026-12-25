@@ -6,6 +6,7 @@ import Equipment from './equipment';
 
 import Character from '../character';
 
+import ArmourSets from '@kaetram/common/util/armoursets';
 import { Modules } from '@kaetram/common/network';
 
 import type Game from '../../../game';
@@ -692,12 +693,27 @@ export default class Player extends Character {
     }
 
     /**
-     * Grabs the light object from the weapon.
-     * @returns The light object of the weapon.
+     * Lanterns are held like a shield, and some armour sets glow by themselves.
+     * @returns The light that the player emits.
      */
 
     public getLight(): Light {
-        return this.getShield().light;
+        let { light } = this.getShield();
+
+        if (light?.outer || light?.inner) return light;
+
+        return ArmourSets.get(this.getEquipmentKeys())?.light || {};
+    }
+
+    /**
+     * @returns The keys of all the items that the player has equipped.
+     */
+
+    public getEquipmentKeys(): string[] {
+        // The keys are the paths of the sprites.
+        return Object.values(this.equipments)
+            .filter((equipment) => equipment.exists())
+            .map(({ key }) => key.split('/').at(-1)!);
     }
 
     /**

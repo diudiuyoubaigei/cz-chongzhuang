@@ -1473,6 +1473,14 @@ export default class Renderer {
             outer = this.lightings[player.instance],
             inner = this.lightings[`${player.instance}inner`];
 
+        // The player has taken off whatever was glowing.
+        if (!player.hasLight()) {
+            delete this.lightings[player.instance];
+            delete this.lightings[`${player.instance}inner`];
+
+            return;
+        }
+
         // No light exists for the player, so we add it.
         if (player.hasLight() && (!outer || !inner)) this.addPlayerLight(player);
 

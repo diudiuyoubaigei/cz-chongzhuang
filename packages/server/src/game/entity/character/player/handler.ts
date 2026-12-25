@@ -209,16 +209,18 @@ export default class Handler {
         // Prevent endless loops of thorn damage.
         if (isThorns) return;
 
-        let thornsLevel = this.player.equipment.getChestplate().getThornsLevel();
+        // Thorns damage is 10% per level of thorns enchantment, an armour set may add to it.
+        let thorns =
+            this.player.equipment.getChestplate().getThornsLevel() * 0.1 +
+            (this.player.equipment.set?.thorns || 0);
 
         // Stop if we do not have thorns on the armour.
-        if (!thornsLevel) return;
+        if (!thorns) return;
 
         // 40% chance to activate thorns.
         if (Utils.randomInt(0, 100) > 40) return;
 
-        // Thorns damage is 10% per level of thorns enchantment.
-        let thornsDamage = Math.floor(damage * thornsLevel * 0.1);
+        let thornsDamage = Math.floor(damage * thorns);
 
         // Send damage packet to the attacker.
         attacker.hit(thornsDamage, this.player);
@@ -261,6 +263,9 @@ export default class Handler {
 
         if (this.player.isArcher()) {
             if (!this.player.hasArrows()) return this.player.notify('misc:NO_ARROWS');
+
+            // Some armour gives a chance to keep the arrow.
+            if (Math.random() < (this.player.equipment.set?.saveArrow || 0)) return;
 
             this.player.equipment.decrementArrows();
         }

@@ -128,7 +128,7 @@ export default class Handler extends CharacterHandler {
             playerX: this.character.gridX,
             playerY: this.character.gridY,
             targetInstance:
-                this.character.target?.instance || this.game.getEntityAt(x, y)?.instance,
+                this.character.target?.instance || this.game.getStoppedOn(x, y)?.instance,
             orientation: this.character.orientation
         });
 

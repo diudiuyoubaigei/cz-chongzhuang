@@ -23,7 +23,7 @@ import Pathfinder from './utils/pathfinder';
 import Utils from './utils/util';
 import { agent, supportsWebGl } from './utils/detect';
 
-import { Packets } from '@kaetram/common/network';
+import { Modules, Packets } from '@kaetram/common/network';
 
 import type App from './app';
 import type Entity from './entity/entity';
@@ -350,6 +350,25 @@ export default class Game {
 
         // Returns entity if there is a key, otherwise just undefined.
         return entities[keys[0]];
+    }
+
+    /**
+     * Finds what a player is stopping on. Items and loot bags come first, otherwise they
+     * cannot be picked up for as long as someone else is standing on the same tile.
+     * @param x The x grid coordinate we are checking.
+     * @param y The y grid coordinate we are checking.
+     * @returns An item or a loot bag, otherwise any other entity (if there is one).
+     */
+
+    public getStoppedOn(x: number, y: number): Entity | undefined {
+        let entities = Object.values(this.entities.grids.renderingGrid[y][x]);
+
+        return (
+            entities.find(
+                ({ type }) =>
+                    type === Modules.EntityType.Item || type === Modules.EntityType.LootBag
+            ) || this.getEntityAt(x, y)
+        );
     }
 
     /**

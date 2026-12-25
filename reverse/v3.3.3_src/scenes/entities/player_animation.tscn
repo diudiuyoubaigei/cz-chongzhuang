@@ -1,0 +1,25 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://dboux7l2qu0vb" path="res://scripts/player/PlayerAnimation.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://bj1uexkkkcgb5" path="res://animations/default_animation.tscn" id="2"]
+[ext_resource type="Texture2D" uid="uid://bgu53kiqe3xeo" path="res://images/sprites/shadow.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://dadg7fbyvkca0" path="res://images/sprites/player/mounts/sleightour_back.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://b4u4frf11mec3" path="res://images/sprites/player/base.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://c66a2nwnnd2b2" path="res://images/sprites/player/eyes/eyes_9_teal.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://jnckjykwqwwh" path="res://images/sprites/player/hair/hair_17_blonde.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://b4rbncri7wpwq" path="res://images/sprites/player/mounts/sleightour_front.png" id="8"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Player Animation", "y_sort_enabled", "override_snap_2d_transforms", "script", "Node2D", "Base Animation", "autoplay", "GFX", "Marker2D", "Decoupler", "position", "Shadow", "z_index", "texture", "offset", "Sprite2D", "Mount Back", "visible", "hframes", "vframes", "Base Sprite", "frame", "region_rect", "Eyes", "Hair", "Legs", "Chest", "Legplates", "Chestplate", "Helmet", "Boots", "Skin", "HelmetSkin", "Cape", "CapeSkin", "Shield", "ShieldSkin", "Weapon", "WeaponSkin", "Cast Origin", "Mask Sprite", "modulate", "self_modulate", "Mount Front"),
+"node_count": 30,
+"node_ids": PackedInt32Array(1547480375, 1585032072, 2114053215, 1968890435, 302564525, 1909724714, 1719778511, 1484998787, 1704879415, 1308242257, 1075751912, 295172427, 881403883, 451501051, 646904275, 419667492, 2107617637, 1035126980, 2062993747, 768120673, 447043409, 785357247, 499848870, 1075134296, 289660556, 559476377, 1308876637, 14664140, 1354982363, 1299089481),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 4, 0, -1, 3, 1, 0, 2, 0, 3, 1, 0, 0, 0, 2147483647, 5, 2, 1, 6, 3, 0, 0, 0, 8, 7, -1, 1, 1, 0, 0, 2, 0, 4, 9, -1, 2, 2, 0, 10, 4, 0, 3, 0, 15, 11, -1, 3, 12, 5, 13, 6, 14, 7, 0, 3, 0, 15, 16, -1, 8, 17, 8, 12, 9, 1, 0, 10, 7, 13, 10, 14, 7, 18, 11, 19, 12, 0, 3, 0, 15, 20, -1, 8, 12, 11, 1, 0, 13, 13, 14, 7, 18, 11, 19, 14, 21, 15, 22, 16, 0, 6, 0, 15, 23, -1, 5, 13, 17, 14, 7, 18, 11, 19, 14, 21, 5, 0, 6, 0, 15, 24, -1, 5, 13, 18, 14, 7, 18, 11, 19, 14, 21, 5, 0, 6, 0, 15, 25, -1, 4, 14, 7, 18, 11, 19, 14, 21, 5, 0, 6, 0, 15, 26, -1, 4, 14, 7, 18, 11, 19, 14, 21, 5, 0, 6, 0, 15, 27, -1, 4, 14, 7, 18, 11, 19, 14, 21, 5, 0, 6, 0, 15, 28, -1, 4, 14, 7, 18, 11, 19, 14, 21, 5, 0, 6, 0, 15, 29, -1, 4, 14, 7, 18, 11, 19, 14, 21, 5, 0, 6, 0, 15, 30, -1, 4, 14, 7, 18, 11, 19, 14, 21, 5, 0, 6, 0, 15, 31, -1, 4, 14, 7, 18, 11, 19, 14, 21, 5, 0, 6, 0, 15, 32, -1, 4, 14, 7, 18, 11, 19, 14, 21, 5, 0, 6, 0, 15, 33, -1, 4, 14, 7, 18, 11, 19, 14, 21, 5, 0, 6, 0, 15, 34, -1, 4, 14, 7, 18, 11, 19, 14, 21, 5, 0, 6, 0, 15, 35, -1, 4, 14, 7, 18, 11, 19, 14, 21, 5, 0, 6, 0, 15, 36, -1, 4, 14, 7, 18, 11, 19, 14, 21, 5, 0, 6, 0, 15, 37, -1, 4, 14, 7, 18, 11, 19, 14, 21, 19, 0, 6, 0, 15, 38, -1, 4, 14, 7, 18, 11, 19, 14, 21, 5, 0, 3, 0, 8, 39, -1, 1, 10, 20, 0, 3, 0, 15, 40, -1, 9, 41, 21, 42, 22, 12, 11, 1, 0, 13, 13, 14, 7, 18, 11, 19, 14, 22, 23, 0, 24, 0, 15, 23, -1, 4, 14, 7, 18, 11, 19, 14, 21, 5, 0, 24, 0, 15, 24, -1, 4, 14, 7, 18, 11, 19, 14, 21, 5, 0, 24, 0, 15, 25, -1, 4, 14, 7, 18, 11, 19, 14, 21, 5, 0, 24, 0, 15, 26, -1, 4, 14, 7, 18, 11, 19, 14, 21, 5, 0, 3, 0, 15, 43, -1, 8, 17, 8, 12, 24, 1, 0, 10, 7, 13, 25, 14, 7, 18, 11, 19, 12, 0),
+"variants": [true, ExtResource("1"), ExtResource("2"), &"idle_down", Vector2(0, 8), 1, ExtResource("3"), Vector2(0, -8), false, 2, ExtResource("4"), 4, 6, ExtResource("5"), 12, 24, Rect2(1, 1, 48, 48), ExtResource("6"), ExtResource("7"), 5, Vector2(0, -4), Color(1, 1, 1, 0.117647), Color(1, 1, 1, 0.35), Rect2(1, 1, 32, 32), 3, ExtResource("8")],
+"version": 3
+}

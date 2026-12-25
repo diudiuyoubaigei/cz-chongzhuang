@@ -1,0 +1,30 @@
+{
+    "description": "A whisper from world 1 delivered on world 2.",
+    "reader": "ChatHandler.read",
+    "captured": "2026-11-29T00:21:42Z",
+    "hex": "100100155b46726f6d20537472657373626f746862316e355d002430313966393236312d323162662d373233662d383938302d323361636631353232313732000e537472657373626f746862316e35001469636f6e732d776869737065722d373032343730000723363665636666040005737461666601000f76616c656e74696e65735f3230323600000a6275675f68756e74657201001377696c645f66697368696e675f77656967687400",
+    "expected": {
+        "chat_type": 1,
+        "message": "icons-whisper-702470",
+        "source_prefix": "[From ",
+        "display_name_lower": "stressbothb1n5",
+        "name_icons": [
+            {
+                "family": "staff",
+                "tier": 1
+            },
+            {
+                "family": "valentines_2026",
+                "tier": 0
+            },
+            {
+                "family": "bug_hunter",
+                "tier": 1
+            },
+            {
+                "family": "wild_fishing_weight",
+                "tier": 0
+            }
+        ]
+    }
+}

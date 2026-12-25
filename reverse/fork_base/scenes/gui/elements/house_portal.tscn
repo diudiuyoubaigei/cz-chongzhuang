@@ -1,0 +1,49 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dmenubasescn1" path="res://scenes/gui/abstracts/menu.tscn" id="1"]
+[ext_resource type="Script" uid="uid://csne0hiqwjxfg" path="res://scripts/gui/HousePortal.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://w40t0jdrh8ss" path="res://images/interface/slices/dialog_normal.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://0y3rhof0k7kt" path="res://scenes/gui/abstracts/header.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://buxmgh3dut5ei" path="res://resources/header_label.tscn" id="5"]
+[ext_resource type="Texture2D" uid="uid://bss4jqbojx6ic" path="res://images/interface/pets/rename_button.png" id="6"]
+[ext_resource type="PackedScene" uid="uid://dksqdpprx67bk" path="res://resources/buttons/close_button.tscn" id="7"]
+[ext_resource type="StyleBox" uid="uid://bplatedark44" path="res://styles/frames/group_body.tres" id="8"]
+[ext_resource type="StyleBox" uid="uid://oh8xulusgqlm" path="res://styles/simple_buttons/button.tres" id="9"]
+[ext_resource type="StyleBox" uid="uid://cll5d5bmljved" path="res://styles/simple_buttons/button_pressed.tres" id="10"]
+[ext_resource type="StyleBox" uid="uid://h4af57g68edc" path="res://styles/simple_buttons/button_hover.tres" id="11"]
+[ext_resource type="StyleBox" uid="uid://dmsm816luageq" path="res://styles/simple_buttons/button_disabled.tres" id="12"]
+[ext_resource type="StyleBox" uid="uid://cplate8x5grp" path="res://styles/frames/group_header.tres" id="13"]
+[ext_resource type="PackedScene" uid="uid://dbvd6wqdut4bu" path="res://scenes/gui/popups/housing/portal_rename_popup.tscn" id="14"]
+[ext_resource type="PackedScene" uid="uid://dnq5w7xmenpop" path="res://resources/menu_notification.tscn" id="15"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rename_normal"]
+atlas = ExtResource("6")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rename_pressed"]
+atlas = ExtResource("6")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rename_hover"]
+atlas = ExtResource("6")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rename_disabled"]
+atlas = ExtResource("6")
+region = Rect2(48, 0, 16, 16)
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 1,
+"conns": PackedInt32Array(7, 0, 89, 88, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("House Portal", "z_index", "anchors_preset", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "mouse_filter", "script", "blocks_movement", "blocks_healing", "blocks_zooming", "blocks_hotbar", "focus_entry", "Frame", "layout_mode", "anchor_left", "anchor_top", "offset_left", "offset_top", "offset_right", "offset_bottom", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "axis_stretch_horizontal", "axis_stretch_vertical", "NinePatchRect", "Container", "theme_override_constants/separation", "VBoxContainer", "Header", "Elements", "size_flags_vertical", "HBoxContainer", "Title", "auto_translate_mode", "Rename", "custom_minimum_size", "focus_mode", "texture_normal", "texture_pressed", "texture_hover", "texture_disabled", "texture_focused", "ignore_texture_size", "stretch_mode", "TextureButton", "Close Button", "size_flags_horizontal", "Content", "Leads", "theme_override_styles/panel", "PanelContainer", "Row", "Caption", "theme_type_variation", "text", "vertical_alignment", "autowrap_mode", "Label", "Destination", "Travel", "theme_override_styles/normal", "theme_override_styles/pressed", "theme_override_styles/hover", "theme_override_styles/disabled", "theme_override_styles/focus", "Button", "Choices Header", "horizontal_alignment", "Choices", "Scroll", "follow_focus", "horizontal_scroll_mode", "ScrollContainer", "Grid", "theme_override_constants/h_separation", "theme_override_constants/v_separation", "columns", "GridContainer", "Empty", "visible", "theme_override_colors/font_color", "Rename Popup", "Notification", "close", "pressed"),
+"node_count": 22,
+"node_ids": PackedInt32Array(1667592013, 343864301, 1306693058, 991507002, 195514206, 1542430612, 1696358368, 1389398879, 1533936303, 1790394651, 2133347190, 502614874, 14686403, 360317998, 1372243256, 1925749002, 22376623, 78742905, 922900031, 2083855062, 1217606273, 85907165),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 13, 1, 1, 2, 2, 3, 3, 4, 3, 5, 4, 6, 4, 7, 4, 8, 5, 9, 6, 10, 6, 11, 6, 12, 6, 13, 7, 0, 0, 0, 29, 262158, -1, 20, 15, 1, 2, 8, 16, 9, 17, 9, 3, 9, 4, 9, 18, 10, 19, 11, 20, 12, 21, 13, 5, 4, 6, 4, 7, 14, 22, 15, 23, 8, 24, 8, 25, 8, 26, 8, 27, 1, 28, 1, 0, 1, 0, 32, 262174, -1, 11, 15, 1, 2, 2, 3, 3, 4, 3, 18, 16, 19, 16, 20, 17, 21, 17, 5, 4, 6, 4, 31, 1, 0, 2, 0, 2147483647, 262177, 18, 1, 15, 4, 0, 3, 0, 36, 262178, -1, 2, 15, 4, 35, 19, 0, 4, 0, 2147483647, 262181, 20, 2, 38, 4, 15, 4, 0, 4, 0, 49, 524327, -1, 10, 40, 21, 15, 4, 41, 14, 42, 22, 43, 23, 44, 24, 45, 25, 46, 24, 47, 6, 48, 26, 0, 4, 0, 2147483647, 786482, 27, 2, 15, 4, 51, 28, 0, 2, 0, 32, 524340, -1, 5, 15, 4, 51, 29, 35, 29, 7, 4, 31, 1, 0, 8, 0, 55, 262197, -1, 3, 15, 4, 7, 4, 54, 30, 0, 9, 0, 36, 262200, -1, 4, 40, 31, 15, 4, 7, 4, 31, 19, 0, 10, 0, 62, 262201, -1, 6, 40, 32, 15, 4, 58, 33, 59, 34, 60, 1, 61, 4, 0, 10, 0, 62, 524351, -1, 7, 38, 4, 40, 35, 15, 4, 51, 29, 58, 33, 60, 1, 61, 4, 0, 10, 0, 70, 786496, -1, 10, 40, 36, 15, 4, 35, 19, 58, 37, 65, 38, 66, 39, 67, 40, 68, 41, 69, 39, 59, 42, 0, 8, 0, 55, 524359, -1, 3, 15, 4, 7, 4, 54, 43, 0, 14, 0, 62, 262201, -1, 5, 15, 4, 58, 44, 59, 45, 72, 1, 61, 4, 0, 8, 0, 55, 786505, -1, 4, 15, 4, 35, 29, 7, 4, 54, 30, 0, 16, 0, 77, 262218, -1, 4, 15, 4, 35, 29, 75, 6, 76, 14, 0, 17, 0, 82, 262222, -1, 6, 15, 4, 51, 29, 35, 29, 79, 4, 80, 4, 81, 4, 0, 16, 0, 62, 524371, -1, 8, 84, 46, 15, 4, 58, 47, 85, 48, 59, 49, 72, 1, 60, 1, 61, 4, 0, 0, 0, 2147483647, 524374, 50, 1, 15, 1, 0, 0, 0, 2147483647, 786519, 51, 1, 15, 1, 0),
+"variants": [ExtResource("1"), 1, 15, 1.0, 2, ExtResource("2"), true, NodePath("Frame/Container/Content/Leads/Row/Travel"), 8, 0.5, -161.0, -128.0, 161.0, 128.0, 0, ExtResource("3"), 6.0, -6.0, ExtResource("4"), 4, ExtResource("5"), Vector2(16, 16), SubResource("AtlasTexture_rename_normal"), SubResource("AtlasTexture_rename_pressed"), SubResource("AtlasTexture_rename_hover"), SubResource("AtlasTexture_rename_disabled"), 5, ExtResource("7"), 10, 3, ExtResource("8"), Vector2(0, 24), Vector2(96, 0), &"Heading", "PORTAL_LEADS_TO", Vector2(64, 0), Vector2(80, 24), &"Body", ExtResource("9"), ExtResource("10"), ExtResource("11"), ExtResource("12"), "PORTAL_TRAVEL", ExtResource("13"), &"Caption", "PORTAL_LEAD_ELSEWHERE", false, &"Fine", Color(0.8, 0.8, 0.8, 1), "PORTAL_NOWHERE_ELSE", ExtResource("14"), ExtResource("15")],
+"version": 3
+}

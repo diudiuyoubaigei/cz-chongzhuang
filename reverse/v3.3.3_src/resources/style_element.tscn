@@ -1,0 +1,23 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Texture2D" uid="uid://bdx4ip8p66e7c" path="res://resources/styles/style_frame.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://f3dk4bfgyxxw" path="res://resources/styles/style_frame_pressed.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://btbjcgwfa0qif" path="res://resources/styles/style_frame_hover.tres" id="3"]
+[ext_resource type="Script" uid="uid://c6cfqntd35jrh" path="res://scripts/gui/abstracts/StyleElement.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://toj0vir6aph8" path="res://resources/styles/focused.tres" id="5"]
+[ext_resource type="Script" uid="uid://bukrtoh7bbq4o" path="res://scripts/gui/abstracts/Tooltip.gd" id="6"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("StyleElement", "anchor_right", "anchor_bottom", "offset_right", "offset_bottom", "texture_normal", "texture_pressed", "texture_hover", "texture_disabled", "script", "TextureButton", "Icon", "layout_mode", "offset_left", "offset_top", "texture", "stretch_mode", "TextureRect", "Tooltip", "anchors_preset", "grow_horizontal", "grow_vertical", "mouse_filter", "Control"),
+"node_count": 3,
+"node_ids": PackedInt32Array(168565294, 960224753, 190224245),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 10, 0, -1, 9, 1, 0, 2, 1, 3, 2, 4, 3, 5, 4, 6, 5, 7, 6, 8, 5, 9, 7, 0, 0, 0, 17, 11, -1, 7, 12, 8, 13, 9, 14, 10, 3, 11, 4, 12, 15, 13, 16, 14, 0, 0, 0, 23, 18, -1, 8, 12, 8, 19, 15, 1, 16, 2, 16, 20, 17, 21, 17, 22, 8, 9, 18, 0),
+"variants": [0.024, 0.048, -0.0400009, 0.279999, ExtResource("1"), ExtResource("2"), ExtResource("3"), ExtResource("4"), 1, 3.0, 9.0, 20.0, 26.0, ExtResource("5"), 3, 15, 1.0, 2, ExtResource("6")],
+"version": 3
+}

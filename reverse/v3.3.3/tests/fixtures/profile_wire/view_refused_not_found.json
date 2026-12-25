@@ -1,0 +1,9 @@
+{
+    "description": "A request for a name nobody holds.",
+    "reader": "ProfileHandler.read",
+    "captured": "2026-11-29T00:21:47Z",
+    "hex": "500001",
+    "expected": {
+        "reason": 1
+    }
+}

@@ -1,0 +1,17 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" uid="uid://jv02386vb8kr" path="res://shaders/banner_tint.gdshader" id="1"]
+
+[resource]
+resource_local_to_scene = true
+shader = ExtResource("1")
+shader_parameter/tint_colour = Color(0.658824, 0.709804, 0.698039, 1)
+shader_parameter/anchor_colour = Color(0.658824, 0.709804, 0.698039, 1)
+shader_parameter/min_value = 0.12
+shader_parameter/max_value = 0.96
+shader_parameter/protect_below = 0.2
+shader_parameter/protect_softness = 0.05
+shader_parameter/grey_reference = 0.0
+shader_parameter/run_down = false
+shader_parameter/run_colour = Color(0.6588, 0.7098, 0.698, 1)
+shader_parameter/run_rows = Vector2(0, 1)

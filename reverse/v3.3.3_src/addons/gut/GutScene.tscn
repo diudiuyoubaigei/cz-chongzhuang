@@ -1,0 +1,20 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://bw7tukh738kw1" path="res://addons/gut/GutScene.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://duxblir3vu8x7" path="res://addons/gut/gui/NormalGui.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://cnqqdfsn80ise" path="res://addons/gut/gui/MinGui.tscn" id="3"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("GutScene", "script", "Node2D", "Normal", "Compact", "offset_left", "offset_top", "offset_right", "offset_bottom"),
+"node_count": 3,
+"node_ids": PackedInt32Array(205284117, 329308530, 1443047104),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2, 0, -1, 1, 1, 0, 0, 0, 0, 2147483647, 3, 1, 0, 0, 0, 0, 2147483647, 4, 2, 4, 5, 3, 6, 4, 7, 5, 8, 6, 0),
+"variants": [ExtResource("1"), ExtResource("2"), ExtResource("3"), 5.0, 273.0, 265.0, 403.0],
+"version": 3
+}

@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" uid="uid://drj47y0m41114" path="res://shaders/outline.gdshader" id="1"]
+
+[resource]
+resource_local_to_scene = true
+shader = ExtResource("1")
+shader_parameter/line_color = Color(1, 1, 0.227451, 1)
+shader_parameter/line_thickness = 1.0
+shader_parameter/outline_enabled = true
+shader_parameter/suppress_upper_y = 1.0
+shader_parameter/suppress_lower_y = 0.0
+shader_parameter/alpha_threshold = 0.75294

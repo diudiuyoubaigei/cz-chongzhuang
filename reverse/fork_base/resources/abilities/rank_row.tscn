@@ -1,0 +1,25 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Texture2D" uid="uid://cpwxegfk584uq" path="res://images/interface/slices/popup.png" id="1"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_nkgbb"]
+texture = ExtResource("1")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Rank Row", "offset_right", "offset_bottom", "mouse_filter", "theme_override_styles/panel", "PanelContainer", "Content", "layout_mode", "theme_override_constants/separation", "HBoxContainer", "Rank Label", "custom_minimum_size", "theme_type_variation", "text", "horizontal_alignment", "Label", "Scaling Label", "size_flags_horizontal", "autowrap_mode"),
+"node_count": 4,
+"node_ids": PackedInt32Array(1182555880, 61307241, 1801781786, 1316369897),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 5, 0, -1, 4, 1, 0, 2, 1, 3, 2, 4, 3, 0, 0, 0, 9, 6, -1, 2, 7, 4, 8, 5, 0, 1, 0, 15, 10, -1, 5, 11, 6, 7, 4, 12, 7, 13, 8, 14, 2, 0, 1, 0, 15, 16, -1, 4, 7, 4, 17, 9, 12, 7, 18, 4, 0),
+"variants": [45.0, 15.0, 1, SubResource("StyleBoxTexture_nkgbb"), 2, 8, Vector2(28, 0), &"Row", "R?", 3],
+"version": 3
+}

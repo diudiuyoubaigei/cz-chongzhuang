@@ -1,0 +1,23 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dpopupbase001" path="res://scenes/gui/abstracts/popup.tscn" id="1"]
+[ext_resource type="Script" uid="uid://108h310orefq" path="res://scripts/gui/abstracts/LookPickerPopup.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://bprofminicard" path="res://resources/profile/profile_mini_card.tscn" id="3"]
+[ext_resource type="StyleBox" uid="uid://cplate6x4txt" path="res://styles/frames/text_plate.tres" id="4"]
+[ext_resource type="PackedScene" uid="uid://bpopupbtns01" path="res://resources/popups/popup_buttons.tscn" id="5"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [PackedInt32Array(1527638007), PackedInt32Array(1514527979)],
+"names": PackedStringArray("Frame Picker Popup", "script", "field", "Frame", "offset_left", "offset_top", "offset_right", "offset_bottom", "Container", "Header", "Elements", "Title", "text", "Close Button", "Content", "Body", "Columns", "layout_mode", "size_flags_vertical", "mouse_filter", "theme_override_constants/separation", "HBoxContainer", "Scroll", "custom_minimum_size", "follow_focus", "horizontal_scroll_mode", "scroll_deadzone", "ScrollContainer", "List", "size_flags_horizontal", "VBoxContainer", "Preview", "Mini Card", "Detail", "theme_override_styles/panel", "PanelContainer", "Lines", "Name", "auto_translate_mode", "theme_type_variation", "autowrap_mode", "Label", "Status", "Tint", "modulate", "Buttons", "accept_text"),
+"node_count": 14,
+"node_ids": PackedInt32Array(560009968, 258726491, 1415421657, 2060215959, 2049270174, 1095266326, 118509066, 659481354, 1706153612, 1160700626, 755287664, 1848693305, 1548692674, 508930953),
+"node_paths": [NodePath("Frame/Container/Header/Elements"), NodePath("Frame/Container/Content/Body")],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 2, 1, 1, 2, 2, 0, 0, 0, 2147483647, 262147, -1, 4, 4, 3, 5, 4, 6, 5, 7, 6, 0, 1073741824, 0, 2147483647, 262155, -1, 1, 12, 7, 0, 1073741825, 0, 21, 262160, -1, 4, 17, 8, 18, 9, 19, 8, 20, 10, 0, 3, 0, 27, 262166, -1, 6, 23, 11, 17, 8, 18, 9, 24, 12, 25, 13, 26, 14, 0, 4, 0, 30, 262172, -1, 5, 17, 8, 29, 9, 18, 9, 19, 8, 20, 8, 0, 3, 0, 30, 524319, -1, 4, 17, 8, 29, 9, 19, 8, 20, 8, 0, 6, 0, 2147483647, 262176, 15, 1, 17, 8, 0, 6, 0, 35, 524321, -1, 4, 17, 8, 18, 9, 19, 8, 34, 16, 0, 8, 0, 30, 262180, -1, 4, 17, 8, 18, 10, 19, 8, 20, 8, 0, 9, 0, 41, 262181, -1, 4, 38, 8, 17, 8, 39, 17, 40, 8, 0, 9, 0, 41, 524330, -1, 4, 38, 8, 17, 8, 39, 18, 40, 8, 0, 9, 0, 41, 786475, -1, 5, 38, 8, 44, 19, 17, 8, 39, 18, 40, 8, 0, 1073741825, 0, 2147483647, 524333, 20, 2, 17, 8, 46, 21, 0),
+"variants": [ExtResource("1"), ExtResource("2"), "frame", -210.0, -138.0, 210.0, 138.0, "PROFILE_FRAME", 2, 3, 4, Vector2(198, 0), true, 0, 10, ExtResource("3"), ExtResource("4"), &"Row", &"Fine", Color(0.8, 0.8, 0.8, 1), ExtResource("5"), "PROFILE_SAVE"],
+"version": 3
+}

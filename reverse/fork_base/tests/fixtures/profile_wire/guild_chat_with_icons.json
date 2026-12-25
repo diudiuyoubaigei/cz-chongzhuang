@@ -1,0 +1,28 @@
+{
+    "description": "A guild chat line, icons after the channel.",
+    "reader": "GuildHandler.read",
+    "captured": "2026-11-29T00:21:49Z",
+    "hex": "3b0b000100135b57315d20537472657373626f746862316e35001269636f6e732d6775696c642d3730393538330005677265656e00040005737461666601000f76616c656e74696e65735f3230323600000a6275675f68756e74657201001377696c645f66697368696e675f77656967687400",
+    "expected": {
+        "message": "icons-guild-709583",
+        "channel": 0,
+        "name_icons": [
+            {
+                "family": "staff",
+                "tier": 1
+            },
+            {
+                "family": "valentines_2026",
+                "tier": 0
+            },
+            {
+                "family": "bug_hunter",
+                "tier": 1
+            },
+            {
+                "family": "wild_fishing_weight",
+                "tier": 0
+            }
+        ]
+    }
+}

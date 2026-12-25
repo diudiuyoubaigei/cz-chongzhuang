@@ -1,0 +1,1 @@
+{"icon":"interface/lessons/lesson_equip.png","from_state":true,"steps":[{"target":"inventory","caption":"lessons:EQUIP","until":"interface:inventory"},{"target":"inventory:weapon","then":"inventory:equip","caption":"lessons:EQUIP","until":"item:worn"}]}

@@ -1,0 +1,25 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dmenubasescn1" path="res://scenes/gui/abstracts/menu.tscn" id="1"]
+[ext_resource type="Script" uid="uid://6lwxnetp05c" path="res://scripts/gui/PetPack.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://b3xpbf1mxr2d1" path="res://images/interface/slices/dialog_transparent.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://0y3rhof0k7kt" path="res://scenes/gui/abstracts/header.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://buxmgh3dut5ei" path="res://resources/header_label.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://dksqdpprx67bk" path="res://resources/buttons/close_button.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://dnq5w7xmenpop" path="res://resources/menu_notification.tscn" id="7"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 1,
+"conns": PackedInt32Array(6, 0, 54, 53, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Pet Pack", "z_index", "anchors_preset", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "mouse_filter", "script", "darken_background", "Frame", "layout_mode", "offset_right", "offset_bottom", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "NinePatchRect", "Container", "offset_left", "offset_top", "theme_override_constants/separation", "VBoxContainer", "Header", "Elements", "size_flags_vertical", "HBoxContainer", "Title", "auto_translate_mode", "size_flags_horizontal", "Close Button", "Scroll", "follow_focus", "horizontal_scroll_mode", "vertical_scroll_mode", "scroll_deadzone", "ScrollContainer", "Grid", "theme_override_constants/h_separation", "theme_override_constants/v_separation", "columns", "GridContainer", "Footer", "Counter", "custom_minimum_size", "text", "Deposit All", "focus_mode", "theme_override_constants/outline_size", "Button", "Notification", "close", "pressed"),
+"node_count": 13,
+"node_ids": PackedInt32Array(79806166, 1131852522, 777629237, 1250219180, 348341828, 285665844, 684535861, 1250989077, 1595513928, 1587690870, 689317611, 790520722, 1477969636),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 9, 1, 1, 2, 2, 3, 3, 4, 3, 5, 4, 6, 4, 7, 4, 8, 5, 9, 6, 0, 0, 0, 19, 262154, -1, 9, 11, 7, 12, 8, 13, 9, 7, 10, 14, 11, 15, 12, 16, 12, 17, 12, 18, 12, 0, 1, 0, 24, 262164, -1, 12, 11, 7, 2, 2, 3, 3, 4, 3, 21, 13, 22, 13, 12, 14, 13, 14, 5, 4, 6, 4, 7, 4, 23, 4, 0, 2, 0, 2147483647, 262169, 15, 1, 11, 4, 0, 3, 0, 28, 262170, -1, 2, 11, 4, 27, 16, 0, 4, 0, 2147483647, 262173, 17, 3, 30, 4, 11, 4, 31, 18, 0, 4, 0, 2147483647, 524320, 19, 1, 11, 4, 0, 2, 0, 38, 524321, -1, 5, 11, 4, 34, 20, 35, 10, 36, 18, 37, 21, 0, 7, 0, 43, 262183, -1, 7, 11, 4, 31, 1, 27, 10, 7, 4, 40, 10, 41, 4, 42, 1, 0, 2, 0, 28, 786476, -1, 2, 11, 4, 7, 4, 0, 9, 0, 2147483647, 262189, 17, 3, 46, 22, 11, 4, 47, 23, 0, 9, 0, 51, 524336, -1, 6, 46, 24, 11, 4, 31, 18, 49, 10, 50, 25, 47, 26, 0, 0, 0, 2147483647, 524340, 27, 1, 11, 7, 0),
+"variants": [ExtResource("1"), 6, 15, 1.0, 2, ExtResource("2"), false, 1, 204.0, 120.0, 0, ExtResource("3"), 26, 6.0, -6.0, ExtResource("4"), 4, ExtResource("5"), 3, ExtResource("6"), true, 10, Vector2(56, 0), "0 / 0", Vector2(0, 24), 5, "DEPOSIT_ALL", ExtResource("7")],
+"version": 3
+}

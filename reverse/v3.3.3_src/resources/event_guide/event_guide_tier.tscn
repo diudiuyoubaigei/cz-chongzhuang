@@ -1,0 +1,20 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="StyleBox" uid="uid://cplate6x4txt" path="res://styles/frames/text_plate.tres" id="1"]
+[ext_resource type="Script" uid="uid://c5qg55np0vvlb" path="res://scripts/gui/abstracts/EventGuideTier.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://dmbabf4hix4j8" path="res://resources/slots/slot_common.tres" id="3"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Event Guide Tier", "size_flags_horizontal", "mouse_filter", "theme_override_styles/panel", "script", "PanelContainer", "Content", "layout_mode", "theme_override_constants/separation", "VBoxContainer", "Top", "HBoxContainer", "Badge", "custom_minimum_size", "size_flags_vertical", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "NinePatchRect", "Number", "anchors_preset", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "theme_type_variation", "text", "horizontal_alignment", "vertical_alignment", "Label", "Name", "autowrap_mode", "State", "Lines", "Store", "Caption", "theme_override_colors/font_color", "Icons", "theme_override_constants/h_separation", "theme_override_constants/v_separation", "HFlowContainer", "Line Template", "visible"),
+"node_count": 12,
+"node_ids": PackedInt32Array(750573652, 1785254709, 4377050, 308380193, 1338936001, 2125993458, 1588837674, 559234233, 1233077071, 2146916695, 396845504, 449703739),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 5, 0, -1, 4, 1, 0, 2, 1, 3, 2, 4, 3, 0, 0, 0, 9, 6, -1, 3, 7, 1, 2, 1, 8, 1, 0, 1, 0, 11, 10, -1, 3, 7, 1, 2, 1, 8, 4, 0, 2, 0, 20, 12, -1, 8, 13, 5, 7, 1, 14, 6, 15, 7, 16, 4, 17, 6, 18, 4, 19, 6, 0, 3, 0, 31, 21, -1, 10, 7, 8, 22, 9, 23, 10, 24, 10, 25, 1, 26, 1, 27, 11, 28, 12, 29, 8, 30, 8, 0, 2, 0, 31, 32, -1, 4, 7, 1, 1, 0, 27, 11, 33, 1, 0, 2, 0, 31, 34, -1, 4, 7, 1, 27, 13, 29, 1, 30, 8, 0, 1, 0, 9, 35, -1, 3, 7, 1, 2, 1, 8, 14, 0, 1, 0, 9, 36, -1, 3, 7, 1, 2, 1, 8, 1, 0, 8, 0, 31, 37, -1, 5, 7, 1, 27, 15, 38, 16, 28, 17, 33, 1, 0, 8, 0, 42, 39, -1, 4, 7, 1, 2, 1, 40, 1, 41, 1, 0, 0, 0, 31, 43, -1, 4, 44, 18, 7, 1, 27, 13, 33, 1, 0),
+"variants": [3, 2, ExtResource("1"), ExtResource("2"), 6, Vector2(26, 26), 4, ExtResource("3"), 1, 15, 1.0, &"Heading", "1", &"Row", 0, &"Fine", Color(0.8, 0.8, 0.8, 1), "EVENT_GUIDE_TIER_STORE", false],
+"version": 3
+}

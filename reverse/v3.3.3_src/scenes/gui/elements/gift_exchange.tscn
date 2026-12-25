@@ -1,0 +1,47 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dmenubasescn1" path="res://scenes/gui/abstracts/menu.tscn" id="1"]
+[ext_resource type="Script" uid="uid://ds83fjkrkrp7a" path="res://scripts/gui/GiftExchange.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://w40t0jdrh8ss" path="res://images/interface/slices/dialog_normal.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://0y3rhof0k7kt" path="res://scenes/gui/abstracts/header.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://buxmgh3dut5ei" path="res://resources/header_label.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://dksqdpprx67bk" path="res://resources/buttons/close_button.tscn" id="6"]
+[ext_resource type="Texture2D" uid="uid://itettydqeua8" path="res://images/interface/slices/inner-container.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://dmbabf4hix4j8" path="res://resources/slots/slot_common.tres" id="8"]
+[ext_resource type="StyleBox" uid="uid://di03qrrn1u8jj" path="res://styles/simple_buttons/button_green.tres" id="9"]
+[ext_resource type="StyleBox" uid="uid://2oakv3sujchy" path="res://styles/simple_buttons/button_green_pressed.tres" id="10"]
+[ext_resource type="StyleBox" uid="uid://bpns6bun56p0q" path="res://styles/simple_buttons/button_green_hover.tres" id="11"]
+[ext_resource type="StyleBox" uid="uid://dmsm816luageq" path="res://styles/simple_buttons/button_disabled.tres" id="12"]
+[ext_resource type="Texture2D" uid="uid://cyulbgwtbbk8i" path="res://images/interface/slices/inner-container-dark.png" id="13"]
+[ext_resource type="StyleBox" uid="uid://oh8xulusgqlm" path="res://styles/simple_buttons/button.tres" id="14"]
+[ext_resource type="StyleBox" uid="uid://cll5d5bmljved" path="res://styles/simple_buttons/button_pressed.tres" id="15"]
+[ext_resource type="StyleBox" uid="uid://h4af57g68edc" path="res://styles/simple_buttons/button_hover.tres" id="16"]
+[ext_resource type="PackedScene" uid="uid://cpopconfirm01" path="res://scenes/gui/popups/misc/confirm_popup.tscn" id="17"]
+[ext_resource type="PackedScene" uid="uid://dnq5w7xmenpop" path="res://resources/menu_notification.tscn" id="18"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_footer"]
+content_margin_left = 6.0
+content_margin_top = 4.0
+content_margin_right = 6.0
+content_margin_bottom = 4.0
+texture = ExtResource("13")
+texture_margin_left = 8.0
+texture_margin_top = 8.0
+texture_margin_right = 8.0
+texture_margin_bottom = 8.0
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 1,
+"conns": PackedInt32Array(6, 0, 88, 87, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("GiftExchange", "z_index", "anchors_preset", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "mouse_filter", "script", "focus_entry", "shift_frame", "Frame", "layout_mode", "anchor_left", "anchor_top", "offset_left", "offset_top", "offset_right", "offset_bottom", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "axis_stretch_horizontal", "axis_stretch_vertical", "NinePatchRect", "Container", "theme_override_constants/separation", "VBoxContainer", "Header", "Elements", "size_flags_vertical", "HBoxContainer", "Title", "text", "Close Button", "size_flags_horizontal", "Content", "Panel", "Scroll", "follow_focus", "horizontal_scroll_mode", "scroll_deadzone", "ScrollContainer", "Body", "Intro", "custom_minimum_size", "theme_type_variation", "horizontal_alignment", "autowrap_mode", "Label", "Wishes", "theme_override_colors/font_color", "Clues", "theme_override_constants/h_separation", "theme_override_constants/v_separation", "columns", "GridContainer", "Gift", "alignment", "Slot", "Icon", "stretch_mode", "TextureRect", "vertical_alignment", "Match", "theme_override_colors/font_outline_color", "theme_override_constants/outline_size", "theme_override_styles/normal", "theme_override_styles/pressed", "theme_override_styles/hover", "theme_override_styles/disabled", "theme_override_styles/focus", "Button", "Footer", "theme_override_styles/panel", "PanelContainer", "Back", "Date", "Action", "Clue Template", "visible", "toggle_mode", "clip_text", "Wrap Confirm", "Notification", "close", "pressed"),
+"node_count": 27,
+"node_ids": PackedInt32Array(1225279261, 592321205, 1436565085, 2130922391, 776128070, 835670427, 1775171774, 1168348159, 1747611670, 919747356, 1666757530, 408646999, 1890665884, 2077366040, 1995389382, 820783103, 437512864, 543787211, 515202627, 251439009, 1884358060, 157707337, 1104102552, 1867987920, 2065280738, 1066850728, 937674530),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 10, 1, 1, 2, 2, 3, 3, 4, 3, 5, 4, 6, 4, 7, 4, 8, 5, 1073741833, 6, 1073741834, 7, 0, 0, 0, 26, 262155, -1, 20, 12, 1, 2, 8, 13, 9, 14, 9, 3, 9, 4, 9, 15, 10, 16, 11, 17, 12, 18, 13, 5, 4, 6, 4, 7, 14, 19, 15, 20, 8, 21, 8, 22, 8, 23, 8, 24, 1, 25, 1, 0, 1, 0, 29, 262171, -1, 11, 12, 1, 2, 2, 3, 3, 4, 3, 15, 16, 16, 16, 17, 17, 18, 17, 5, 4, 6, 4, 28, 1, 0, 2, 0, 2147483647, 262174, 18, 1, 12, 4, 0, 3, 0, 33, 262175, -1, 2, 12, 4, 32, 19, 0, 4, 0, 2147483647, 262178, 20, 2, 12, 4, 35, 21, 0, 4, 0, 2147483647, 524324, 22, 3, 12, 4, 37, 23, 32, 14, 0, 2, 0, 29, 524326, -1, 3, 12, 4, 32, 24, 28, 1, 0, 7, 0, 26, 262183, -1, 11, 12, 4, 37, 24, 32, 24, 7, 1, 19, 25, 20, 26, 21, 26, 22, 26, 23, 26, 24, 1, 25, 1, 0, 8, 0, 44, 262184, -1, 13, 12, 1, 2, 2, 3, 3, 4, 3, 15, 27, 16, 16, 17, 28, 18, 17, 5, 4, 6, 4, 41, 29, 42, 14, 43, 23, 0, 9, 0, 29, 262189, -1, 4, 12, 4, 37, 24, 32, 24, 28, 30, 0, 10, 0, 51, 262190, -1, 6, 47, 31, 12, 4, 48, 32, 35, 33, 49, 1, 50, 4, 0, 10, 0, 51, 524340, -1, 7, 47, 31, 12, 4, 48, 34, 53, 35, 35, 36, 49, 1, 50, 4, 0, 10, 0, 58, 786486, -1, 4, 12, 4, 55, 19, 56, 19, 57, 24, 0, 10, 0, 33, 1048635, -1, 3, 12, 4, 28, 8, 60, 1, 0, 14, 0, 26, 262205, -1, 8, 47, 37, 12, 4, 32, 19, 19, 38, 20, 30, 21, 19, 22, 30, 23, 19, 0, 15, 0, 64, 262206, -1, 12, 12, 1, 2, 2, 3, 3, 4, 3, 15, 39, 16, 39, 17, 40, 18, 40, 5, 4, 6, 4, 7, 4, 63, 41, 0, 14, 0, 51, 524339, -1, 7, 47, 42, 12, 4, 37, 24, 48, 43, 35, 44, 65, 1, 50, 4, 0, 10, 0, 74, 1310786, -1, 11, 47, 45, 12, 4, 37, 19, 67, 46, 68, 19, 69, 47, 70, 48, 71, 49, 72, 50, 73, 48, 35, 51, 0, 7, 0, 77, 524363, -1, 3, 12, 4, 7, 4, 76, 52, 0, 19, 0, 33, 262175, -1, 3, 12, 4, 28, 8, 60, 4, 0, 20, 0, 74, 262222, -1, 11, 47, 53, 12, 4, 32, 19, 67, 46, 68, 19, 69, 54, 70, 55, 71, 56, 72, 50, 73, 55, 35, 57, 0, 20, 0, 51, 524367, -1, 7, 12, 4, 37, 24, 48, 43, 53, 58, 35, 59, 65, 1, 50, 4, 0, 20, 0, 74, 786512, -1, 11, 47, 60, 12, 4, 32, 19, 67, 46, 68, 19, 69, 47, 70, 48, 71, 49, 72, 50, 73, 48, 35, 61, 0, 0, 0, 74, 524369, -1, 14, 82, 62, 47, 45, 12, 14, 37, 24, 67, 46, 68, 19, 69, 54, 70, 47, 71, 56, 72, 50, 73, 55, 83, 29, 35, 63, 84, 29, 0, 0, 0, 2147483647, 786517, 64, 1, 12, 1, 0, 0, 0, 2147483647, 1048662, 65, 1, 12, 1, 0),
+"variants": [ExtResource("1"), 1, 15, 1.0, 2, ExtResource("2"), NodePath("Frame/Container/Content/Footer/Elements/Action"), NodePath("Frame"), 8, 0.5, -230.0, -150.0, 230.0, 150.0, 0, ExtResource("3"), 6.0, -6.0, ExtResource("4"), 4, ExtResource("5"), "GIFT_EXCHANGE_TITLE", ExtResource("6"), 10, 3, ExtResource("7"), 32, 8.0, -8.0, true, 6, Vector2(200, 0), &"Body", "GIFT_EXCHANGE_SIGNUP_INTRO", &"Heading", Color(1, 0.85, 0.35, 1), "GIFT_EXCHANGE_THEIR_WISHES", Vector2(40, 40), ExtResource("8"), 7.0, -7.0, 5, Vector2(160, 0), &"Row", "GIFT_EXCHANGE_WRAPPED_GIFT", Vector2(0, 28), Color(0, 0, 0, 1), ExtResource("9"), ExtResource("10"), ExtResource("11"), ExtResource("12"), "GIFT_EXCHANGE_MATCH_BUTTON", SubResource("StyleBoxTexture_footer"), Vector2(64, 28), ExtResource("14"), ExtResource("15"), ExtResource("16"), "BACK", Color(0.76, 0.75, 0.7, 1), "GIFT_EXCHANGE_DRAW_DATE", Vector2(96, 28), "GIFT_EXCHANGE_SIGNUP_BUTTON", false, "GIFT_EXCHANGE_CLUE_WARM", ExtResource("17"), ExtResource("18")],
+"version": 3
+}

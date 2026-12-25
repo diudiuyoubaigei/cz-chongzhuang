@@ -1,0 +1,18 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://br3jr7n6yj0yb" path="res://scripts/gui/abstracts/SetEffectRow.gd" id="1"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Set Effect Row", "size_flags_horizontal", "theme_override_constants/separation", "script", "VBoxContainer", "Heading", "layout_mode", "HBoxContainer", "Name", "theme_override_colors/font_outline_color", "theme_override_constants/outline_size", "text", "vertical_alignment", "text_overrun_behavior", "Label", "Value", "theme_override_colors/font_color", "horizontal_alignment", "Description", "autowrap_mode", "Footnote"),
+"node_count": 6,
+"node_ids": PackedInt32Array(2020511450, 2069309314, 941141481, 461871938, 611302119, 1308732625),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 4, 0, -1, 3, 1, 0, 2, 1, 3, 2, 0, 0, 0, 7, 5, -1, 3, 6, 3, 1, 0, 2, 4, 0, 1, 0, 14, 8, -1, 7, 6, 3, 1, 0, 9, 5, 10, 4, 11, 6, 12, 1, 13, 0, 0, 1, 0, 14, 15, -1, 7, 6, 3, 16, 7, 9, 5, 10, 4, 11, 8, 17, 3, 12, 1, 0, 0, 0, 14, 18, -1, 7, 6, 3, 1, 0, 16, 9, 9, 5, 10, 4, 11, 10, 19, 3, 0, 0, 0, 14, 20, -1, 7, 6, 3, 1, 0, 16, 11, 9, 5, 10, 4, 11, 12, 19, 3, 0),
+"variants": [3, 1, ExtResource("1"), 2, 4, Color(0, 0, 0, 1), "Thorns", Color(1, 1, 0, 1), "20%", Color(0.8, 0.8, 0.8, 1), "Description", Color(0.65, 0.65, 0.65, 1), "Footnote"],
+"version": 3
+}

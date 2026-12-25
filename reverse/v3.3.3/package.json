@@ -1,0 +1,24 @@
+{
+	"name": "@kaetram/godot",
+	"type": "module",
+	"scripts": {
+		"build": "tsx --preserve-symlinks build.ts",
+		"dev": "tsx --preserve-symlinks build.ts",
+		"check": "bash tools/check.sh",
+		"parity": "python3 tools/check_wire_parity.py",
+		"lint": "gdlint scripts/",
+		"format": "gdformat scripts/",
+		"format:check": "gdformat --check scripts/",
+		"test": "${GODOT:-godot} --headless --path . -s addons/gut/gut_cmdln.gd -gdir=res://tests -gexit",
+		"textfit": "python3 tools/text_fit/gate.py"
+	},
+	"dependencies": {
+		"@kaetram/common": "workspace:*",
+		"@kaetram/server": "workspace:*",
+		"tsx": "^4.19.3"
+	},
+	"devDependencies": {
+		"@types/node": "^22.13.9",
+		"typescript": "^5.8.2"
+	}
+}

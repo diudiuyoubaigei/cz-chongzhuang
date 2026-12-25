@@ -1,0 +1,45 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://b0entitybase" path="res://scenes/entities/entity.tscn" id="1"]
+[ext_resource type="Script" uid="uid://dsgos0g63qkdb" path="res://scripts/entity/Chest.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://bgu53kiqe3xeo" path="res://images/sprites/shadow.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://ce3hbc2tm33ki" path="res://images/sprites/objects/chest.png" id="4"]
+
+[sub_resource type="Animation" id="Animation_2q4e6"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Base Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat64Array(0),
+"transitions": PackedFloat64Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_2ulfp"]
+_data = {
+&"RESET": SubResource("Animation_2q4e6")
+}
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_pqtd7"]
+radius = 12.0
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 4,
+"conns": PackedInt32Array(1, 0, 26, 25, 2, 0, 0, 5, 0, 28, 27, 2, 0, 0, 5, 0, 30, 29, 2, 0, 0, 5, 0, 32, 31, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Chest", "script", "type", "Entity Info", "Collision", "Base Animation", "libraries/", "AnimationPlayer", "Shadow", "texture", "Sprite2D", "Base Sprite", "Mask Sprite", "modulate", "z_index", "y_sort_enabled", "hframes", "vframes", "Area2D", "collision_layer", "collision_mask", "CollisionShape2D", "position", "shape", "debug_color", "handle_animation_finished", "animation_finished", "handle_input_event", "input_event", "handle_mouse_entered", "mouse_entered", "handle_mouse_exited", "mouse_exited"),
+"node_count": 7,
+"node_ids": PackedInt32Array(870676815, 1164496899, 2056212005, 490554595, 578914493, 774389415, 1473435164),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 2, 1, 1, 2, 2, 0, 0, 0, 7, 786437, -1, 1, 6, 3, 0, 0, 0, 10, 1048584, -1, 1, 9, 4, 0, 0, 0, 10, 1310731, -1, 1, 9, 5, 0, 0, 0, 10, 1572876, -1, 5, 13, 6, 14, 7, 15, 8, 16, 9, 17, 10, 0, 0, 0, 18, 1835026, -1, 2, 19, 9, 20, 11, 0, 5, 0, 21, 262165, -1, 3, 22, 12, 23, 13, 24, 14, 0),
+"variants": [ExtResource("1"), ExtResource("2"), 5, SubResource("AnimationLibrary_2ulfp"), ExtResource("3"), ExtResource("4"), Color(1, 1, 1, 0.352941), 3, true, 4, 9, 0, Vector2(0, -3), SubResource("CircleShape2D_pqtd7"), Color(0, 0.6, 0.701961, 0.419608)],
+"version": 3
+}

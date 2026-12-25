@@ -1,0 +1,30 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dmenubasescn1" path="res://scenes/gui/abstracts/menu.tscn" id="1"]
+[ext_resource type="Script" uid="uid://ckbiuoodks5fv" path="res://scripts/gui/LootBag.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://w40t0jdrh8ss" path="res://images/interface/slices/dialog_normal.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://0y3rhof0k7kt" path="res://scenes/gui/abstracts/header.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://buxmgh3dut5ei" path="res://resources/header_label.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://dksqdpprx67bk" path="res://resources/buttons/close_button.tscn" id="6"]
+[ext_resource type="Texture2D" uid="uid://itettydqeua8" path="res://images/interface/slices/inner-container.png" id="7"]
+[ext_resource type="StyleBox" uid="uid://oh8xulusgqlm" path="res://styles/simple_buttons/button.tres" id="8"]
+[ext_resource type="StyleBox" uid="uid://cll5d5bmljved" path="res://styles/simple_buttons/button_pressed.tres" id="9"]
+[ext_resource type="StyleBox" uid="uid://h4af57g68edc" path="res://styles/simple_buttons/button_hover.tres" id="10"]
+[ext_resource type="StyleBox" uid="uid://dmsm816luageq" path="res://styles/simple_buttons/button_disabled.tres" id="11"]
+[ext_resource type="PackedScene" uid="uid://dnq5w7xmenpop" path="res://resources/menu_notification.tscn" id="12"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 2,
+"conns": PackedInt32Array(6, 0, 59, 58, 2, 0, 0, 13, 0, 59, 60, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Loot Bag", "anchors_preset", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "mouse_filter", "script", "blocks_movement", "close_while_moving", "shift_frame", "shift_max", "Frame", "layout_mode", "anchor_left", "anchor_top", "offset_left", "offset_top", "offset_right", "offset_bottom", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "axis_stretch_horizontal", "axis_stretch_vertical", "NinePatchRect", "Container", "theme_override_constants/separation", "VBoxContainer", "Header", "Elements", "size_flags_vertical", "HBoxContainer", "Title", "text", "Close Button", "size_flags_horizontal", "Content", "Left", "Bag Frame", "Scroll", "ScrollContainer", "Grid", "columns", "GridContainer", "Take All", "custom_minimum_size", "focus_mode", "theme_type_variation", "theme_override_styles/normal", "theme_override_styles/pressed", "theme_override_styles/hover", "theme_override_styles/disabled", "icon_alignment", "Button", "Notification", "close", "pressed", "handle_take_all"),
+"node_count": 15,
+"node_ids": PackedInt32Array(1602708036, 247593532, 1090113146, 23485071, 1389292923, 1297941514, 1421082315, 1626074540, 981479203, 501128258, 522889188, 1832012511, 590802207, 1131513231, 1846032761),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 11, 1, 1, 2, 2, 3, 2, 4, 3, 5, 3, 6, 3, 7, 4, 8, 5, 9, 5, 1073741834, 6, 11, 7, 0, 0, 0, 27, 262156, -1, 20, 13, 8, 1, 9, 14, 10, 15, 10, 2, 10, 3, 10, 16, 11, 17, 12, 18, 13, 19, 14, 4, 3, 5, 3, 6, 15, 20, 16, 21, 9, 22, 9, 23, 9, 24, 9, 25, 8, 26, 8, 0, 1, 0, 30, 262172, -1, 11, 13, 8, 1, 1, 2, 2, 3, 2, 16, 17, 17, 17, 18, 18, 19, 18, 4, 3, 5, 3, 29, 8, 0, 2, 0, 2147483647, 262175, 19, 1, 13, 3, 0, 3, 0, 34, 262176, -1, 2, 13, 3, 33, 20, 0, 4, 0, 2147483647, 262179, 21, 2, 13, 3, 36, 22, 0, 4, 0, 2147483647, 524325, 23, 2, 13, 3, 38, 24, 0, 2, 0, 30, 524327, -1, 4, 13, 3, 38, 25, 33, 25, 29, 8, 0, 7, 0, 34, 262172, -1, 4, 13, 3, 38, 25, 33, 25, 6, 15, 0, 8, 0, 30, 262184, -1, 3, 13, 3, 38, 25, 29, 8, 0, 9, 0, 27, 262185, -1, 11, 13, 3, 38, 25, 33, 25, 6, 15, 20, 26, 21, 27, 22, 27, 23, 27, 24, 27, 25, 8, 26, 8, 0, 10, 0, 43, 262186, -1, 12, 13, 8, 1, 28, 14, 29, 15, 30, 2, 31, 3, 32, 16, 33, 17, 34, 18, 35, 19, 36, 4, 3, 5, 3, 0, 11, 0, 46, 262188, -1, 4, 13, 3, 38, 3, 33, 15, 45, 37, 0, 9, 0, 56, 524335, -1, 11, 48, 38, 13, 3, 38, 15, 49, 15, 50, 39, 51, 40, 52, 41, 53, 42, 54, 43, 36, 44, 55, 8, 0, 0, 0, 2147483647, 524345, 45, 1, 13, 8, 0),
+"variants": [ExtResource("1"), 15, 1.0, 2, ExtResource("2"), true, NodePath("Frame"), 128.0, 1, 8, 0.5, -140.0, -112.0, 140.0, 129.0, 0, ExtResource("3"), 6.0, -6.0, ExtResource("4"), 4, ExtResource("5"), "LOOT_BAG", ExtResource("6"), 10, 3, ExtResource("7"), 32, -1, 0.027, 0.06, 0.966, 0.929, -0.12800000000000722, 0.01999950000000083, -0.02400000000000091, 0.01400999999998475, 6, Vector2(96, 0), &"Body", ExtResource("8"), ExtResource("9"), ExtResource("10"), ExtResource("11"), "TAKE_ALL", ExtResource("12")],
+"version": 3
+}

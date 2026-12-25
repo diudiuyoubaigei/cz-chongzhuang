@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://cy45qihbotp6h"
+
+[deps]
+
+files=["res://translations/npcs.ar.translation", "res://translations/npcs.de.translation", "res://translations/npcs.en.translation", "res://translations/npcs.es.translation", "res://translations/npcs.fr.translation", "res://translations/npcs.hi.translation", "res://translations/npcs.id.translation", "res://translations/npcs.it.translation", "res://translations/npcs.ja.translation", "res://translations/npcs.ko.translation", "res://translations/npcs.nb.translation", "res://translations/npcs.nl.translation", "res://translations/npcs.pl.translation", "res://translations/npcs.pt.translation", "res://translations/npcs.ro.translation", "res://translations/npcs.ru.translation", "res://translations/npcs.tl.translation", "res://translations/npcs.tr.translation", "res://translations/npcs.zh.translation"]
+
+source_file="res://translations/npcs.csv"
+dest_files=["res://translations/npcs.ar.translation", "res://translations/npcs.de.translation", "res://translations/npcs.en.translation", "res://translations/npcs.es.translation", "res://translations/npcs.fr.translation", "res://translations/npcs.hi.translation", "res://translations/npcs.id.translation", "res://translations/npcs.it.translation", "res://translations/npcs.ja.translation", "res://translations/npcs.ko.translation", "res://translations/npcs.nb.translation", "res://translations/npcs.nl.translation", "res://translations/npcs.pl.translation", "res://translations/npcs.pt.translation", "res://translations/npcs.ro.translation", "res://translations/npcs.ru.translation", "res://translations/npcs.tl.translation", "res://translations/npcs.tr.translation", "res://translations/npcs.zh.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

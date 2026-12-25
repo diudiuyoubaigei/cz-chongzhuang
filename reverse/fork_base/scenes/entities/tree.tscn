@@ -1,0 +1,50 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://b0entitybase" path="res://scenes/entities/entity.tscn" id="1"]
+[ext_resource type="Script" uid="uid://brq4kvre8610" path="res://scripts/entity/Tree.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://bglxg4xg1uyr" path="res://images/sprites/trees/oak_shadow.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://btdun0fgtwaba" path="res://images/particles/leaf.png" id="4"]
+[ext_resource type="Shader" uid="uid://drj47y0m41114" path="res://shaders/outline.gdshader" id="5"]
+[ext_resource type="Texture2D" uid="uid://bwthq6oj7cdv1" path="res://images/sprites/trees/oak2.png" id="6"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ceahx"]
+resource_local_to_scene = true
+shader = ExtResource("5")
+shader_parameter/line_color = Color(1, 1, 0.227451, 1)
+shader_parameter/line_thickness = 1.0
+shader_parameter/outline_enabled = false
+shader_parameter/suppress_upper_y = 1.0
+shader_parameter/suppress_lower_y = 0.75
+shader_parameter/alpha_threshold = 0.75294
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_dmn7v"]
+resource_local_to_scene = true
+shader = ExtResource("5")
+shader_parameter/line_color = Color(1, 1, 0.227451, 1)
+shader_parameter/line_thickness = 1.0
+shader_parameter/outline_enabled = false
+shader_parameter/suppress_upper_y = 0.350000016625
+shader_parameter/suppress_lower_y = 0.0
+shader_parameter/alpha_threshold = 0.75294
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_body"]
+size = Vector2(16, 16)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_slbpy"]
+radius = 12.0
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 3,
+"conns": PackedInt32Array(8, 0, 44, 43, 2, 0, 0, 8, 0, 45, 45, 2, 0, 0, 8, 0, 46, 46, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Tree", "y_sort_enabled", "collision_layer", "collision_mask", "script", "type", "Entity Info", "Collision", "disabled", "Shadow", "texture", "offset", "hframes", "Sprite2D", "Particles", "z_index", "emitting", "amount", "lifetime", "one_shot", "randomness", "emission_shape", "emission_sphere_radius", "direction", "spread", "gravity", "initial_velocity_min", "initial_velocity_max", "angle_min", "angle_max", "CPUParticles2D", "Bottom", "material", "vframes", "frame", "Top", "StaticCollision", "StaticBody2D", "Shape", "shape", "CollisionShape2D", "Area2D", "debug_color", "handle_input_event", "input_event", "mouse_entered", "mouse_exited"),
+"node_count": 10,
+"node_ids": PackedInt32Array(693162172, 0, 1155484098, 1110872434, 738834001, 134284629, 669612867, 795696207, 842959939, 600707406),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 5, 1, 1, 2, 2, 3, 2, 4, 3, 5, 4, 0, 0, 0, 2147483647, 524295, -1, 1, 8, 1, 0, 0, 0, 13, 786441, -1, 3, 10, 5, 11, 6, 12, 7, 0, 0, 0, 30, 1048590, -1, 16, 15, 8, 16, 9, 17, 10, 10, 11, 18, 12, 19, 1, 20, 13, 21, 7, 22, 14, 23, 15, 24, 16, 25, 17, 26, 18, 27, 19, 28, 20, 29, 21, 0, 0, 0, 13, 1310751, -1, 8, 15, 7, 1, 1, 32, 22, 10, 23, 11, 24, 12, 7, 33, 7, 34, 7, 0, 0, 0, 13, 1572899, -1, 7, 15, 7, 1, 1, 32, 25, 10, 23, 11, 24, 12, 7, 33, 7, 0, 0, 0, 37, 1835044, -1, 1, 3, 2, 0, 6, 0, 40, 262182, -1, 1, 39, 26, 0, 0, 0, 41, 2097193, -1, 2, 2, 27, 3, 2, 0, 8, 0, 40, 262184, -1, 2, 39, 28, 42, 29, 0),
+"variants": [ExtResource("1"), true, 0, ExtResource("2"), 11, ExtResource("3"), Vector2(0, -32), 2, 3, false, 10, ExtResource("4"), 0.9, 0.5, 16.0, Vector2(0, 0), 180.0, Vector2(0, 112), 10.0, 20.0, -45.0, 45.0, SubResource("ShaderMaterial_ceahx"), ExtResource("6"), Vector2(0, -24), SubResource("ShaderMaterial_dmn7v"), SubResource("RectangleShape2D_body"), 4, SubResource("CapsuleShape2D_slbpy"), Color(0, 0.6, 0.701961, 0.419608)],
+"version": 3
+}

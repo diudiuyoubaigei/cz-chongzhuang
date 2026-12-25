@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://bfevmgqd10ndh"
+
+[deps]
+
+files=["res://translations/crafting.ar.translation", "res://translations/crafting.de.translation", "res://translations/crafting.en.translation", "res://translations/crafting.es.translation", "res://translations/crafting.fr.translation", "res://translations/crafting.hi.translation", "res://translations/crafting.id.translation", "res://translations/crafting.it.translation", "res://translations/crafting.ja.translation", "res://translations/crafting.ko.translation", "res://translations/crafting.nb.translation", "res://translations/crafting.nl.translation", "res://translations/crafting.pl.translation", "res://translations/crafting.pt.translation", "res://translations/crafting.ro.translation", "res://translations/crafting.ru.translation", "res://translations/crafting.tl.translation", "res://translations/crafting.tr.translation", "res://translations/crafting.zh.translation"]
+
+source_file="res://translations/crafting.csv"
+dest_files=["res://translations/crafting.ar.translation", "res://translations/crafting.de.translation", "res://translations/crafting.en.translation", "res://translations/crafting.es.translation", "res://translations/crafting.fr.translation", "res://translations/crafting.hi.translation", "res://translations/crafting.id.translation", "res://translations/crafting.it.translation", "res://translations/crafting.ja.translation", "res://translations/crafting.ko.translation", "res://translations/crafting.nb.translation", "res://translations/crafting.nl.translation", "res://translations/crafting.pl.translation", "res://translations/crafting.pt.translation", "res://translations/crafting.ro.translation", "res://translations/crafting.ru.translation", "res://translations/crafting.tl.translation", "res://translations/crafting.tr.translation", "res://translations/crafting.zh.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

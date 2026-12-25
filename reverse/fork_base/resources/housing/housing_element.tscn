@@ -1,0 +1,26 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="StyleBox" uid="uid://c4olmr5l5wtdq" path="res://styles/list/list_item.tres" id="1"]
+[ext_resource type="StyleBox" uid="uid://dc71p8hu0rrkw" path="res://styles/list/list_item_pressed.tres" id="2"]
+[ext_resource type="StyleBox" uid="uid://g16rmacfayah" path="res://styles/list/list_item_hover.tres" id="3"]
+[ext_resource type="StyleBox" uid="uid://c5hsqpfr8jmeb" path="res://styles/list/list_item_disabled.tres" id="4"]
+[ext_resource type="Script" uid="uid://yuupwteqcvsu" path="res://scripts/gui/abstracts/HousingElement.gd" id="5"]
+[ext_resource type="Texture2D" uid="uid://dmbabf4hix4j8" path="res://resources/slots/slot_common.tres" id="6"]
+[ext_resource type="Texture2D" uid="uid://bfi2yjxc8reqt" path="res://images/sprites/decorations/furniture_alkythn_bed_wide_green_down.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://c6d76ju1d2h2k" path="res://images/interface/icons/star.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://u8y0w4rjqotu" path="res://images/interface/lock/lock_greyscale_transparent.png" id="9"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Housing Element", "custom_minimum_size", "anchor_right", "anchor_bottom", "offset_top", "offset_right", "grow_horizontal", "grow_vertical", "size_flags_horizontal", "size_flags_vertical", "focus_mode", "mouse_filter", "theme_override_styles/normal", "theme_override_styles/pressed", "theme_override_styles/hover", "theme_override_styles/disabled", "script", "Button", "Elements", "layout_mode", "anchors_preset", "offset_left", "offset_bottom", "theme_override_constants/separation", "alignment", "HBoxContainer", "Frame", "texture", "TextureRect", "Icon", "anchor_top", "expand_mode", "stretch_mode", "Name", "theme_override_colors/font_outline_color", "theme_override_constants/outline_size", "text", "vertical_alignment", "autowrap_mode", "Label", "Favourite", "visible", "Lock", "Level", "horizontal_alignment", "Experience", "theme_override_colors/font_color"),
+"node_count": 9,
+"node_ids": PackedInt32Array(1633367594, 2016279962, 1176705190, 2125917694, 1012423834, 1530442918, 1530442920, 868458234, 522041987),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 17, 0, -1, 16, 1, 0, 2, 1, 3, 2, 4, 3, 5, 4, 6, 5, 7, 5, 8, 6, 9, 6, 10, 7, 11, 8, 12, 9, 13, 10, 14, 11, 15, 12, 16, 13, 0, 0, 0, 25, 18, -1, 12, 19, 8, 20, 14, 2, 15, 3, 15, 21, 16, 4, 17, 5, 18, 22, 19, 6, 5, 7, 5, 23, 20, 24, 8, 0, 1, 0, 28, 26, -1, 2, 19, 5, 27, 21, 0, 2, 0, 28, 29, -1, 13, 1, 22, 19, 8, 20, 23, 30, 24, 2, 15, 3, 25, 4, 26, 22, 27, 6, 5, 7, 5, 27, 28, 31, 5, 32, 29, 0, 1, 0, 39, 33, -1, 9, 1, 30, 19, 5, 8, 6, 11, 8, 34, 31, 35, 32, 36, 33, 37, 8, 38, 5, 0, 1, 0, 28, 40, -1, 7, 41, 34, 1, 35, 19, 5, 9, 32, 11, 5, 27, 36, 32, 29, 0, 1, 0, 28, 42, -1, 7, 41, 34, 1, 37, 19, 5, 9, 32, 11, 5, 27, 38, 32, 29, 0, 1, 0, 39, 43, -1, 8, 19, 5, 8, 39, 11, 8, 34, 31, 35, 32, 36, 40, 44, 5, 37, 8, 0, 1, 0, 39, 45, -1, 10, 41, 34, 19, 5, 8, 39, 11, 8, 46, 41, 34, 31, 35, 32, 36, 42, 44, 5, 37, 8, 0),
+"variants": [Vector2(0, 38), 0.358, 0.09, -0.5, -0.39999999999997726, 2, 3, 0, 1, ExtResource("1"), ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("5"), 15, 1.0, 4.0, 6.0, -4.0, -6.0, 6, ExtResource("6"), Vector2(24, 0), -1, 0.226, 0.774, -0.00699999999999967, 0.00700000000000144, ExtResource("7"), 5, Vector2(16, 0), Color(0, 0, 0, 1), 4, "Shelf", false, Vector2(16, 16), ExtResource("8"), Vector2(12, 12), ExtResource("9"), 10, "Lvl 1", Color(0.3, 0.8, 0.3, 1), "25 xp"],
+"version": 3
+}

@@ -1,0 +1,21 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="StyleBox" uid="uid://c4olmr5l5wtdq" path="res://styles/list/list_item.tres" id="1"]
+[ext_resource type="Script" uid="uid://cr0vlsr855mln" path="res://scripts/gui/abstracts/PetDenRow.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://dmbabf4hix4j8" path="res://resources/slots/slot_common.tres" id="3"]
+[ext_resource type="StyleBox" uid="uid://cplate6x4txt" path="res://styles/frames/text_plate.tres" id="4"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Pet Den Row", "custom_minimum_size", "size_flags_horizontal", "mouse_filter", "theme_override_styles/panel", "script", "PanelContainer", "Container", "layout_mode", "theme_override_constants/separation", "HBoxContainer", "Slot", "size_flags_vertical", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "NinePatchRect", "Icon", "anchors_preset", "anchor_left", "anchor_top", "anchor_right", "anchor_bottom", "offset_left", "offset_top", "offset_right", "offset_bottom", "grow_horizontal", "grow_vertical", "expand_mode", "stretch_mode", "TextureRect", "Lines", "VBoxContainer", "Name", "auto_translate_mode", "theme_type_variation", "text_overrun_behavior", "Label", "Detail", "theme_override_colors/font_color", "autowrap_mode", "Status", "theme_override_styles/normal", "horizontal_alignment", "vertical_alignment", "Primary", "theme_override_constants/outline_size", "text", "Button", "Bond", "Keeper", "visible"),
+"node_count": 11,
+"node_ids": PackedInt32Array(2063223122, 169761807, 869797627, 455993043, 2053604749, 2094091132, 1838547560, 176448737, 1147562604, 2015882514, 1060591882),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 6, 0, -1, 5, 1, 0, 2, 1, 3, 2, 4, 3, 5, 4, 0, 0, 0, 10, 7, -1, 3, 8, 2, 3, 2, 9, 5, 0, 1, 0, 18, 11, -1, 8, 1, 6, 8, 2, 12, 5, 13, 7, 14, 8, 15, 5, 16, 8, 17, 5, 0, 2, 0, 33, 19, -1, 15, 8, 9, 20, 10, 21, 11, 22, 11, 23, 11, 24, 11, 25, 12, 26, 12, 27, 13, 28, 13, 29, 2, 30, 2, 3, 2, 31, 9, 32, 14, 0, 1, 0, 35, 34, -1, 5, 8, 2, 2, 1, 12, 5, 3, 2, 9, 2, 0, 4, 0, 40, 36, -1, 4, 37, 2, 8, 2, 38, 15, 39, 1, 0, 4, 0, 40, 41, -1, 5, 37, 2, 8, 2, 38, 15, 42, 16, 43, 2, 0, 1, 0, 40, 44, -1, 7, 37, 2, 1, 17, 8, 2, 38, 15, 45, 18, 46, 9, 47, 9, 0, 1, 0, 51, 48, -1, 5, 1, 19, 8, 2, 12, 5, 49, 14, 50, 20, 0, 1, 0, 51, 52, -1, 5, 1, 17, 8, 2, 12, 5, 49, 14, 50, 21, 0, 1, 0, 51, 53, -1, 6, 54, 22, 1, 19, 8, 2, 12, 5, 49, 14, 50, 23, 0),
+"variants": [Vector2(0, 40), 3, 2, ExtResource("1"), ExtResource("2"), 4, Vector2(32, 32), ExtResource("3"), 6, 1, 8, 0.5, -8.0, 8.0, 5, &"Body", Color(0.72, 0.72, 0.72, 1), Vector2(64, 24), ExtResource("4"), Vector2(76, 24), "PETS_SUMMON", "PETS_BOND", false, "PETS_ADOPT"],
+"version": 3
+}

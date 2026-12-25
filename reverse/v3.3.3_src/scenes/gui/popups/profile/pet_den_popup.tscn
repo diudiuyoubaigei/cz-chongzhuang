@@ -1,0 +1,23 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dpopupbase001" path="res://scenes/gui/abstracts/popup.tscn" id="1"]
+[ext_resource type="Script" uid="uid://chfoj2j4y2n0g" path="res://scripts/gui/abstracts/PetDenPopup.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://buxmgh3dut5ei" path="res://resources/header_label.tscn" id="3"]
+[ext_resource type="StyleBox" uid="uid://cplate8x5grp" path="res://styles/frames/group_header.tres" id="4"]
+[ext_resource type="PackedScene" uid="uid://cpopuprow001" path="res://resources/popups/popup_row.tscn" id="5"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [PackedInt32Array(1527638007), PackedInt32Array(1514527979)],
+"names": PackedStringArray("Pet Den Popup", "script", "Frame", "offset_left", "offset_top", "offset_right", "offset_bottom", "Container", "Header", "Elements", "Title", "text", "Count", "custom_minimum_size", "layout_mode", "Close Button", "Content", "Body", "Scroll", "size_flags_vertical", "follow_focus", "horizontal_scroll_mode", "scroll_deadzone", "ScrollContainer", "Sections", "size_flags_horizontal", "mouse_filter", "theme_override_constants/separation", "VBoxContainer", "List", "Bag Header", "visible", "theme_override_styles/panel", "PanelContainer", "Caption", "theme_type_variation", "horizontal_alignment", "Label", "Bag List", "Bag Empty", "Adopt Empty"),
+"node_count": 12,
+"node_ids": PackedInt32Array(1679444371, 258726491, 1415421657, 2016301087, 2109038047, 1393484387, 1389919077, 87759931, 379921631, 1000512615, 1086201408, 1980375162),
+"node_paths": [NodePath("Frame/Container/Header/Elements"), NodePath("Frame/Container/Content/Body")],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 1, 1, 1, 0, 0, 0, 2147483647, 262146, -1, 4, 3, 2, 4, 3, 5, 4, 6, 5, 0, 1073741824, 0, 2147483647, 262154, -1, 1, 11, 6, 0, 1073741824, 0, 2147483647, 524300, 7, 2, 13, 8, 14, 9, 0, 1073741825, 0, 23, 262162, -1, 5, 14, 9, 19, 10, 20, 11, 21, 12, 22, 13, 0, 4, 0, 28, 262168, -1, 4, 14, 9, 25, 10, 26, 9, 27, 9, 0, 5, 0, 28, 262173, -1, 4, 14, 9, 25, 10, 26, 9, 27, 9, 0, 5, 0, 33, 524318, -1, 5, 31, 14, 13, 15, 14, 9, 26, 9, 32, 16, 0, 7, 0, 37, 262178, -1, 4, 14, 9, 35, 17, 11, 18, 36, 19, 0, 5, 0, 28, 786470, -1, 5, 31, 14, 14, 9, 25, 10, 26, 9, 27, 9, 0, 5, 0, 2147483647, 1048615, 20, 2, 31, 14, 14, 9, 0, 5, 0, 2147483647, 1310760, 20, 2, 31, 14, 14, 9, 0),
+"variants": [ExtResource("1"), ExtResource("2"), -250.0, -159.0, 250.0, 159.0, "PETS_DEN", ExtResource("3"), Vector2(64, 0), 2, 3, true, 0, 10, false, Vector2(0, 24), ExtResource("4"), &"Body", "PETS_KEEPER_BAG", 1, ExtResource("5")],
+"version": 3
+}

@@ -1,0 +1,1 @@
+{"icon":"sprites/items/copperhelmet.png","from_state":true,"steps":[{"target":"inventory","caption":"lessons:WEAR","until":"interface:inventory"},{"target":"inventory:item","then":"inventory:equip","caption":"lessons:WEAR","until":"item:worn"}]}

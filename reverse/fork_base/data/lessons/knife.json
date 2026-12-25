@@ -1,0 +1,1 @@
+{"icon":"sprites/items/knife.png","title":"lessons:KNIFE_TITLE","from_state":true,"steps":[{"target":"inventory","caption":"lessons:KNIFE_BAG","until":"interface:inventory|interface:crafting"},{"target":"inventory:item","then":"inventory:item_use:knife","caption":"lessons:KNIFE","until":"interface:crafting"}]}

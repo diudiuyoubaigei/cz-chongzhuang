@@ -1,0 +1,31 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://5qghoj3m2vd0" path="res://scripts/Updater.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://c8l0dxyqm3mjh" path="res://resources/skills/bar.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://c2645ymwjy3wg" path="res://images/interface/progress_bar_long.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://cib65uroct7bq" path="res://resources/buttons/refresh_button.tres" id="4"]
+[ext_resource type="Texture2D" uid="uid://cgc52m4ibkt3l" path="res://resources/buttons/refresh_button_pressed.tres" id="5"]
+[ext_resource type="Texture2D" uid="uid://cd78i0gjbd517" path="res://resources/buttons/refresh_button_hover.tres" id="6"]
+[ext_resource type="PackedScene" uid="uid://bd4re3n0vq6fs" path="res://scenes/transition.tscn" id="7"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bar"]
+texture = ExtResource("2")
+texture_margin_left = 8.0
+texture_margin_top = 4.0
+texture_margin_right = 8.0
+texture_margin_bottom = 4.0
+
+[resource]
+_bundled = {
+"conn_count": 2,
+"conns": PackedInt32Array(7, 0, 59, 58, 2, 0, 0, 8, 0, 61, 60, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Updater", "layout_mode", "anchors_preset", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "script", "Control", "ColorRect", "color", "Status", "layer", "CanvasLayer", "Progress", "anchor_left", "anchor_top", "offset_left", "offset_top", "offset_right", "offset_bottom", "theme_type_variation", "theme_override_constants/outline_size", "text", "horizontal_alignment", "vertical_alignment", "Label", "Detail", "visible", "theme_override_colors/font_color", "theme_override_constants/line_spacing", "autowrap_mode", "Bar", "custom_minimum_size", "focus_mode", "mouse_filter", "theme_override_styles/normal", "theme_override_styles/pressed", "theme_override_styles/hover", "theme_override_styles/disabled", "theme_override_styles/focus", "Button", "ProgressBar", "nine_patch_stretch", "stretch_margin_left", "stretch_margin_top", "stretch_margin_right", "stretch_margin_bottom", "texture_progress", "TextureProgressBar", "Refresh", "texture_normal", "texture_pressed", "texture_hover", "stretch_mode", "TextureButton", "Transition", "fade_duration", "handle_refresh_pressed", "pressed", "handle_transition_finished", "transition_finished"),
+"node_count": 9,
+"node_ids": PackedInt32Array(395866750, 662270911, 319212090, 319212089, 319212091, 1754991255, 1867349889, 496897759, 1304694922),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 8, 0, -1, 7, 1, 0, 2, 1, 3, 2, 4, 2, 5, 3, 6, 3, 7, 4, 0, 0, 0, 9, 9, -1, 7, 1, 5, 2, 1, 3, 2, 4, 2, 5, 3, 6, 3, 10, 6, 0, 0, 0, 13, 11, -1, 1, 12, 3, 0, 2, 0, 26, 14, -1, 16, 2, 7, 15, 8, 16, 8, 3, 8, 4, 8, 17, 9, 18, 10, 19, 11, 20, 12, 5, 3, 6, 3, 21, 13, 22, 14, 23, 15, 24, 5, 25, 5, 0, 2, 0, 26, 27, -1, 17, 28, 16, 2, 17, 16, 2, 3, 2, 4, 2, 17, 18, 18, 19, 19, 20, 20, 21, 5, 3, 6, 14, 21, 22, 29, 23, 30, 14, 24, 5, 25, 3, 31, 0, 0, 2, 0, 41, 32, -1, 19, 33, 24, 2, 7, 15, 8, 16, 8, 3, 8, 4, 8, 17, 25, 18, 26, 19, 27, 20, 28, 5, 3, 6, 3, 34, 14, 35, 5, 36, 29, 37, 29, 38, 29, 39, 29, 40, 29, 0, 5, 0, 49, 42, -1, 18, 1, 14, 15, 30, 16, 31, 3, 30, 4, 31, 17, 32, 18, 33, 19, 34, 20, 2, 5, 3, 6, 3, 35, 3, 43, 35, 44, 3, 45, 3, 46, 3, 47, 3, 48, 36, 0, 2, 0, 55, 50, -1, 17, 28, 16, 33, 37, 2, 7, 15, 8, 16, 8, 3, 8, 4, 8, 17, 38, 18, 39, 19, 40, 20, 41, 5, 3, 6, 3, 51, 42, 52, 43, 53, 44, 54, 45, 0, 0, 0, 2147483647, 56, 46, 1, 57, 47, 0),
+"variants": [3, 15, 1.0, 2, ExtResource("1"), 1, Color(0, 0, 0, 1), 8, 0.5, -20.0, -6.5, 20.0, 6.5, &"Title", 0, "UPDATER_CONNECTING", false, 12, 16.0, -56.0, -16.0, -8.0, &"Plain", Color(0.61, 0.61, 0.61, 1), Vector2(400, 8), -200.0, 40.0, 200.0, 50.0, SubResource("StyleBoxTexture_bar"), 0.01, 0.625, -1.15, -3.0, 394.0, true, ExtResource("3"), Vector2(54, 58), -27.0, 77.0, 27.0, 135.0, ExtResource("4"), ExtResource("5"), ExtResource("6"), 5, ExtResource("7"), 0.2],
+"version": 3
+}

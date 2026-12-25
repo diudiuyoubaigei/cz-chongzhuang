@@ -1,0 +1,43 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dmenubasescn1" path="res://scenes/gui/abstracts/menu.tscn" id="1"]
+[ext_resource type="Script" uid="uid://chg858ghjs6wl" path="res://scripts/gui/CosmeticBank.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://w40t0jdrh8ss" path="res://images/interface/slices/dialog_normal.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://0y3rhof0k7kt" path="res://scenes/gui/abstracts/header.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://buxmgh3dut5ei" path="res://resources/header_label.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://dksqdpprx67bk" path="res://resources/buttons/close_button.tscn" id="6"]
+[ext_resource type="StyleBox" uid="uid://c5yeq64r5ibc3" path="res://styles/bank_search.tres" id="7"]
+[ext_resource type="Texture2D" uid="uid://dol8cdoc8qebi" path="res://images/interface/bank_buttons.png" id="8"]
+[ext_resource type="Script" uid="uid://bukrtoh7bbq4o" path="res://scripts/gui/abstracts/Tooltip.gd" id="9"]
+[ext_resource type="Texture2D" uid="uid://itettydqeua8" path="res://images/interface/slices/inner-container.png" id="10"]
+[ext_resource type="PackedScene" uid="uid://cgbinputmenu1" path="res://scenes/gui/popups/guild/input_menu.tscn" id="11"]
+[ext_resource type="PackedScene" uid="uid://cnightcapcfm1" path="res://scenes/gui/popups/bank/nightcap_confirm.tscn" id="12"]
+[ext_resource type="PackedScene" uid="uid://dnq5w7xmenpop" path="res://resources/menu_notification.tscn" id="13"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_note"]
+atlas = ExtResource("8")
+region = Rect2(0, 0, 26, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_note_pressed"]
+atlas = ExtResource("8")
+region = Rect2(0, 48, 26, 15)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_note_hover"]
+atlas = ExtResource("8")
+region = Rect2(0, 32, 26, 16)
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 3,
+"conns": PackedInt32Array(6, 0, 84, 83, 2, 0, 0, 9, 0, 86, 85, 2, 0, 0, 10, 0, 84, 87, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Cosmetic Bank", "z_index", "anchors_preset", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "mouse_filter", "script", "blocks_movement", "blocks_healing", "blocks_zooming", "blocks_hotbar", "focus_entry", "shift_frame", "shift_max", "Frame", "layout_mode", "anchor_left", "anchor_top", "offset_left", "offset_top", "offset_right", "offset_bottom", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "axis_stretch_horizontal", "axis_stretch_vertical", "NinePatchRect", "Container", "theme_override_constants/separation", "VBoxContainer", "Header", "Elements", "size_flags_vertical", "HBoxContainer", "Title", "text", "Close Button", "size_flags_horizontal", "Content", "Toolbar", "custom_minimum_size", "Search", "theme_override_colors/font_outline_color", "theme_override_constants/outline_size", "theme_override_styles/normal", "theme_override_styles/focus", "placeholder_text", "LineEdit", "Note", "toggle_mode", "texture_normal", "texture_pressed", "texture_hover", "stretch_mode", "TextureButton", "Tooltip", "Control", "Catalog Pane", "Scroll", "follow_focus", "horizontal_scroll_mode", "scroll_deadzone", "ScrollContainer", "List", "Search Empty", "visible", "theme_override_colors/font_color", "horizontal_alignment", "vertical_alignment", "autowrap_mode", "Label", "Loading", "theme_type_variation", "Input Menu", "frame_size", "button_width", "Nightcap Confirm", "Notification", "close_bank", "pressed", "handle_search_text_changed", "text_changed", "handle_note_pressed"),
+"node_count": 20,
+"node_ids": PackedInt32Array(1279290953, 131765117, 185853493, 1056721866, 1797040279, 1999075140, 1745075408, 1052018684, 291428301, 1757433162, 1766815293, 1418093276, 378101436, 743910025, 2073725522, 903857164, 816931044, 87490729, 1782857940, 1846032761),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 15, 1, 1, 2, 2, 3, 3, 4, 3, 5, 4, 6, 4, 7, 4, 8, 5, 9, 6, 10, 6, 11, 6, 12, 6, 1073741837, 7, 1073741838, 8, 15, 9, 0, 0, 0, 31, 262160, -1, 20, 17, 1, 2, 10, 18, 11, 19, 11, 3, 11, 4, 11, 20, 12, 21, 13, 22, 14, 23, 15, 5, 4, 6, 4, 7, 16, 24, 17, 25, 10, 26, 10, 27, 10, 28, 10, 29, 1, 30, 1, 0, 1, 0, 34, 262176, -1, 12, 17, 1, 2, 2, 3, 3, 4, 3, 20, 18, 21, 18, 22, 19, 23, 19, 5, 4, 6, 4, 7, 4, 33, 1, 0, 2, 0, 2147483647, 262179, 20, 1, 17, 4, 0, 3, 0, 38, 262180, -1, 2, 17, 4, 37, 21, 0, 4, 0, 2147483647, 262183, 22, 2, 17, 4, 40, 23, 0, 4, 0, 2147483647, 524329, 24, 2, 17, 4, 42, 25, 0, 2, 0, 34, 524331, -1, 5, 17, 4, 42, 26, 37, 26, 7, 4, 33, 1, 0, 7, 0, 38, 262188, -1, 4, 45, 27, 17, 4, 7, 4, 33, 21, 0, 8, 0, 52, 262190, -1, 7, 17, 4, 42, 26, 47, 28, 48, 21, 49, 29, 50, 29, 51, 30, 0, 8, 0, 59, 524341, -1, 7, 45, 31, 17, 4, 54, 6, 55, 32, 56, 33, 57, 34, 58, 21, 0, 10, 0, 61, 262204, -1, 9, 17, 1, 2, 2, 3, 3, 4, 3, 5, 4, 6, 4, 7, 1, 8, 35, 40, 36, 0, 7, 0, 31, 524350, -1, 11, 17, 4, 42, 26, 37, 26, 7, 1, 24, 37, 25, 38, 26, 38, 27, 38, 28, 38, 29, 1, 30, 1, 0, 12, 0, 67, 262207, -1, 13, 17, 1, 2, 2, 3, 3, 4, 3, 20, 39, 21, 39, 22, 40, 23, 40, 5, 4, 6, 4, 64, 6, 65, 16, 66, 25, 0, 13, 0, 34, 262212, -1, 5, 17, 4, 42, 26, 37, 16, 7, 4, 33, 4, 0, 12, 0, 75, 524357, -1, 18, 70, 41, 17, 1, 2, 2, 3, 3, 4, 3, 20, 42, 21, 42, 22, 43, 23, 43, 5, 4, 6, 4, 71, 44, 47, 28, 48, 21, 40, 45, 72, 1, 73, 1, 74, 4, 0, 1, 0, 75, 524364, -1, 16, 70, 41, 17, 1, 2, 2, 3, 3, 4, 3, 20, 18, 21, 18, 22, 19, 23, 19, 5, 4, 6, 4, 77, 46, 40, 47, 72, 1, 73, 1, 74, 4, 0, 1, 0, 2147483647, 786510, 48, 3, 17, 1, 79, 49, 80, 50, 0, 1, 0, 2147483647, 1048657, 51, 1, 17, 1, 0, 0, 0, 2147483647, 524370, 52, 1, 17, 1, 0),
+"variants": [ExtResource("1"), 1, 15, 1.0, 2, ExtResource("2"), true, NodePath("Frame/Container/Content/Toolbar/Note"), NodePath("Frame"), 210.0, 8, 0.5, -198.0, -121.0, 198.0, 169.0, 0, ExtResource("3"), 6.0, -6.0, ExtResource("4"), 4, ExtResource("5"), "COSMETIC_BANK", ExtResource("6"), 10, 3, Vector2(0, 24), Color(0, 0, 0, 1), ExtResource("7"), "SEARCH_ITEM", Vector2(32, 0), SubResource("AtlasTexture_note"), SubResource("AtlasTexture_note_pressed"), SubResource("AtlasTexture_note_hover"), ExtResource("9"), "COSMETIC_BANK_NOTE_TOOLTIP", ExtResource("10"), 32, 3.0, -3.0, false, 8.0, -8.0, Color(0.8, 0.8, 0.8, 1), "COSMETIC_BANK_NO_MATCHES", &"Title", "COSMETIC_BANK_LOADING", ExtResource("11"), Vector2(180, 133), 64, ExtResource("12"), ExtResource("13")],
+"version": 3
+}

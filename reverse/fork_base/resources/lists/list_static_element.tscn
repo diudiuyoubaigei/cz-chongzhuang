@@ -1,0 +1,19 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="StyleBox" uid="uid://cplate6x4txt" path="res://styles/frames/text_plate.tres" id="1"]
+[ext_resource type="Script" uid="uid://doxbro6cwgaqv" path="res://scripts/gui/abstracts/ListStaticElement.gd" id="2"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("List Static Element", "mouse_filter", "theme_override_styles/panel", "script", "PanelContainer", "Row", "custom_minimum_size", "layout_mode", "theme_override_constants/separation", "HBoxContainer", "Label", "size_flags_horizontal", "theme_type_variation", "autowrap_mode"),
+"node_count": 3,
+"node_ids": PackedInt32Array(2037539321, 787828426, 280768946),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 4, 0, -1, 3, 1, 0, 2, 1, 3, 2, 0, 0, 0, 9, 5, -1, 4, 6, 3, 7, 0, 1, 0, 8, 4, 0, 1, 0, 10, 10, -1, 5, 6, 5, 7, 0, 11, 6, 12, 7, 13, 0, 0),
+"variants": [2, ExtResource("1"), ExtResource("2"), Vector2(0, 24), 4, Vector2(140, 0), 3, &"Body"],
+"version": 3
+}

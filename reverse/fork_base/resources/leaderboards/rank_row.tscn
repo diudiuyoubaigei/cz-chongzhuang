@@ -1,0 +1,22 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="StyleBox" uid="uid://c4olmr5l5wtdq" path="res://styles/list/list_item.tres" id="1"]
+[ext_resource type="StyleBox" uid="uid://dc71p8hu0rrkw" path="res://styles/list/list_item_pressed.tres" id="2"]
+[ext_resource type="StyleBox" uid="uid://g16rmacfayah" path="res://styles/list/list_item_hover.tres" id="3"]
+[ext_resource type="Script" uid="uid://df3trtxuwb0wi" path="res://scripts/gui/abstracts/RankRow.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://g5wonu7t0xsw" path="res://images/sprites/crowns/medal_gold.png" id="5"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Rank Row", "custom_minimum_size", "offset_right", "offset_bottom", "size_flags_horizontal", "focus_mode", "mouse_filter", "theme_override_styles/normal", "theme_override_styles/pressed", "theme_override_styles/hover", "theme_override_styles/focus", "script", "Button", "Elements", "layout_mode", "anchors_preset", "anchor_right", "anchor_bottom", "offset_left", "offset_top", "grow_horizontal", "grow_vertical", "theme_override_constants/separation", "HBoxContainer", "Rank", "size_flags_vertical", "Control", "Number", "theme_override_colors/font_color", "theme_override_colors/font_outline_color", "theme_override_constants/line_spacing", "theme_override_constants/outline_size", "text", "horizontal_alignment", "vertical_alignment", "Label", "Medal", "visible", "texture", "expand_mode", "stretch_mode", "TextureRect", "Crown", "Name", "auto_translate_mode", "text_overrun_behavior", "Value"),
+"node_count": 8,
+"node_ids": PackedInt32Array(2117720552, 1739630345, 1493155514, 735064216, 1262318682, 1489274017, 1935750972, 1874607437),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 12, 0, -1, 11, 1, 0, 2, 1, 3, 2, 4, 3, 5, 4, 6, 5, 7, 6, 8, 7, 9, 8, 10, 7, 11, 9, 0, 0, 0, 23, 13, -1, 12, 14, 5, 15, 10, 16, 11, 17, 11, 18, 12, 19, 13, 2, 14, 3, 15, 20, 16, 21, 16, 6, 16, 22, 17, 0, 1, 0, 26, 24, -1, 4, 1, 18, 14, 16, 25, 17, 6, 16, 0, 2, 0, 35, 27, -1, 13, 14, 5, 15, 10, 16, 11, 17, 11, 20, 16, 21, 16, 28, 19, 29, 20, 30, 21, 31, 17, 32, 22, 33, 16, 34, 5, 0, 2, 0, 41, 36, -1, 11, 37, 23, 14, 5, 15, 10, 16, 11, 17, 11, 20, 16, 21, 16, 6, 16, 38, 24, 39, 5, 40, 25, 0, 1, 0, 41, 42, -1, 7, 37, 23, 1, 26, 14, 16, 25, 17, 6, 16, 39, 5, 40, 25, 0, 1, 0, 35, 43, -1, 10, 44, 16, 14, 16, 4, 3, 25, 5, 29, 20, 30, 21, 31, 17, 32, 27, 34, 5, 45, 3, 0, 1, 0, 35, 46, -1, 10, 1, 28, 14, 16, 25, 5, 28, 29, 29, 20, 30, 21, 31, 17, 32, 30, 33, 16, 34, 5, 0),
+"variants": [Vector2(0, 24), 170.0, 24.0, 3, 0, 1, ExtResource("1"), ExtResource("2"), ExtResource("3"), ExtResource("4"), 15, 1.0, 4.0, 3.0, -4.0, -3.0, 2, 4, Vector2(40, 18), Color(0.7, 0.7, 0.7, 1), Color(0, 0, 0, 1), -4, "1", false, ExtResource("5"), 5, Vector2(16, 16), "Player", Vector2(112, 0), Color(0.85, 0.85, 0.85, 1), "0"],
+"version": 3
+}

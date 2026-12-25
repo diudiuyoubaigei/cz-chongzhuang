@@ -1,0 +1,19 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://byhxo88fy6rtg" path="res://scripts/entity/Effect.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dhbvngv4oafgk" path="res://images/sprites/effectentity/frost.png" id="2"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Effect", "y_sort_enabled", "script", "type", "CharacterBody2D", "Base Sprite", "z_index", "texture", "hframes", "Sprite2D"),
+"node_count": 2,
+"node_ids": PackedInt32Array(317837789, 538985044),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 4, 0, -1, 3, 1, 0, 2, 1, 3, 2, 0, 0, 0, 9, 5, -1, 3, 6, 3, 7, 4, 8, 5, 0),
+"variants": [true, ExtResource("1"), 10, 1, ExtResource("2"), 4],
+"version": 3
+}

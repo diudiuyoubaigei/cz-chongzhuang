@@ -1,0 +1,21 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://btlpcatelem1" path="res://scripts/gui/abstracts/TeleportCategoryElement.gd" id="1"]
+[ext_resource type="StyleBox" uid="uid://ctrackplate42" path="res://styles/frames/tracker_plate.tres" id="2"]
+[ext_resource type="PackedScene" uid="uid://chvcbvhkt6er2" path="res://resources/buttons/collapse_button.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://e8inuknl6d3t" path="res://resources/buttons/expand_button.tscn" id="4"]
+
+[resource]
+_bundled = {
+"conn_count": 2,
+"conns": PackedInt32Array(5, 0, 28, 27, 2, 0, 0, 6, 0, 28, 29, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Teleport Category", "mouse_filter", "theme_override_constants/separation", "script", "VBoxContainer", "Header", "custom_minimum_size", "layout_mode", "theme_override_styles/panel", "PanelContainer", "Elements", "size_flags_vertical", "HBoxContainer", "Caption", "size_flags_horizontal", "theme_type_variation", "text", "vertical_alignment", "text_overrun_behavior", "Label", "Count", "theme_override_colors/font_color", "horizontal_alignment", "Collapse Button", "Expand Button", "visible", "List", "handle_collapse_button", "pressed", "handle_expand_button"),
+"node_count": 8,
+"node_ids": PackedInt32Array(1395657863, 1764415804, 1004987340, 974400048, 1410086453, 398165431, 1977687566, 256282255),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 4, 0, -1, 3, 1, 0, 2, 0, 3, 1, 0, 0, 0, 9, 5, -1, 4, 6, 2, 7, 0, 1, 0, 8, 3, 0, 1, 0, 12, 10, -1, 3, 7, 0, 11, 4, 1, 0, 0, 2, 0, 19, 13, -1, 6, 7, 0, 14, 5, 15, 6, 16, 7, 17, 8, 18, 5, 0, 2, 0, 19, 20, -1, 6, 7, 0, 15, 6, 21, 9, 16, 10, 22, 0, 17, 8, 0, 2, 0, 2147483647, 23, 11, 1, 7, 0, 0, 2, 0, 2147483647, 24, 12, 2, 25, 13, 7, 0, 0, 0, 0, 4, 26, -1, 3, 7, 0, 1, 0, 2, 8, 0),
+"variants": [2, ExtResource("1"), Vector2(0, 22), ExtResource("2"), 4, 3, &"Body", "Category", 1, Color(0.8, 0.8, 0.8, 1), "0", ExtResource("3"), ExtResource("4"), false],
+"version": 3
+}

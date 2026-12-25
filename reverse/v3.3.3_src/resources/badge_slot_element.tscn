@@ -1,0 +1,24 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Texture2D" uid="uid://dmbabf4hix4j8" path="res://resources/slots/slot_common.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://ymu2crfkfh4w" path="res://resources/slots/slot_common_pressed.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://doimduoelqy6n" path="res://resources/slots/slot_common_hover.tres" id="3"]
+[ext_resource type="Script" uid="uid://dsqxnjur3d5cr" path="res://scripts/gui/abstracts/BadgeSlotElement.gd" id="4"]
+[ext_resource type="Script" uid="uid://bukrtoh7bbq4o" path="res://scripts/gui/abstracts/Tooltip.gd" id="5"]
+[ext_resource type="Texture2D" uid="uid://bvbi7fvt4m684" path="res://resources/slots/slot_legendary.tres" id="6"]
+[ext_resource type="Texture2D" uid="uid://u8y0w4rjqotu" path="res://images/interface/lock/lock_greyscale_transparent.png" id="7"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Badge Slot Element", "custom_minimum_size", "size_flags_horizontal", "size_flags_vertical", "mouse_filter", "texture_normal", "texture_pressed", "texture_hover", "stretch_mode", "script", "TextureButton", "Container", "layout_mode", "anchors_preset", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "max_words_per_line", "Control", "Marker", "visible", "texture", "draw_center", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "NinePatchRect", "Icon", "offset_left", "offset_top", "offset_right", "offset_bottom", "TextureRect", "Numeral", "auto_translate_mode", "theme_type_variation", "theme_override_constants/line_spacing", "vertical_alignment", "Label", "Lock", "anchor_left", "anchor_top"),
+"node_count": 6,
+"node_ids": PackedInt32Array(117094334, 462031448, 1625641120, 1553196738, 1935245107, 1161607359),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 10, 0, -1, 9, 1, 0, 2, 1, 3, 1, 4, 2, 5, 3, 6, 4, 7, 5, 8, 1, 9, 6, 0, 0, 0, 19, 11, -1, 9, 12, 2, 13, 7, 14, 8, 15, 8, 16, 9, 17, 9, 4, 2, 9, 10, 18, 11, 0, 1, 0, 28, 20, -1, 13, 21, 12, 12, 2, 13, 7, 14, 8, 15, 8, 16, 9, 17, 9, 22, 13, 23, 12, 24, 1, 25, 1, 26, 1, 27, 1, 0, 1, 0, 34, 29, -1, 12, 12, 2, 13, 7, 14, 8, 15, 8, 30, 14, 31, 14, 32, 15, 33, 15, 16, 9, 17, 9, 4, 9, 8, 16, 0, 1, 0, 40, 35, -1, 9, 36, 9, 12, 2, 30, 14, 31, 17, 32, 18, 33, 19, 37, 20, 38, 21, 39, 2, 0, 1, 0, 34, 41, -1, 15, 21, 12, 12, 2, 13, 16, 42, 8, 43, 8, 14, 8, 15, 8, 30, 22, 31, 22, 32, 23, 33, 23, 16, 21, 17, 21, 4, 9, 22, 24, 0),
+"variants": [Vector2(32, 32), 4, 1, ExtResource("1"), ExtResource("2"), ExtResource("3"), ExtResource("4"), 15, 1.0, 2, ExtResource("5"), 8, false, ExtResource("6"), 4.0, -4.0, 3, 3.0, 28.0, 13.0, &"Overlay", 0, -15.0, -3.0, ExtResource("7")],
+"version": 3
+}

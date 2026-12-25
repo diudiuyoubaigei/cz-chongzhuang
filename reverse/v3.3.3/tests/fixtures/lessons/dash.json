@@ -1,0 +1,11 @@
+{
+  "id": "dash",
+  "icon": "interface/abilities/icons/wayfarer/dash.png",
+  "steps": [
+    {
+      "target": "hotbar:dash",
+      "caption": "lessons:DASH",
+      "until": "ability_used:dash"
+    }
+  ]
+}

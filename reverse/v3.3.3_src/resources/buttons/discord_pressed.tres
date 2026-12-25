@@ -1,0 +1,7 @@
+[gd_resource type="AtlasTexture" format=3]
+
+[ext_resource type="Texture2D" uid="uid://5h5duu8kfp7y" path="res://images/discord.png" id="1"]
+
+[resource]
+atlas = ExtResource("1")
+region = Rect2(68, 0, 34, 37)

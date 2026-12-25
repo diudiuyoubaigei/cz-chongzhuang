@@ -1,0 +1,22 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="StyleBox" uid="uid://c4olmr5l5wtdq" path="res://styles/list/list_item.tres" id="1"]
+[ext_resource type="StyleBox" uid="uid://dc71p8hu0rrkw" path="res://styles/list/list_item_pressed.tres" id="2"]
+[ext_resource type="StyleBox" uid="uid://g16rmacfayah" path="res://styles/list/list_item_hover.tres" id="3"]
+[ext_resource type="StyleBox" uid="uid://c5hsqpfr8jmeb" path="res://styles/list/list_item_disabled.tres" id="4"]
+[ext_resource type="Script" uid="uid://b8xmyx7wyda5q" path="res://scripts/gui/elements/CharacterSelectElement.gd" id="5"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Character Select Element", "custom_minimum_size", "size_flags_horizontal", "focus_mode", "mouse_filter", "theme_type_variation", "theme_override_constants/line_spacing", "theme_override_styles/normal", "theme_override_styles/pressed", "theme_override_styles/hover", "theme_override_styles/disabled", "text", "autowrap_mode", "script", "Button"),
+"node_count": 1,
+"node_ids": PackedInt32Array(2120153036),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 14, 0, -1, 13, 1, 0, 2, 1, 3, 2, 4, 3, 5, 4, 6, 5, 7, 6, 8, 7, 9, 8, 10, 9, 11, 10, 12, 11, 13, 12, 0),
+"variants": [Vector2(0, 32), 3, 0, 1, &"Body", 5, ExtResource("1"), ExtResource("2"), ExtResource("3"), ExtResource("4"), "character", 2, ExtResource("5")],
+"version": 3
+}

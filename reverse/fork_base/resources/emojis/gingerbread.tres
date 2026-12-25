@@ -1,0 +1,78 @@
+[gd_resource type="AnimatedTexture" format=3]
+
+[ext_resource type="Texture2D" uid="uid://dbmwkqbbhnawt" path="res://images/interface/emojis/gingerbread/gingerbread_1.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://drjv227dnsxbd" path="res://images/interface/emojis/gingerbread/gingerbread_2.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://3fdmk23cyjwf" path="res://images/interface/emojis/gingerbread/gingerbread_11.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://bmuvxtvmb573b" path="res://images/interface/emojis/gingerbread/gingerbread_12.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://bniki0u5t2cqq" path="res://images/interface/emojis/gingerbread/gingerbread_13.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://d1dp6csx6kw50" path="res://images/interface/emojis/gingerbread/gingerbread_14.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://dn7dnjto220f7" path="res://images/interface/emojis/gingerbread/gingerbread_15.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://iysx1bulbkh3" path="res://images/interface/emojis/gingerbread/gingerbread_10.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://d2l1w88cirao6" path="res://images/interface/emojis/gingerbread/gingerbread_3.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://cl8irode0xvhh" path="res://images/interface/emojis/gingerbread/gingerbread_9.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://mknhifsbepyx" path="res://images/interface/emojis/gingerbread/gingerbread_8.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://d2h0lpx35agtu" path="res://images/interface/emojis/gingerbread/gingerbread_7.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://4d4pry1jas4v" path="res://images/interface/emojis/gingerbread/gingerbread_6.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://bixdorochys44" path="res://images/interface/emojis/gingerbread/gingerbread_5.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://cgc2u2a50r1aa" path="res://images/interface/emojis/gingerbread/gingerbread_4.png" id="15"]
+
+[resource]
+frames = 29
+frame_0/texture = ExtResource("1")
+frame_0/duration = 0.1
+frame_1/texture = ExtResource("2")
+frame_1/duration = 0.1
+frame_2/texture = ExtResource("9")
+frame_2/duration = 0.1
+frame_3/texture = ExtResource("15")
+frame_3/duration = 0.1
+frame_4/texture = ExtResource("14")
+frame_4/duration = 0.1
+frame_5/texture = ExtResource("13")
+frame_5/duration = 0.1
+frame_6/texture = ExtResource("12")
+frame_6/duration = 0.1
+frame_7/texture = ExtResource("11")
+frame_7/duration = 0.1
+frame_8/texture = ExtResource("10")
+frame_8/duration = 0.1
+frame_9/texture = ExtResource("8")
+frame_9/duration = 0.1
+frame_10/texture = ExtResource("3")
+frame_10/duration = 0.1
+frame_11/texture = ExtResource("4")
+frame_11/duration = 0.1
+frame_12/texture = ExtResource("5")
+frame_12/duration = 0.1
+frame_13/texture = ExtResource("6")
+frame_13/duration = 0.1
+frame_14/texture = ExtResource("7")
+frame_14/duration = 0.1
+frame_15/texture = ExtResource("6")
+frame_15/duration = 0.1
+frame_16/texture = ExtResource("5")
+frame_16/duration = 0.1
+frame_17/texture = ExtResource("4")
+frame_17/duration = 0.1
+frame_18/texture = ExtResource("3")
+frame_18/duration = 0.1
+frame_19/texture = ExtResource("8")
+frame_19/duration = 0.1
+frame_20/texture = ExtResource("10")
+frame_20/duration = 0.1
+frame_21/texture = ExtResource("11")
+frame_21/duration = 0.1
+frame_22/texture = ExtResource("12")
+frame_22/duration = 0.1
+frame_23/texture = ExtResource("13")
+frame_23/duration = 0.1
+frame_24/texture = ExtResource("14")
+frame_24/duration = 0.1
+frame_25/texture = ExtResource("15")
+frame_25/duration = 0.1
+frame_26/texture = ExtResource("9")
+frame_26/duration = 0.1
+frame_27/texture = ExtResource("2")
+frame_27/duration = 0.1
+frame_28/texture = ExtResource("1")
+frame_28/duration = 0.1

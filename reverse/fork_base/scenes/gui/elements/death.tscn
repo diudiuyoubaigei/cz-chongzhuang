@@ -1,0 +1,28 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dmenubasescn1" path="res://scenes/gui/abstracts/menu.tscn" id="1"]
+[ext_resource type="Script" uid="uid://dnqb0hueiwy2i" path="res://scripts/gui/Death.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://w40t0jdrh8ss" path="res://images/interface/slices/dialog_normal.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://0y3rhof0k7kt" path="res://scenes/gui/abstracts/header.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://buxmgh3dut5ei" path="res://resources/header_label.tscn" id="5"]
+[ext_resource type="StyleBox" uid="uid://oh8xulusgqlm" path="res://styles/simple_buttons/button.tres" id="6"]
+[ext_resource type="StyleBox" uid="uid://cll5d5bmljved" path="res://styles/simple_buttons/button_pressed.tres" id="7"]
+[ext_resource type="StyleBox" uid="uid://h4af57g68edc" path="res://styles/simple_buttons/button_hover.tres" id="8"]
+[ext_resource type="StyleBox" uid="uid://dmsm816luageq" path="res://styles/simple_buttons/button_disabled.tres" id="9"]
+[ext_resource type="PackedScene" uid="uid://dnq5w7xmenpop" path="res://resources/menu_notification.tscn" id="10"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 1,
+"conns": PackedInt32Array(9, 0, 58, 57, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Death", "top_level", "anchors_preset", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "script", "Frame", "layout_mode", "anchor_left", "anchor_top", "offset_left", "offset_top", "offset_right", "offset_bottom", "size_flags_horizontal", "size_flags_vertical", "mouse_filter", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "axis_stretch_horizontal", "axis_stretch_vertical", "NinePatchRect", "Container", "theme_override_constants/separation", "VBoxContainer", "Header", "Elements", "HBoxContainer", "Title", "text", "Content", "alignment", "Death Label", "theme_type_variation", "theme_override_colors/font_shadow_color", "theme_override_constants/line_spacing", "theme_override_constants/shadow_offset_x", "theme_override_constants/shadow_offset_y", "theme_override_constants/outline_size", "theme_override_constants/shadow_outline_size", "horizontal_alignment", "Label", "Respawn", "custom_minimum_size", "focus_mode", "theme_override_styles/normal", "theme_override_styles/pressed", "theme_override_styles/hover", "theme_override_styles/disabled", "icon_alignment", "Button", "Notification", "handle_respawn_pressed", "pressed"),
+"node_count": 11,
+"node_ids": PackedInt32Array(121759718, 1468133405, 1658484214, 1514428128, 2067730634, 2008613762, 850503289, 223298400, 223298451, 1238470766, 1846032761),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 7, 1, 1, 2, 2, 3, 3, 4, 3, 5, 4, 6, 4, 7, 5, 0, 0, 0, 26, 262152, -1, 22, 9, 6, 2, 7, 10, 8, 11, 8, 3, 8, 4, 8, 12, 9, 13, 10, 14, 11, 15, 12, 5, 4, 6, 4, 16, 13, 17, 13, 18, 14, 19, 15, 20, 7, 21, 7, 22, 7, 23, 7, 24, 6, 25, 6, 0, 1, 0, 29, 262171, -1, 11, 9, 6, 2, 2, 3, 3, 4, 3, 12, 16, 13, 16, 14, 17, 15, 17, 5, 4, 6, 4, 28, 6, 0, 2, 0, 2147483647, 262174, 18, 1, 9, 4, 0, 3, 0, 32, 262175, -1, 2, 9, 4, 17, 13, 0, 4, 0, 2147483647, 262177, 19, 2, 9, 4, 34, 20, 0, 2, 0, 29, 524323, -1, 4, 9, 4, 16, 21, 17, 21, 28, 6, 0, 6, 0, 29, 262179, -1, 5, 9, 4, 16, 21, 17, 21, 28, 22, 36, 6, 0, 7, 0, 46, 262181, -1, 10, 9, 4, 38, 23, 39, 24, 40, 21, 41, 14, 42, 14, 43, 14, 44, 7, 34, 25, 45, 6, 0, 7, 0, 55, 524335, -1, 11, 48, 26, 9, 4, 16, 13, 49, 14, 38, 27, 50, 28, 51, 29, 52, 30, 53, 31, 34, 32, 54, 6, 0, 0, 0, 2147483647, 524344, 33, 1, 9, 6, 0),
+"variants": [ExtResource("1"), true, 15, 1.0, 2, ExtResource("2"), 1, 8, 0.5, -137.0, -70.0, 137.0, 131.0, 4, 0, ExtResource("3"), 6.0, -6.0, ExtResource("4"), ExtResource("5"), "DEATH", 3, 46, &"Title", Color(0, 0, 0, 1), "DEATH_MESSAGE", Vector2(148, 25), &"Body", ExtResource("6"), ExtResource("7"), ExtResource("8"), ExtResource("9"), "RESPAWN", ExtResource("10")],
+"version": 3
+}

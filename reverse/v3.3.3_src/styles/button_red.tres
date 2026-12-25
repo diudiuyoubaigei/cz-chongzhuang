@@ -1,0 +1,9 @@
+[gd_resource type="StyleBoxTexture" format=3]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_okh4l"]
+load_path = "res://.godot/imported/elements.png-c9050f551d64212645027ad21aa91721.ctex"
+
+[resource]
+content_margin_bottom = 8.0
+texture = SubResource("CompressedTexture2D_okh4l")
+region_rect = Rect2(73, 78, 28, 14)

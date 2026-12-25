@@ -1,0 +1,11 @@
+{
+  "id": "cooldown",
+  "icon": "interface/abilities/icons/wayfarer/dash.png",
+  "steps": [
+    {
+      "target": "hotbar:dash",
+      "caption": "lessons:COOLDOWN",
+      "until": "cooldown_seen"
+    }
+  ]
+}

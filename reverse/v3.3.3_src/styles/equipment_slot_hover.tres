@@ -1,0 +1,16 @@
+[gd_resource type="StyleBoxTexture" format=3]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_k04lx"]
+load_path = "res://.godot/imported/itemslots.png-d41848950fde4d17efc5f2b032bc1575.ctex"
+
+[resource]
+texture = SubResource("CompressedTexture2D_k04lx")
+texture_margin_left = 8.0
+texture_margin_top = 8.0
+texture_margin_right = 8.0
+texture_margin_bottom = 8.0
+expand_margin_left = 1.0
+expand_margin_top = 1.0
+expand_margin_right = 1.0
+expand_margin_bottom = 1.0
+region_rect = Rect2(48, 0, 24, 24)

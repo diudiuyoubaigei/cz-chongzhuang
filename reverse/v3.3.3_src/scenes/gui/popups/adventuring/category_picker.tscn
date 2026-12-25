@@ -1,0 +1,20 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dpopupbase001" path="res://scenes/gui/abstracts/popup.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://bfyln1803ixlu" path="res://resources/lists/list_static_checkbox_element.tscn" id="2"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [PackedInt32Array(1527638007), PackedInt32Array(1514527979)],
+"names": PackedStringArray("Category Picker Popup", "light_dismiss", "Frame", "offset_left", "offset_top", "offset_right", "offset_bottom", "Container", "Header", "Elements", "Title", "text", "Close Button", "Content", "Body", "All", "custom_minimum_size", "layout_mode", "size_flags_vertical", "presses_anywhere", "Killing", "Processing", "Gathering", "Fetch", "Retrieval"),
+"node_count": 9,
+"node_ids": PackedInt32Array(396928599, 258726491, 1415421657, 1003319767, 1293513198, 1585064629, 1982045794, 1681033878, 640119932),
+"node_paths": [NodePath("Frame/Container/Header/Elements"), NodePath("Frame/Container/Content/Body")],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 1, 1, 1, 0, 0, 0, 2147483647, 262146, -1, 4, 3, 2, 4, 3, 5, 4, 6, 5, 0, 1073741824, 0, 2147483647, 262154, -1, 1, 11, 6, 0, 1073741825, 0, 2147483647, 262159, 7, 5, 16, 8, 17, 9, 18, 10, 19, 1, 11, 11, 0, 1073741825, 0, 2147483647, 524308, 7, 5, 16, 8, 17, 9, 18, 10, 19, 1, 11, 12, 0, 1073741825, 0, 2147483647, 786453, 7, 5, 16, 8, 17, 9, 18, 10, 19, 1, 11, 13, 0, 1073741825, 0, 2147483647, 1048598, 7, 5, 16, 8, 17, 9, 18, 10, 19, 1, 11, 14, 0, 1073741825, 0, 2147483647, 1310743, 7, 5, 16, 8, 17, 9, 18, 10, 19, 1, 11, 15, 0, 1073741825, 0, 2147483647, 1572888, 7, 5, 16, 8, 17, 9, 18, 10, 19, 1, 11, 16, 0),
+"variants": [ExtResource("1"), true, -110.0, -150.0, 110.0, 150.0, "A_CATEGORY_TITLE", ExtResource("2"), Vector2(0, 40), 2, 3, "ALL", "ADVENTURING_KILLING", "ADVENTURING_PROCESSING", "GATHERING", "ADVENTURING_FETCH", "ADVENTURING_RETRIEVAL"],
+"version": 3
+}

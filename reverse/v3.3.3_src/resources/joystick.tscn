@@ -1,0 +1,21 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Texture2D" uid="uid://4kp0uor7s6nv" path="res://images/interface/joystick/base.png" id="1"]
+[ext_resource type="Script" uid="uid://1q34vk03pabv" path="res://scripts/utils/Joystick.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://cwekxaf4ownk7" path="res://images/interface/joystick/stick.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://xjbxwgem6gcm" path="res://images/interface/joystick/stick_pressed.png" id="4"]
+
+[resource]
+_bundled = {
+"conn_count": 1,
+"conns": PackedInt32Array(1, 0, 13, 12, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Joystick", "position", "scale", "texture", "offset", "script", "deadzone", "zero_at_touch", "Sprite2D", "TouchScreenButton", "texture_normal", "texture_pressed", "handle_release", "released"),
+"node_count": 2,
+"node_ids": PackedInt32Array(263433199, 1487102962),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 8, 0, -1, 7, 1, 0, 2, 1, 3, 2, 4, 3, 5, 4, 6, 5, 7, 6, 0, 0, 0, 9, 9, -1, 2, 10, 7, 11, 8, 0),
+"variants": [Vector2(158, 112), Vector2(2, 2), ExtResource("1"), Vector2(-5, -5), ExtResource("2"), 0.35, false, ExtResource("3"), ExtResource("4")],
+"version": 3
+}

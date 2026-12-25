@@ -1,0 +1,1 @@
+{"icon":"interface/lessons/lesson_first_death.png","title":"lessons:FIRST_DEATH_TITLE","steps":[{"target":"inventory","caption":"lessons:FIRST_DEATH","okay":true,"until":"interface:inventory|seconds:10"}]}

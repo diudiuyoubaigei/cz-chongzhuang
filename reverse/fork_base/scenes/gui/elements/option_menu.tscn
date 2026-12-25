@@ -1,0 +1,22 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dmenubasescn1" path="res://scenes/gui/abstracts/menu.tscn" id="1"]
+[ext_resource type="Script" uid="uid://cmny527t2tg5w" path="res://scripts/gui/abstracts/OptionMenu.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://itettydqeua8" path="res://images/interface/slices/inner-container.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://dnq5w7xmenpop" path="res://resources/menu_notification.tscn" id="4"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Option Menu", "mouse_filter", "script", "Frame", "layout_mode", "offset_right", "offset_bottom", "mouse_force_pass_scroll_events", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "NinePatchRect", "Scroll", "anchors_preset", "anchor_right", "anchor_bottom", "offset_left", "offset_top", "grow_horizontal", "grow_vertical", "horizontal_scroll_mode", "ScrollContainer", "List", "size_flags_horizontal", "size_flags_vertical", "theme_override_constants/separation", "alignment", "VBoxContainer", "Notification"),
+"node_count": 5,
+"node_ids": PackedInt32Array(1407281251, 1633103023, 2128830951, 1574361012, 1846032761),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 2, 1, 1, 2, 2, 0, 0, 0, 13, 262147, -1, 10, 4, 3, 5, 4, 6, 5, 1, 3, 7, 6, 8, 7, 9, 8, 10, 8, 11, 8, 12, 8, 0, 1, 0, 23, 262158, -1, 13, 4, 9, 15, 10, 16, 11, 17, 11, 18, 12, 19, 12, 5, 13, 6, 13, 20, 1, 21, 1, 1, 3, 7, 6, 22, 3, 0, 2, 0, 29, 262168, -1, 7, 4, 1, 25, 14, 26, 14, 1, 1, 7, 6, 27, 1, 28, 9, 0, 0, 0, 2147483647, 524318, 15, 1, 4, 9, 0),
+"variants": [ExtResource("1"), 2, ExtResource("2"), 0, 160.0, 40.0, false, ExtResource("3"), 8, 1, 15, 1.0, 3.0, -3.0, 3, ExtResource("4")],
+"version": 3
+}

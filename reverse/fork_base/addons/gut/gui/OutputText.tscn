@@ -1,0 +1,39 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://cax5phqs8acmu" path="res://addons/gut/gui/OutputText.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bvo0uao7deu0q" path="res://addons/gut/icon.png" id="2"]
+
+[sub_resource type="DPITexture" id="DPITexture_lygvu"]
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\"><path fill=\"#ff5d5d\" d=\"M2 1v8.586l1.293-1.293a1 1 0 0 1 1.414 0L7 10.587l2.293-2.293a1 1 0 0 1 1.414 0L13 10.586l1-1V6H9V1H2zm8 0v4h4zm-6 9.414-2 2V15h12v-2.586l-.293.293a1 1 0 0 1-1.414 0L10 10.414l-2.293 2.293a1 1 0 0 1-1.414 0L4 10.414z\"/></svg>
+"
+
+[sub_resource type="CodeHighlighter" id="CodeHighlighter_8ynmy"]
+number_color = Color(1, 1, 1, 1)
+symbol_color = Color(1, 1, 1, 1)
+function_color = Color(1, 1, 1, 1)
+member_variable_color = Color(1, 1, 1, 1)
+keyword_colors = {
+"ERROR": Color(1, 0, 0, 1),
+"ExpectedError": Color(0.6784314, 0.84705883, 0.9019608, 1),
+"Failed": Color(1, 0, 0, 1),
+"Orphans": Color(1, 1, 0, 1),
+"Passed": Color(0, 1, 0, 1),
+"Pending": Color(1, 1, 0, 1),
+"Risky": Color(1, 1, 0, 1),
+"WARNING": Color(1, 1, 0, 1)
+}
+
+[resource]
+_bundled = {
+"conn_count": 12,
+"conns": PackedInt32Array(2, 0, 43, 42, 2, 0, 0, 3, 0, 43, 44, 2, 0, 0, 6, 0, 43, 45, 2, 0, 0, 7, 0, 43, 46, 2, 0, 0, 9, 0, 43, 47, 2, 0, 0, 10, 0, 43, 48, 2, 0, 0, 13, 0, 50, 49, 2, 0, 0, 13, 0, 52, 51, 2, 0, 0, 13, 0, 54, 53, 2, 0, 0, 13, 0, 56, 55, 2, 0, 0, 14, 0, 43, 57, 2, 0, 0, 15, 0, 43, 58, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("OutputText", "offset_right", "offset_bottom", "size_flags_horizontal", "size_flags_vertical", "script", "VBoxContainer", "Toolbar", "layout_mode", "HBoxContainer", "ShowSearch", "tooltip_text", "toggle_mode", "icon", "Button", "ShowSettings", "text", "CenterContainer", "LblPosition", "Label", "CopyButton", "ClearButton", "Settings", "visible", "WordWrap", "UseColors", "button_pressed", "Output", "theme_override_font_sizes/font_size", "deselect_on_focus_loss_enabled", "middle_mouse_paste_enabled", "virtual_keyboard_enabled", "scroll_smooth", "syntax_highlighter", "highlight_all_occurrences", "highlight_current_line", "TextEdit", "Search", "SearchTerm", "LineEdit", "SearchNext", "SearchPrev", "_on_ShowSearch_pressed", "pressed", "_on_settings_pressed", "_on_CopyButton_pressed", "_on_ClearButton_pressed", "_on_WordWrap_pressed", "_on_UseColors_pressed", "_on_SearchTerm_focus_entered", "focus_entered", "_on_SearchTerm_gui_input", "gui_input", "_on_SearchTerm_text_changed", "text_changed", "_on_SearchTerm_text_entered", "text_submitted", "_on_SearchNext_pressed", "_on_SearchPrev_pressed"),
+"node_count": 16,
+"node_ids": PackedInt32Array(573890360, 2039130628, 305317259, 597680373, 1864177100, 102399831, 892242552, 460884138, 634030197, 2013748235, 881135623, 1203488717, 100014087, 528235522, 1561310750, 1640272484),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 6, 0, -1, 5, 1, 0, 2, 1, 3, 2, 4, 2, 5, 3, 0, 0, 0, 9, 7, -1, 2, 8, 4, 3, 2, 0, 1, 0, 14, 10, -1, 4, 8, 4, 11, 5, 12, 6, 13, 7, 0, 1, 0, 14, 15, -1, 4, 8, 4, 11, 8, 12, 6, 16, 9, 0, 1, 0, 17, 17, -1, 2, 8, 4, 3, 2, 0, 1, 0, 19, 18, -1, 1, 8, 4, 0, 1, 0, 14, 20, -1, 2, 8, 4, 16, 10, 0, 1, 0, 14, 21, -1, 2, 8, 4, 16, 11, 0, 0, 0, 9, 22, -1, 2, 23, 12, 8, 4, 0, 8, 0, 14, 24, -1, 4, 8, 4, 11, 13, 12, 6, 13, 14, 0, 8, 0, 14, 25, -1, 5, 8, 4, 11, 15, 12, 6, 26, 6, 13, 14, 0, 0, 0, 36, 27, -1, 11, 8, 4, 3, 2, 4, 2, 28, 16, 29, 12, 30, 12, 31, 12, 32, 6, 33, 17, 34, 6, 35, 6, 0, 0, 0, 9, 37, -1, 2, 23, 12, 8, 4, 0, 12, 0, 39, 38, -1, 2, 8, 4, 3, 2, 0, 12, 0, 14, 40, -1, 2, 8, 4, 16, 18, 0, 12, 0, 14, 41, -1, 2, 8, 4, 16, 19, 0),
+"variants": [862.0, 523.0, 3, ExtResource("1"), 2, "Search", true, ExtResource("2"), "Settings", "...", " Copy ", "  Clear  ", false, "Word Wrap", SubResource("DPITexture_lygvu"), "Colorized Text", 30, SubResource("CodeHighlighter_8ynmy"), "Next", "Prev"],
+"version": 3
+}

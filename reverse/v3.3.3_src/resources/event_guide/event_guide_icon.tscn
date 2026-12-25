@@ -1,0 +1,19 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://bukrtoh7bbq4o" path="res://scripts/gui/abstracts/Tooltip.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dmbabf4hix4j8" path="res://resources/slots/slot_common.tres" id="2"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Event Guide Icon", "custom_minimum_size", "script", "centre_text", "clamp_to_node", "anchor_point", "TextureButton", "Slot", "layout_mode", "anchors_preset", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "NinePatchRect", "Icon", "offset_left", "offset_top", "offset_right", "offset_bottom", "mouse_filter", "stretch_mode", "TextureRect"),
+"node_count": 3,
+"node_ids": PackedInt32Array(845827591, 1580535749, 1978232477),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 6, 0, -1, 5, 1, 0, 2, 1, 3, 2, 4, 2, 5, 3, 0, 0, 0, 19, 7, -1, 11, 8, 3, 9, 4, 10, 5, 11, 5, 12, 6, 13, 6, 14, 7, 15, 8, 16, 9, 17, 8, 18, 9, 0, 1, 0, 27, 20, -1, 12, 8, 3, 9, 4, 10, 5, 11, 5, 21, 10, 22, 10, 23, 11, 24, 11, 12, 6, 13, 6, 25, 6, 26, 12, 0),
+"variants": [Vector2(26, 26), ExtResource("1"), true, 1, 15, 1.0, 2, ExtResource("2"), 6, 4, 5.0, -5.0, 5],
+"version": 3
+}

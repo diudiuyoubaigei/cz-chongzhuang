@@ -1,0 +1,7 @@
+[gd_resource type="AtlasTexture" format=3]
+
+[ext_resource type="Texture2D" uid="uid://b2x4dvhe3i36t" path="res://images/interface/styles/attack_styles.png" id="1"]
+
+[resource]
+atlas = ExtResource("1")
+region = Rect2(38, 0, 17, 17)

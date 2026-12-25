@@ -1,0 +1,21 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="StyleBox" uid="uid://oh8xulusgqlm" path="res://styles/simple_buttons/button.tres" id="1"]
+[ext_resource type="StyleBox" uid="uid://cll5d5bmljved" path="res://styles/simple_buttons/button_pressed.tres" id="2"]
+[ext_resource type="StyleBox" uid="uid://h4af57g68edc" path="res://styles/simple_buttons/button_hover.tres" id="3"]
+[ext_resource type="Script" uid="uid://bqtg75onn4bkf" path="res://scripts/gui/abstracts/TabButton.gd" id="4"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Tab Button", "custom_minimum_size", "offset_right", "offset_bottom", "size_flags_horizontal", "size_flags_vertical", "focus_mode", "theme_override_colors/font_outline_color", "theme_override_constants/outline_size", "theme_override_styles/normal", "theme_override_styles/pressed", "theme_override_styles/hover", "toggle_mode", "text", "icon_alignment", "vertical_icon_alignment", "script", "Button"),
+"node_count": 1,
+"node_ids": PackedInt32Array(2105693157),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 17, 0, -1, 16, 1, 0, 2, 1, 3, 2, 4, 3, 5, 3, 6, 4, 7, 5, 8, 3, 9, 6, 10, 7, 11, 8, 12, 9, 13, 10, 14, 11, 15, 4, 16, 12, 0),
+"variants": [Vector2(0, 28), 26.0, 31.0, 3, 0, Color(0, 0, 0, 1), ExtResource("1"), ExtResource("2"), ExtResource("3"), true, "1", 1, ExtResource("4")],
+"version": 3
+}

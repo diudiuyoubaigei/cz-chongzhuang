@@ -1,0 +1,133 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://c0trimovement" path="res://scenes/entities/character.tscn" id="1"]
+[ext_resource type="Script" uid="uid://2yaaslldcg6s" path="res://scripts/entity/impl/Balonus.gd" id="2"]
+[ext_resource type="Script" uid="uid://br67eeuayi3pt" path="res://scripts/entity/impl/CupidAnimation.gd" id="3"]
+[ext_resource type="Texture2D" uid="uid://xxj20moiwaue" path="res://images/sprites/bosses/summeroctopussy.png" id="4"]
+
+[sub_resource type="Animation" id="Animation_rv7ry"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Base Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat64Array(0),
+"transitions": PackedFloat64Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_rfhvi"]
+resource_name = "attack_melee"
+length = 1.6
+step = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Base Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat64Array(0, 0.2, 0.4, 0.6, 0.8, 0.99999994, 1.2, 1.3499999),
+"transitions": PackedFloat64Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [42, 43, 44, 45, 46, 47, 48, 49]
+}
+
+[sub_resource type="Animation" id="Animation_15mbj"]
+resource_name = "attack_ranged"
+length = 1.6
+step = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Base Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat64Array(0, 0.2, 0.4, 0.6, 0.8, 1, 1.2, 1.4),
+"transitions": PackedFloat64Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [28, 29, 30, 31, 32, 33, 34, 35]
+}
+
+[sub_resource type="Animation" id="Animation_yde76"]
+resource_name = "attack_summon"
+length = 4.199999999999999
+step = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Base Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat64Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.8, 1, 1.2, 1.4, 1.6, 1.8, 2, 2.2, 2.4, 2.6, 2.8, 3, 3.2, 3.4, 3.6, 3.8, 4),
+"transitions": PackedFloat64Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [14, 15, 16, 17, 18, 19, 20, 19, 18, 19, 20, 19, 18, 19, 20, 19, 18, 19, 20, 19, 18, 19, 20, 19]
+}
+
+[sub_resource type="Animation" id="Animation_l0ijw"]
+resource_name = "death"
+length = 1.4999999999999998
+step = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Base Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat64Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.6999999, 0.79999995, 0.9, 1, 1.0999999, 1.1999999284744265, 1.3, 1.4),
+"transitions": PackedFloat64Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 55]
+}
+
+[sub_resource type="Animation" id="Animation_fhx1l"]
+resource_name = "idle"
+length = 0.8999999999999999
+loop_mode = 1
+step = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Base Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat64Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8),
+"transitions": PackedFloat64Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3, 4, 5, 6, 5, 1]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_1oo8k"]
+_data = {
+&"RESET": SubResource("Animation_rv7ry"),
+&"attack_melee": SubResource("Animation_rfhvi"),
+&"attack_ranged": SubResource("Animation_15mbj"),
+&"attack_summon": SubResource("Animation_yde76"),
+&"death": SubResource("Animation_l0ijw"),
+&"idle": SubResource("Animation_fhx1l")
+}
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Balonus", "script", "Entity Info", "Animation", "Base Animation", "libraries/", "autoplay", "AnimationPlayer", "Base Sprite", "z_index", "y_sort_enabled", "override_snap_2d_transforms", "texture", "offset", "hframes", "vframes", "Sprite2D", "Mask Sprite", "modulate", "Effects", "Area2D", "CollisionShape2D", "Collision"),
+"node_count": 5,
+"node_ids": PackedInt32Array(165722513, 873257835, 1823499057, 1144672033, 1654697833),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 1, 1, 1, 0, 0, 0, 2147483647, 524291, -1, 1, 1, 2, 0, 1, 0, 7, 262148, -1, 2, 5, 3, 6, 4, 0, 1, 0, 16, 524296, -1, 7, 9, 5, 10, 6, 11, 6, 12, 7, 13, 8, 14, 9, 15, 10, 0, 1, 0, 16, 786449, -1, 6, 18, 11, 11, 6, 12, 7, 13, 8, 14, 9, 15, 10, 0),
+"variants": [ExtResource("1"), ExtResource("2"), ExtResource("3"), SubResource("AnimationLibrary_1oo8k"), &"idle", 1, true, ExtResource("4"), Vector2(0, -16), 14, 5, Color(1, 1, 1, 0.117647)],
+"version": 3
+}

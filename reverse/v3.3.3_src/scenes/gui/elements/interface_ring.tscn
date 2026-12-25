@@ -1,0 +1,21 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dmenubasescn1" path="res://scenes/gui/abstracts/menu.tscn" id="1"]
+[ext_resource type="Script" uid="uid://b42pnm4dv21ko" path="res://scripts/gui/InterfaceRing.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://dnq5w7xmenpop" path="res://resources/menu_notification.tscn" id="3"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Interface Ring", "anchors_preset", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "mouse_filter", "script", "blocks_movement", "blocks_healing", "blocks_zooming", "blocks_hotbar", "hide_joystick", "Dim", "layout_mode", "color", "ColorRect", "Slices", "Control", "Selection", "anchor_left", "anchor_top", "offset_left", "offset_top", "offset_right", "offset_bottom", "theme_type_variation", "theme_override_constants/outline_size", "horizontal_alignment", "vertical_alignment", "Label", "Hints", "theme_override_constants/separation", "VBoxContainer", "Pointer", "theme_override_constants/line_spacing", "text", "Buttons", "Notification"),
+"node_count": 8,
+"node_ids": PackedInt32Array(945461516, 427705538, 1968098006, 1256516629, 1115322696, 1353860882, 1131676141, 753343889),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 12, 1, 1, 2, 2, 3, 2, 4, 3, 5, 3, 6, 3, 7, 4, 8, 5, 9, 5, 10, 5, 11, 5, 12, 5, 0, 0, 0, 16, 262157, -1, 8, 14, 6, 1, 1, 2, 2, 3, 2, 4, 3, 5, 3, 6, 3, 15, 7, 0, 0, 0, 18, 524305, -1, 7, 14, 6, 1, 1, 2, 2, 3, 2, 4, 3, 5, 3, 6, 3, 0, 0, 0, 30, 786451, -1, 16, 14, 6, 1, 8, 20, 9, 21, 9, 2, 9, 3, 9, 22, 10, 23, 11, 24, 12, 25, 13, 4, 3, 5, 3, 26, 14, 27, 15, 28, 6, 29, 6, 0, 0, 0, 33, 1048607, -1, 14, 14, 6, 1, 16, 20, 9, 21, 2, 2, 9, 3, 2, 22, 17, 23, 18, 24, 19, 25, 20, 4, 3, 5, 21, 6, 3, 32, 3, 0, 4, 0, 30, 262178, -1, 6, 14, 3, 26, 22, 35, 21, 36, 23, 28, 6, 29, 6, 0, 4, 0, 30, 524325, -1, 6, 14, 3, 26, 22, 35, 21, 36, 24, 28, 6, 29, 6, 0, 0, 0, 2147483647, 1310758, 25, 1, 14, 6, 0),
+"variants": [ExtResource("1"), 15, 1.0, 2, ExtResource("2"), true, 1, Color(0, 0, 0, 0.55), 8, 0.5, -80.0, -10.0, 80.0, 10.0, &"Banner", 5, 7, -160.0, -46.0, 160.0, -12.0, 0, &"Body", "POINT_WITH_STICK", "INTERFACE_RING_HINT", ExtResource("3")],
+"version": 3
+}

@@ -1,0 +1,29 @@
+{
+    "description": "An UPDATE packet whose entry carries the identity flag after a loadout reordered the picks.",
+    "reader": "EntityController.handle_entity_flags",
+    "captured": "2026-11-29T00:21:52Z",
+    "hex": "020001000d312d3236393531303234363939010b0200040005737461666601001377696c645f66697368696e675f77656967687400000f76616c656e74696e65735f3230323600000a6275675f68756e74657201",
+    "expected": {
+        "instance": "1-26951024699",
+        "rank": 2,
+        "account_type": 0,
+        "name_icons": [
+            {
+                "family": "staff",
+                "tier": 1
+            },
+            {
+                "family": "wild_fishing_weight",
+                "tier": 0
+            },
+            {
+                "family": "valentines_2026",
+                "tier": 0
+            },
+            {
+                "family": "bug_hunter",
+                "tier": 1
+            }
+        ]
+    }
+}

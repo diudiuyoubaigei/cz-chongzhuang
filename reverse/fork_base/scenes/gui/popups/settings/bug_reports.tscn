@@ -1,0 +1,30 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dpopupbase001" path="res://scenes/gui/abstracts/popup.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://cpopuprow001" path="res://resources/popups/popup_row.tscn" id="2"]
+[ext_resource type="StyleBox" uid="uid://oh8xulusgqlm" path="res://styles/simple_buttons/button.tres" id="3"]
+[ext_resource type="StyleBox" uid="uid://cll5d5bmljved" path="res://styles/simple_buttons/button_pressed.tres" id="4"]
+[ext_resource type="StyleBox" uid="uid://h4af57g68edc" path="res://styles/simple_buttons/button_hover.tres" id="5"]
+[ext_resource type="StyleBox" uid="uid://dmsm816luageq" path="res://styles/simple_buttons/button_disabled.tres" id="6"]
+[ext_resource type="Script" uid="uid://cy1lfro53ft5n" path="res://scripts/gui/abstracts/BugReportDetail.gd" id="7"]
+[ext_resource type="StyleBox" uid="uid://cplate6x4txt" path="res://styles/frames/text_plate.tres" id="8"]
+[ext_resource type="PackedScene" uid="uid://dpopupfield01" path="res://resources/popups/popup_field.tscn" id="9"]
+[ext_resource type="StyleBox" uid="uid://di03qrrn1u8jj" path="res://styles/simple_buttons/button_green.tres" id="10"]
+[ext_resource type="StyleBox" uid="uid://2oakv3sujchy" path="res://styles/simple_buttons/button_green_pressed.tres" id="11"]
+[ext_resource type="StyleBox" uid="uid://bpns6bun56p0q" path="res://styles/simple_buttons/button_green_hover.tres" id="12"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 3,
+"conns": PackedInt32Array(14, 11, 70, 69, 2, 0, 0, 23, 11, 70, 71, 2, 0, 0, 24, 11, 70, 72, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [PackedInt32Array(1527638007), PackedInt32Array(1514527979)],
+"names": PackedStringArray("Bug Reports Prompt", "Frame", "offset_left", "offset_top", "offset_right", "offset_bottom", "Container", "Header", "Elements", "Title", "text", "Close Button", "Content", "Body", "Reports", "layout_mode", "size_flags_horizontal", "size_flags_vertical", "mouse_filter", "theme_override_constants/separation", "VBoxContainer", "Scroll", "visible", "follow_focus", "horizontal_scroll_mode", "ScrollContainer", "List", "alignment", "Empty", "Pager", "HBoxContainer", "Previous", "custom_minimum_size", "theme_override_constants/outline_size", "theme_override_styles/normal", "theme_override_styles/pressed", "theme_override_styles/hover", "theme_override_styles/disabled", "theme_override_styles/focus", "autowrap_mode", "Button", "Page", "Next", "Bug Report Detail", "script", "Control", "anchors_preset", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "Top", "Back", "Id", "theme_type_variation", "theme_override_colors/font_color", "horizontal_alignment", "vertical_alignment", "Label", "Type", "Meta", "Thread", "Description", "Reply", "Input", "placeholder_text", "max_length", "Send", "Delete", "handle_back_pressed", "pressed", "handle_send_pressed", "handle_delete_pressed"),
+"node_count": 25,
+"node_ids": PackedInt32Array(359115521, 258726491, 1415421657, 1411066677, 1782962731, 1698239359, 2114258144, 930570373, 2078090935, 1294454448, 448518959, 334957245, 772707526, 1046352917, 1658754261, 1247477945, 700395925, 1433238648, 1763259628, 686145011, 1227280052, 1313991593, 1778071960, 328806354, 679258330),
+"node_paths": [NodePath("Frame/Container/Header/Elements"), NodePath("Frame/Container/Content/Body")],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 0, 0, 0, 0, 2147483647, 262145, -1, 4, 2, 1, 3, 2, 4, 3, 5, 4, 0, 1073741824, 0, 2147483647, 262153, -1, 1, 10, 5, 0, 1073741825, 0, 20, 262158, -1, 5, 15, 6, 16, 7, 17, 7, 18, 6, 19, 6, 0, 3, 0, 25, 262165, -1, 6, 22, 8, 15, 6, 16, 7, 17, 7, 23, 9, 24, 10, 0, 4, 0, 20, 262170, -1, 6, 15, 6, 16, 7, 17, 7, 18, 6, 19, 11, 27, 12, 0, 3, 0, 2147483647, 524316, 13, 3, 15, 6, 17, 7, 10, 14, 0, 3, 0, 30, 786461, -1, 5, 22, 8, 15, 6, 18, 6, 19, 15, 27, 12, 0, 7, 0, 40, 262175, -1, 11, 32, 16, 15, 6, 17, 11, 33, 11, 34, 17, 35, 18, 36, 19, 37, 20, 38, 18, 10, 21, 39, 6, 0, 7, 0, 2147483647, 524329, 13, 4, 32, 22, 15, 6, 17, 11, 10, 23, 0, 7, 0, 40, 786474, -1, 11, 32, 16, 15, 6, 17, 11, 33, 11, 34, 17, 35, 18, 36, 19, 37, 20, 38, 18, 10, 24, 39, 6, 0, 1073741825, 0, 45, 524331, -1, 5, 22, 8, 15, 6, 16, 7, 17, 7, 44, 25, 0, 11, 0, 20, 262156, -1, 8, 15, 12, 46, 26, 47, 27, 48, 27, 49, 6, 50, 6, 18, 6, 19, 6, 0, 12, 0, 30, 262195, -1, 2, 15, 6, 18, 6, 0, 13, 0, 40, 262196, -1, 9, 32, 28, 15, 6, 33, 11, 34, 17, 35, 18, 36, 19, 38, 18, 10, 29, 39, 6, 0, 13, 0, 58, 524341, -1, 8, 15, 6, 16, 30, 54, 31, 55, 32, 34, 33, 10, 34, 56, 6, 57, 12, 0, 12, 0, 58, 524347, -1, 5, 15, 6, 54, 35, 55, 36, 34, 33, 39, 6, 0, 12, 0, 58, 786492, -1, 5, 15, 6, 54, 31, 55, 32, 34, 33, 39, 6, 0, 12, 0, 25, 1048637, -1, 4, 15, 6, 16, 7, 17, 7, 24, 10, 0, 18, 0, 20, 262170, -1, 5, 15, 6, 16, 7, 17, 7, 18, 6, 19, 11, 0, 19, 0, 58, 262206, -1, 6, 15, 6, 16, 7, 54, 31, 55, 32, 34, 33, 39, 6, 0, 12, 0, 30, 1310783, -1, 3, 15, 6, 18, 6, 19, 15, 0, 21, 0, 2147483647, 262208, 37, 5, 15, 6, 16, 7, 65, 38, 27, 10, 66, 39, 0, 21, 0, 40, 524355, -1, 9, 32, 40, 15, 6, 33, 11, 34, 41, 35, 42, 36, 43, 38, 42, 10, 44, 39, 6, 0, 12, 0, 40, 1572932, -1, 10, 32, 40, 15, 6, 16, 7, 33, 11, 34, 17, 35, 18, 36, 19, 38, 18, 10, 45, 39, 6, 0),
+"variants": [ExtResource("1"), -214.0, -140.0, 214.0, 140.0, "BUG_REPORT_YOUR_REPORTS", 2, 3, false, true, 0, 4, 1, ExtResource("2"), "BUG_REPORT_NONE", 8, Vector2(80, 24), ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6"), "PREVIOUS", Vector2(120, 24), "BUG_REPORT_PAGE", "NEXT", ExtResource("7"), 15, 1.0, Vector2(64, 24), "BACK", 10, &"Body", Color(0.8, 0.8, 0.8, 1), ExtResource("8"), "BUG_REPORT_ID", &"Heading", Color(0.9, 0.9, 0.9, 1), ExtResource("9"), "BUG_REPORT_REPLY_HINT", 500, Vector2(0, 24), ExtResource("10"), ExtResource("11"), ExtResource("12"), "BUG_REPORT_REPLY_SEND", "BUG_REPORT_DELETE"],
+"version": 3
+}

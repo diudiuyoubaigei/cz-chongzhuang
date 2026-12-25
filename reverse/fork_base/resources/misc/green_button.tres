@@ -1,0 +1,8 @@
+[gd_resource type="AtlasTexture" format=3]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_3wd4f"]
+load_path = "res://.godot/imported/buttons.png-5e9e636a1d813f3710b1c50a0205fcea.ctex"
+
+[resource]
+atlas = SubResource("CompressedTexture2D_3wd4f")
+region = Rect2(0, 54, 39, 18)

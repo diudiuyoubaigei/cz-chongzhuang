@@ -1,0 +1,1 @@
+{"icon":"sprites/items/aerostaff.png","from_state":true,"steps":[{"target":"abilities","caption":"lessons:SPELL_BOOK","until":"interface:abilities"},{"target":"spellbook:tab","caption":"lessons:SPELL_TAB","until":"spellbook:shown"},{"target":"spellbook:spell","caption":"lessons:SPELL_PICK","until":"spell:picked"}]}

@@ -1,0 +1,19 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://brs22y03dc1jt" path="res://scripts/gui/abstracts/SlotEnchantElement.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cx51v708beubs" path="res://images/sprites/enchantments/forestecho.png" id="2"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Slot Enchant Element", "offset_right", "offset_bottom", "size_flags_horizontal", "size_flags_vertical", "theme_override_constants/separation", "alignment", "script", "VBoxContainer", "Level", "layout_mode", "theme_type_variation", "theme_override_colors/font_color", "theme_override_colors/font_outline_color", "theme_override_constants/line_spacing", "text", "horizontal_alignment", "vertical_alignment", "Label", "Icon", "texture", "TextureRect"),
+"node_count": 3,
+"node_ids": PackedInt32Array(554007747, 1830837389, 810509892),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 8, 0, -1, 7, 1, 0, 2, 1, 3, 2, 4, 2, 5, 3, 6, 4, 7, 5, 0, 0, 0, 18, 9, -1, 9, 10, 6, 3, 2, 11, 7, 12, 8, 13, 9, 14, 3, 15, 10, 16, 4, 17, 4, 0, 0, 0, 21, 19, -1, 4, 10, 6, 3, 2, 4, 2, 20, 11, 0),
+"variants": [9.0, 19.0, 4, 0, 1, ExtResource("1"), 2, &"Overlay", Color(0.533333, 0.729412, 1, 1), Color(0.2, 0.117647, 0.184314, 1), "1", ExtResource("2")],
+"version": 3
+}

@@ -1,0 +1,14 @@
+[gd_resource type="StyleBoxTexture" format=3]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_bqnl2"]
+load_path = "res://.godot/imported/buttons.png-5e9e636a1d813f3710b1c50a0205fcea.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c1hvr"]
+atlas = SubResource("CompressedTexture2D_bqnl2")
+region = Rect2(0, 0, 39, 18)
+
+[resource]
+texture = SubResource("AtlasTexture_c1hvr")
+texture_margin_left = 8.0
+texture_margin_right = 8.0
+texture_margin_bottom = 2.0

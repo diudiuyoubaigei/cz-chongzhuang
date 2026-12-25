@@ -1,0 +1,1 @@
+{"icon":"interface/badges/total_levels/total_level_1.png","steps":[{"target":"skills","caption":"lessons:SKILLS","okay":true,"until":"interface:skills"},{"target":"skills:levelled","then":"skills:guide","caption":"lessons:SKILLS_GUIDE","until":"interface:skill_guide|!interface:skills"}]}

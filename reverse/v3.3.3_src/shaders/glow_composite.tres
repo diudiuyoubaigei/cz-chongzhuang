@@ -1,0 +1,8 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" uid="uid://d1hofpv6qobeb" path="res://shaders/glow_composite.gdshader" id="1"]
+
+[resource]
+shader = ExtResource("1")
+shader_parameter/strength = 0.400000019
+shader_parameter/headroom_falloff = 2.0

@@ -1,0 +1,16 @@
+[gd_resource type="PackedScene" format=3]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Class Grid Row", "custom_minimum_size", "size_flags_horizontal", "size_flags_vertical", "HBoxContainer", "Name", "layout_mode", "theme_type_variation", "text", "vertical_alignment", "autowrap_mode", "Label", "Warrior", "theme_override_colors/font_color", "horizontal_alignment", "Mage", "Ranger"),
+"node_count": 5,
+"node_ids": PackedInt32Array(906613098, 1943521991, 1640628234, 1468447493, 101665470),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 4, 0, -1, 3, 1, 0, 2, 1, 3, 2, 0, 0, 0, 11, 5, -1, 7, 1, 3, 6, 4, 2, 1, 7, 5, 8, 6, 9, 7, 10, 4, 0, 0, 0, 11, 12, -1, 7, 1, 3, 6, 4, 7, 5, 13, 8, 8, 9, 14, 4, 9, 7, 0, 0, 0, 11, 15, -1, 7, 1, 3, 6, 4, 7, 5, 13, 8, 8, 9, 14, 4, 9, 7, 0, 0, 0, 11, 16, -1, 7, 1, 3, 6, 4, 7, 5, 13, 8, 8, 9, 14, 4, 9, 7, 0),
+"variants": [Vector2(0, 24), 3, 6, Vector2(96, 0), 2, &"Heading", "Statistic", 1, Color(1, 1, 0, 1), "0"],
+"version": 3
+}

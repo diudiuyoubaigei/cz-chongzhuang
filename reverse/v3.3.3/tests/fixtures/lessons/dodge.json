@@ -1,0 +1,11 @@
+{
+  "id": "dodge",
+  "icon": "interface/abilities/icons/wayfarer/dash.png",
+  "steps": [
+    {
+      "target": "hotbar:dash",
+      "caption": "lessons:DODGE",
+      "until": "ability_used:dash|seconds:8"
+    }
+  ]
+}

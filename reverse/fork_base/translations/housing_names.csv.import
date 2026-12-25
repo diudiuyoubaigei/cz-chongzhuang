@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://i5i7w2cch2vf"
+
+[deps]
+
+files=["res://translations/housing_names.ar.translation", "res://translations/housing_names.de.translation", "res://translations/housing_names.en.translation", "res://translations/housing_names.es.translation", "res://translations/housing_names.fr.translation", "res://translations/housing_names.hi.translation", "res://translations/housing_names.id.translation", "res://translations/housing_names.it.translation", "res://translations/housing_names.ja.translation", "res://translations/housing_names.ko.translation", "res://translations/housing_names.nb.translation", "res://translations/housing_names.nl.translation", "res://translations/housing_names.pl.translation", "res://translations/housing_names.pt.translation", "res://translations/housing_names.ro.translation", "res://translations/housing_names.ru.translation", "res://translations/housing_names.tl.translation", "res://translations/housing_names.tr.translation", "res://translations/housing_names.zh.translation"]
+
+source_file="res://translations/housing_names.csv"
+dest_files=["res://translations/housing_names.ar.translation", "res://translations/housing_names.de.translation", "res://translations/housing_names.en.translation", "res://translations/housing_names.es.translation", "res://translations/housing_names.fr.translation", "res://translations/housing_names.hi.translation", "res://translations/housing_names.id.translation", "res://translations/housing_names.it.translation", "res://translations/housing_names.ja.translation", "res://translations/housing_names.ko.translation", "res://translations/housing_names.nb.translation", "res://translations/housing_names.nl.translation", "res://translations/housing_names.pl.translation", "res://translations/housing_names.pt.translation", "res://translations/housing_names.ro.translation", "res://translations/housing_names.ru.translation", "res://translations/housing_names.tl.translation", "res://translations/housing_names.tr.translation", "res://translations/housing_names.zh.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

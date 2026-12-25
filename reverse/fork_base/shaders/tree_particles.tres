@@ -1,0 +1,58 @@
+[gd_resource type="ParticleProcessMaterial" format=3]
+
+[sub_resource type="Curve" id="Curve_irk5n"]
+_limits = [-360.0, 360.0, 0.0, 1.0]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 148.388), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_3jxd3"]
+curve = SubResource("Curve_irk5n")
+
+[sub_resource type="Curve" id="Curve_1o3gn"]
+_limits = [-200.0, 200.0, 0.0, 1.0]
+_data = [Vector2(0, -2.7523), 0.0, 0.0, 0, 0, Vector2(0.99999, -6.1599), 0.0, 0.0, 0, 0, Vector2(1, -200), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_4ongt"]
+curve = SubResource("Curve_1o3gn")
+
+[sub_resource type="Curve" id="Curve_40e2c"]
+_limits = [-200.0, 200.0, 0.0, 1.0]
+_data = [Vector2(0, 24.5085), 0.0, 0.0, 0, 0, Vector2(0.99999, -106.684), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_o5v0a"]
+curve = SubResource("Curve_40e2c")
+
+[resource]
+resource_local_to_scene = true
+particle_flag_disable_z = true
+emission_shape = 2
+emission_sphere_radius = 3.11
+angle_min = 1.07288e-05
+angle_max = 2.00001
+angle_curve = SubResource("CurveTexture_3jxd3")
+orbit_velocity_min = 9.49949e-08
+orbit_velocity_max = 0.1
+radial_velocity_min = -2.23517e-05
+radial_velocity_max = 1.99998
+gravity = Vector3(0, 98, 0)
+linear_accel_min = 10.14
+linear_accel_max = 10.14
+linear_accel_curve = SubResource("CurveTexture_4ongt")
+radial_accel_min = 0.999998
+radial_accel_max = 0.999998
+radial_accel_curve = SubResource("CurveTexture_o5v0a")
+tangential_accel_min = -2.23517e-06
+tangential_accel_max = 15.22
+damping_max = 0.065
+attractor_interaction_enabled = false
+turbulence_enabled = true
+turbulence_noise_strength = 11.05
+turbulence_noise_scale = 3.267
+turbulence_noise_speed_random = 2.36
+turbulence_influence_min = 0.022
+turbulence_influence_max = 0.047
+turbulence_initial_displacement_min = 13.5
+turbulence_initial_displacement_max = 31.2
+sub_emitter_keep_velocity = true

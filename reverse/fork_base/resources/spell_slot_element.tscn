@@ -1,0 +1,25 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Texture2D" uid="uid://utm7eg4djoph" path="res://resources/abilities/ability_slot.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://rkr2l34o8spo" path="res://resources/abilities/ability_slot_pressed.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://cbvcre6akf3gk" path="res://resources/abilities/ability_slot_hover.tres" id="3"]
+[ext_resource type="Script" uid="uid://bfv4ooaig7kyg" path="res://scripts/gui/abstracts/AbilitySlotElement.gd" id="4"]
+[ext_resource type="Script" uid="uid://bukrtoh7bbq4o" path="res://scripts/gui/abstracts/Tooltip.gd" id="5"]
+[ext_resource type="Texture2D" uid="uid://i4jx4du7vu2q" path="res://images/interface/abilities/icons/penetrativeshot.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://bk73hk4jpab17" path="res://images/interface/abilities/slot_cooldown.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://cs5n0qbx16gys" path="res://images/interface/misc/yellow_bar.png" id="8"]
+
+[resource]
+_bundled = {
+"conn_count": 1,
+"conns": PackedInt32Array(9, 0, 48, 47, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Spell Slot Element", "custom_minimum_size", "anchor_right", "anchor_bottom", "offset_right", "offset_bottom", "size_flags_horizontal", "size_flags_vertical", "mouse_filter", "texture_normal", "texture_pressed", "texture_hover", "stretch_mode", "script", "TextureButton", "Container", "layout_mode", "anchors_preset", "grow_horizontal", "grow_vertical", "max_words_per_line", "Control", "Icon", "anchor_left", "anchor_top", "texture", "TextureRect", "Cooldown", "fill_mode", "texture_progress", "TextureProgressBar", "Cooldown Label", "offset_left", "offset_top", "theme_type_variation", "theme_override_constants/outline_size", "horizontal_alignment", "Label", "process_mode", "visible", "Note", "Enchantments", "HBoxContainer", "Durability", "value", "nine_patch_stretch", "Timer", "handle_timer_tick", "timeout"),
+"node_count": 10,
+"node_ids": PackedInt32Array(1141013198, 2016628854, 209858506, 233861036, 814501446, 2123528977, 885312020, 1538586757, 2046142237, 4586992),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 14, 0, -1, 13, 1, 0, 2, 1, 3, 2, 4, 3, 5, 4, 6, 5, 7, 5, 8, 6, 9, 7, 10, 8, 11, 9, 12, 10, 13, 11, 0, 0, 0, 21, 15, -1, 10, 1, 12, 16, 6, 17, 13, 2, 14, 3, 14, 18, 15, 19, 15, 8, 6, 13, 16, 20, 17, 0, 1, 0, 26, 22, -1, 10, 16, 6, 17, 17, 23, 18, 24, 19, 2, 20, 3, 21, 18, 15, 19, 15, 25, 22, 12, 10, 0, 1, 0, 30, 27, -1, 10, 16, 6, 17, 17, 23, 18, 24, 19, 2, 20, 3, 21, 18, 15, 19, 15, 28, 23, 29, 24, 0, 1, 0, 37, 31, -1, 15, 16, 6, 17, 25, 23, 26, 24, 26, 2, 26, 3, 26, 32, 27, 33, 27, 4, 28, 5, 29, 18, 15, 19, 15, 34, 30, 35, 10, 36, 6, 0, 1, 0, 37, 37, -1, 7, 38, 10, 39, 31, 16, 32, 4, 33, 5, 34, 34, 30, 35, 32, 0, 1, 0, 26, 40, -1, 5, 38, 10, 39, 31, 16, 32, 4, 33, 5, 33, 0, 1, 0, 42, 41, -1, 5, 38, 10, 39, 31, 16, 32, 4, 33, 5, 33, 0, 1, 0, 30, 43, -1, 10, 39, 31, 16, 32, 32, 35, 33, 35, 4, 29, 5, 36, 44, 37, 28, 23, 45, 38, 29, 39, 0, 0, 0, 46, 46, -1, 0, 0),
+"variants": [Vector2(32, 34), 0.037, 0.072, 0.32, 0.0800018, 6, 1, ExtResource("1"), ExtResource("2"), ExtResource("3"), 4, ExtResource("4"), Vector2(24, 26), 15, 1.0, 2, ExtResource("5"), -1, 0.167, 0.154, 0.833, 0.769, ExtResource("6"), 3, ExtResource("7"), 8, 0.5, -8.0, 8.0, 7.0, &"SlotCount", false, 0, 40.0, 13.0, 4.0, 28.0, 50.0, true, ExtResource("8")],
+"version": 3
+}

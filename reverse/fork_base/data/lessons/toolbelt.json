@@ -1,0 +1,1 @@
+{"icon":"sprites/items/copperpickaxe.png","from_state":true,"steps":[{"target":"equipment","caption":"lessons:TOOLBELT","until":"interface:profile"},{"target":"profile:tool","caption":"lessons:TOOLBELT_OUT","okay":true,"arrow":false,"side":"top"}]}

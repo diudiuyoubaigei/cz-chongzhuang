@@ -1,0 +1,1 @@
+{"icon":"interface/bubbles/action_pickup.png","steps":[{"target":"world:loot","caption":"lessons:LOOT_PICKUP","until":"loot_picked"}]}

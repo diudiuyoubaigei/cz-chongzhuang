@@ -1,0 +1,7 @@
+[gd_resource type="StyleBoxTexture" format=3]
+
+[ext_resource type="Texture2D" uid="uid://8vujcxvpvpdh" path="res://images/interface/guilds/elements.png" id="1"]
+
+[resource]
+texture = ExtResource("1")
+region_rect = Rect2(73, 106, 28, 14)

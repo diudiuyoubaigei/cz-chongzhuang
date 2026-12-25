@@ -1,0 +1,23 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://clistrowvalue" path="res://resources/lists/list_static_value_element.tscn" id="1"]
+[ext_resource type="Script" uid="uid://ky7w3katn3tb" path="res://scripts/gui/abstracts/ListStaticValueStepperElement.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://chvcbvhkt6er2" path="res://resources/buttons/collapse_button.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://e8inuknl6d3t" path="res://resources/buttons/expand_button.tscn" id="4"]
+[ext_resource type="StyleBox" uid="uid://cll5d5bmljved" path="res://styles/simple_buttons/button_pressed.tres" id="5"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [PackedInt32Array()],
+"names": PackedStringArray("List Static Value Stepper Element", "script", "value", "Row", "Label", "custom_minimum_size", "theme_override_colors/font_outline_color", "theme_override_constants/outline_size", "Detail", "auto_translate_mode", "visible", "layout_mode", "theme_type_variation", "theme_override_colors/font_color", "theme_override_constants/line_spacing", "horizontal_alignment", "vertical_alignment", "Value", "Down", "size_flags_vertical", "Up", "Edit", "theme_override_styles/focus", "text", "autowrap_mode", "Button"),
+"node_count": 7,
+"node_ids": PackedInt32Array(304959475, 0, 1642149208, 0, 573588826, 769003515, 1133373054),
+"node_paths": [NodePath("Row")],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 2, 1, 1, 2, 2, 0, 1073741824, 0, 2147483647, 262148, -1, 3, 5, 3, 6, 4, 7, 5, 0, 1073741824, 0, 4, 524296, -1, 9, 9, 6, 10, 7, 5, 8, 11, 6, 12, 9, 13, 10, 14, 11, 15, 6, 16, 12, 0, 1073741824, 0, 2147483647, 786449, -1, 3, 5, 13, 6, 4, 7, 5, 0, 1073741824, 0, 2147483647, 1048594, 14, 2, 11, 6, 19, 5, 0, 1073741824, 0, 2147483647, 1310740, 15, 2, 11, 6, 19, 5, 0, 1073741824, 0, 25, 1572885, -1, 7, 5, 16, 11, 6, 19, 5, 12, 17, 22, 18, 23, 19, 24, 6, 0),
+"variants": [ExtResource("1"), ExtResource("2"), "", Vector2(96, 0), Color(0, 0, 0, 1), 4, 2, false, Vector2(72, 0), &"Fine", Color(0.8, 0.8, 0.8, 1), 0, 1, Vector2(32, 0), ExtResource("3"), ExtResource("4"), Vector2(48, 24), &"Body", ExtResource("5"), "EDIT"],
+"version": 3
+}

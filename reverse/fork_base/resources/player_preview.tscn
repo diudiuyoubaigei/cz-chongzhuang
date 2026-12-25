@@ -1,0 +1,32 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Texture2D" uid="uid://itettydqeua8" path="res://images/interface/slices/inner-container.png" id="1"]
+[ext_resource type="Script" uid="uid://c21y4cy2g8poc" path="res://scripts/gui/abstracts/PlayerPreview.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://bj1uexkkkcgb5" path="res://animations/default_animation.tscn" id="3"]
+[ext_resource type="Texture2D" uid="uid://bgu53kiqe3xeo" path="res://images/sprites/shadow.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://b4u4frf11mec3" path="res://images/sprites/player/base.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://xcdq3adaqytj" path="res://resources/misc/arrow_left.tres" id="6"]
+[ext_resource type="Texture2D" uid="uid://cbbakmrbqiqji" path="res://resources/misc/arrow_left_pressed.tres" id="7"]
+[ext_resource type="Texture2D" uid="uid://124icx0aiip7" path="res://resources/misc/arrow_left_hover.tres" id="8"]
+[ext_resource type="Texture2D" uid="uid://c2ksvha33cbo1" path="res://resources/misc/arrow_left_disabled.tres" id="9"]
+[ext_resource type="Texture2D" uid="uid://d1nxiscokr7ao" path="res://resources/misc/arrow_right.tres" id="10"]
+[ext_resource type="Texture2D" uid="uid://b36iygay62cse" path="res://resources/misc/arrow_right_pressed.tres" id="11"]
+[ext_resource type="Texture2D" uid="uid://cv6x4euje2hg1" path="res://resources/misc/arrow_right_hover.tres" id="12"]
+[ext_resource type="Texture2D" uid="uid://cfytve80qbqky" path="res://resources/misc/arrow_right_disabled.tres" id="13"]
+[ext_resource type="PackedScene" uid="uid://buxmgh3dut5ei" path="res://resources/header_label.tscn" id="14"]
+[ext_resource type="PackedScene" uid="uid://bnsp3fm38bdr4" path="res://resources/checkmark.tscn" id="15"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Player Preview", "custom_minimum_size", "offset_right", "offset_bottom", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "axis_stretch_horizontal", "axis_stretch_vertical", "script", "NinePatchRect", "Container", "layout_mode", "anchors_preset", "anchor_right", "anchor_bottom", "offset_left", "offset_top", "grow_horizontal", "grow_vertical", "theme_override_constants/separation", "VBoxContainer", "Stage", "clip_contents", "size_flags_vertical", "mouse_filter", "Control", "Base Animation", "autoplay", "GFX", "position", "scale", "Node2D", "Decoupler", "Shadow", "offset", "Sprite2D", "Mount Back", "visible", "hframes", "vframes", "Base Sprite", "Eyes", "Hair", "Legs", "Chest", "Legplates", "Chestplate", "Helmet", "Boots", "Skin", "HelmetSkin", "Cape", "CapeSkin", "Shield", "ShieldSkin", "Weapon", "WeaponSkin", "Nightcap", "centered", "Mount Front", "Pet", "Controls", "HBoxContainer", "Rotate", "Left", "texture_normal", "texture_pressed", "texture_hover", "texture_disabled", "stretch_mode", "TextureButton", "Right", "Walk", "size_flags_horizontal", "alignment", "Label", "text", "Checkmark"),
+"node_count": 36,
+"node_ids": PackedInt32Array(1950137466, 1522695441, 192249048, 1565712546, 921374571, 2123027606, 1343513094, 2033544247, 1940353555, 374631866, 1225091746, 1862278785, 2022540906, 441821812, 1968635941, 1482179119, 333089780, 893557540, 1183301995, 618042344, 1960370984, 1736277607, 1366880537, 1040464373, 1521369674, 1873402219, 1723111521, 1330627901, 686918812, 1505805875, 1080184246, 1655667841, 2053169245, 1395134184, 1175733986, 1678682006),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 12, 0, -1, 11, 1, 0, 2, 1, 3, 1, 4, 2, 5, 3, 6, 3, 7, 3, 8, 3, 9, 4, 10, 4, 11, 5, 0, 0, 0, 23, 13, -1, 11, 14, 4, 15, 6, 16, 7, 17, 7, 18, 8, 19, 8, 2, 9, 3, 9, 20, 10, 21, 10, 22, 10, 0, 1, 0, 28, 24, -1, 4, 25, 11, 14, 10, 26, 12, 27, 10, 0, 2, 0, 2147483647, 29, 13, 1, 30, 14, 0, 2, 0, 34, 31, -1, 2, 32, 15, 33, 16, 0, 4, 0, 34, 35, -1, 1, 32, 17, 0, 5, 0, 38, 36, -1, 2, 4, 18, 37, 19, 0, 5, 0, 38, 39, -1, 5, 40, 20, 32, 19, 37, 19, 41, 21, 42, 22, 0, 5, 0, 38, 43, -1, 5, 32, 19, 4, 23, 37, 19, 41, 21, 42, 24, 0, 8, 0, 38, 44, -1, 3, 37, 19, 41, 21, 42, 24, 0, 8, 0, 38, 45, -1, 3, 37, 19, 41, 21, 42, 24, 0, 8, 0, 38, 46, -1, 3, 37, 19, 41, 21, 42, 24, 0, 8, 0, 38, 47, -1, 3, 37, 19, 41, 21, 42, 24, 0, 8, 0, 38, 48, -1, 3, 37, 19, 41, 21, 42, 24, 0, 8, 0, 38, 49, -1, 3, 37, 19, 41, 21, 42, 24, 0, 8, 0, 38, 50, -1, 3, 37, 19, 41, 21, 42, 24, 0, 8, 0, 38, 51, -1, 3, 37, 19, 41, 21, 42, 24, 0, 8, 0, 38, 52, -1, 3, 37, 19, 41, 21, 42, 24, 0, 8, 0, 38, 53, -1, 3, 37, 19, 41, 21, 42, 24, 0, 8, 0, 38, 54, -1, 3, 37, 19, 41, 21, 42, 24, 0, 8, 0, 38, 55, -1, 3, 37, 19, 41, 21, 42, 24, 0, 8, 0, 38, 56, -1, 3, 37, 19, 41, 21, 42, 24, 0, 8, 0, 38, 57, -1, 3, 37, 19, 41, 21, 42, 24, 0, 8, 0, 38, 58, -1, 3, 37, 19, 41, 21, 42, 24, 0, 8, 0, 38, 59, -1, 3, 37, 19, 41, 21, 42, 24, 0, 5, 0, 38, 60, -1, 2, 40, 20, 61, 20, 0, 5, 0, 38, 62, -1, 5, 40, 20, 32, 19, 37, 19, 41, 21, 42, 22, 0, 4, 0, 34, 63, -1, 1, 40, 20, 0, 27, 0, 38, 43, -1, 3, 37, 19, 41, 21, 42, 22, 0, 1, 0, 65, 64, -1, 2, 14, 10, 22, 21, 0, 29, 0, 65, 66, -1, 2, 14, 10, 22, 25, 0, 30, 0, 73, 67, -1, 7, 1, 26, 14, 10, 68, 27, 69, 28, 70, 29, 71, 30, 72, 31, 0, 30, 0, 73, 74, -1, 7, 1, 26, 14, 10, 68, 32, 69, 33, 70, 34, 71, 35, 72, 31, 0, 29, 0, 65, 75, -1, 4, 14, 10, 76, 12, 22, 10, 77, 10, 0, 33, 0, 2147483647, 78, 36, 2, 14, 10, 79, 37, 0, 33, 0, 2147483647, 80, 38, 2, 1, 39, 14, 10, 0),
+"variants": [Vector2(160, 160), 160.0, ExtResource("1"), 32, 1, ExtResource("2"), 15, 1.0, 3.0, -3.0, 2, true, 3, ExtResource("3"), &"idle_down", Vector2(77, 81), Vector2(2, 2), Vector2(0, 8), ExtResource("4"), Vector2(0, -8), false, 4, 6, ExtResource("5"), 12, 0, Vector2(22, 22), ExtResource("6"), ExtResource("7"), ExtResource("8"), ExtResource("9"), 5, ExtResource("10"), ExtResource("11"), ExtResource("12"), ExtResource("13"), ExtResource("14"), "PREVIEW_WALK", ExtResource("15"), Vector2(20, 22)],
+"version": 3
+}

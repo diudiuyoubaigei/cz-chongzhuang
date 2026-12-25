@@ -1,0 +1,48 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://b0entitybase" path="res://scenes/entities/entity.tscn" id="1"]
+[ext_resource type="Script" uid="uid://bd8gm7su5tv8v" path="res://scripts/entity/Bush.gd" id="2"]
+[ext_resource type="Shader" uid="uid://drj47y0m41114" path="res://shaders/outline.gdshader" id="3"]
+[ext_resource type="Texture2D" uid="uid://ch0gbrw6v8dnx" path="res://images/sprites/bushes/peachbush.png" id="4"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_olgd8"]
+resource_local_to_scene = true
+shader = ExtResource("3")
+shader_parameter/line_color = Color(1, 1, 0.227451, 1)
+shader_parameter/line_thickness = 1.0
+shader_parameter/outline_enabled = false
+shader_parameter/suppress_upper_y = 0.25
+shader_parameter/suppress_lower_y = 0.0
+shader_parameter/alpha_threshold = 0.75294
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_b0lmk"]
+resource_local_to_scene = true
+shader = ExtResource("3")
+shader_parameter/line_color = Color(1, 1, 0.227451, 1)
+shader_parameter/line_thickness = 1.0
+shader_parameter/outline_enabled = false
+shader_parameter/suppress_upper_y = 1.0
+shader_parameter/suppress_lower_y = 0.75
+shader_parameter/alpha_threshold = 0.75294
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_body"]
+size = Vector2(16, 16)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_rg8kf"]
+radius = 12.0
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 3,
+"conns": PackedInt32Array(6, 0, 28, 27, 2, 0, 0, 6, 0, 29, 29, 2, 0, 0, 6, 0, 30, 30, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Bush", "y_sort_enabled", "collision_layer", "collision_mask", "script", "type", "Entity Info", "Collision", "disabled", "Top", "z_index", "material", "position", "texture", "offset", "hframes", "vframes", "Sprite2D", "Bottom", "frame", "StaticCollision", "StaticBody2D", "Shape", "shape", "CollisionShape2D", "Area2D", "debug_color", "handle_input_event", "input_event", "mouse_entered", "mouse_exited"),
+"node_count": 8,
+"node_ids": PackedInt32Array(753504650, 0, 1151929966, 1048609125, 1745499182, 771700673, 1296100641, 1062978515),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 5, 1, 1, 2, 2, 3, 2, 4, 3, 5, 4, 0, 0, 0, 2147483647, 524295, -1, 1, 8, 1, 0, 0, 0, 17, 786441, -1, 8, 10, 5, 1, 1, 11, 6, 12, 7, 13, 8, 14, 9, 15, 5, 16, 5, 0, 0, 0, 17, 1048594, -1, 8, 10, 5, 11, 10, 12, 7, 13, 8, 14, 9, 15, 5, 16, 5, 19, 5, 0, 0, 0, 21, 1310740, -1, 1, 3, 2, 0, 4, 0, 24, 262166, -1, 1, 23, 11, 0, 0, 0, 25, 1572889, -1, 3, 12, 12, 2, 13, 3, 2, 0, 6, 0, 24, 262168, -1, 3, 12, 14, 23, 15, 26, 16, 0),
+"variants": [ExtResource("1"), true, 0, ExtResource("2"), 13, 2, SubResource("ShaderMaterial_olgd8"), Vector2(0, 8), ExtResource("4"), Vector2(0, -8), SubResource("ShaderMaterial_b0lmk"), SubResource("RectangleShape2D_body"), Vector2(0, 2), 4, Vector2(0, -1), SubResource("CircleShape2D_rg8kf"), Color(0, 0.6, 0.701961, 0.419608)],
+"version": 3
+}

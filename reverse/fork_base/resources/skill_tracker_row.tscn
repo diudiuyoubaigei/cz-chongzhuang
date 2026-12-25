@@ -1,0 +1,65 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Texture2D" uid="uid://b5pq6jgcyhw0o" path="res://images/interface/slices/text-container-special.png" id="1"]
+[ext_resource type="Script" uid="uid://bskltrkrow001" path="res://scripts/gui/abstracts/SkillTrackerRow.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://c10ki6cs1own3" path="res://resources/buttons/refresh_button_small.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://beak4jgk537yo" path="res://resources/buttons/refresh_button_small_pressed.tres" id="4"]
+[ext_resource type="Texture2D" uid="uid://b852nxhey812t" path="res://resources/buttons/refresh_button_small_hover.tres" id="5"]
+[ext_resource type="Script" uid="uid://bukrtoh7bbq4o" path="res://scripts/gui/abstracts/Tooltip.gd" id="6"]
+[ext_resource type="PackedScene" uid="uid://dksqdpprx67bk" path="res://resources/buttons/close_button.tscn" id="7"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_plate"]
+content_margin_left = 6.0
+content_margin_top = 3.0
+content_margin_right = 6.0
+content_margin_bottom = 3.0
+texture = ExtResource("1")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bar"]
+bg_color = Color(0, 0, 0, 1)
+draw_center = false
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+expand_margin_left = 1.0
+expand_margin_top = 1.0
+expand_margin_right = 1.0
+expand_margin_bottom = 1.0
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i2cxi"]
+resource_local_to_scene = true
+bg_color = Color(0.878431, 0.878431, 0, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+corner_detail = 16
+anti_aliasing = false
+
+[resource]
+_bundled = {
+"conn_count": 2,
+"conns": PackedInt32Array(5, 0, 52, 51, 2, 0, 0, 6, 0, 52, 53, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Skill Tracker Row", "self_modulate", "offset_right", "offset_bottom", "theme_override_styles/panel", "script", "PanelContainer", "Content", "layout_mode", "theme_override_constants/separation", "VBoxContainer", "Top", "custom_minimum_size", "HBoxContainer", "Icon", "size_flags_vertical", "mouse_filter", "stretch_mode", "TextureRect", "Name", "size_flags_horizontal", "theme_override_colors/font_outline_color", "theme_override_constants/line_spacing", "theme_override_constants/outline_size", "vertical_alignment", "Label", "Reset Button", "texture_normal", "texture_pressed", "texture_hover", "text", "TextureButton", "Unpin Button", "Totals", "Gained", "modulate", "theme_type_variation", "Levels", "visible", "horizontal_alignment", "Rates", "Rate", "Idle", "Next", "Bar", "theme_override_styles/background", "theme_override_styles/fill", "max_value", "step", "show_percentage", "ProgressBar", "handle_reset_button", "pressed", "handle_unpin_button"),
+"node_count": 15,
+"node_ids": PackedInt32Array(412957752, 1875617663, 858738336, 1425538299, 985719047, 508575337, 476246790, 2019796250, 2121622697, 40111510, 1318120153, 945173563, 969828377, 825482417, 579641498),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 6, 0, -1, 5, 1, 0, 2, 1, 3, 2, 4, 3, 5, 4, 0, 0, 0, 10, 7, -1, 2, 8, 5, 9, 6, 0, 1, 0, 13, 11, -1, 3, 12, 7, 8, 5, 9, 8, 0, 2, 0, 18, 14, -1, 5, 12, 9, 8, 5, 15, 8, 16, 5, 17, 10, 0, 2, 0, 25, 19, -1, 6, 8, 5, 20, 11, 21, 12, 22, 13, 23, 8, 24, 6, 0, 2, 0, 31, 26, -1, 8, 8, 5, 15, 8, 27, 14, 28, 15, 29, 16, 17, 10, 5, 17, 30, 18, 0, 2, 0, 2147483647, 32, 19, 5, 12, 20, 8, 5, 15, 8, 5, 17, 30, 21, 0, 1, 0, 13, 33, -1, 2, 8, 5, 9, 8, 0, 7, 0, 25, 34, -1, 4, 35, 22, 8, 5, 20, 11, 36, 23, 0, 7, 0, 25, 37, -1, 5, 38, 24, 35, 22, 8, 5, 36, 23, 39, 5, 0, 1, 0, 13, 40, -1, 2, 8, 5, 9, 8, 0, 10, 0, 25, 41, -1, 3, 8, 5, 20, 11, 36, 23, 0, 10, 0, 25, 42, -1, 5, 38, 24, 35, 25, 8, 5, 36, 23, 30, 26, 0, 10, 0, 25, 43, -1, 4, 35, 27, 8, 5, 36, 23, 39, 5, 0, 1, 0, 50, 44, -1, 8, 12, 28, 8, 5, 16, 5, 45, 29, 46, 30, 47, 31, 48, 32, 49, 24, 0),
+"variants": [Color(1, 1, 1, 0.7), 133.0, 65.0, SubResource("StyleBoxTexture_plate"), ExtResource("2"), 2, 1, Vector2(0, 20), 4, Vector2(16, 16), 5, 3, Color(0, 0, 0, 1), -4, ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6"), "SKILL_TRACKER_RESET", ExtResource("7"), Vector2(20, 20), "SKILL_TRACKER_UNPIN", Color(0.458824, 0.960784, 0.258824, 1), &"Body", false, Color(0.878431, 0.878431, 0, 1), "SKILL_TRACKER_IDLE", Color(0.8, 0.8, 0.8, 1), Vector2(0, 5), SubResource("StyleBoxFlat_bar"), SubResource("StyleBoxFlat_i2cxi"), 1.0, 0.0],
+"version": 3
+}

@@ -1,0 +1,21 @@
+{
+  "id": "house",
+  "icon": "interface/house_guide/house_guide_icon.png",
+  "steps": [
+    {
+      "target": "build",
+      "caption": "lessons:HOUSE_BUILD",
+      "until": "interface:build"
+    },
+    {
+      "target": "world:ghost_wall",
+      "caption": "lessons:HOUSE_TRACE",
+      "until": "housing:placed"
+    },
+    {
+      "target": "build:undo",
+      "caption": "lessons:HOUSE_UNDO",
+      "until": "housing:undo|seconds:8"
+    }
+  ]
+}

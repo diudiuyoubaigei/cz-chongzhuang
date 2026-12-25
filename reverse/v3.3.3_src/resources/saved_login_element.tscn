@@ -1,0 +1,23 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://chr8rolrewpi4" path="res://scripts/gui/abstracts/SavedLoginElement.gd" id="1"]
+[ext_resource type="StyleBox" uid="uid://c4olmr5l5wtdq" path="res://styles/list/list_item.tres" id="2"]
+[ext_resource type="StyleBox" uid="uid://dc71p8hu0rrkw" path="res://styles/list/list_item_pressed.tres" id="3"]
+[ext_resource type="StyleBox" uid="uid://g16rmacfayah" path="res://styles/list/list_item_hover.tres" id="4"]
+[ext_resource type="StyleBox" uid="uid://oh8xulusgqlm" path="res://styles/simple_buttons/button.tres" id="5"]
+[ext_resource type="StyleBox" uid="uid://h4af57g68edc" path="res://styles/simple_buttons/button_hover.tres" id="6"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Saved Login Element", "size_flags_horizontal", "script", "HBoxContainer", "Login", "custom_minimum_size", "layout_mode", "focus_mode", "theme_type_variation", "theme_override_styles/normal", "theme_override_styles/pressed", "theme_override_styles/hover", "text", "Button", "Remove"),
+"node_count": 3,
+"node_ids": PackedInt32Array(1024442601, 1500304030, 256115932),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 3, 0, -1, 2, 1, 0, 2, 1, 0, 0, 0, 13, 4, -1, 9, 5, 2, 6, 3, 1, 0, 7, 4, 8, 5, 9, 6, 10, 7, 11, 8, 12, 9, 0, 0, 0, 13, 14, -1, 8, 5, 10, 6, 3, 7, 4, 8, 5, 9, 11, 10, 11, 11, 12, 12, 13, 0),
+"variants": [3, ExtResource("1"), Vector2(0, 32), 2, 0, &"Body", ExtResource("2"), ExtResource("3"), ExtResource("4"), "username", Vector2(40, 32), ExtResource("5"), ExtResource("6"), "X"],
+"version": 3
+}

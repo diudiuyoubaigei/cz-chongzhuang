@@ -1,0 +1,19 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="StyleBox" uid="uid://b01atwulb04hi" path="res://styles/guild/list_row.tres" id="1"]
+[ext_resource type="Script" uid="uid://ga7ovjueyk0y" path="res://scripts/gui/abstracts/GuildWarElement.gd" id="2"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Guild War Element", "custom_minimum_size", "theme_override_styles/panel", "script", "PanelContainer", "Container", "layout_mode", "mouse_filter", "theme_override_constants/separation", "HBoxContainer", "Info", "size_flags_horizontal", "size_flags_vertical", "VBoxContainer", "Opponent", "auto_translate_mode", "theme_type_variation", "text", "autowrap_mode", "Label", "Detail", "Result", "horizontal_alignment"),
+"node_count": 6,
+"node_ids": PackedInt32Array(575869507, 2113725509, 372166300, 1246720049, 1200347327, 1880820917),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 4, 0, -1, 3, 1, 0, 2, 1, 3, 2, 0, 0, 0, 9, 5, -1, 3, 6, 3, 7, 3, 8, 4, 0, 1, 0, 13, 10, -1, 5, 6, 3, 11, 5, 12, 4, 7, 3, 8, 3, 0, 2, 0, 19, 14, -1, 5, 15, 3, 6, 3, 16, 6, 17, 7, 18, 3, 0, 2, 0, 19, 20, -1, 4, 6, 3, 16, 6, 17, 8, 18, 3, 0, 1, 0, 19, 21, -1, 5, 1, 9, 6, 3, 16, 6, 17, 10, 22, 3, 0),
+"variants": [Vector2(0, 40), ExtResource("1"), ExtResource("2"), 2, 4, 3, &"Body", "GUILD_WAR_OPPONENT", "GUILD_WAR_HISTORY_DETAIL", Vector2(40, 0), "GUILD_WAR_RESULT_DRAW"],
+"version": 3
+}

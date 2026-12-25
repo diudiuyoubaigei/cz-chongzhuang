@@ -1,0 +1,44 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dmenubasescn1" path="res://scenes/gui/abstracts/menu.tscn" id="1"]
+[ext_resource type="Script" uid="uid://hskacn43h3lx" path="res://scripts/gui/HookBait.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://w40t0jdrh8ss" path="res://images/interface/slices/dialog_normal.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://0y3rhof0k7kt" path="res://scenes/gui/abstracts/header.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://buxmgh3dut5ei" path="res://resources/header_label.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://dksqdpprx67bk" path="res://resources/buttons/close_button.tscn" id="6"]
+[ext_resource type="Texture2D" uid="uid://itettydqeua8" path="res://images/interface/slices/inner-container.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://dmbabf4hix4j8" path="res://resources/slots/slot_common.tres" id="8"]
+[ext_resource type="Texture2D" uid="uid://cyulbgwtbbk8i" path="res://images/interface/slices/inner-container-dark.png" id="9"]
+[ext_resource type="StyleBox" uid="uid://oh8xulusgqlm" path="res://styles/simple_buttons/button.tres" id="10"]
+[ext_resource type="StyleBox" uid="uid://cll5d5bmljved" path="res://styles/simple_buttons/button_pressed.tres" id="11"]
+[ext_resource type="StyleBox" uid="uid://h4af57g68edc" path="res://styles/simple_buttons/button_hover.tres" id="12"]
+[ext_resource type="StyleBox" uid="uid://dmsm816luageq" path="res://styles/simple_buttons/button_disabled.tres" id="13"]
+[ext_resource type="PackedScene" uid="uid://cpopconfirm01" path="res://scenes/gui/popups/misc/confirm_popup.tscn" id="14"]
+[ext_resource type="PackedScene" uid="uid://dnq5w7xmenpop" path="res://resources/menu_notification.tscn" id="15"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_hbfooter"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+texture = ExtResource("9")
+texture_margin_left = 8.0
+texture_margin_top = 8.0
+texture_margin_right = 8.0
+texture_margin_bottom = 8.0
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 2,
+"conns": PackedInt32Array(6, 0, 75, 74, 2, 0, 0, 19, 0, 75, 76, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Hook Bait", "z_index", "anchors_preset", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "mouse_filter", "script", "blocks_movement", "hide_joystick", "focus_entry", "shift_frame", "Frame", "layout_mode", "anchor_left", "anchor_top", "offset_left", "offset_top", "offset_right", "offset_bottom", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "axis_stretch_horizontal", "axis_stretch_vertical", "NinePatchRect", "Container", "theme_override_constants/separation", "VBoxContainer", "Header", "Elements", "size_flags_vertical", "HBoxContainer", "Title", "text", "Close Button", "size_flags_horizontal", "Content", "Panel", "Body", "alignment", "Slot", "custom_minimum_size", "Icon", "stretch_mode", "TextureRect", "Details", "Name", "theme_type_variation", "horizontal_alignment", "autowrap_mode", "Label", "Loaded", "Hint", "theme_override_colors/font_color", "Footer", "theme_override_styles/panel", "PanelContainer", "Takes", "Remove", "visible", "theme_override_colors/font_outline_color", "theme_override_constants/outline_size", "theme_override_styles/normal", "theme_override_styles/pressed", "theme_override_styles/hover", "theme_override_styles/disabled", "theme_override_styles/focus", "Button", "Remove Confirm", "Notification", "close", "pressed", "handle_remove_pressed"),
+"node_count": 22,
+"node_ids": PackedInt32Array(1104736001, 1104736002, 1104736003, 1104736004, 1104736005, 1104736006, 1104736008, 1104736009, 1104736010, 1028485630, 1104736012, 1104736013, 1104736014, 1104736015, 1104736016, 1104736017, 1104736019, 1104736020, 1104736021, 1104736022, 1512288465, 1104736030),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 12, 1, 1, 2, 2, 3, 3, 4, 3, 5, 1, 6, 1, 7, 1, 8, 4, 9, 5, 10, 5, 1073741835, 6, 1073741836, 7, 0, 0, 0, 28, 262157, -1, 20, 14, 8, 2, 9, 15, 10, 16, 10, 3, 10, 4, 10, 17, 11, 18, 12, 19, 13, 20, 14, 5, 1, 6, 1, 7, 15, 21, 16, 22, 9, 23, 9, 24, 9, 25, 9, 26, 8, 27, 8, 0, 1, 0, 31, 262173, -1, 11, 14, 8, 2, 2, 3, 3, 4, 3, 17, 17, 18, 17, 19, 18, 20, 18, 5, 1, 6, 1, 30, 8, 0, 2, 0, 2147483647, 262176, 19, 1, 14, 1, 0, 3, 0, 35, 262177, -1, 2, 14, 1, 34, 20, 0, 4, 0, 2147483647, 262180, 21, 2, 14, 1, 37, 22, 0, 4, 0, 2147483647, 524326, 23, 3, 14, 1, 39, 24, 34, 15, 0, 2, 0, 31, 524328, -1, 4, 14, 1, 39, 25, 34, 25, 30, 8, 0, 7, 0, 28, 262185, -1, 11, 14, 1, 39, 25, 34, 25, 7, 8, 21, 26, 22, 27, 23, 27, 24, 27, 25, 27, 26, 8, 27, 8, 0, 8, 0, 31, 262186, -1, 13, 14, 8, 2, 2, 3, 3, 4, 3, 17, 28, 18, 17, 19, 29, 20, 18, 5, 1, 6, 1, 7, 1, 30, 9, 43, 8, 0, 9, 0, 28, 262188, -1, 9, 45, 30, 14, 1, 39, 20, 34, 20, 21, 31, 22, 32, 23, 20, 24, 32, 25, 20, 0, 10, 0, 48, 262190, -1, 12, 14, 8, 2, 2, 3, 3, 4, 3, 17, 33, 18, 33, 19, 34, 20, 34, 5, 1, 6, 1, 7, 1, 47, 35, 0, 9, 0, 31, 524337, -1, 3, 14, 1, 34, 20, 30, 1, 0, 12, 0, 54, 262194, -1, 5, 14, 1, 51, 36, 37, 22, 52, 8, 53, 1, 0, 12, 0, 54, 524343, -1, 5, 14, 1, 51, 36, 37, 37, 52, 8, 53, 1, 0, 12, 0, 54, 786488, -1, 7, 14, 1, 34, 25, 51, 36, 57, 38, 37, 39, 52, 8, 53, 1, 0, 7, 0, 60, 524346, -1, 3, 14, 1, 7, 1, 59, 40, 0, 16, 0, 35, 262177, -1, 3, 14, 1, 30, 9, 43, 1, 0, 17, 0, 54, 262205, -1, 6, 14, 1, 39, 25, 51, 36, 57, 38, 37, 41, 53, 1, 0, 17, 0, 71, 524350, -1, 14, 63, 42, 45, 43, 14, 1, 39, 24, 34, 20, 64, 44, 65, 20, 66, 45, 67, 46, 68, 47, 69, 48, 70, 46, 37, 49, 53, 1, 0, 0, 0, 2147483647, 524360, 50, 1, 14, 8, 0, 0, 0, 2147483647, 786505, 51, 1, 14, 8, 0),
+"variants": [ExtResource("1"), 2, 15, 1.0, ExtResource("2"), true, NodePath("Frame/Container/Content/Footer/Elements/Remove"), NodePath("Frame"), 1, 8, 0.5, -140.0, -92.0, 140.0, 92.0, 0, ExtResource("3"), 6.0, -6.0, ExtResource("4"), 4, ExtResource("5"), "HOOK_BAIT", ExtResource("6"), 10, 3, ExtResource("7"), 32, 8.0, -8.0, Vector2(40, 40), ExtResource("8"), 6, 7.0, -7.0, 5, &"Row", "HOOK_BAIT_LOADED", Color(0.76, 0.75, 0.7, 1), "HOOK_BAIT_HINT", SubResource("StyleBoxTexture_hbfooter"), "HOOK_BAIT_TAKES", false, Vector2(128, 24), Color(0, 0, 0, 1), ExtResource("10"), ExtResource("11"), ExtResource("12"), ExtResource("13"), "HOOK_BAIT_REMOVE", ExtResource("14"), ExtResource("15")],
+"version": 3
+}

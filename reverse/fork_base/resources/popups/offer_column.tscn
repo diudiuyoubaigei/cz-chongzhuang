@@ -1,0 +1,19 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://buxmgh3dut5ei" path="res://resources/header_label.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://itettydqeua8" path="res://images/interface/slices/inner-container.png" id="2"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Offer Column", "size_flags_horizontal", "size_flags_vertical", "mouse_filter", "theme_override_constants/separation", "VBoxContainer", "Caption", "layout_mode", "text", "Pane", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "axis_stretch_horizontal", "axis_stretch_vertical", "NinePatchRect", "Scroll", "anchors_preset", "anchor_right", "anchor_bottom", "offset_left", "offset_top", "offset_right", "offset_bottom", "grow_horizontal", "grow_vertical", "follow_focus", "horizontal_scroll_mode", "ScrollContainer"),
+"node_count": 4,
+"node_ids": PackedInt32Array(511687125, 500556475, 150758162, 1018916501),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 5, 0, -1, 4, 1, 0, 2, 0, 3, 1, 4, 2, 0, 0, 0, 2147483647, 6, 3, 2, 7, 1, 8, 4, 0, 0, 0, 17, 9, -1, 11, 7, 1, 1, 0, 2, 0, 3, 2, 10, 5, 11, 6, 12, 6, 13, 6, 14, 6, 15, 2, 16, 2, 0, 2, 0, 30, 18, -1, 12, 7, 2, 19, 7, 20, 8, 21, 8, 22, 9, 23, 9, 24, 10, 25, 10, 26, 1, 27, 1, 28, 11, 29, 12, 0),
+"variants": [3, 2, 1, ExtResource("1"), "", ExtResource("2"), 32, 15, 1.0, 3.0, -3.0, true, 0],
+"version": 3
+}

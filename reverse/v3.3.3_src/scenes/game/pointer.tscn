@@ -1,0 +1,82 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://bbxbxw4q0bntb" path="res://scripts/pointer/Pointer.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://c18y1kehorirn" path="res://images/interface/misc/arrow_yellow_32.png" id="2"]
+
+[sub_resource type="Animation" id="Animation_edge"]
+resource_name = "edge"
+length = 0.9
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:frame")
+tracks/0/interp = 0
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat64Array(0),
+"transitions": PackedFloat64Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat64Array(0, 0.25, 0.9),
+"transitions": PackedFloat64Array(0.4, 2, 1),
+"update": 0,
+"values": [0.0, 5.0, 0.0]
+}
+
+[sub_resource type="Animation" id="Animation_loop"]
+resource_name = "loop"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:frame")
+tracks/0/interp = 0
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat64Array(0, 0.125, 0.25, 0.375, 0.5, 0.625, 0.75, 0.875),
+"transitions": PackedFloat64Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3, 4, 5, 6, 7]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat64Array(0, 0.08, 0.5, 0.92, 1),
+"transitions": PackedFloat64Array(1, 0.4, 2.5, 1, 1),
+"update": 0,
+"values": [0.0, -1.0, -7.0, -1.0, 0.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_lib"]
+_data = {
+&"edge": SubResource("Animation_edge"),
+&"loop": SubResource("Animation_loop")
+}
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Pointer", "override_snap_2d_transforms", "script", "Node2D", "Sprite", "z_index", "texture", "offset", "hframes", "Sprite2D", "AnimationPlayer", "libraries/", "autoplay"),
+"node_count": 3,
+"node_ids": PackedInt32Array(542864718, 25035282, 1407545410),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 3, 0, -1, 2, 1, 0, 2, 1, 0, 0, 0, 9, 4, -1, 5, 5, 2, 1, 0, 6, 3, 7, 4, 8, 5, 0, 0, 0, 10, 10, -1, 2, 11, 6, 12, 7, 0),
+"variants": [true, ExtResource("1"), 10, ExtResource("2"), Vector2(0, -8), 8, SubResource("AnimationLibrary_lib"), &"loop"],
+"version": 3
+}

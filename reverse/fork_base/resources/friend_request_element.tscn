@@ -1,0 +1,36 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Texture2D" uid="uid://cwltxj1i5xm53" path="res://images/interface/slices/text-container.png" id="1"]
+[ext_resource type="Script" uid="uid://fuk3oyr8b27i" path="res://scripts/gui/abstracts/FriendRequestElement.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://bl2g3novsb0cd" path="res://resources/friends/accept.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://cmgfyqgsgmujl" path="res://resources/friends/accept_pressed.tres" id="4"]
+[ext_resource type="Texture2D" uid="uid://xuoegjr488dg" path="res://resources/friends/accept_hover.tres" id="5"]
+[ext_resource type="Texture2D" uid="uid://d01dveuahfo4e" path="res://resources/friends/decline.tres" id="6"]
+[ext_resource type="Texture2D" uid="uid://bbhee7q57xuu3" path="res://resources/friends/decline_pressed.tres" id="7"]
+[ext_resource type="Texture2D" uid="uid://cte2glef8mbm8" path="res://resources/friends/decline_hover.tres" id="8"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_row"]
+content_margin_left = 6.0
+content_margin_top = 4.0
+content_margin_right = 6.0
+content_margin_bottom = 4.0
+texture = ExtResource("1")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Friend Request Element", "custom_minimum_size", "offset_right", "offset_bottom", "theme_override_styles/panel", "script", "PanelContainer", "Container", "layout_mode", "mouse_filter", "theme_override_constants/separation", "HBoxContainer", "Info", "size_flags_horizontal", "size_flags_vertical", "VBoxContainer", "Name", "theme_type_variation", "text", "autowrap_mode", "Label", "Detail", "visible", "modulate", "Actions", "Accept", "texture_normal", "texture_pressed", "texture_hover", "stretch_mode", "TextureButton", "Decline"),
+"node_count": 8,
+"node_ids": PackedInt32Array(819576449, 2034290379, 8130030, 1673207462, 515745097, 445608349, 1622531831, 373564506),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 6, 0, -1, 5, 1, 0, 2, 1, 3, 2, 4, 3, 5, 4, 0, 0, 0, 11, 7, -1, 3, 8, 5, 9, 5, 10, 6, 0, 1, 0, 15, 12, -1, 5, 8, 5, 13, 7, 14, 6, 9, 5, 10, 5, 0, 2, 0, 20, 16, -1, 4, 8, 5, 17, 8, 18, 9, 19, 5, 0, 2, 0, 20, 21, -1, 6, 22, 10, 23, 11, 8, 5, 17, 12, 18, 13, 19, 5, 0, 1, 0, 11, 24, -1, 4, 8, 5, 14, 6, 9, 5, 10, 6, 0, 5, 0, 30, 25, -1, 6, 1, 14, 8, 5, 26, 15, 27, 16, 28, 17, 29, 18, 0, 5, 0, 30, 31, -1, 6, 1, 14, 8, 5, 26, 19, 27, 20, 28, 21, 29, 18, 0),
+"variants": [Vector2(0, 40), 227.0, 40.0, SubResource("StyleBoxTexture_row"), ExtResource("2"), 2, 4, 3, &"Body", "SOCIAL", false, Color(1, 1, 1, 0.7), &"Fine", "PREVIOUS_NAME", Vector2(32, 28), ExtResource("3"), ExtResource("4"), ExtResource("5"), 5, ExtResource("6"), ExtResource("7"), ExtResource("8")],
+"version": 3
+}

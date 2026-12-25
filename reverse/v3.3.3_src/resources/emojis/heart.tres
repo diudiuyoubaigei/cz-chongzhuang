@@ -1,0 +1,17 @@
+[gd_resource type="AnimatedTexture" format=3]
+
+[ext_resource type="Texture2D" uid="uid://bdem0s4suehi3" path="res://images/interface/emojis/heart/heart_1.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://driu8gr5s8cul" path="res://images/interface/emojis/heart/heart_2.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bv200r15ppp7i" path="res://images/interface/emojis/heart/heart_3.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://df4q4qar157p5" path="res://images/interface/emojis/heart/heart_4.png" id="4"]
+
+[resource]
+frames = 4
+frame_0/texture = ExtResource("1")
+frame_0/duration = 0.05
+frame_1/texture = ExtResource("2")
+frame_1/duration = 0.05
+frame_2/texture = ExtResource("3")
+frame_2/duration = 0.05
+frame_3/texture = ExtResource("4")
+frame_3/duration = 0.05

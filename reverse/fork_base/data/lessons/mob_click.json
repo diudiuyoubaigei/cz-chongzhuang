@@ -1,0 +1,1 @@
+{"icon":"sprites/items/coppersword.png","replay":false,"steps":[{"target":"world:mob","caption":"lessons:MOB_CLICK","until":"mob:targeted"}]}

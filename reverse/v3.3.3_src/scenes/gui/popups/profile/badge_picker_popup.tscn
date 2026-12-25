@@ -1,0 +1,25 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dpopupbase001" path="res://scenes/gui/abstracts/popup.tscn" id="1"]
+[ext_resource type="Script" uid="uid://chbxqe08w7bc2" path="res://scripts/gui/abstracts/BadgePickerPopup.gd" id="2"]
+[ext_resource type="StyleBox" uid="uid://cplate6x4txt" path="res://styles/frames/text_plate.tres" id="3"]
+[ext_resource type="StyleBox" uid="uid://cll5d5bmljved" path="res://styles/simple_buttons/button_pressed.tres" id="4"]
+[ext_resource type="StyleBox" uid="uid://bplatedark44" path="res://styles/frames/group_body.tres" id="5"]
+[ext_resource type="Script" uid="uid://bof0ny0pyxx3m" path="res://scripts/gui/base/NameIconRow.gd" id="6"]
+[ext_resource type="PackedScene" uid="uid://bpopupbtns01" path="res://resources/popups/popup_buttons.tscn" id="7"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [PackedInt32Array(1527638007), PackedInt32Array(1514527979)],
+"names": PackedStringArray("Badge Picker Popup", "script", "Frame", "offset_left", "offset_top", "offset_right", "offset_bottom", "Container", "Header", "Elements", "Title", "text", "Close Button", "Content", "Body", "Readout", "layout_mode", "mouse_filter", "theme_override_styles/panel", "PanelContainer", "Row", "theme_override_constants/separation", "HBoxContainer", "Lines", "size_flags_horizontal", "size_flags_vertical", "VBoxContainer", "auto_translate_mode", "theme_type_variation", "autowrap_mode", "Label", "Help", "modulate", "Membership", "visible", "custom_minimum_size", "theme_override_constants/outline_size", "theme_override_styles/focus", "Button", "Badges", "Scroll", "follow_focus", "horizontal_scroll_mode", "scroll_deadzone", "ScrollContainer", "alignment", "Grid", "theme_override_constants/h_separation", "theme_override_constants/v_separation", "columns", "GridContainer", "Notes", "horizontal_alignment", "Empty", "vertical_alignment", "Order", "Caption", "Slots", "Hint", "Preview", "Icons", "Icon 1", "expand_mode", "stretch_mode", "TextureRect", "Icon 2", "Icon 3", "Icon 4", "Icon 5", "Name", "Buttons", "accept_text"),
+"node_count": 31,
+"node_ids": PackedInt32Array(2109494380, 258726491, 1415421657, 752883469, 750971415, 899779210, 218626979, 516993013, 492193005, 917192768, 1541037946, 779138109, 985689256, 561969123, 1947164367, 194088352, 1684752242, 1135401949, 1812815607, 1292048563, 1423769209, 935660830, 520730727, 826364120, 1869981161, 1780568599, 1815189093, 724497170, 1198765050, 2124260521, 1386147119),
+"node_paths": [NodePath("Frame/Container/Header/Elements"), NodePath("Frame/Container/Content/Body")],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 1, 1, 1, 0, 0, 0, 2147483647, 262146, -1, 4, 3, 2, 4, 3, 5, 4, 6, 5, 0, 1073741824, 0, 2147483647, 262154, -1, 1, 11, 6, 0, 1073741825, 0, 19, 262159, -1, 3, 16, 7, 17, 7, 18, 8, 0, 3, 0, 22, 262164, -1, 3, 16, 7, 17, 7, 21, 9, 0, 4, 0, 26, 262167, -1, 5, 16, 7, 24, 10, 25, 11, 17, 7, 21, 7, 0, 5, 0, 30, 262154, -1, 4, 27, 7, 16, 7, 28, 12, 29, 7, 0, 5, 0, 30, 524319, -1, 5, 27, 7, 32, 13, 16, 7, 28, 14, 29, 7, 0, 4, 0, 38, 524321, -1, 8, 34, 15, 35, 16, 16, 7, 25, 11, 36, 17, 37, 18, 11, 19, 29, 7, 0, 1073741825, 0, 19, 524327, -1, 4, 16, 7, 25, 10, 17, 7, 18, 20, 0, 9, 0, 44, 262184, -1, 4, 16, 7, 41, 21, 42, 22, 43, 23, 0, 10, 0, 26, 262157, -1, 6, 16, 7, 24, 10, 25, 10, 17, 7, 21, 9, 45, 24, 0, 11, 0, 50, 262190, -1, 6, 16, 7, 24, 11, 17, 7, 47, 11, 48, 11, 49, 25, 0, 11, 0, 30, 524339, -1, 7, 27, 7, 34, 15, 32, 13, 16, 7, 28, 14, 52, 24, 29, 7, 0, 9, 0, 30, 524341, -1, 7, 27, 7, 34, 15, 16, 7, 28, 12, 52, 24, 54, 24, 29, 7, 0, 1073741825, 0, 19, 786487, -1, 3, 16, 7, 17, 7, 18, 8, 0, 15, 0, 22, 262164, -1, 3, 16, 7, 17, 7, 21, 9, 0, 16, 0, 30, 262200, -1, 4, 27, 7, 32, 13, 16, 7, 28, 14, 0, 16, 0, 22, 524345, -1, 4, 16, 7, 25, 11, 17, 7, 21, 11, 0, 16, 0, 30, 786490, -1, 6, 27, 7, 32, 13, 16, 7, 24, 10, 28, 14, 29, 10, 0, 1073741825, 0, 19, 1048635, -1, 3, 16, 7, 17, 7, 18, 8, 0, 20, 0, 22, 262164, -1, 3, 16, 7, 17, 7, 21, 9, 0, 21, 0, 30, 262200, -1, 4, 27, 7, 32, 13, 16, 7, 28, 14, 0, 21, 0, 22, 524348, -1, 4, 16, 7, 17, 7, 21, 7, 1, 26, 0, 23, 0, 64, 262205, -1, 7, 34, 15, 35, 27, 16, 7, 25, 11, 17, 7, 62, 24, 63, 10, 0, 23, 0, 64, 524353, -1, 7, 34, 15, 35, 27, 16, 7, 25, 11, 17, 7, 62, 24, 63, 10, 0, 23, 0, 64, 786498, -1, 7, 34, 15, 35, 27, 16, 7, 25, 11, 17, 7, 62, 24, 63, 10, 0, 23, 0, 64, 1048643, -1, 7, 34, 15, 35, 27, 16, 7, 25, 11, 17, 7, 62, 24, 63, 10, 0, 23, 0, 64, 1310788, -1, 7, 34, 15, 35, 27, 16, 7, 25, 11, 17, 7, 62, 24, 63, 10, 0, 21, 0, 30, 786501, -1, 5, 27, 7, 16, 7, 24, 10, 28, 12, 29, 10, 0, 1073741825, 0, 2147483647, 1310790, 28, 2, 16, 7, 71, 29, 0),
+"variants": [ExtResource("1"), ExtResource("2"), -210.0, -150.0, 210.0, 150.0, "PROFILE_GROUP_NAME_ICONS", 2, ExtResource("3"), 6, 3, 4, &"Row", Color(0.8, 0.8, 0.8, 1), &"Fine", false, Vector2(124, 24), 5, ExtResource("4"), "VIEW_MEMBERSHIP", ExtResource("5"), true, 0, 10, 1, 8, ExtResource("6"), Vector2(16, 16), ExtResource("7"), "PROFILE_SAVE"],
+"version": 3
+}

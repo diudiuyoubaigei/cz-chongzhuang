@@ -1,0 +1,20 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://bii3q58vylhuh" path="res://scenes/entities/npc.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://du406ftqg2no5" path="res://scenes/entities/player_animation.tscn" id="2"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("NPC", "Entity Info", "Animation", "visible", "Effects", "Area2D", "CollisionShape2D", "Collision", "StaticCollision", "Shape", "Player Animation", "position"),
+"node_count": 3,
+"node_ids": PackedInt32Array(725568834, 873257835, 209398353),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 0, 0, 0, 0, 2147483647, 524290, -1, 1, 3, 1, 0, 0, 0, 2147483647, 1835018, 2, 1, 11, 3, 0),
+"variants": [ExtResource("1"), false, ExtResource("2"), Vector2(0, 4)],
+"version": 3
+}

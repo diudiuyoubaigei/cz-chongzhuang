@@ -1,0 +1,22 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dpopupbase001" path="res://scenes/gui/abstracts/popup.tscn" id="1"]
+[ext_resource type="Script" uid="uid://uhlis32md3hs" path="res://scripts/gui/abstracts/AutoLootPresetsPopup.gd" id="2"]
+[ext_resource type="StyleBox" uid="uid://cplate6x4txt" path="res://styles/frames/text_plate.tres" id="3"]
+[ext_resource type="StyleBox" uid="uid://cll5d5bmljved" path="res://styles/simple_buttons/button_pressed.tres" id="4"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [PackedInt32Array(1527638007), PackedInt32Array(1514527979)],
+"names": PackedStringArray("Auto Loot Presets Popup", "script", "Frame", "offset_left", "offset_top", "offset_right", "offset_bottom", "Container", "Header", "Elements", "Title", "text", "Close Button", "Content", "Body", "Everything", "layout_mode", "size_flags_vertical", "mouse_filter", "theme_override_styles/panel", "PanelContainer", "Row", "theme_override_constants/separation", "HBoxContainer", "Text", "size_flags_horizontal", "VBoxContainer", "Name", "theme_override_colors/font_outline_color", "theme_override_constants/outline_size", "Label", "Description", "theme_type_variation", "theme_override_colors/font_color", "theme_override_constants/line_spacing", "autowrap_mode", "Use", "custom_minimum_size", "theme_override_styles/focus", "Button", "Valuables", "Clutter", "Collector"),
+"node_count": 27,
+"node_ids": PackedInt32Array(1932735953, 258726491, 1415421657, 561729379, 43087270, 696845130, 1941393632, 1248438574, 878119003, 120659270, 196913814, 21954215, 1677118270, 623463401, 629029153, 1559454349, 1560123487, 2126733196, 177860382, 203614341, 240123465, 885172649, 1043148204, 142244863, 503216403, 2093715326, 45660685),
+"node_paths": [NodePath("Frame/Container/Header/Elements"), NodePath("Frame/Container/Content/Body")],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 1, 1, 1, 0, 0, 0, 2147483647, 262146, -1, 4, 3, 2, 4, 3, 5, 4, 6, 5, 0, 1073741824, 0, 2147483647, 262154, -1, 1, 11, 6, 0, 1073741825, 0, 20, 262159, -1, 4, 16, 7, 17, 8, 18, 7, 19, 9, 0, 3, 0, 23, 262165, -1, 3, 16, 7, 18, 7, 22, 10, 0, 4, 0, 26, 262168, -1, 5, 16, 7, 25, 8, 17, 10, 18, 7, 22, 11, 0, 5, 0, 30, 262171, -1, 4, 16, 7, 28, 12, 29, 10, 11, 13, 0, 5, 0, 30, 524319, -1, 6, 16, 7, 32, 14, 33, 15, 34, 16, 11, 17, 35, 7, 0, 4, 0, 39, 524324, -1, 7, 37, 18, 16, 7, 17, 10, 29, 19, 38, 20, 11, 21, 35, 7, 0, 1073741825, 0, 20, 524328, -1, 4, 16, 7, 17, 8, 18, 7, 19, 9, 0, 9, 0, 23, 262165, -1, 3, 16, 7, 18, 7, 22, 10, 0, 10, 0, 26, 262168, -1, 5, 16, 7, 25, 8, 17, 10, 18, 7, 22, 11, 0, 11, 0, 30, 262171, -1, 4, 16, 7, 28, 12, 29, 10, 11, 22, 0, 11, 0, 30, 524319, -1, 6, 16, 7, 32, 14, 33, 15, 34, 16, 11, 23, 35, 7, 0, 10, 0, 39, 524324, -1, 7, 37, 18, 16, 7, 17, 10, 29, 19, 38, 20, 11, 21, 35, 7, 0, 1073741825, 0, 20, 786473, -1, 4, 16, 7, 17, 8, 18, 7, 19, 9, 0, 15, 0, 23, 262165, -1, 3, 16, 7, 18, 7, 22, 10, 0, 16, 0, 26, 262168, -1, 5, 16, 7, 25, 8, 17, 10, 18, 7, 22, 11, 0, 17, 0, 30, 262171, -1, 4, 16, 7, 28, 12, 29, 10, 11, 24, 0, 17, 0, 30, 524319, -1, 6, 16, 7, 32, 14, 33, 15, 34, 16, 11, 25, 35, 7, 0, 16, 0, 39, 524324, -1, 7, 37, 18, 16, 7, 17, 10, 29, 19, 38, 20, 11, 21, 35, 7, 0, 1073741825, 0, 20, 1048618, -1, 4, 16, 7, 17, 8, 18, 7, 19, 9, 0, 21, 0, 23, 262165, -1, 3, 16, 7, 18, 7, 22, 10, 0, 22, 0, 26, 262168, -1, 5, 16, 7, 25, 8, 17, 10, 18, 7, 22, 11, 0, 23, 0, 30, 262171, -1, 4, 16, 7, 28, 12, 29, 10, 11, 26, 0, 23, 0, 30, 524319, -1, 6, 16, 7, 32, 14, 33, 15, 34, 16, 11, 27, 35, 7, 0, 22, 0, 39, 524324, -1, 7, 37, 18, 16, 7, 17, 10, 29, 19, 38, 20, 11, 21, 35, 7, 0),
+"variants": [ExtResource("1"), ExtResource("2"), -210.0, -90.0, 210.0, 90.0, "AUTO_LOOT_PRESETS", 2, 3, ExtResource("3"), 4, 1, Color(0, 0, 0, 1), "AUTO_LOOT_PRESET_EVERYTHING", &"Fine", Color(0.8, 0.8, 0.8, 1), 0, "AUTO_LOOT_PRESET_EVERYTHING_DESC", Vector2(64, 24), 5, ExtResource("4"), "AUTO_LOOT_PRESET_USE", "AUTO_LOOT_PRESET_VALUABLES", "AUTO_LOOT_PRESET_VALUABLES_DESC", "AUTO_LOOT_PRESET_CLUTTER", "AUTO_LOOT_PRESET_CLUTTER_DESC", "AUTO_LOOT_PRESET_COLLECTOR", "AUTO_LOOT_PRESET_COLLECTOR_DESC"],
+"version": 3
+}

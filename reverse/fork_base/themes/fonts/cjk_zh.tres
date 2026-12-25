@@ -1,0 +1,8 @@
+[gd_resource type="FontVariation" format=3]
+
+[ext_resource type="FontFile" uid="uid://fok8x3am7bpb" path="res://fonts/kaetram_pixel_cjk_zh.ttf" id="1"]
+
+[resource]
+base_font = ExtResource("1")
+spacing_top = -3
+spacing_bottom = -1

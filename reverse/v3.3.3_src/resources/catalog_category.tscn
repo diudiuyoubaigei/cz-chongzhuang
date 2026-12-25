@@ -1,0 +1,20 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://cx8xcwmvsqqeu" path="res://scripts/gui/abstracts/CatalogSection.gd" id="1"]
+[ext_resource type="StyleBox" uid="uid://cplate8x5grp" path="res://styles/frames/group_header.tres" id="2"]
+[ext_resource type="StyleBox" uid="uid://bplatedark44" path="res://styles/frames/group_body.tres" id="3"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Catalog Category", "size_flags_horizontal", "size_flags_vertical", "mouse_filter", "theme_override_constants/separation", "script", "caption", "grid", "list", "VBoxContainer", "Header", "layout_mode", "theme_override_styles/panel", "PanelContainer", "Label", "theme_type_variation", "theme_override_constants/line_spacing", "horizontal_alignment", "autowrap_mode", "Body", "List", "Grid", "theme_override_constants/h_separation", "theme_override_constants/v_separation", "columns", "GridContainer"),
+"node_count": 6,
+"node_ids": PackedInt32Array(147333452, 2016349238, 1209094132, 703855354, 187126798, 1825045734),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 9, 0, -1, 8, 1, 0, 2, 0, 3, 1, 4, 1, 5, 2, 1073741830, 3, 1073741831, 4, 1073741832, 5, 0, 0, 0, 13, 10, -1, 3, 11, 1, 3, 1, 12, 6, 0, 1, 0, 14, 14, -1, 5, 11, 1, 15, 7, 16, 8, 17, 9, 18, 1, 0, 0, 0, 13, 19, -1, 4, 11, 1, 2, 0, 3, 1, 12, 10, 0, 3, 0, 9, 20, -1, 4, 11, 1, 2, 11, 3, 1, 4, 1, 0, 4, 0, 25, 21, -1, 5, 11, 1, 1, 11, 22, 1, 23, 1, 24, 12, 0),
+"variants": [3, 2, ExtResource("1"), NodePath("Header/Label"), NodePath("Body/List/Grid"), NodePath("Body/List"), ExtResource("2"), &"Body", 0, 1, ExtResource("3"), 4, 8],
+"version": 3
+}

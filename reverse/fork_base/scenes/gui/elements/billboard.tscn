@@ -1,0 +1,26 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dmenubasescn1" path="res://scenes/gui/abstracts/menu.tscn" id="1"]
+[ext_resource type="Script" uid="uid://bj6is7mx6oyof" path="res://scripts/gui/Billboard.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://w40t0jdrh8ss" path="res://images/interface/slices/dialog_normal.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://0y3rhof0k7kt" path="res://scenes/gui/abstracts/header.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://buxmgh3dut5ei" path="res://resources/header_label.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://dksqdpprx67bk" path="res://resources/buttons/close_button.tscn" id="6"]
+[ext_resource type="Texture2D" uid="uid://itettydqeua8" path="res://images/interface/slices/inner-container.png" id="7"]
+[ext_resource type="PackedScene" uid="uid://dnq5w7xmenpop" path="res://resources/menu_notification.tscn" id="8"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 1,
+"conns": PackedInt32Array(9, 0, 57, 56, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Billboard", "anchors_preset", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "mouse_filter", "script", "list_container_path", "empty_state_path", "rows_per_frame", "queue_loading", "Frame", "layout_mode", "anchor_left", "anchor_top", "offset_left", "offset_top", "offset_right", "offset_bottom", "mouse_force_pass_scroll_events", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "axis_stretch_horizontal", "axis_stretch_vertical", "NinePatchRect", "Container", "theme_override_constants/separation", "VBoxContainer", "Header", "Elements", "size_flags_vertical", "HBoxContainer", "Title", "text", "Update", "visible", "Version", "custom_minimum_size", "text_overrun_behavior", "Date", "Close Button", "size_flags_horizontal", "Content", "Updates", "Scroll", "ScrollContainer", "List", "Sub Frame", "horizontal_scroll_mode", "Info", "clip_contents", "Notification", "close", "pressed"),
+"node_count": 18,
+"node_ids": PackedInt32Array(287976854, 359724093, 1053253166, 1117182487, 411200746, 262191185, 731420985, 1194336207, 486213770, 1681819932, 1282667699, 989607625, 1793852302, 2026920201, 227436981, 1966189817, 1502397293, 1846032761),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 11, 1, 1, 2, 2, 3, 2, 4, 3, 5, 3, 6, 3, 7, 4, 8, 5, 9, 5, 10, 6, 11, 7, 0, 0, 0, 28, 262156, -1, 21, 13, 8, 1, 9, 14, 10, 15, 10, 2, 10, 3, 10, 16, 11, 17, 12, 18, 13, 19, 14, 4, 3, 5, 3, 6, 15, 20, 7, 21, 16, 22, 9, 23, 9, 24, 9, 25, 9, 26, 8, 27, 8, 0, 1, 0, 31, 262173, -1, 11, 13, 8, 1, 1, 2, 2, 3, 2, 16, 17, 17, 17, 18, 18, 19, 18, 4, 3, 5, 3, 30, 8, 0, 2, 0, 2147483647, 262176, 19, 1, 13, 3, 0, 3, 0, 35, 262177, -1, 2, 13, 3, 34, 20, 0, 4, 0, 2147483647, 262180, 21, 2, 13, 3, 37, 22, 0, 4, 0, 35, 524326, -1, 2, 39, 7, 13, 3, 0, 6, 0, 2147483647, 262184, 21, 4, 41, 23, 13, 3, 37, 24, 42, 25, 0, 6, 0, 2147483647, 524331, 21, 3, 41, 26, 13, 3, 42, 25, 0, 4, 0, 2147483647, 786476, 27, 2, 13, 3, 45, 28, 0, 2, 0, 35, 524334, -1, 4, 13, 3, 45, 25, 34, 25, 30, 8, 0, 10, 0, 28, 262191, -1, 8, 41, 29, 13, 3, 6, 15, 21, 30, 22, 6, 23, 6, 24, 6, 25, 6, 0, 11, 0, 49, 262192, -1, 12, 13, 8, 1, 31, 14, 32, 15, 33, 2, 34, 3, 35, 16, 36, 17, 37, 18, 38, 19, 39, 4, 3, 5, 3, 0, 12, 0, 31, 262194, -1, 2, 13, 3, 45, 25, 0, 10, 0, 28, 524339, -1, 10, 13, 3, 45, 25, 34, 25, 21, 30, 22, 6, 23, 6, 24, 6, 25, 6, 26, 8, 27, 8, 0, 14, 0, 49, 262192, -1, 11, 13, 8, 1, 31, 14, 40, 15, 33, 2, 41, 3, 35, 16, 42, 17, 43, 18, 44, 19, 39, 52, 15, 0, 15, 0, 31, 262197, -1, 3, 54, 45, 13, 3, 45, 25, 0, 0, 0, 2147483647, 524343, 46, 1, 13, 8, 0),
+"variants": [ExtResource("1"), 15, 1.0, 2, ExtResource("2"), NodePath(""), 32, false, 1, 8, 0.5, -262.0, -167.0, 262.0, 157.0, 0, ExtResource("3"), 6.0, -6.0, ExtResource("4"), 4, ExtResource("5"), "BILLBOARD", Vector2(72, 0), "v0.0.0", 3, Vector2(160, 0), ExtResource("6"), 10, Vector2(96, 0), ExtResource("7"), -1, 0.031, 0.013, 0.969, 0.987, 0.02400000000001245, -0.02900000000000213, -0.0239999999999867, 0.02899999999999636, 0.009, 0.991, -0.0510000000000268, -0.02900000000001457, 0.05099999999998772, true, ExtResource("8")],
+"version": 3
+}

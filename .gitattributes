@@ -1,0 +1,11 @@
+# 大体积二进制文件走 Git LFS，避免仓库历史膨胀。
+reverse/**/*.png filter=lfs diff=lfs merge=lfs -text
+reverse/**/*.mp3 filter=lfs diff=lfs merge=lfs -text
+reverse/**/*.ogg filter=lfs diff=lfs merge=lfs -text
+reverse/**/*.ogv filter=lfs diff=lfs merge=lfs -text
+reverse/**/*.ttf filter=lfs diff=lfs merge=lfs -text
+reverse/**/*.icns filter=lfs diff=lfs merge=lfs -text
+reverse/**/*.pkl filter=lfs diff=lfs merge=lfs -text
+reverse/**/*.gz filter=lfs diff=lfs merge=lfs -text
+reverse/**/*.gdc filter=lfs diff=lfs merge=lfs -text
+reverse/**/*.translation filter=lfs diff=lfs merge=lfs -text

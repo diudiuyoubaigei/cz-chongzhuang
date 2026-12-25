@@ -1,0 +1,24 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dpopupbase001" path="res://scenes/gui/abstracts/popup.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://q5px7xp6ondv" path="res://resources/ability_slot_element.tscn" id="2"]
+[ext_resource type="Texture2D" uid="uid://utm7eg4djoph" path="res://resources/abilities/ability_slot.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://rkr2l34o8spo" path="res://resources/abilities/ability_slot_pressed.tres" id="4"]
+[ext_resource type="Texture2D" uid="uid://cbvcre6akf3gk" path="res://resources/abilities/ability_slot_hover.tres" id="5"]
+[ext_resource type="PackedScene" uid="uid://bpopupbtns01" path="res://resources/popups/popup_buttons.tscn" id="6"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [PackedInt32Array(1527638007), PackedInt32Array(1514527979)],
+"names": PackedStringArray("Skill Picker Popup", "Frame", "offset_left", "offset_top", "offset_right", "offset_bottom", "Container", "Header", "Elements", "Title", "text", "Close Button", "Content", "Body", "Skills", "layout_mode", "size_flags_horizontal", "size_flags_vertical", "mouse_filter", "theme_override_constants/h_separation", "theme_override_constants/v_separation", "columns", "GridContainer", "Health", "toggle_mode", "texture_normal", "texture_pressed", "texture_hover", "keep_name", "Accuracy", "Strength", "Defense", "Archery", "Magic", "Lumberjacking", "Mining", "Fishing", "Foraging", "Crafting", "Cooking", "Fletching", "Smithing", "Alchemy", "Divinity", "Athletics", "Eating", "Loitering", "Chiseling", "visible", "Smelting", "Milling", "Architecture", "Adventuring", "Buttons", "accept_text", "show_decline"),
+"node_count": 29,
+"node_ids": PackedInt32Array(591027147, 258726491, 1415421657, 1328371392, 424642844, 400087149, 1379254668, 939598539, 1354944571, 1662971817, 795292317, 415282397, 1904223350, 816618536, 127095490, 1129674963, 1088234520, 1177809238, 1966833090, 1152069448, 1583690138, 1368630929, 957560754, 1136973656, 1545306990, 1102659976, 2073134599, 120021179, 1866697874),
+"node_paths": [NodePath("Frame/Container/Header/Elements"), NodePath("Frame/Container/Content/Body")],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 0, 0, 0, 0, 2147483647, 262145, -1, 4, 2, 1, 3, 2, 4, 3, 5, 4, 0, 1073741824, 0, 2147483647, 262153, -1, 1, 10, 5, 0, 1073741825, 0, 22, 262158, -1, 7, 15, 6, 16, 7, 17, 8, 18, 6, 19, 9, 20, 9, 21, 10, 0, 3, 0, 2147483647, 262167, 11, 6, 15, 6, 24, 12, 25, 13, 26, 14, 27, 15, 28, 12, 0, 3, 0, 2147483647, 524317, 11, 6, 15, 6, 24, 12, 25, 13, 26, 14, 27, 15, 28, 12, 0, 3, 0, 2147483647, 786462, 11, 6, 15, 6, 24, 12, 25, 13, 26, 14, 27, 15, 28, 12, 0, 3, 0, 2147483647, 1048607, 11, 6, 15, 6, 24, 12, 25, 13, 26, 14, 27, 15, 28, 12, 0, 3, 0, 2147483647, 1310752, 11, 6, 15, 6, 24, 12, 25, 13, 26, 14, 27, 15, 28, 12, 0, 3, 0, 2147483647, 1572897, 11, 6, 15, 6, 24, 12, 25, 13, 26, 14, 27, 15, 28, 12, 0, 3, 0, 2147483647, 1835042, 11, 6, 15, 6, 24, 12, 25, 13, 26, 14, 27, 15, 28, 12, 0, 3, 0, 2147483647, 2097187, 11, 6, 15, 6, 24, 12, 25, 13, 26, 14, 27, 15, 28, 12, 0, 3, 0, 2147483647, 2359332, 11, 6, 15, 6, 24, 12, 25, 13, 26, 14, 27, 15, 28, 12, 0, 3, 0, 2147483647, 2621477, 11, 6, 15, 6, 24, 12, 25, 13, 26, 14, 27, 15, 28, 12, 0, 3, 0, 2147483647, 2883622, 11, 6, 15, 6, 24, 12, 25, 13, 26, 14, 27, 15, 28, 12, 0, 3, 0, 2147483647, 3145767, 11, 6, 15, 6, 24, 12, 25, 13, 26, 14, 27, 15, 28, 12, 0, 3, 0, 2147483647, 3407912, 11, 6, 15, 6, 24, 12, 25, 13, 26, 14, 27, 15, 28, 12, 0, 3, 0, 2147483647, 3670057, 11, 6, 15, 6, 24, 12, 25, 13, 26, 14, 27, 15, 28, 12, 0, 3, 0, 2147483647, 3932202, 11, 6, 15, 6, 24, 12, 25, 13, 26, 14, 27, 15, 28, 12, 0, 3, 0, 2147483647, 4194347, 11, 6, 15, 6, 24, 12, 25, 13, 26, 14, 27, 15, 28, 12, 0, 3, 0, 2147483647, 4456492, 11, 6, 15, 6, 24, 12, 25, 13, 26, 14, 27, 15, 28, 12, 0, 3, 0, 2147483647, 4718637, 11, 6, 15, 6, 24, 12, 25, 13, 26, 14, 27, 15, 28, 12, 0, 3, 0, 2147483647, 4980782, 11, 6, 15, 6, 24, 12, 25, 13, 26, 14, 27, 15, 28, 12, 0, 3, 0, 2147483647, 5242927, 11, 7, 48, 16, 15, 6, 24, 12, 25, 13, 26, 14, 27, 15, 28, 12, 0, 3, 0, 2147483647, 5505073, 11, 7, 48, 16, 15, 6, 24, 12, 25, 13, 26, 14, 27, 15, 28, 12, 0, 3, 0, 2147483647, 5767218, 11, 7, 48, 16, 15, 6, 24, 12, 25, 13, 26, 14, 27, 15, 28, 12, 0, 3, 0, 2147483647, 6029363, 11, 6, 15, 6, 24, 12, 25, 13, 26, 14, 27, 15, 28, 12, 0, 3, 0, 2147483647, 6291508, 11, 6, 15, 6, 24, 12, 25, 13, 26, 14, 27, 15, 28, 12, 0, 1073741825, 0, 2147483647, 524341, 17, 3, 15, 6, 54, 18, 55, 16, 0),
+"variants": [ExtResource("1"), -183.0, -110.0, 183.0, 110.0, "SKILLS", 2, 4, 6, 8, 7, ExtResource("2"), true, ExtResource("3"), ExtResource("4"), ExtResource("5"), false, ExtResource("6"), "CLOSE"],
+"version": 3
+}

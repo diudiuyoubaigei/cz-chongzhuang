@@ -1,0 +1,30 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="StyleBox" uid="uid://c4olmr5l5wtdq" path="res://styles/list/list_item.tres" id="1"]
+[ext_resource type="StyleBox" uid="uid://dc71p8hu0rrkw" path="res://styles/list/list_item_pressed.tres" id="2"]
+[ext_resource type="StyleBox" uid="uid://g16rmacfayah" path="res://styles/list/list_item_hover.tres" id="3"]
+[ext_resource type="Script" uid="uid://bym3546bbygof" path="res://scripts/gui/abstracts/OfferCard.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://dmbabf4hix4j8" path="res://resources/slots/slot_common.tres" id="5"]
+[ext_resource type="PackedScene" uid="uid://b1wsevwdttmqc" path="res://resources/bars/stat_bar_element.tscn" id="6"]
+[ext_resource type="Texture2D" uid="uid://c8lgsdxpg7ula" path="res://images/interface/bars/bar_fill.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://gja3q1lasnij" path="res://images/sprites/items/gold.png" id="8"]
+[ext_resource type="StyleBox" uid="uid://di03qrrn1u8jj" path="res://styles/simple_buttons/button_green.tres" id="9"]
+[ext_resource type="StyleBox" uid="uid://2oakv3sujchy" path="res://styles/simple_buttons/button_green_pressed.tres" id="10"]
+[ext_resource type="StyleBox" uid="uid://bpns6bun56p0q" path="res://styles/simple_buttons/button_green_hover.tres" id="11"]
+[ext_resource type="StyleBox" uid="uid://dmsm816luageq" path="res://styles/simple_buttons/button_disabled.tres" id="12"]
+[ext_resource type="Texture2D" uid="uid://8mquw55h5x5w" path="res://images/interface/icons/sack_collect.png" id="13"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Offer Card", "custom_minimum_size", "size_flags_horizontal", "focus_mode", "mouse_filter", "theme_override_styles/normal", "theme_override_styles/pressed", "theme_override_styles/hover", "theme_override_styles/focus", "script", "Button", "Container", "layout_mode", "anchors_preset", "anchor_right", "anchor_bottom", "offset_left", "offset_top", "offset_right", "offset_bottom", "grow_horizontal", "grow_vertical", "theme_override_constants/separation", "HBoxContainer", "Frame", "size_flags_vertical", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "NinePatchRect", "Icon", "expand_mode", "stretch_mode", "TextureRect", "Details", "VBoxContainer", "Top", "Name", "theme_type_variation", "text_overrun_behavior", "Label", "Token", "Side", "horizontal_alignment", "Progress", "initial_fill_texture", "Bottom", "Coin", "visible", "Detail", "theme_override_colors/font_color", "Status", "Collect", "theme_override_colors/font_pressed_color", "theme_override_colors/font_hover_color", "theme_override_colors/font_outline_color", "theme_override_constants/outline_size", "theme_override_styles/disabled", "text", "icon"),
+"node_count": 15,
+"node_ids": PackedInt32Array(867414320, 673147301, 2102414084, 1852980490, 1897326963, 304218778, 1619476969, 2022830727, 348304805, 423499931, 1832263730, 763263993, 1746019337, 1203140071, 30566811),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 10, 0, -1, 9, 1, 0, 2, 1, 3, 2, 4, 3, 5, 4, 6, 5, 7, 6, 8, 5, 9, 7, 0, 0, 0, 23, 11, -1, 12, 12, 3, 13, 8, 14, 9, 15, 9, 16, 10, 17, 11, 18, 12, 19, 13, 20, 14, 21, 14, 4, 14, 22, 15, 0, 1, 0, 31, 24, -1, 8, 1, 16, 12, 14, 25, 15, 26, 17, 27, 18, 28, 15, 29, 18, 30, 15, 0, 2, 0, 35, 32, -1, 13, 12, 3, 13, 8, 14, 9, 15, 9, 16, 19, 17, 19, 18, 20, 19, 20, 20, 14, 21, 14, 4, 14, 33, 3, 34, 21, 0, 1, 0, 37, 36, -1, 5, 12, 14, 2, 1, 25, 15, 4, 14, 22, 2, 0, 4, 0, 23, 38, -1, 3, 12, 14, 4, 14, 22, 14, 0, 5, 0, 42, 39, -1, 4, 12, 14, 2, 1, 40, 22, 41, 1, 0, 5, 0, 35, 43, -1, 5, 1, 23, 12, 14, 25, 15, 4, 14, 34, 1, 0, 5, 0, 42, 44, -1, 3, 12, 14, 40, 24, 45, 14, 0, 4, 0, 2147483647, 46, 25, 3, 1, 26, 12, 14, 47, 27, 0, 4, 0, 23, 48, -1, 3, 12, 14, 4, 14, 22, 15, 0, 10, 0, 35, 49, -1, 7, 50, 28, 1, 29, 12, 14, 25, 15, 4, 14, 26, 30, 34, 21, 0, 10, 0, 42, 51, -1, 6, 1, 31, 12, 14, 2, 1, 40, 24, 52, 32, 41, 1, 0, 10, 0, 42, 53, -1, 4, 1, 31, 12, 14, 40, 24, 45, 14, 0, 1, 0, 10, 54, -1, 16, 50, 28, 1, 33, 12, 14, 25, 15, 3, 2, 52, 34, 55, 34, 56, 34, 57, 35, 58, 15, 5, 36, 6, 37, 7, 38, 59, 39, 60, 40, 61, 41, 0),
+"variants": [Vector2(0, 54), 3, 0, 1, ExtResource("1"), ExtResource("2"), ExtResource("3"), ExtResource("4"), 15, 1.0, 4.0, 3.0, -4.0, -3.0, 2, 4, Vector2(32, 32), ExtResource("5"), 6, 5.0, -5.0, 5, &"Row", Vector2(12, 12), &"Fine", ExtResource("6"), Vector2(0, 12), ExtResource("7"), false, Vector2(16, 16), ExtResource("8"), Vector2(40, 0), Color(0.72, 0.72, 0.72, 1), Vector2(64, 24), Color(1, 1, 1, 1), Color(0, 0, 0, 1), ExtResource("9"), ExtResource("10"), ExtResource("11"), ExtResource("12"), "EXCHANGE_COLLECT", ExtResource("13")],
+"version": 3
+}

@@ -1,0 +1,1 @@
+{"icon":"sprites/items/ornament_bauble_red.png","title":"lessons:WINTERLIGHT_TITLE","steps":[{"target":"event:button","caption":"lessons:WINTERLIGHT_BUTTON","until":"interface:event_guide"},{"target":"event_guide:rail","caption":"lessons:WINTERLIGHT_GUIDE","okay":true}]}

@@ -1,0 +1,23 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dpopupbase001" path="res://scenes/gui/abstracts/popup.tscn" id="1"]
+[ext_resource type="Script" uid="uid://15g5wsdvpg55" path="res://scripts/gui/abstracts/WhitelistPopup.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://cpopuprow001" path="res://resources/popups/popup_row.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://dpopupfield01" path="res://resources/popups/popup_field.tscn" id="4"]
+[ext_resource type="StyleBox" uid="uid://cll5d5bmljved" path="res://styles/simple_buttons/button_pressed.tres" id="5"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [PackedInt32Array(1527638007), PackedInt32Array(1514527979)],
+"names": PackedStringArray("Whitelist Popup", "script", "title_key", "placeholder_key", "Frame", "offset_top", "offset_bottom", "Container", "Header", "Elements", "Title", "text", "Close Button", "Content", "Body", "Scroll", "layout_mode", "size_flags_vertical", "follow_focus", "horizontal_scroll_mode", "scroll_deadzone", "ScrollContainer", "List", "size_flags_horizontal", "mouse_filter", "theme_override_constants/separation", "alignment", "VBoxContainer", "Empty", "visible", "Entry", "custom_minimum_size", "HBoxContainer", "Input", "placeholder_text", "Add", "theme_override_constants/outline_size", "theme_override_styles/focus", "autowrap_mode", "Button"),
+"node_count": 9,
+"node_ids": PackedInt32Array(2021865351, 258726491, 1415421657, 1589673892, 935905978, 983431351, 823141392, 190839936, 1497192932),
+"node_paths": [NodePath("Frame/Container/Header/Elements"), NodePath("Frame/Container/Content/Body")],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 3, 1, 1, 2, 2, 3, 2, 0, 0, 0, 2147483647, 262148, -1, 2, 5, 3, 6, 4, 0, 1073741824, 0, 2147483647, 262154, -1, 1, 11, 5, 0, 1073741825, 0, 21, 262159, -1, 5, 16, 6, 17, 7, 18, 8, 19, 9, 20, 10, 0, 3, 0, 27, 262166, -1, 6, 16, 6, 23, 7, 17, 9, 24, 6, 25, 6, 26, 11, 0, 1073741825, 0, 2147483647, 524316, 12, 4, 29, 13, 16, 6, 17, 7, 11, 14, 0, 1073741825, 0, 32, 786462, -1, 5, 31, 15, 16, 6, 17, 16, 24, 6, 25, 17, 0, 6, 0, 2147483647, 262177, 18, 5, 16, 6, 23, 7, 17, 17, 34, 19, 26, 9, 0, 6, 0, 39, 524323, -1, 7, 31, 20, 16, 6, 17, 17, 36, 21, 37, 22, 11, 23, 38, 6, 0),
+"variants": [ExtResource("1"), ExtResource("2"), "", -120.0, 120.0, "BOAT_ALLOWED_BOARD", 2, 3, true, 0, 10, 1, ExtResource("3"), false, "BOAT_ALLOWED_EMPTY", Vector2(0, 24), 8, 4, ExtResource("4"), "BOAT_ALLOWED_ADD", Vector2(64, 24), 5, ExtResource("5"), "ADD"],
+"version": 3
+}

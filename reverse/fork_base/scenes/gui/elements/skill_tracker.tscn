@@ -1,0 +1,42 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dmenubasescn1" path="res://scenes/gui/abstracts/menu.tscn" id="1"]
+[ext_resource type="Script" uid="uid://bskltrkpanel1" path="res://scripts/gui/SkillTracker.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://b3xpbf1mxr2d1" path="res://images/interface/slices/dialog_transparent.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://cyulbgwtbbk8i" path="res://images/interface/slices/inner-container-dark.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://c10ki6cs1own3" path="res://resources/buttons/refresh_button_small.tres" id="5"]
+[ext_resource type="Texture2D" uid="uid://beak4jgk537yo" path="res://resources/buttons/refresh_button_small_pressed.tres" id="6"]
+[ext_resource type="Texture2D" uid="uid://b852nxhey812t" path="res://resources/buttons/refresh_button_small_hover.tres" id="7"]
+[ext_resource type="Script" uid="uid://bukrtoh7bbq4o" path="res://scripts/gui/abstracts/Tooltip.gd" id="8"]
+[ext_resource type="PackedScene" uid="uid://chvcbvhkt6er2" path="res://resources/buttons/collapse_button.tscn" id="9"]
+[ext_resource type="PackedScene" uid="uid://e8inuknl6d3t" path="res://resources/buttons/expand_button.tscn" id="10"]
+[ext_resource type="PackedScene" uid="uid://dnq5w7xmenpop" path="res://resources/menu_notification.tscn" id="11"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_section"]
+content_margin_left = 4.0
+content_margin_top = 3.0
+content_margin_right = 4.0
+content_margin_bottom = 3.0
+texture = ExtResource("4")
+texture_margin_left = 8.0
+texture_margin_top = 8.0
+texture_margin_right = 8.0
+texture_margin_bottom = 8.0
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 4,
+"conns": PackedInt32Array(1, 0, 59, 58, 2, 0, 0, 7, 0, 61, 60, 2, 0, 0, 8, 0, 61, 62, 2, 0, 0, 9, 0, 61, 63, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Skill Tracker", "anchors_preset", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "mouse_filter", "script", "settings_prefix", "blocks_close_all", "darken_background", "reset_cursor", "Frame", "custom_minimum_size", "layout_mode", "anchor_left", "offset_left", "offset_top", "offset_right", "offset_bottom", "mouse_default_cursor_shape", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "NinePatchRect", "Container", "theme_override_constants/separation", "VBoxContainer", "Header", "theme_override_styles/panel", "PanelContainer", "Elements", "size_flags_vertical", "HBoxContainer", "Title", "size_flags_horizontal", "theme_override_colors/font_color", "theme_override_colors/font_outline_color", "theme_override_constants/outline_size", "text", "vertical_alignment", "Label", "Duration", "horizontal_alignment", "Reset All Button", "texture_normal", "texture_pressed", "texture_hover", "stretch_mode", "TextureButton", "Collapse Button", "Expand Button", "visible", "Content", "Rows", "Notification", "handle_panel_input", "gui_input", "handle_reset_all_button", "pressed", "handle_collapse_button", "handle_expand_button"),
+"node_count": 13,
+"node_ids": PackedInt32Array(79234743, 764336924, 450797707, 359438212, 359438213, 546044335, 528988040, 1346089497, 446959367, 614854436, 450797708, 1530179709, 909889649),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 11, 1, 1, 2, 2, 3, 2, 4, 3, 5, 3, 6, 3, 7, 4, 8, 5, 9, 6, 10, 7, 11, 7, 0, 0, 0, 26, 262156, -1, 17, 13, 8, 14, 9, 1, 9, 15, 2, 2, 2, 16, 10, 17, 11, 18, 12, 19, 13, 4, 14, 6, 14, 20, 15, 21, 16, 22, 17, 23, 17, 24, 17, 25, 17, 0, 1, 0, 29, 262171, -1, 11, 14, 9, 1, 1, 2, 2, 3, 2, 16, 18, 17, 18, 18, 19, 19, 19, 4, 3, 5, 3, 28, 3, 0, 2, 0, 32, 262174, -1, 4, 13, 20, 14, 3, 20, 15, 31, 21, 0, 3, 0, 35, 262177, -1, 4, 14, 3, 34, 22, 6, 3, 28, 22, 0, 4, 0, 43, 262180, -1, 7, 14, 3, 37, 23, 38, 24, 39, 25, 40, 22, 41, 26, 42, 9, 0, 4, 0, 43, 524332, -1, 7, 13, 27, 14, 3, 38, 24, 39, 25, 40, 22, 45, 3, 42, 9, 0, 4, 0, 51, 786478, -1, 7, 14, 3, 47, 28, 48, 29, 49, 30, 50, 31, 7, 32, 41, 33, 0, 4, 0, 2147483647, 1048628, 34, 1, 14, 3, 0, 4, 0, 2147483647, 1310773, 35, 2, 54, 7, 14, 3, 0, 2, 0, 32, 524343, -1, 4, 54, 7, 14, 3, 34, 14, 31, 21, 0, 10, 0, 29, 262200, -1, 2, 14, 3, 28, 3, 0, 0, 0, 2147483647, 524345, 36, 1, 14, 9, 0),
+"variants": [ExtResource("1"), 15, 1.0, 2, ExtResource("2"), "skill_tracker", true, false, Vector2(204, 0), 1, -216.0, 295.0, -12.0, 330.0, 0, 13, ExtResource("3"), 8, 6.0, -6.0, Vector2(0, 22), SubResource("StyleBoxTexture_section"), 4, 3, Color(0.8, 0.8, 0.8, 1), Color(0, 0, 0, 1), "SKILLS", Vector2(48, 0), ExtResource("5"), ExtResource("6"), ExtResource("7"), 5, ExtResource("8"), "SKILL_TRACKER_RESET_ALL", ExtResource("9"), ExtResource("10"), ExtResource("11")],
+"version": 3
+}

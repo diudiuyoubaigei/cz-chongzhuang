@@ -1,0 +1,35 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Texture2D" uid="uid://cpwxegfk584uq" path="res://images/interface/slices/popup.png" id="1"]
+[ext_resource type="Script" uid="uid://b62ouhjmexunm" path="res://scripts/teaching/LessonCaption.gd" id="2"]
+[ext_resource type="StyleBox" uid="uid://cplate6x4txt" path="res://styles/frames/text_plate.tres" id="3"]
+[ext_resource type="Script" uid="uid://bhsin1ygs51il" path="res://scripts/gui/elements/AnimatedSpriteSheet.gd" id="4"]
+[ext_resource type="StyleBox" uid="uid://oh8xulusgqlm" path="res://styles/simple_buttons/button.tres" id="5"]
+[ext_resource type="StyleBox" uid="uid://cll5d5bmljved" path="res://styles/simple_buttons/button_pressed.tres" id="6"]
+[ext_resource type="StyleBox" uid="uid://h4af57g68edc" path="res://styles/simple_buttons/button_hover.tres" id="7"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_plate"]
+content_margin_left = 6.0
+content_margin_top = 4.0
+content_margin_right = 6.0
+content_margin_bottom = 4.0
+texture = ExtResource("1")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Lesson Caption", "z_index", "offset_right", "offset_bottom", "mouse_filter", "theme_override_styles/panel", "script", "PanelContainer", "Rows", "layout_mode", "theme_override_constants/separation", "VBoxContainer", "Strip Plate", "visible", "Strip", "custom_minimum_size", "expand_mode", "stretch_mode", "frame_size", "frame_count", "fps", "TextureRect", "Line", "HBoxContainer", "Keys", "size_flags_vertical", "Text", "auto_translate_mode", "size_flags_horizontal", "theme_type_variation", "text", "vertical_alignment", "Label", "Skip Keys", "Skip", "focus_mode", "theme_override_styles/normal", "theme_override_styles/pressed", "theme_override_styles/hover", "theme_override_styles/focus", "Button", "Hold", "anchors_preset", "anchor_top", "anchor_bottom", "offset_top", "grow_horizontal", "grow_vertical", "color", "ColorRect"),
+"node_count": 10,
+"node_ids": PackedInt32Array(1365078948, 143355302, 724256168, 1375741267, 1705331618, 1947969657, 401527509, 390504334, 1445896568, 478763290),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 7, 0, -1, 6, 1, 0, 2, 1, 3, 2, 4, 3, 5, 4, 6, 5, 0, 0, 0, 11, 8, -1, 3, 9, 3, 4, 3, 10, 3, 0, 1, 0, 7, 12, -1, 4, 13, 6, 9, 3, 4, 3, 5, 7, 0, 2, 0, 21, 14, -1, 9, 15, 8, 9, 3, 4, 3, 16, 9, 17, 10, 6, 11, 18, 12, 19, 13, 20, 14, 0, 1, 0, 23, 22, -1, 3, 9, 3, 4, 3, 10, 15, 0, 4, 0, 23, 24, -1, 4, 9, 3, 25, 15, 4, 3, 10, 3, 0, 4, 0, 32, 26, -1, 7, 27, 3, 15, 16, 9, 3, 28, 17, 29, 18, 30, 19, 31, 9, 0, 4, 0, 23, 33, -1, 5, 13, 6, 9, 3, 25, 15, 4, 3, 10, 3, 0, 4, 0, 40, 34, -1, 9, 15, 16, 9, 3, 25, 15, 35, 13, 36, 20, 37, 21, 38, 22, 39, 21, 30, 23, 0, 8, 0, 49, 41, -1, 9, 9, 9, 42, 3, 43, 24, 44, 24, 45, 25, 46, 3, 47, 13, 4, 3, 48, 26, 0),
+"variants": [20, 120.0, 28.0, 2, SubResource("StyleBoxTexture_plate"), ExtResource("2"), false, ExtResource("3"), Vector2(160, 96), 1, 5, ExtResource("4"), Vector2i(160, 96), 0, 6.0, 4, Vector2(0, 22), 3, &"Row", "Caption", ExtResource("5"), ExtResource("6"), ExtResource("7"), "lessons:SKIP", 1.0, -3.0, Color(0.949, 0.757, 0.306, 1)],
+"version": 3
+}

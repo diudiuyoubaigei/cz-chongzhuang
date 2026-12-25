@@ -1,0 +1,22 @@
+{
+    "id": "craft",
+    "icon": "interface/skills/crafting.png",
+    "title": "lessons:CRAFT_TITLE",
+    "steps": [
+        {
+            "target": "crafting:recipe",
+            "caption": "lessons:CRAFT_PICK",
+            "until": "interface:crafting_picked|!interface:crafting"
+        },
+        {
+            "target": "crafting:quantity",
+            "caption": "lessons:CRAFT_COUNT",
+            "until": "interface:crafting_one|crafting:count|crafting:crafted|!interface:crafting"
+        },
+        {
+            "target": "crafting:confirm",
+            "caption": "lessons:CRAFT_MAKE",
+            "until": "crafting:crafted|!interface:crafting"
+        }
+    ]
+}

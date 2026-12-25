@@ -1,0 +1,14 @@
+[gd_resource type="StyleBoxTexture" format=3]
+
+[ext_resource type="Texture2D" uid="uid://c6gkqukk2ry55" path="res://images/interface/chatui.png" id="1"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a57du"]
+atlas = ExtResource("1")
+region = Rect2(230, 27, 50, 19)
+
+[resource]
+content_margin_top = 4.0
+texture = SubResource("AtlasTexture_a57du")
+texture_margin_left = 8.0
+texture_margin_top = 12.0
+texture_margin_right = 8.0

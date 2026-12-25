@@ -1,0 +1,15 @@
+{
+  "id": "boat_fish",
+  "icon": "sprites/items/fishing_rod_t1.png",
+  "steps": [
+    {
+      "target": "boat:fish",
+      "caption": "lessons:BOAT_FISH",
+      "keys": [
+        "fishing"
+      ],
+      "strip": "interface/lessons/boat_lesson_fish.png",
+      "until": "fishing:cast|seconds:20"
+    }
+  ]
+}

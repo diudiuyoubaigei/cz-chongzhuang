@@ -1,0 +1,86 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dmenubasescn1" path="res://scenes/gui/abstracts/menu.tscn" id="1"]
+[ext_resource type="Script" uid="uid://bir2j3ni4c87r" path="res://scripts/gui/Quests.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://w40t0jdrh8ss" path="res://images/interface/slices/dialog_normal.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://0y3rhof0k7kt" path="res://scenes/gui/abstracts/header.tscn" id="4"]
+[ext_resource type="Texture2D" uid="uid://bu53nayoux6j" path="res://resources/misc/arrow_button_left.tres" id="5"]
+[ext_resource type="Texture2D" uid="uid://b87ds1ogtrysx" path="res://resources/misc/arrow_button_left_pressed.tres" id="6"]
+[ext_resource type="Texture2D" uid="uid://dj04p72hkcs4l" path="res://resources/misc/arrow_button_left_hover.tres" id="7"]
+[ext_resource type="Texture2D" uid="uid://s1wrg2tmggqf" path="res://resources/misc/arrow_button_left_disabled.tres" id="8"]
+[ext_resource type="PackedScene" uid="uid://buxmgh3dut5ei" path="res://resources/header_label.tscn" id="9"]
+[ext_resource type="Texture2D" uid="uid://buua2820glkdj" path="res://resources/misc/arrow_button_right.tres" id="10"]
+[ext_resource type="Texture2D" uid="uid://tc1ddsjpkx6c" path="res://resources/misc/arrow_button_right_pressed.tres" id="11"]
+[ext_resource type="Texture2D" uid="uid://cu5cee848wo82" path="res://resources/misc/arrow_button_right_hover.tres" id="12"]
+[ext_resource type="Texture2D" uid="uid://dpgfk42inb6l" path="res://resources/misc/arrow_button_right_disabled.tres" id="13"]
+[ext_resource type="PackedScene" uid="uid://dksqdpprx67bk" path="res://resources/buttons/close_button.tscn" id="14"]
+[ext_resource type="Texture2D" uid="uid://itettydqeua8" path="res://images/interface/slices/inner-container.png" id="15"]
+[ext_resource type="StyleBox" uid="uid://c5yeq64r5ibc3" path="res://styles/bank_search.tres" id="16"]
+[ext_resource type="StyleBox" uid="uid://c4olmr5l5wtdq" path="res://styles/list/list_item.tres" id="17"]
+[ext_resource type="StyleBox" uid="uid://dc71p8hu0rrkw" path="res://styles/list/list_item_pressed.tres" id="18"]
+[ext_resource type="StyleBox" uid="uid://g16rmacfayah" path="res://styles/list/list_item_hover.tres" id="19"]
+[ext_resource type="StyleBox" uid="uid://c0vgxtrhuavy5" path="res://styles/frames/header_plate.tres" id="20"]
+[ext_resource type="Texture2D" uid="uid://cwltxj1i5xm53" path="res://images/interface/slices/text-container.png" id="21"]
+[ext_resource type="Texture2D" uid="uid://dbuggqj730545" path="res://images/interface/checkmarks/checkmark.png" id="22"]
+[ext_resource type="StyleBox" uid="uid://oh8xulusgqlm" path="res://styles/simple_buttons/button.tres" id="23"]
+[ext_resource type="StyleBox" uid="uid://cll5d5bmljved" path="res://styles/simple_buttons/button_pressed.tres" id="24"]
+[ext_resource type="StyleBox" uid="uid://h4af57g68edc" path="res://styles/simple_buttons/button_hover.tres" id="25"]
+[ext_resource type="StyleBox" uid="uid://dmsm816luageq" path="res://styles/simple_buttons/button_disabled.tres" id="26"]
+[ext_resource type="Script" uid="uid://bnncunrxjvbka" path="res://scripts/gui/Achievements.gd" id="27"]
+[ext_resource type="PackedScene" uid="uid://dnq5w7xmenpop" path="res://resources/menu_notification.tscn" id="28"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_section"]
+content_margin_left = 6.0
+content_margin_top = 4.0
+content_margin_right = 6.0
+content_margin_bottom = 4.0
+texture = ExtResource("21")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bar"]
+bg_color = Color(0, 0, 0, 1)
+draw_center = false
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+expand_margin_left = 1.0
+expand_margin_top = 1.0
+expand_margin_right = 1.0
+expand_margin_bottom = 1.0
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fill"]
+bg_color = Color(0.878431, 0.878431, 0, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+corner_detail = 16
+anti_aliasing = false
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 10,
+"conns": PackedInt32Array(0, 0, 140, 139, 2, 0, 0, 5, 0, 142, 141, 2, 0, 0, 7, 0, 142, 143, 2, 0, 0, 9, 0, 142, 144, 2, 0, 0, 15, 0, 146, 145, 2, 0, 0, 18, 0, 148, 147, 2, 0, 0, 22, 0, 148, 149, 2, 0, 0, 26, 0, 148, 150, 2, 0, 0, 81, 0, 142, 151, 2, 0, 0, 82, 0, 142, 152, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Quests", "anchors_preset", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "mouse_filter", "script", "hide_joystick", "Frame", "layout_mode", "anchor_left", "anchor_top", "offset_left", "offset_top", "offset_right", "offset_bottom", "size_flags_horizontal", "size_flags_vertical", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "axis_stretch_horizontal", "axis_stretch_vertical", "NinePatchRect", "Container", "theme_override_constants/separation", "VBoxContainer", "Header", "Elements", "HBoxContainer", "Left", "custom_minimum_size", "texture_normal", "texture_pressed", "texture_hover", "texture_disabled", "stretch_mode", "TextureButton", "Title", "text", "Right", "Points", "Close Button", "Content", "Panels", "Control", "Journal", "List", "Inner", "Search", "theme_override_colors/font_outline_color", "theme_override_constants/outline_size", "theme_override_styles/normal", "theme_override_styles/focus", "placeholder_text", "clear_button_enabled", "LineEdit", "Scroll", "follow_focus", "horizontal_scroll_mode", "ScrollContainer", "In Progress", "focus_mode", "theme_override_styles/pressed", "theme_override_styles/hover", "toggle_mode", "button_pressed", "Button", "Name", "theme_type_variation", "theme_override_constants/line_spacing", "horizontal_alignment", "vertical_alignment", "autowrap_mode", "Label", "In Progress Empty", "In Progress Quests", "Available", "Available Empty", "Available Quests", "Completed", "Completed Empty", "Completed Quests", "Empty", "visible", "Detail", "Margin", "theme_override_constants/margin_left", "theme_override_constants/margin_bottom", "MarginContainer", "Sections", "Meta", "Difficulty", "Length", "Combat", "Objectives", "theme_override_styles/panel", "PanelContainer", "Heading", "theme_override_colors/font_color", "Objective Template", "Indent", "Status", "TextureRect", "Text", "Progress", "Step", "Bar", "theme_override_styles/background", "theme_override_styles/fill", "max_value", "step", "show_percentage", "ProgressBar", "Start", "Speak To", "Area", "Requirements", "Requirement Template", "Items", "Item Template", "Icon", "Count", "Description", "Rewards", "Reward Template", "Buttons", "alignment", "Track", "theme_override_styles/disabled", "Show On Map", "Achievements", "Regions", "Region Template", "Sub Frame", "Notification", "handle_visibility_changed", "visibility_changed", "handle_section_left", "pressed", "handle_section_right", "close", "handle_search_changed", "text_changed", "handle_in_progress_toggled", "toggled", "handle_available_toggled", "handle_completed_toggled", "handle_track_pressed", "handle_show_on_map_pressed"),
+"node_count": 94,
+"node_ids": PackedInt32Array(928286713, 2057210471, 390066393, 789557578, 79229474, 831629868, 1734821508, 733743909, 501330751, 886909763, 2121032680, 33743419, 1861116673, 986968051, 1987691854, 162770516, 66000969, 1344526552, 146798902, 345831239, 1906526196, 799596496, 1402411709, 1930631336, 62819318, 1243734328, 1160670335, 1089137052, 1546634037, 1789909188, 546779471, 438391507, 484181062, 364963977, 334339216, 1362644930, 296401874, 1461304966, 761564693, 656171306, 1053702151, 28485605, 136102957, 187306680, 13358462, 2001511755, 920980640, 1684569479, 599580356, 627210065, 1056595044, 2080485377, 1620228001, 1015531758, 1766493450, 2042536329, 429947773, 175624821, 1925451551, 1318460426, 373437487, 1090687086, 148044120, 712814915, 790370330, 783433183, 1780128219, 611706281, 72524022, 405118606, 814721209, 1555779153, 1881153235, 113332922, 2079703311, 936032728, 1510562265, 1219995140, 765602904, 156643932, 178218724, 1327738492, 565505363, 625923780, 2001883186, 221405545, 1519988604, 679593972, 370045332, 766660273, 421229655, 1579721800, 971056388, 514145789),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 8, 1, 1, 2, 2, 3, 2, 4, 3, 5, 3, 6, 3, 7, 4, 8, 5, 0, 0, 0, 26, 262153, -1, 22, 10, 6, 1, 7, 11, 8, 12, 8, 2, 8, 3, 8, 13, 9, 14, 10, 15, 11, 16, 12, 4, 3, 5, 3, 17, 13, 18, 13, 6, 14, 19, 15, 20, 16, 21, 16, 22, 16, 23, 16, 24, 6, 25, 6, 0, 1, 0, 29, 262171, -1, 11, 10, 6, 1, 1, 2, 2, 3, 2, 13, 17, 14, 17, 15, 18, 16, 18, 4, 3, 5, 3, 28, 6, 0, 2, 0, 2147483647, 262174, 19, 1, 10, 3, 0, 3, 0, 32, 262175, -1, 2, 10, 3, 18, 13, 0, 4, 0, 40, 262177, -1, 7, 34, 20, 10, 3, 35, 21, 36, 22, 37, 23, 38, 24, 39, 25, 0, 4, 0, 2147483647, 524329, 26, 3, 34, 27, 10, 3, 42, 28, 0, 4, 0, 40, 786475, -1, 7, 34, 20, 10, 3, 35, 29, 36, 30, 37, 31, 38, 32, 39, 25, 0, 4, 0, 2147483647, 1048620, 26, 3, 34, 33, 10, 3, 42, 34, 0, 4, 0, 2147483647, 1310765, 35, 2, 10, 3, 17, 36, 0, 2, 0, 32, 524334, -1, 4, 10, 3, 17, 37, 18, 37, 28, 6, 0, 10, 0, 48, 262191, -1, 4, 10, 3, 17, 37, 18, 37, 6, 3, 0, 11, 0, 32, 262193, -1, 7, 10, 6, 1, 1, 2, 2, 3, 2, 4, 3, 5, 3, 28, 6, 0, 12, 0, 26, 262194, -1, 10, 34, 38, 10, 3, 6, 6, 19, 39, 20, 40, 21, 40, 22, 40, 23, 40, 24, 6, 25, 6, 0, 13, 0, 29, 262195, -1, 11, 10, 6, 1, 1, 2, 2, 3, 2, 13, 41, 14, 41, 15, 42, 16, 42, 4, 3, 5, 3, 28, 3, 0, 14, 0, 59, 262196, -1, 8, 34, 43, 10, 3, 53, 44, 54, 13, 55, 45, 56, 45, 57, 46, 58, 5, 0, 14, 0, 63, 524348, -1, 5, 10, 3, 17, 37, 18, 37, 61, 5, 62, 14, 0, 16, 0, 29, 262194, -1, 3, 10, 3, 17, 37, 28, 3, 0, 17, 0, 70, 262208, -1, 9, 34, 43, 10, 3, 65, 14, 55, 47, 66, 48, 67, 49, 56, 48, 68, 5, 69, 5, 0, 18, 0, 77, 262215, -1, 13, 10, 6, 1, 1, 2, 2, 3, 2, 4, 3, 5, 3, 6, 6, 72, 50, 73, 51, 42, 52, 74, 6, 75, 6, 76, 3, 0, 17, 0, 77, 524366, -1, 8, 34, 43, 10, 3, 72, 53, 55, 54, 42, 55, 74, 6, 75, 6, 76, 3, 0, 17, 0, 29, 786511, -1, 2, 10, 3, 28, 3, 0, 17, 0, 70, 1048656, -1, 9, 34, 43, 10, 3, 65, 14, 55, 47, 66, 48, 67, 49, 56, 48, 68, 5, 69, 5, 0, 22, 0, 77, 262215, -1, 13, 10, 6, 1, 1, 2, 2, 3, 2, 4, 3, 5, 3, 6, 6, 72, 50, 73, 51, 42, 56, 74, 6, 75, 6, 76, 3, 0, 17, 0, 77, 1310801, -1, 8, 34, 43, 10, 3, 72, 53, 55, 54, 42, 57, 74, 6, 75, 6, 76, 3, 0, 17, 0, 29, 1572946, -1, 2, 10, 3, 28, 3, 0, 17, 0, 70, 1835091, -1, 9, 34, 43, 10, 3, 65, 14, 55, 47, 66, 48, 67, 49, 56, 48, 68, 5, 69, 5, 0, 26, 0, 77, 262215, -1, 13, 10, 6, 1, 1, 2, 2, 3, 2, 4, 3, 5, 3, 6, 6, 72, 50, 73, 51, 42, 58, 74, 6, 75, 6, 76, 3, 0, 17, 0, 77, 2097236, -1, 8, 34, 43, 10, 3, 72, 53, 55, 54, 42, 59, 74, 6, 75, 6, 76, 3, 0, 17, 0, 29, 2359381, -1, 2, 10, 3, 28, 3, 0, 14, 0, 77, 786518, -1, 9, 87, 60, 10, 3, 17, 37, 18, 37, 72, 53, 42, 61, 74, 6, 75, 6, 76, 3, 0, 12, 0, 26, 524376, -1, 11, 10, 3, 17, 37, 18, 37, 6, 6, 19, 39, 20, 40, 21, 40, 22, 40, 23, 40, 24, 6, 25, 6, 0, 31, 0, 63, 262204, -1, 12, 10, 6, 1, 1, 2, 2, 3, 2, 13, 41, 14, 41, 15, 42, 16, 42, 4, 3, 5, 3, 61, 5, 62, 14, 0, 32, 0, 92, 262233, -1, 5, 10, 3, 17, 37, 18, 37, 90, 13, 91, 3, 0, 33, 0, 29, 262237, -1, 4, 10, 3, 17, 37, 18, 14, 28, 3, 0, 34, 0, 77, 262185, -1, 7, 10, 3, 17, 37, 72, 62, 73, 14, 54, 63, 42, 64, 76, 3, 0, 34, 0, 32, 524382, -1, 2, 10, 3, 28, 13, 0, 36, 0, 77, 262239, -1, 3, 10, 3, 72, 53, 42, 65, 0, 36, 0, 77, 524384, -1, 3, 10, 3, 72, 53, 42, 66, 0, 36, 0, 77, 786476, -1, 3, 10, 3, 72, 53, 42, 67, 0, 36, 0, 77, 1048673, -1, 3, 10, 3, 72, 53, 42, 68, 0, 34, 0, 100, 786530, -1, 4, 10, 3, 17, 37, 18, 14, 99, 69, 0, 41, 0, 29, 262190, -1, 3, 10, 3, 17, 37, 28, 3, 0, 42, 0, 77, 262245, -1, 5, 10, 3, 72, 70, 102, 71, 73, 14, 42, 72, 0, 42, 0, 29, 524338, -1, 3, 10, 3, 17, 37, 28, 3, 0, 42, 0, 32, 786535, -1, 4, 87, 60, 10, 3, 17, 37, 28, 13, 0, 45, 0, 48, 262248, -1, 2, 10, 3, 6, 3, 0, 45, 0, 106, 524393, -1, 6, 34, 73, 10, 3, 18, 13, 6, 3, 19, 74, 39, 37, 0, 45, 0, 77, 786539, -1, 5, 10, 3, 17, 37, 72, 53, 42, 75, 76, 3, 0, 34, 0, 100, 1048684, -1, 4, 10, 3, 17, 37, 18, 14, 99, 69, 0, 49, 0, 29, 262190, -1, 3, 10, 3, 17, 37, 28, 3, 0, 50, 0, 77, 262253, -1, 3, 10, 3, 72, 53, 42, 76, 0, 50, 0, 116, 524398, -1, 8, 34, 77, 10, 3, 6, 3, 111, 78, 112, 79, 113, 2, 114, 80, 115, 60, 0, 34, 0, 100, 1310837, -1, 4, 10, 3, 17, 37, 18, 14, 99, 69, 0, 53, 0, 29, 262190, -1, 3, 10, 3, 17, 37, 28, 3, 0, 54, 0, 77, 262245, -1, 5, 10, 3, 72, 70, 102, 71, 73, 14, 42, 81, 0, 54, 0, 77, 524406, -1, 5, 10, 3, 17, 37, 72, 53, 42, 82, 76, 3, 0, 54, 0, 77, 786551, -1, 5, 10, 3, 17, 37, 72, 53, 42, 83, 76, 3, 0, 34, 0, 100, 1572984, -1, 4, 10, 3, 17, 37, 18, 14, 99, 69, 0, 58, 0, 29, 262190, -1, 3, 10, 3, 17, 37, 28, 3, 0, 59, 0, 77, 262245, -1, 5, 10, 3, 72, 70, 102, 71, 73, 14, 42, 84, 0, 59, 0, 29, 524338, -1, 3, 10, 3, 17, 37, 28, 3, 0, 59, 0, 77, 786553, -1, 6, 87, 60, 10, 3, 17, 37, 72, 53, 42, 85, 76, 3, 0, 34, 0, 100, 1835130, -1, 4, 10, 3, 17, 37, 18, 14, 99, 69, 0, 63, 0, 29, 262190, -1, 3, 10, 3, 17, 37, 28, 3, 0, 64, 0, 77, 262245, -1, 5, 10, 3, 72, 70, 102, 71, 73, 14, 42, 86, 0, 64, 0, 29, 524338, -1, 3, 10, 3, 17, 37, 28, 3, 0, 64, 0, 32, 786555, -1, 4, 87, 60, 10, 3, 17, 37, 28, 16, 0, 67, 0, 106, 262268, -1, 5, 34, 87, 10, 3, 18, 13, 6, 3, 39, 37, 0, 67, 0, 77, 524359, -1, 5, 10, 3, 17, 37, 72, 53, 42, 88, 76, 3, 0, 67, 0, 77, 786557, -1, 5, 34, 89, 10, 3, 72, 53, 42, 90, 74, 3, 0, 34, 0, 100, 2097278, -1, 4, 10, 3, 17, 37, 18, 14, 99, 69, 0, 71, 0, 29, 262190, -1, 3, 10, 3, 17, 37, 28, 3, 0, 72, 0, 77, 262245, -1, 5, 10, 3, 72, 70, 102, 71, 73, 14, 42, 91, 0, 72, 0, 77, 524395, -1, 5, 10, 3, 17, 37, 72, 53, 42, 92, 76, 3, 0, 34, 0, 100, 2359423, -1, 4, 10, 3, 17, 37, 18, 14, 99, 69, 0, 75, 0, 29, 262190, -1, 3, 10, 3, 17, 37, 28, 3, 0, 76, 0, 77, 262245, -1, 5, 10, 3, 72, 70, 102, 71, 73, 14, 42, 93, 0, 76, 0, 29, 524338, -1, 3, 10, 3, 17, 37, 28, 3, 0, 76, 0, 77, 786560, -1, 6, 87, 60, 10, 3, 17, 37, 72, 53, 42, 94, 76, 3, 0, 34, 0, 32, 2621569, -1, 4, 10, 3, 17, 37, 28, 16, 130, 6, 0, 80, 0, 70, 262275, -1, 13, 34, 95, 10, 3, 17, 13, 18, 13, 53, 44, 54, 13, 55, 96, 66, 97, 67, 98, 132, 99, 56, 97, 42, 100, 76, 3, 0, 80, 0, 70, 524421, -1, 13, 34, 95, 10, 3, 17, 13, 18, 13, 53, 44, 54, 13, 55, 96, 66, 97, 67, 98, 132, 99, 56, 97, 42, 101, 76, 3, 0, 11, 0, 32, 524422, -1, 9, 87, 60, 10, 6, 1, 1, 2, 2, 3, 2, 4, 3, 5, 3, 28, 6, 7, 102, 0, 83, 0, 26, 262279, -1, 10, 34, 103, 10, 3, 6, 6, 19, 39, 20, 40, 21, 40, 22, 40, 23, 40, 24, 6, 25, 6, 0, 84, 0, 29, 262195, -1, 11, 10, 6, 1, 1, 2, 2, 3, 2, 13, 41, 14, 41, 15, 42, 16, 42, 4, 3, 5, 3, 28, 3, 0, 85, 0, 63, 262204, -1, 5, 10, 3, 17, 37, 18, 37, 61, 5, 62, 14, 0, 86, 0, 29, 262194, -1, 3, 10, 3, 17, 37, 28, 14, 0, 87, 0, 70, 262280, -1, 9, 87, 60, 34, 43, 10, 3, 65, 14, 55, 47, 66, 48, 67, 49, 56, 48, 68, 5, 0, 88, 0, 77, 262215, -1, 13, 10, 6, 1, 1, 2, 2, 3, 2, 4, 3, 5, 3, 6, 6, 72, 53, 73, 51, 42, 104, 74, 6, 75, 6, 76, 3, 0, 83, 0, 26, 524425, -1, 11, 10, 3, 17, 37, 18, 37, 6, 6, 19, 39, 20, 40, 21, 40, 22, 40, 23, 40, 24, 6, 25, 6, 0, 90, 0, 63, 262204, -1, 12, 10, 6, 1, 1, 2, 2, 3, 2, 13, 41, 14, 41, 15, 42, 16, 42, 4, 3, 5, 3, 61, 5, 62, 14, 0, 91, 0, 29, 262194, -1, 4, 10, 3, 17, 37, 18, 37, 28, 14, 0, 0, 0, 2147483647, 524426, 105, 1, 10, 6, 0),
+"variants": [ExtResource("1"), 15, 1.0, 2, ExtResource("2"), true, 1, -1, 0.5, -321.0, -135.0, 321.0, 154.0, 4, 0, ExtResource("3"), 8, 6.0, -6.0, ExtResource("4"), Vector2(24, 24), ExtResource("5"), ExtResource("6"), ExtResource("7"), ExtResource("8"), 5, ExtResource("9"), Vector2(96, 0), "QUESTS", ExtResource("10"), ExtResource("11"), ExtResource("12"), ExtResource("13"), Vector2(84, 0), "0 / 0 QP", ExtResource("14"), 10, 3, Vector2(196, 0), ExtResource("15"), 32, 3.0, -3.0, Vector2(0, 24), Color(0, 0, 0, 1), ExtResource("16"), "QUESTS_SEARCH_PLACEHOLDER", ExtResource("17"), ExtResource("18"), ExtResource("19"), &"Body", -4, "IN_PROGRESS", &"Row", ExtResource("20"), "QUESTS_EMPTY_IN_PROGRESS", "QUESTS_AVAILABLE", "QUESTS_EMPTY_AVAILABLE", "COMPLETED", "QUESTS_EMPTY_COMPLETED", false, "QUESTS_EMPTY_SEARCH", &"Headline", 7, "Quest Name", "Q_DIFFICULTY_NOVICE", "Q_LENGTH_SHORT", "1 QP", "Q_COMBAT_REQUIRED", SubResource("StyleBoxTexture_section"), &"Fine", Color(0.8, 0.8, 0.8, 1), "OBJECTIVES", Vector2(12, 12), ExtResource("22"), "Objective", "Step 1 of 2", Vector2(0, 5), SubResource("StyleBoxFlat_bar"), SubResource("StyleBoxFlat_fill"), 0.0, "QUESTS_START", "Speak to Bront", "The Mudwich mine", "REQUIREMENTS", "Requirement", "QUEST_ITEMS_REQUIRED", Vector2(32, 32), "Item", Vector2(32, 0), "x1", "DESCRIPTION", "Description", "REWARDS", "Reward", Vector2(80, 24), ExtResource("23"), ExtResource("24"), ExtResource("25"), ExtResource("26"), "QUESTS_TRACK", "QUESTS_SHOW_ON_MAP", ExtResource("27"), Vector2(168, 0), "Region", ExtResource("28")],
+"version": 3
+}

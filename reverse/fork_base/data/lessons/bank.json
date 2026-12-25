@@ -1,0 +1,1 @@
+{"icon":"interface/decoration_icons/miscellaneous_bank_chest.png","title":"lessons:BANK_TITLE","steps":[{"target":"bank:bag","caption":"lessons:BANK_DEPOSIT","until":"bank:deposited|!interface:bank"},{"target":"bank:slots","caption":"lessons:BANK_WITHDRAW","until":"bank:withdrawn|!interface:bank"}]}

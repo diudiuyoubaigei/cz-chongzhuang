@@ -1,0 +1,29 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dmenubasescn1" path="res://scenes/gui/abstracts/menu.tscn" id="1"]
+[ext_resource type="Script" uid="uid://mhp3jivdrpv4" path="res://scripts/gui/DialogueChoice.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://w40t0jdrh8ss" path="res://images/interface/slices/dialog_normal.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://itettydqeua8" path="res://images/interface/slices/inner-container.png" id="4"]
+[ext_resource type="StyleBox" uid="uid://oh8xulusgqlm" path="res://styles/simple_buttons/button.tres" id="5"]
+[ext_resource type="StyleBox" uid="uid://cll5d5bmljved" path="res://styles/simple_buttons/button_pressed.tres" id="6"]
+[ext_resource type="StyleBox" uid="uid://h4af57g68edc" path="res://styles/simple_buttons/button_hover.tres" id="7"]
+[ext_resource type="PackedScene" uid="uid://dnq5w7xmenpop" path="res://resources/menu_notification.tscn" id="8"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wqaqw"]
+bg_color = Color(0.6, 0.6, 0.6, 0.019607844)
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 5,
+"conns": PackedInt32Array(4, 0, 85, 84, 2, 0, 0, 11, 0, 87, 86, 2, 1, 13, 0, 12, 0, 87, 86, 2, 1, 7, 0, 13, 0, 87, 86, 2, 1, 1, 0, 14, 0, 87, 86, 2, 1, 40, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Dialogue Choice", "z_index", "anchors_preset", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "mouse_filter", "script", "blocks_healing", "blocks_zooming", "blocks_hotbar", "blocks_close_all", "darken_background", "close_while_moving", "Control", "layout_mode", "anchor_left", "anchor_top", "offset_left", "offset_top", "offset_right", "Speaker Sprite", "position", "scale", "hframes", "Sprite2D", "Speaker Name", "offset_bottom", "theme_override_colors/font_outline_color", "theme_override_constants/outline_size", "horizontal_alignment", "Label", "Chatbox", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "axis_stretch_horizontal", "axis_stretch_vertical", "NinePatchRect", "VBox", "theme_override_constants/separation", "alignment", "VBoxContainer", "Log Container", "custom_minimum_size", "size_flags_vertical", "Log Margin", "theme_override_constants/margin_left", "theme_override_constants/margin_top", "theme_override_constants/margin_right", "theme_override_constants/margin_bottom", "MarginContainer", "Dialogue Label", "clip_contents", "theme_override_colors/default_color", "theme_override_constants/line_separation", "theme_override_styles/normal", "bbcode_enabled", "text", "fit_content", "scroll_active", "vertical_alignment", "RichTextLabel", "Options Scroll", "visible", "follow_focus", "horizontal_scroll_mode", "ScrollContainer", "Options Container", "size_flags_horizontal", "Option1", "focus_mode", "theme_override_styles/pressed", "theme_override_styles/hover", "Button", "Option2", "Option3", "Option4", "Continue Prompt", "theme_override_colors/font_color", "Notification", "handle_chatbox_gui_input", "gui_input", "handle_option_pressed", "pressed"),
+"node_count": 17,
+"node_ids": PackedInt32Array(1562788011, 364088113, 1785974858, 1737132536, 1354161493, 158442527, 2076316422, 1453847510, 1884431748, 496726327, 435309867, 461009342, 2069109041, 1140907652, 303520523, 1206485731, 1846032761),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 14, 1, 1, 2, 2, 3, 3, 4, 3, 5, 1, 6, 1, 7, 1, 8, 4, 9, 5, 10, 5, 11, 5, 12, 5, 13, 6, 14, 5, 0, 0, 0, 15, 262159, -1, 11, 16, 7, 2, 8, 17, 9, 18, 3, 3, 9, 4, 3, 19, 10, 20, 11, 21, 12, 5, 1, 6, 13, 0, 1, 0, 26, 262166, -1, 3, 23, 14, 24, 15, 25, 1, 0, 1, 0, 32, 524315, -1, 13, 16, 7, 2, 16, 17, 17, 18, 18, 3, 19, 4, 20, 19, 21, 20, 22, 21, 23, 28, 24, 29, 25, 30, 26, 31, 7, 0, 1, 0, 41, 786465, -1, 20, 16, 7, 2, 27, 17, 9, 18, 9, 3, 9, 4, 9, 19, 28, 20, 29, 21, 30, 28, 31, 5, 1, 6, 1, 7, 13, 34, 32, 35, 27, 36, 27, 37, 27, 38, 27, 39, 7, 40, 7, 0, 4, 0, 45, 262186, -1, 12, 16, 7, 2, 16, 17, 33, 18, 34, 3, 35, 4, 36, 20, 37, 28, 38, 5, 1, 6, 1, 43, 1, 44, 7, 0, 5, 0, 41, 262190, -1, 9, 47, 39, 16, 1, 48, 40, 7, 7, 34, 41, 35, 42, 36, 42, 37, 42, 38, 42, 0, 6, 0, 54, 262193, -1, 10, 16, 7, 2, 2, 3, 3, 4, 3, 5, 1, 6, 1, 50, 43, 51, 27, 52, 43, 53, 44, 0, 7, 0, 65, 262199, -1, 14, 56, 6, 16, 1, 7, 7, 57, 45, 29, 25, 58, 26, 30, 26, 59, 46, 60, 5, 61, 47, 62, 5, 63, 6, 31, 7, 64, 7, 0, 5, 0, 70, 524354, -1, 5, 67, 6, 16, 1, 48, 13, 68, 5, 69, 13, 0, 9, 0, 45, 262215, -1, 6, 67, 6, 16, 1, 72, 40, 48, 13, 7, 13, 43, 44, 0, 10, 0, 77, 262217, -1, 8, 16, 1, 74, 13, 29, 25, 30, 40, 59, 48, 75, 49, 76, 50, 61, 51, 0, 10, 0, 77, 524366, -1, 8, 16, 1, 74, 13, 29, 25, 30, 40, 59, 48, 75, 49, 76, 50, 61, 52, 0, 10, 0, 77, 786511, -1, 8, 16, 1, 74, 13, 29, 25, 30, 40, 59, 48, 75, 49, 76, 50, 61, 53, 0, 10, 0, 77, 1048656, -1, 8, 16, 1, 74, 13, 29, 25, 30, 40, 59, 48, 75, 49, 76, 50, 61, 54, 0, 5, 0, 32, 786513, -1, 8, 67, 6, 16, 1, 7, 13, 82, 55, 29, 25, 30, 40, 61, 56, 31, 7, 0, 0, 0, 2147483647, 524371, 57, 1, 16, 7, 0),
+"variants": [ExtResource("1"), 2, 15, 1.0, ExtResource("2"), true, false, 1, 7, 0.5, -260.0, -168.0, 260.0, 0, Vector2(280, -14), Vector2(4, 4), -1, 0.357, 0.196, 0.643, 0.268, 0.0800000000000125, 0.11999999999999744, -0.07999999999998408, -0.04000000000000625, Color(0, 0, 0, 1), 4, 8, -250.0, -73.0, 250.0, 73.0, ExtResource("3"), 0.014, 0.048, 0.986, 0.952, -0.008, 0.00799999999998135, Vector2(0, 32), 3, ExtResource("4"), 11, 10, 12, Color(1, 1, 1, 1), SubResource("StyleBoxFlat_wqaqw"), "Welcome, traveler...", ExtResource("5"), ExtResource("6"), ExtResource("7"), "Placeholder 1", "Placeholder 2", "Placeholder 3", "Placeholder 4", Color(0.7, 0.7, 0.7, 1), "- Click to continue -", ExtResource("8")],
+"version": 3
+}

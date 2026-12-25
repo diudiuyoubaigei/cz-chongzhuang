@@ -1,0 +1,17 @@
+[gd_resource type="AnimatedTexture" format=3]
+
+[ext_resource type="Texture2D" uid="uid://v0oh4r1sr60q" path="res://images/interface/emojis/cheese_angry/cheese_angry_1.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://djj6s8o4mejlw" path="res://images/interface/emojis/cheese_angry/cheese_angry_2.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cnjyc0jklct7y" path="res://images/interface/emojis/cheese_angry/cheese_angry_3.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://ci0as2uus121j" path="res://images/interface/emojis/cheese_angry/cheese_angry_4.png" id="4"]
+
+[resource]
+frames = 4
+frame_0/texture = ExtResource("1")
+frame_0/duration = 0.2
+frame_1/texture = ExtResource("2")
+frame_1/duration = 0.2
+frame_2/texture = ExtResource("3")
+frame_2/duration = 0.2
+frame_3/texture = ExtResource("4")
+frame_3/duration = 0.2

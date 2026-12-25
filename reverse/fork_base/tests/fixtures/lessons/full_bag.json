@@ -1,0 +1,11 @@
+{
+  "id": "full_bag",
+  "icon": "interface/lessons/lesson_full_bag.png",
+  "steps": [
+    {
+      "target": "inventory",
+      "caption": "lessons:FULL_BAG",
+      "until": "interface:inventory|seconds:10"
+    }
+  ]
+}

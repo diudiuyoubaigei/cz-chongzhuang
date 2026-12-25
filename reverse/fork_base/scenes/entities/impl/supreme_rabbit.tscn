@@ -1,0 +1,318 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://c0trimovement" path="res://scenes/entities/character.tscn" id="1"]
+[ext_resource type="Script" uid="uid://b8sqrmvxk2p1n" path="res://scripts/entity/impl/SupremeRabbit.gd" id="2"]
+[ext_resource type="Script" uid="uid://cw4t0hjear6ma" path="res://scripts/entity/impl/SupremeRabbitAnimation.gd" id="3"]
+[ext_resource type="Texture2D" uid="uid://brcdnspsv403o" path="res://images/sprites/bosses/rabbitboss.png" id="4"]
+
+[sub_resource type="Animation" id="Animation_rv7ry"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Base Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat64Array(0),
+"transitions": PackedFloat64Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_jvfdn"]
+resource_name = "attack_down"
+length = 0.375
+step = 0.025
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Base Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat64Array(0, 0.075, 0.15, 0.225, 0.3),
+"transitions": PackedFloat64Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [4, 5, 6, 7, 8]
+}
+
+[sub_resource type="Animation" id="Animation_rljeo"]
+resource_name = "attack_right"
+length = 0.375
+step = 0.025
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Base Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat64Array(0, 0.075, 0.15, 0.225, 0.3),
+"transitions": PackedFloat64Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [15, 16, 17, 18, 19]
+}
+
+[sub_resource type="Animation" id="Animation_56gai"]
+resource_name = "attack_sword_draw_down"
+length = 0.675
+step = 0.025
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Base Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat64Array(0, 0.075, 0.15, 0.225, 0.525, 0.6),
+"transitions": PackedFloat64Array(1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [66, 67, 68, 69, 70, 71]
+}
+
+[sub_resource type="Animation" id="Animation_nxb1p"]
+resource_name = "attack_sword_draw_finish_down"
+length = 0.3
+step = 0.025
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Base Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat64Array(0, 0.075, 0.15, 0.225),
+"transitions": PackedFloat64Array(1, 1, 1, 1),
+"update": 1,
+"values": [72, 73, 74, 75]
+}
+
+[sub_resource type="Animation" id="Animation_ovdol"]
+resource_name = "attack_sword_draw_finish_right"
+length = 0.3
+step = 0.025
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Base Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat64Array(0, 0.075, 0.15, 0.225),
+"transitions": PackedFloat64Array(1, 1, 1, 1),
+"update": 1,
+"values": [83, 84, 85, 86]
+}
+
+[sub_resource type="Animation" id="Animation_sgbw2"]
+resource_name = "attack_sword_draw_finish_up"
+length = 0.3
+step = 0.025
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Base Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat64Array(0, 0.075, 0.15, 0.225),
+"transitions": PackedFloat64Array(1, 1, 1, 1),
+"update": 1,
+"values": [94, 95, 96, 97]
+}
+
+[sub_resource type="Animation" id="Animation_p01dc"]
+resource_name = "attack_sword_draw_right"
+length = 0.675
+step = 0.025
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Base Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat64Array(0, 0.075, 0.15, 0.225, 0.525, 0.6),
+"transitions": PackedFloat64Array(1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [77, 78, 79, 80, 81, 82]
+}
+
+[sub_resource type="Animation" id="Animation_6pbd2"]
+resource_name = "attack_sword_draw_up"
+length = 0.675
+step = 0.025
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Base Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat64Array(0, 0.075, 0.15, 0.225, 0.525, 0.6),
+"transitions": PackedFloat64Array(1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [88, 89, 90, 91, 92, 93]
+}
+
+[sub_resource type="Animation" id="Animation_jchtf"]
+resource_name = "attack_up"
+length = 0.375
+step = 0.025
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Base Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat64Array(0, 0.075, 0.15, 0.225, 0.3),
+"transitions": PackedFloat64Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [26, 27, 28, 29, 30]
+}
+
+[sub_resource type="Animation" id="Animation_1jjn1"]
+resource_name = "idle_down"
+length = 0.4
+loop_mode = 1
+step = 0.025
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Base Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat64Array(0, 0.1, 0.2, 0.3),
+"transitions": PackedFloat64Array(1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3]
+}
+
+[sub_resource type="Animation" id="Animation_6mp3w"]
+resource_name = "idle_right"
+length = 0.4
+loop_mode = 1
+step = 0.025
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Base Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat64Array(0, 0.1, 0.2, 0.3),
+"transitions": PackedFloat64Array(1, 1, 1, 1),
+"update": 1,
+"values": [11, 12, 13, 14]
+}
+
+[sub_resource type="Animation" id="Animation_amce3"]
+resource_name = "idle_up"
+length = 0.4
+loop_mode = 1
+step = 0.025
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Base Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat64Array(0, 0.1, 0.2, 0.3),
+"transitions": PackedFloat64Array(1, 1, 1, 1),
+"update": 1,
+"values": [22, 23, 24, 25]
+}
+
+[sub_resource type="Animation" id="Animation_4n8ge"]
+resource_name = "walk_down"
+length = 0.45
+loop_mode = 1
+step = 0.025
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Base Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat64Array(0, 0.075, 0.15, 0.225, 0.3, 0.375),
+"transitions": PackedFloat64Array(1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [33, 34, 35, 36, 37, 38]
+}
+
+[sub_resource type="Animation" id="Animation_ymx3f"]
+resource_name = "walk_right"
+length = 0.825
+loop_mode = 1
+step = 0.025
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Base Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat64Array(0, 0.075, 0.15, 0.225, 0.3, 0.375, 0.45, 0.525, 0.6, 0.675, 0.75),
+"transitions": PackedFloat64Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54]
+}
+
+[sub_resource type="Animation" id="Animation_d7jbf"]
+resource_name = "walk_up"
+length = 0.45
+loop_mode = 1
+step = 0.025
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Base Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat64Array(0, 0.075, 0.15, 0.225, 0.3, 0.375),
+"transitions": PackedFloat64Array(1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [55, 56, 57, 58, 59, 60]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_1oo8k"]
+_data = {
+&"RESET": SubResource("Animation_rv7ry"),
+&"attack_down": SubResource("Animation_jvfdn"),
+&"attack_right": SubResource("Animation_rljeo"),
+&"attack_sword_draw_down": SubResource("Animation_56gai"),
+&"attack_sword_draw_finish_down": SubResource("Animation_nxb1p"),
+&"attack_sword_draw_finish_right": SubResource("Animation_ovdol"),
+&"attack_sword_draw_finish_up": SubResource("Animation_sgbw2"),
+&"attack_sword_draw_right": SubResource("Animation_p01dc"),
+&"attack_sword_draw_up": SubResource("Animation_6pbd2"),
+&"attack_up": SubResource("Animation_jchtf"),
+&"idle_down": SubResource("Animation_1jjn1"),
+&"idle_right": SubResource("Animation_6mp3w"),
+&"idle_up": SubResource("Animation_amce3"),
+&"walk_down": SubResource("Animation_4n8ge"),
+&"walk_right": SubResource("Animation_ymx3f"),
+&"walk_up": SubResource("Animation_d7jbf")
+}
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Supreme Rabbit", "z_index", "script", "Entity Info", "Animation", "Base Animation", "libraries/", "autoplay", "AnimationPlayer", "Base Sprite", "y_sort_enabled", "override_snap_2d_transforms", "texture", "offset", "hframes", "vframes", "Sprite2D", "Mask Sprite", "modulate", "Effects", "Area2D", "CollisionShape2D", "Collision"),
+"node_count": 5,
+"node_ids": PackedInt32Array(1530154589, 873257835, 1153824832, 1567621398, 420228089),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 2, 1, 1, 2, 2, 0, 0, 0, 2147483647, 524292, -1, 1, 2, 3, 0, 1, 0, 8, 262149, -1, 2, 6, 4, 7, 5, 0, 1, 0, 16, 524297, -1, 7, 1, 6, 10, 7, 11, 7, 12, 8, 13, 9, 14, 10, 15, 11, 0, 1, 0, 16, 786449, -1, 6, 18, 12, 11, 7, 12, 8, 13, 9, 14, 10, 15, 11, 0),
+"variants": [ExtResource("1"), 2, ExtResource("2"), ExtResource("3"), SubResource("AnimationLibrary_1oo8k"), &"idle_down", 1, true, ExtResource("4"), Vector2(0, -16), 11, 9, Color(1, 1, 1, 0.117647)],
+"version": 3
+}

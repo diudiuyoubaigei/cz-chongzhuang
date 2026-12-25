@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://cbatfrkc08n6u"
+
+[deps]
+
+files=["res://translations/misc.ar.translation", "res://translations/misc.de.translation", "res://translations/misc.en.translation", "res://translations/misc.es.translation", "res://translations/misc.fr.translation", "res://translations/misc.hi.translation", "res://translations/misc.id.translation", "res://translations/misc.it.translation", "res://translations/misc.ja.translation", "res://translations/misc.ko.translation", "res://translations/misc.nb.translation", "res://translations/misc.nl.translation", "res://translations/misc.pl.translation", "res://translations/misc.pt.translation", "res://translations/misc.ro.translation", "res://translations/misc.ru.translation", "res://translations/misc.tl.translation", "res://translations/misc.tr.translation", "res://translations/misc.zh.translation"]
+
+source_file="res://translations/misc.csv"
+dest_files=["res://translations/misc.ar.translation", "res://translations/misc.de.translation", "res://translations/misc.en.translation", "res://translations/misc.es.translation", "res://translations/misc.fr.translation", "res://translations/misc.hi.translation", "res://translations/misc.id.translation", "res://translations/misc.it.translation", "res://translations/misc.ja.translation", "res://translations/misc.ko.translation", "res://translations/misc.nb.translation", "res://translations/misc.nl.translation", "res://translations/misc.pl.translation", "res://translations/misc.pt.translation", "res://translations/misc.ro.translation", "res://translations/misc.ru.translation", "res://translations/misc.tl.translation", "res://translations/misc.tr.translation", "res://translations/misc.zh.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

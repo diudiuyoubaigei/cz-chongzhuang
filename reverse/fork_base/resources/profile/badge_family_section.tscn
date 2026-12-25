@@ -1,0 +1,22 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://sj7bf8b12dxh" path="res://scripts/gui/abstracts/BadgeFamilySection.gd" id="1"]
+[ext_resource type="StyleBox" uid="uid://cplate8x5grp" path="res://styles/frames/group_header.tres" id="2"]
+[ext_resource type="StyleBox" uid="uid://bplatedark44" path="res://styles/frames/group_body.tres" id="3"]
+[ext_resource type="StyleBox" uid="uid://cprogtrack01" path="res://styles/frames/progress_track.tres" id="4"]
+[ext_resource type="Texture2D" uid="uid://dyqc3cnurbbw4" path="res://images/interface/progress_bar_medium.png" id="5"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Badge Family Section", "offset_right", "offset_bottom", "size_flags_horizontal", "mouse_filter", "theme_override_constants/separation", "script", "VBoxContainer", "Header", "layout_mode", "theme_override_styles/panel", "PanelContainer", "Row", "HBoxContainer", "Name", "auto_translate_mode", "theme_override_colors/font_outline_color", "theme_override_constants/outline_size", "vertical_alignment", "autowrap_mode", "Label", "Readout", "horizontal_alignment", "Body", "size_flags_vertical", "List", "Track", "Status", "theme_type_variation", "Progress", "Bar", "custom_minimum_size", "Fill", "nine_patch_stretch", "stretch_margin_left", "stretch_margin_top", "stretch_margin_right", "stretch_margin_bottom", "texture_progress", "TextureProgressBar", "Value", "Current", "visible"),
+"node_count": 17,
+"node_ids": PackedInt32Array(300831093, 1535716345, 2028735071, 1895182780, 144164305, 572856487, 1495335856, 2104497759, 978256049, 760158310, 1760715304, 1794647833, 466933904, 386471429, 1663879839, 1304073663, 1205523437),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 7, 0, -1, 6, 1, 0, 2, 1, 3, 2, 4, 3, 5, 3, 6, 4, 0, 0, 0, 11, 8, -1, 3, 9, 3, 4, 3, 10, 5, 0, 1, 0, 13, 12, -1, 3, 9, 3, 4, 3, 5, 6, 0, 2, 0, 20, 14, -1, 7, 15, 3, 9, 3, 3, 2, 16, 7, 17, 6, 18, 8, 19, 3, 0, 2, 0, 20, 21, -1, 6, 15, 3, 9, 3, 16, 7, 17, 6, 22, 3, 18, 8, 0, 0, 0, 11, 23, -1, 4, 9, 3, 24, 2, 4, 3, 10, 9, 0, 5, 0, 7, 25, -1, 4, 9, 3, 24, 2, 4, 3, 5, 3, 0, 6, 0, 7, 26, -1, 4, 9, 3, 24, 10, 4, 3, 5, 3, 0, 6, 0, 20, 27, -1, 4, 15, 3, 9, 3, 28, 11, 19, 2, 0, 6, 0, 13, 29, -1, 3, 9, 3, 4, 3, 5, 6, 0, 9, 0, 11, 30, -1, 6, 31, 12, 9, 3, 3, 2, 24, 6, 4, 3, 10, 13, 0, 10, 0, 39, 32, -1, 8, 9, 3, 4, 3, 33, 14, 34, 3, 35, 8, 36, 3, 37, 8, 38, 15, 0, 9, 0, 20, 40, -1, 5, 15, 3, 9, 3, 28, 11, 22, 3, 18, 8, 0, 6, 0, 13, 41, -1, 4, 42, 16, 9, 3, 4, 3, 5, 6, 0, 13, 0, 11, 30, -1, 6, 31, 12, 9, 3, 3, 2, 24, 6, 4, 3, 10, 13, 0, 14, 0, 39, 32, -1, 8, 9, 3, 4, 3, 33, 14, 34, 3, 35, 8, 36, 3, 37, 8, 38, 15, 0, 13, 0, 20, 40, -1, 5, 15, 3, 9, 3, 28, 11, 22, 3, 18, 8, 0),
+"variants": [229.0, 55.0, 3, 2, ExtResource("1"), ExtResource("2"), 4, Color(0, 0, 0, 1), 1, ExtResource("3"), 6, &"Fine", Vector2(0, 8), ExtResource("4"), true, ExtResource("5"), false],
+"version": 3
+}

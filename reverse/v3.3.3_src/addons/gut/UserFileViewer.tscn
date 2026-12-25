@@ -1,0 +1,22 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://x51wilphva3d" path="res://addons/gut/UserFileViewer.gd" id="1"]
+
+[resource]
+_bundled = {
+"conn_count": 7,
+"conns": PackedInt32Array(1, 0, 31, 30, 2, 0, 0, 1, 0, 33, 32, 2, 0, 0, 4, 0, 35, 34, 2, 0, 0, 5, 0, 35, 36, 2, 0, 0, 6, 0, 35, 37, 2, 0, 0, 7, 0, 35, 38, 2, 0, 0, 8, 0, 35, 39, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("UserFileViewer", "exclusive", "script", "Window", "FileDialog", "access", "show_hidden_files", "TextDisplay", "anchors_preset", "anchor_right", "anchor_bottom", "offset_left", "offset_right", "offset_bottom", "color", "ColorRect", "RichTextLabel", "layout_mode", "focus_mode", "text", "selection_enabled", "OpenFile", "anchor_left", "anchor_top", "offset_top", "Button", "Home", "Copy", "End", "Close", "_on_FileDialog_file_selected", "file_selected", "_on_file_dialog_visibility_changed", "visibility_changed", "_on_OpenFile_pressed", "pressed", "_on_Home_pressed", "_on_Copy_pressed", "_on_End_pressed", "_on_Close_pressed"),
+"node_count": 9,
+"node_ids": PackedInt32Array(1977790799, 1778214626, 221352956, 175902631, 886583245, 982644065, 1685163079, 1521789549, 1786067204),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 3, 0, -1, 2, 1, 0, 2, 1, 0, 0, 0, 4, 4, -1, 2, 5, 2, 6, 0, 0, 0, 0, 15, 7, -1, 7, 8, 3, 9, 4, 10, 4, 11, 5, 12, 6, 13, 7, 14, 8, 0, 2, 0, 16, 16, -1, 6, 17, 9, 9, 4, 10, 4, 18, 10, 19, 11, 20, 0, 0, 0, 0, 25, 21, -1, 10, 8, 12, 22, 4, 23, 4, 9, 4, 10, 4, 11, 13, 24, 14, 12, 15, 13, 16, 19, 17, 0, 0, 0, 25, 26, -1, 10, 8, 12, 22, 4, 23, 4, 9, 4, 10, 4, 11, 18, 24, 14, 12, 19, 13, 16, 19, 20, 0, 0, 0, 25, 27, -1, 8, 8, 10, 23, 4, 10, 4, 11, 21, 24, 14, 12, 22, 13, 16, 19, 23, 0, 0, 0, 25, 28, -1, 10, 8, 12, 22, 4, 23, 4, 9, 4, 10, 4, 11, 24, 24, 14, 12, 25, 13, 16, 19, 26, 0, 0, 0, 25, 29, -1, 8, 8, 10, 23, 4, 10, 4, 11, 27, 24, 14, 12, 28, 13, 16, 19, 29, 0),
+"variants": [true, ExtResource("1"), 1, 15, 1.0, 8.0, -10.0, -65.0, Color(0.2, 0.188235, 0.188235, 1), 0, 2, "In publishing and graphic design, Lorem ipsum is a placeholder text commonly used to demonstrate the visual form of a document or a typeface without relying on meaningful content. Lorem ipsum may be used before final copy is available, but it may also be used to temporarily replace copy in a process called greeking, which allows designers to consider form without the meaning of the text influencing the design.
+
+Lorem ipsum is typically a corrupted version of De finibus bonorum et malorum, a first-century BCE text by the Roman statesman and philosopher Cicero, with words altered, added, and removed to make it nonsensical, improper Latin.
+
+Versions of the Lorem ipsum text have been used in typesetting at least since the 1960s, when it was popularized by advertisements for Letraset transfer sheets. Lorem ipsum was introduced to the digital world in the mid-1980s when Aldus employed it in graphic and word-processing templates for its desktop publishing program PageMaker. Other popular word processors including Pages and Microsoft Word have since adopted Lorem ipsum as well.", 3, -158.0, -50.0, -84.0, -30.0, "Open File", -478.0, -404.0, "Home", 160.0, 234.0, "Copy", -318.0, -244.0, "End", 10.0, 80.0, "Close"],
+"version": 3
+}

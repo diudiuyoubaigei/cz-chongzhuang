@@ -1,0 +1,20 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="StyleBox" uid="uid://c4olmr5l5wtdq" path="res://styles/list/list_item.tres" id="1"]
+[ext_resource type="Script" uid="uid://cudfmp7q01bqa" path="res://scripts/gui/abstracts/PetFoodRow.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://dmbabf4hix4j8" path="res://resources/slots/slot_common.tres" id="3"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Pet Food Row", "custom_minimum_size", "size_flags_horizontal", "mouse_filter", "theme_override_styles/panel", "script", "PanelContainer", "Container", "layout_mode", "theme_override_constants/separation", "HBoxContainer", "Slot", "size_flags_vertical", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "NinePatchRect", "Icon", "anchors_preset", "anchor_left", "anchor_top", "anchor_right", "anchor_bottom", "offset_left", "offset_top", "offset_right", "offset_bottom", "grow_horizontal", "grow_vertical", "expand_mode", "stretch_mode", "TextureRect", "Count", "auto_translate_mode", "theme_type_variation", "theme_override_colors/font_color", "Label", "Lines", "VBoxContainer", "Name", "autowrap_mode", "Effect", "Feed", "theme_override_constants/outline_size", "text", "Button"),
+"node_count": 9,
+"node_ids": PackedInt32Array(972529008, 82246299, 1866514941, 2006106984, 1076282197, 1501892703, 784545251, 1600056688, 876576715),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 6, 0, -1, 5, 1, 0, 2, 1, 3, 2, 4, 3, 5, 4, 0, 0, 0, 10, 7, -1, 3, 8, 2, 3, 2, 9, 5, 0, 1, 0, 18, 11, -1, 8, 1, 6, 8, 2, 12, 7, 13, 8, 14, 5, 15, 7, 16, 5, 17, 7, 0, 2, 0, 33, 19, -1, 15, 8, 9, 20, 10, 21, 11, 22, 11, 23, 11, 24, 11, 25, 12, 26, 12, 27, 13, 28, 13, 29, 2, 30, 2, 3, 2, 31, 9, 32, 14, 0, 2, 0, 38, 34, -1, 8, 35, 2, 8, 15, 25, 16, 26, 17, 27, 18, 28, 19, 36, 20, 37, 21, 0, 1, 0, 40, 39, -1, 5, 8, 2, 2, 1, 12, 7, 3, 2, 9, 2, 0, 5, 0, 38, 41, -1, 4, 35, 2, 8, 2, 36, 22, 42, 2, 0, 5, 0, 38, 43, -1, 5, 35, 2, 8, 2, 36, 22, 37, 23, 42, 2, 0, 1, 0, 47, 44, -1, 5, 1, 24, 8, 2, 12, 7, 45, 14, 46, 25, 0),
+"variants": [Vector2(0, 40), 3, 2, ExtResource("1"), ExtResource("2"), 6, Vector2(32, 32), 4, ExtResource("3"), 1, 8, 0.5, -8.0, 8.0, 5, 0, 2.0, -2.0, 30.0, 14.0, &"SlotCount", Color(0.737255, 0.713726, 0.223529, 1), &"Body", Color(0.72, 0.72, 0.72, 1), Vector2(64, 24), "PETS_FEED"],
+"version": 3
+}

@@ -1,0 +1,8 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" uid="uid://cc8edlasoi3u5" path="res://shaders/shadow_composite.gdshader" id="1"]
+
+[resource]
+shader = ExtResource("1")
+shader_parameter/shadow_tint = Color(0, 0, 0, 1)
+shader_parameter/ceiling = 0.5

@@ -1,0 +1,23 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="StyleBox" uid="uid://c4olmr5l5wtdq" path="res://styles/list/list_item.tres" id="1"]
+[ext_resource type="StyleBox" uid="uid://dc71p8hu0rrkw" path="res://styles/list/list_item_pressed.tres" id="2"]
+[ext_resource type="StyleBox" uid="uid://g16rmacfayah" path="res://styles/list/list_item_hover.tres" id="3"]
+[ext_resource type="Script" uid="uid://j4l8jmuwe65w" path="res://scripts/gui/abstracts/GuideElement.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://dmbabf4hix4j8" path="res://resources/slots/slot_common.tres" id="5"]
+[ext_resource type="Texture2D" uid="uid://blvwvy4y3ijmv" path="res://images/sprites/items/bronzepickaxe.png" id="6"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Guide Element", "custom_minimum_size", "anchor_right", "anchor_bottom", "offset_right", "grow_horizontal", "size_flags_horizontal", "focus_mode", "mouse_filter", "theme_override_styles/normal", "theme_override_styles/pressed", "theme_override_styles/hover", "script", "Button", "Container", "layout_mode", "anchors_preset", "anchor_left", "anchor_top", "offset_left", "offset_top", "offset_bottom", "grow_vertical", "theme_override_constants/separation", "alignment", "HBoxContainer", "Frame", "size_flags_vertical", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "NinePatchRect", "Icon", "stretch_mode", "TextureRect", "Name", "theme_override_colors/font_outline_color", "theme_override_constants/outline_size", "text", "vertical_alignment", "autowrap_mode", "Label", "Level", "horizontal_alignment"),
+"node_count": 6,
+"node_ids": PackedInt32Array(448577671, 1035988762, 1546907006, 1578988575, 901126455, 1532538522),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 13, 0, -1, 12, 1, 0, 2, 1, 3, 2, 4, 3, 5, 4, 6, 5, 7, 6, 8, 7, 9, 8, 10, 9, 11, 10, 12, 11, 0, 0, 0, 25, 14, -1, 14, 15, 7, 16, 12, 17, 13, 18, 14, 2, 15, 3, 16, 19, 17, 20, 18, 4, 19, 21, 20, 5, 4, 22, 4, 23, 21, 24, 7, 0, 1, 0, 33, 26, -1, 10, 1, 22, 15, 4, 6, 6, 27, 21, 8, 7, 28, 23, 29, 24, 30, 21, 31, 24, 32, 21, 0, 2, 0, 36, 34, -1, 13, 15, 7, 16, 12, 17, 25, 18, 26, 2, 27, 3, 28, 19, 29, 20, 30, 4, 31, 21, 32, 22, 4, 28, 33, 35, 34, 0, 1, 0, 43, 37, -1, 9, 1, 35, 15, 4, 6, 4, 8, 7, 38, 36, 39, 21, 40, 37, 41, 7, 42, 4, 0, 1, 0, 43, 44, -1, 10, 1, 38, 15, 4, 6, 21, 8, 7, 38, 36, 39, 21, 40, 39, 45, 4, 41, 7, 42, 4, 0),
+"variants": [Vector2(0, 36), 0.43, 0.1, -0.2, 2, 3, 0, 1, ExtResource("1"), ExtResource("2"), ExtResource("3"), ExtResource("4"), -1, 0.024, 0.167, 0.964, 0.889, 0.04, -0.0120011, -0.0599906, -0.00400111, 4, Vector2(26, 26), ExtResource("5"), 6, 0.196, 0.192, 0.812, 0.808, -0.096, 0.008, -0.112, -0.008, ExtResource("6"), 5, Vector2(112, 0), Color(0, 0, 0, 1), "999,999k", Vector2(144, 0), "Level 99"],
+"version": 3
+}

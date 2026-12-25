@@ -1,0 +1,63 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Texture2D" uid="uid://b5pq6jgcyhw0o" path="res://images/interface/slices/text-container-special.png" id="1"]
+[ext_resource type="Script" uid="uid://bptytrkrow01" path="res://scripts/gui/abstracts/PartyTrackerRow.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://5ngwkln4vk42" path="res://images/sprites/crowns/unused_crown_1.png" id="3"]
+[ext_resource type="Script" uid="uid://bukrtoh7bbq4o" path="res://scripts/gui/abstracts/Tooltip.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://cdxt4ftcivbs0" path="res://resources/party/exp_share_disabled.tres" id="5"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_plate"]
+content_margin_left = 6.0
+content_margin_top = 3.0
+content_margin_right = 6.0
+content_margin_bottom = 3.0
+texture = ExtResource("1")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bar"]
+bg_color = Color(0, 0, 0, 1)
+draw_center = false
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+expand_margin_left = 1.0
+expand_margin_top = 1.0
+expand_margin_right = 1.0
+expand_margin_bottom = 1.0
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_774x6"]
+resource_local_to_scene = true
+bg_color = Color(0.458824, 0.960784, 0.258824, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+corner_detail = 16
+anti_aliasing = false
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Party Tracker Row", "self_modulate", "offset_right", "offset_bottom", "mouse_filter", "theme_override_styles/panel", "script", "PanelContainer", "Content", "layout_mode", "theme_override_constants/separation", "VBoxContainer", "Top", "custom_minimum_size", "HBoxContainer", "Crown", "visible", "size_flags_vertical", "texture", "expand_mode", "stretch_mode", "TextureRect", "Name", "size_flags_horizontal", "theme_override_colors/font_color", "theme_override_colors/font_outline_color", "theme_override_constants/line_spacing", "theme_override_constants/outline_size", "vertical_alignment", "Label", "Level", "horizontal_alignment", "Shield", "text", "clamp_to_node", "anchor_point", "Control", "Icon", "anchors_preset", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "Status", "Bar", "theme_override_styles/background", "theme_override_styles/fill", "max_value", "step", "show_percentage", "ProgressBar", "Location", "theme_type_variation"),
+"node_count": 11,
+"node_ids": PackedInt32Array(1354291428, 336378481, 620361407, 209905776, 131548037, 1995233471, 340973620, 2099527660, 1722450765, 351020110, 1436094386),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 7, 0, -1, 6, 1, 0, 2, 1, 3, 2, 4, 3, 5, 4, 6, 5, 0, 0, 0, 11, 8, -1, 3, 9, 6, 4, 6, 10, 3, 0, 1, 0, 14, 12, -1, 4, 13, 7, 9, 6, 4, 6, 10, 8, 0, 2, 0, 21, 15, -1, 8, 16, 9, 13, 10, 9, 6, 17, 8, 4, 6, 18, 11, 19, 3, 20, 12, 0, 2, 0, 29, 22, -1, 7, 9, 6, 23, 13, 24, 14, 25, 15, 26, 16, 27, 8, 28, 3, 0, 2, 0, 29, 30, -1, 8, 13, 17, 9, 6, 24, 18, 25, 15, 26, 16, 27, 8, 31, 6, 28, 3, 0, 2, 0, 36, 32, -1, 8, 13, 10, 9, 6, 17, 8, 4, 3, 6, 19, 33, 20, 34, 21, 35, 3, 0, 6, 0, 21, 37, -1, 10, 9, 3, 38, 22, 39, 23, 40, 23, 41, 6, 42, 6, 4, 6, 18, 24, 19, 3, 20, 12, 0, 2, 0, 21, 43, -1, 7, 16, 9, 13, 10, 9, 6, 17, 8, 4, 6, 19, 3, 20, 12, 0, 1, 0, 50, 44, -1, 8, 13, 25, 9, 6, 4, 6, 45, 26, 46, 27, 47, 23, 48, 28, 49, 9, 0, 1, 0, 29, 51, -1, 5, 9, 6, 52, 29, 24, 18, 26, 16, 28, 3, 0),
+"variants": [Color(1, 1, 1, 0.7), 192.0, 44.0, 1, SubResource("StyleBoxTexture_plate"), ExtResource("2"), 2, Vector2(0, 20), 4, false, Vector2(16, 16), ExtResource("3"), 5, 3, Color(0.901961, 0, 1, 1), Color(0, 0, 0, 1), -4, Vector2(28, 0), Color(0.8, 0.8, 0.8, 1), ExtResource("4"), "P_SHIELD_OFF", true, 15, 1.0, ExtResource("5"), Vector2(0, 5), SubResource("StyleBoxFlat_bar"), SubResource("StyleBoxFlat_774x6"), 0.0, &"Fine"],
+"version": 3
+}

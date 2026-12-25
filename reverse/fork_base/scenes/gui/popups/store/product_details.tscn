@@ -1,0 +1,21 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dpopupbase001" path="res://scenes/gui/abstracts/popup.tscn" id="1"]
+[ext_resource type="StyleBox" uid="uid://cplate6x4txt" path="res://styles/frames/text_plate.tres" id="2"]
+[ext_resource type="PackedScene" uid="uid://bpopupbtns01" path="res://resources/popups/popup_buttons.tscn" id="3"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [PackedInt32Array(1527638007), PackedInt32Array(1514527979)],
+"names": PackedStringArray("Product Details Popup", "Frame", "offset_left", "offset_top", "offset_right", "offset_bottom", "Container", "Header", "Elements", "Title", "text", "Close Button", "Content", "Body", "Details", "layout_mode", "size_flags_vertical", "mouse_filter", "theme_override_styles/panel", "PanelContainer", "Text", "theme_override_colors/font_outline_color", "theme_override_constants/line_separation", "theme_override_constants/outline_size", "bbcode_enabled", "RichTextLabel", "Buttons", "accept_text", "decline_text"),
+"node_count": 6,
+"node_ids": PackedInt32Array(457039002, 258726491, 1415421657, 1334569769, 598930499, 167851384),
+"node_paths": [NodePath("Frame/Container/Header/Elements"), NodePath("Frame/Container/Content/Body")],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 0, 0, 0, 0, 2147483647, 262145, -1, 4, 2, 1, 3, 2, 4, 3, 5, 4, 0, 1073741824, 0, 2147483647, 262153, -1, 1, 10, 5, 0, 1073741825, 0, 19, 262158, -1, 4, 15, 6, 16, 7, 17, 6, 18, 8, 0, 3, 0, 25, 262164, -1, 5, 15, 6, 21, 9, 22, 10, 23, 10, 24, 11, 0, 1073741825, 0, 2147483647, 524314, 12, 3, 15, 6, 27, 13, 28, 14, 0),
+"variants": [ExtResource("1"), -180.0, -140.0, 180.0, 140.0, "STORE_INFORMATION", 2, 3, ExtResource("2"), Color(0, 0, 0, 1), 4, true, ExtResource("3"), "PURCHASE", "CLOSE"],
+"version": 3
+}

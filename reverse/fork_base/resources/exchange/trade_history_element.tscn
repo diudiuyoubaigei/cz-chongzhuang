@@ -1,0 +1,23 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="StyleBox" uid="uid://c4olmr5l5wtdq" path="res://styles/list/list_item.tres" id="1"]
+[ext_resource type="StyleBox" uid="uid://dc71p8hu0rrkw" path="res://styles/list/list_item_pressed.tres" id="2"]
+[ext_resource type="StyleBox" uid="uid://g16rmacfayah" path="res://styles/list/list_item_hover.tres" id="3"]
+[ext_resource type="Script" uid="uid://duu5x5n3hvwo1" path="res://scripts/gui/abstracts/TradeHistoryElement.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://dmbabf4hix4j8" path="res://resources/slots/slot_common.tres" id="5"]
+[ext_resource type="Texture2D" uid="uid://blvwvy4y3ijmv" path="res://images/sprites/items/bronzepickaxe.png" id="6"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Trade History Element", "custom_minimum_size", "offset_right", "offset_bottom", "size_flags_horizontal", "focus_mode", "mouse_filter", "theme_override_styles/normal", "theme_override_styles/pressed", "theme_override_styles/hover", "theme_override_styles/focus", "script", "Button", "Container", "layout_mode", "anchors_preset", "anchor_left", "anchor_top", "anchor_right", "anchor_bottom", "offset_left", "offset_top", "grow_horizontal", "grow_vertical", "theme_override_constants/separation", "HBoxContainer", "Frame", "size_flags_vertical", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "NinePatchRect", "Icon", "expand_mode", "stretch_mode", "TextureRect", "Details", "VBoxContainer", "Name", "theme_override_colors/font_outline_color", "theme_override_constants/line_spacing", "theme_override_constants/outline_size", "text", "vertical_alignment", "text_overrun_behavior", "Label", "Date", "theme_type_variation", "theme_override_colors/font_color", "Quantity", "horizontal_alignment", "Price", "Gold", "Token", "Side"),
+"node_count": 12,
+"node_ids": PackedInt32Array(718969570, 1811405913, 22082198, 371428795, 367429347, 1749141737, 231821178, 268232489, 1868735710, 1024896407, 487383823, 796533813),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 12, 0, -1, 11, 1, 0, 2, 1, 3, 2, 4, 3, 5, 4, 6, 5, 7, 6, 8, 7, 9, 8, 10, 7, 11, 9, 0, 0, 0, 25, 13, -1, 13, 14, 5, 15, 10, 16, 11, 17, 12, 18, 13, 19, 14, 20, 15, 21, 16, 2, 17, 3, 18, 22, 19, 23, 19, 24, 20, 0, 1, 0, 33, 26, -1, 10, 1, 21, 14, 19, 4, 4, 27, 20, 6, 5, 28, 22, 29, 23, 30, 20, 31, 23, 32, 20, 0, 2, 0, 37, 34, -1, 13, 14, 4, 18, 24, 19, 24, 20, 25, 21, 25, 2, 26, 3, 26, 22, 19, 23, 19, 6, 19, 28, 27, 35, 5, 36, 28, 0, 1, 0, 39, 38, -1, 5, 1, 29, 14, 19, 4, 3, 27, 20, 24, 4, 0, 4, 0, 47, 40, -1, 8, 14, 19, 6, 5, 41, 30, 42, 31, 43, 20, 44, 32, 45, 5, 46, 3, 0, 4, 0, 47, 48, -1, 7, 14, 19, 6, 5, 49, 33, 50, 34, 42, 31, 44, 35, 45, 5, 0, 1, 0, 47, 51, -1, 10, 1, 36, 14, 19, 6, 5, 50, 37, 41, 30, 42, 31, 43, 20, 44, 38, 52, 19, 45, 5, 0, 1, 0, 47, 53, -1, 9, 1, 39, 14, 19, 6, 5, 41, 30, 42, 31, 43, 20, 44, 40, 52, 19, 45, 5, 0, 1, 0, 47, 54, -1, 10, 1, 41, 14, 19, 6, 5, 50, 42, 41, 30, 42, 31, 43, 20, 44, 43, 52, 19, 45, 5, 0, 1, 0, 37, 55, -1, 5, 1, 44, 14, 19, 27, 20, 6, 19, 36, 3, 0, 1, 0, 47, 56, -1, 7, 1, 45, 14, 19, 6, 5, 49, 46, 42, 31, 44, 47, 45, 5, 0),
+"variants": [Vector2(0, 38), 434.0, 38.0, 3, 0, 1, ExtResource("1"), ExtResource("2"), ExtResource("3"), ExtResource("4"), -1, 0.016, 0.053, 0.986, 0.947, 0.05600000000000005, -0.01399999999999979, 0.07600000000002183, 0.01399999999999579, 2, 4, Vector2(26, 26), ExtResource("5"), 6, 1.0, 5.0, -5.0, ExtResource("6"), 5, Vector2(96, 0), Color(0, 0, 0, 1), -4, "First Anniversary Cake", &"Fine", Color(0.7, 0.7, 0.7, 1), "12 Aug, 14:32", Vector2(44, 0), Color(0.8, 0.8, 0.8, 1), "x120", Vector2(56, 0), "1.2k", Vector2(64, 0), Color(0.83, 0.66, 0.26, 1), "144.0k", Vector2(12, 12), Vector2(52, 0), &"Body", "EXCHANGE_SOLD"],
+"version": 3
+}

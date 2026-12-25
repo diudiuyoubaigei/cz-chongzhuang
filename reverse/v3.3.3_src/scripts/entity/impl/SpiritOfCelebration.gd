@@ -1,0 +1,3 @@
+class_name SpiritOfCelebration
+
+extends LeapingBoss

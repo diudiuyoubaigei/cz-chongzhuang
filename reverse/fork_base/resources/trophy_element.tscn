@@ -1,0 +1,22 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="StyleBox" uid="uid://c4olmr5l5wtdq" path="res://styles/list/list_item.tres" id="1"]
+[ext_resource type="StyleBox" uid="uid://dc71p8hu0rrkw" path="res://styles/list/list_item_pressed.tres" id="2"]
+[ext_resource type="StyleBox" uid="uid://g16rmacfayah" path="res://styles/list/list_item_hover.tres" id="3"]
+[ext_resource type="Script" uid="uid://dpg7b1cjdj6kh" path="res://scripts/gui/abstracts/TrophyElement.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://dmbabf4hix4j8" path="res://resources/slots/slot_common.tres" id="5"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Trophy Element", "custom_minimum_size", "size_flags_horizontal", "focus_mode", "mouse_filter", "theme_override_styles/normal", "theme_override_styles/pressed", "theme_override_styles/hover", "theme_override_styles/focus", "toggle_mode", "script", "Button", "Container", "layout_mode", "anchors_preset", "anchor_right", "anchor_bottom", "offset_left", "offset_top", "offset_right", "offset_bottom", "grow_horizontal", "grow_vertical", "theme_override_constants/separation", "HBoxContainer", "Frame", "size_flags_vertical", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "NinePatchRect", "Icon", "stretch_mode", "TextureRect", "Name", "theme_override_colors/font_outline_color", "theme_override_constants/outline_size", "vertical_alignment", "autowrap_mode", "Label", "Weight", "horizontal_alignment", "Tokens"),
+"node_count": 7,
+"node_ids": PackedInt32Array(1104734001, 1104734002, 1104734003, 1104734004, 1104734005, 1104734006, 1104734007),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 11, 0, -1, 10, 1, 0, 2, 1, 3, 2, 4, 3, 5, 4, 6, 5, 7, 6, 8, 5, 9, 7, 10, 8, 0, 0, 0, 24, 12, -1, 12, 13, 3, 14, 9, 15, 10, 16, 10, 17, 11, 18, 12, 19, 13, 20, 14, 21, 15, 22, 15, 4, 15, 23, 16, 0, 1, 0, 32, 25, -1, 10, 1, 17, 13, 15, 2, 2, 26, 16, 4, 3, 27, 18, 28, 19, 29, 16, 30, 19, 31, 16, 0, 2, 0, 35, 33, -1, 12, 13, 3, 14, 9, 15, 10, 16, 10, 17, 20, 18, 20, 19, 21, 20, 21, 21, 15, 22, 15, 4, 15, 34, 16, 0, 1, 0, 41, 36, -1, 8, 1, 22, 13, 15, 2, 1, 4, 3, 37, 23, 38, 16, 39, 3, 40, 15, 0, 1, 0, 41, 42, -1, 7, 1, 24, 13, 15, 4, 3, 37, 23, 38, 16, 43, 15, 39, 3, 0, 1, 0, 41, 44, -1, 8, 1, 25, 13, 15, 2, 26, 4, 3, 37, 23, 38, 16, 43, 15, 39, 3, 0),
+"variants": [Vector2(0, 36), 3, 0, 1, ExtResource("1"), ExtResource("2"), ExtResource("3"), true, ExtResource("4"), 15, 1.0, 4.0, 2.0, -4.0, -2.0, 2, 4, Vector2(26, 26), ExtResource("5"), 6, 5.0, -5.0, Vector2(96, 0), Color(0, 0, 0, 1), Vector2(104, 0), Vector2(44, 0), 10],
+"version": 3
+}

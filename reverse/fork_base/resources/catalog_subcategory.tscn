@@ -1,0 +1,19 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://cx8xcwmvsqqeu" path="res://scripts/gui/abstracts/CatalogSection.gd" id="1"]
+[ext_resource type="StyleBox" uid="uid://c0vgxtrhuavy5" path="res://styles/frames/header_plate.tres" id="2"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Catalog Subcategory", "mouse_filter", "theme_override_constants/separation", "script", "caption", "grid", "VBoxContainer", "Label", "layout_mode", "size_flags_horizontal", "theme_type_variation", "theme_override_constants/line_spacing", "theme_override_styles/normal", "horizontal_alignment", "Grid", "theme_override_constants/h_separation", "theme_override_constants/v_separation", "columns", "GridContainer"),
+"node_count": 3,
+"node_ids": PackedInt32Array(1569749009, 1604377630, 1286164434),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 6, 0, -1, 5, 1, 0, 2, 0, 3, 1, 1073741828, 2, 1073741829, 3, 0, 0, 0, 7, 7, -1, 6, 8, 0, 9, 4, 10, 5, 11, 6, 12, 7, 13, 8, 0, 0, 0, 18, 14, -1, 5, 8, 0, 9, 4, 15, 0, 16, 0, 17, 9, 0),
+"variants": [2, ExtResource("1"), NodePath("Label"), NodePath("Grid"), 4, &"Body", 0, ExtResource("2"), 1, 8],
+"version": 3
+}

@@ -1,0 +1,21 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dpopupbase001" path="res://scenes/gui/abstracts/popup.tscn" id="1"]
+[ext_resource type="StyleBox" uid="uid://cplate6x4txt" path="res://styles/frames/text_plate.tres" id="2"]
+[ext_resource type="PackedScene" uid="uid://bpopupbtns01" path="res://resources/popups/popup_buttons.tscn" id="3"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [PackedInt32Array(1527638007), PackedInt32Array(1514527979)],
+"names": PackedStringArray("Item Info Popup", "Frame", "offset_left", "offset_top", "offset_right", "offset_bottom", "Container", "Header", "Elements", "Icon", "custom_minimum_size", "layout_mode", "expand_mode", "stretch_mode", "TextureRect", "Title", "text", "Close Button", "Content", "Body", "Scroll", "size_flags_horizontal", "size_flags_vertical", "horizontal_scroll_mode", "ScrollContainer", "Details", "mouse_filter", "theme_override_styles/panel", "PanelContainer", "List", "theme_override_constants/separation", "VBoxContainer", "Summary", "clip_contents", "theme_override_colors/font_outline_color", "theme_override_constants/line_separation", "theme_override_constants/outline_size", "bbcode_enabled", "fit_content", "scroll_active", "RichTextLabel", "Grid", "theme_override_constants/h_separation", "theme_override_constants/v_separation", "columns", "GridContainer", "Attack", "theme_type_variation", "Defense", "Bonuses", "Properties", "Set Bonus", "Description", "Buttons", "accept_text", "show_decline"),
+"node_count": 16,
+"node_ids": PackedInt32Array(1491334987, 258726491, 1118574804, 1415421657, 106522730, 256118502, 46265548, 1197835744, 1256935323, 2056007344, 1323749049, 1369542935, 1560656191, 1087016312, 175458541, 50579267),
+"node_paths": [NodePath("Frame/Container/Header/Elements"), NodePath("Frame/Container/Content/Body")],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 0, 0, 0, 0, 2147483647, 262145, -1, 4, 2, 1, 3, 2, 4, 3, 5, 4, 0, 1073741824, 0, 14, 262153, -1, 4, 10, 5, 11, 6, 12, 7, 13, 8, 0, 1073741824, 0, 2147483647, 524303, -1, 1, 16, 9, 0, 1073741825, 0, 24, 262164, -1, 4, 11, 6, 21, 10, 22, 10, 23, 11, 0, 4, 0, 28, 262169, -1, 5, 11, 6, 21, 10, 22, 10, 26, 6, 27, 12, 0, 5, 0, 31, 262173, -1, 3, 11, 6, 26, 6, 30, 13, 0, 6, 0, 40, 262176, -1, 9, 33, 14, 11, 6, 21, 10, 34, 15, 35, 13, 36, 8, 37, 16, 38, 16, 39, 14, 0, 6, 0, 45, 524329, -1, 6, 11, 6, 21, 10, 26, 6, 42, 17, 43, 13, 44, 6, 0, 8, 0, 40, 262190, -1, 8, 33, 14, 11, 6, 21, 10, 47, 18, 35, 13, 37, 16, 38, 16, 39, 14, 0, 8, 0, 40, 524336, -1, 8, 33, 14, 11, 6, 21, 10, 47, 18, 35, 13, 37, 16, 38, 16, 39, 14, 0, 8, 0, 40, 786481, -1, 8, 33, 14, 11, 6, 21, 10, 47, 18, 35, 13, 37, 16, 38, 16, 39, 14, 0, 8, 0, 40, 1048626, -1, 8, 33, 14, 11, 6, 21, 10, 47, 18, 35, 13, 37, 16, 38, 16, 39, 14, 0, 8, 0, 40, 1310771, -1, 8, 33, 14, 11, 6, 21, 10, 47, 18, 35, 13, 37, 16, 38, 16, 39, 14, 0, 6, 0, 40, 786484, -1, 8, 33, 14, 11, 6, 21, 10, 47, 18, 35, 13, 37, 16, 38, 16, 39, 14, 0, 1073741825, 0, 2147483647, 524341, 19, 3, 11, 6, 54, 20, 55, 14, 0),
+"variants": [ExtResource("1"), -165.0, -116.0, 165.0, 116.0, Vector2(16, 16), 2, 1, 5, "DETAILS", 3, 0, ExtResource("2"), 4, false, Color(0, 0, 0, 1), true, 8, &"Row", ExtResource("3"), "CLOSE"],
+"version": 3
+}

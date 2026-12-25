@@ -1,0 +1,12 @@
+{
+    "id": "mob_click",
+    "icon": "sprites/items/coppersword.png",
+    "replay": false,
+    "steps": [
+        {
+            "target": "world:mob",
+            "caption": "lessons:MOB_CLICK",
+            "until": "mob:targeted|seconds:12"
+        }
+    ]
+}

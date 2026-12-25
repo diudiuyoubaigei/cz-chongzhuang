@@ -1,0 +1,13 @@
+{
+    "description": "The sender's echo of that whisper, which carries no icons.",
+    "reader": "ChatHandler.read",
+    "captured": "2026-11-29T00:21:42Z",
+    "hex": "100100135b546f20537472657373626f746862326e315d002430313966393236312d323134652d373262362d393765382d323037643139373362623634000e537472657373626f746862326e31001469636f6e732d776869737065722d37303234373000072336366563666600",
+    "expected": {
+        "chat_type": 1,
+        "message": "icons-whisper-702470",
+        "source_prefix": "[To ",
+        "display_name_lower": "stressbothb2n1",
+        "name_icons": []
+    }
+}

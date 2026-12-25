@@ -1,0 +1,1 @@
+{"icon":"interface/abilities/icons/wayfarer/dash.png","steps":[{"target":"hotbar:dash","caption":"lessons:COOLDOWN","until":"cooldown_seen"},{"target":"hotbar:dash","caption":"lessons:COOLDOWN_READY","until":"ability_used:dash"}]}

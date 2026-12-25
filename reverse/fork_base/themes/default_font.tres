@@ -1,0 +1,16 @@
+[gd_resource type="FontVariation" format=3]
+
+[ext_resource type="FontFile" uid="uid://icuplxudasxq" path="res://fonts/m5x7.ttf" id="1"]
+[ext_resource type="FontFile" uid="uid://buavpcoeew87g" path="res://fonts/monogram.ttf" id="2"]
+[ext_resource type="FontVariation" uid="uid://05pa60jjw4h3" path="res://themes/fonts/cjk_zh.tres" id="3"]
+[ext_resource type="FontVariation" uid="uid://fnndtpw1p6yc" path="res://themes/fonts/cjk_ja.tres" id="4"]
+[ext_resource type="FontFile" uid="uid://borvvkv1wwi5l" path="res://fonts/korean.ttf" id="5"]
+
+[resource]
+fallbacks = [ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("2")]
+base_font = ExtResource("1")
+opentype_features = {
+1667329140: 0
+}
+spacing_top = -3
+spacing_bottom = -4

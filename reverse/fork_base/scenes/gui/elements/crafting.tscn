@@ -1,0 +1,102 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dmenubasescn1" path="res://scenes/gui/abstracts/menu.tscn" id="1"]
+[ext_resource type="Script" uid="uid://dw51qe7m1qdug" path="res://scripts/gui/Crafting.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://w40t0jdrh8ss" path="res://images/interface/slices/dialog_normal.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://0y3rhof0k7kt" path="res://scenes/gui/abstracts/header.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://buxmgh3dut5ei" path="res://resources/header_label.tscn" id="5"]
+[ext_resource type="Texture2D" uid="uid://ublxshgyehc2" path="res://images/interface/skills/fletching.png" id="6"]
+[ext_resource type="PackedScene" uid="uid://dksqdpprx67bk" path="res://resources/buttons/close_button.tscn" id="7"]
+[ext_resource type="Texture2D" uid="uid://itettydqeua8" path="res://images/interface/slices/inner-container.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://c0266o77owh2n" path="res://images/interface/crafting.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://cetclq3w4f2tx" path="res://images/interface/clock.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://dmbabf4hix4j8" path="res://resources/slots/slot_common.tres" id="11"]
+[ext_resource type="Texture2D" uid="uid://bdsf2qpayv7if" path="res://images/interface/guilds/bar.png" id="12"]
+[ext_resource type="PackedScene" uid="uid://cxlxncp13jwme" path="res://resources/crafting/crafting_requirement_element.tscn" id="13"]
+[ext_resource type="Script" uid="uid://bukrtoh7bbq4o" path="res://scripts/gui/abstracts/Tooltip.gd" id="14"]
+[ext_resource type="PackedScene" uid="uid://bnsp3fm38bdr4" path="res://resources/checkmark.tscn" id="15"]
+[ext_resource type="StyleBox" uid="uid://oh8xulusgqlm" path="res://styles/simple_buttons/button.tres" id="16"]
+[ext_resource type="StyleBox" uid="uid://cll5d5bmljved" path="res://styles/simple_buttons/button_pressed.tres" id="17"]
+[ext_resource type="StyleBox" uid="uid://h4af57g68edc" path="res://styles/simple_buttons/button_hover.tres" id="18"]
+[ext_resource type="StyleBox" uid="uid://dmsm816luageq" path="res://styles/simple_buttons/button_disabled.tres" id="19"]
+[ext_resource type="PackedScene" uid="uid://dnq5w7xmenpop" path="res://resources/menu_notification.tscn" id="20"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ew5jk"]
+atlas = ExtResource("9")
+region = Rect2(0, 0, 24, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_avjwn"]
+atlas = ExtResource("9")
+region = Rect2(48, 0, 24, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ghcmb"]
+atlas = ExtResource("9")
+region = Rect2(24, 0, 24, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r0mcu"]
+atlas = ExtResource("9")
+region = Rect2(0, 14, 24, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hjiow"]
+atlas = ExtResource("9")
+region = Rect2(48, 14, 24, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d58y5"]
+atlas = ExtResource("9")
+region = Rect2(24, 14, 24, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vkt6a"]
+atlas = ExtResource("9")
+region = Rect2(0, 28, 24, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_js771"]
+atlas = ExtResource("9")
+region = Rect2(48, 28, 24, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f0n2u"]
+atlas = ExtResource("9")
+region = Rect2(24, 28, 24, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_injvb"]
+atlas = ExtResource("9")
+region = Rect2(0, 42, 24, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dq1cs"]
+atlas = ExtResource("9")
+region = Rect2(48, 42, 24, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oo74p"]
+atlas = ExtResource("9")
+region = Rect2(24, 42, 24, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_64wtn"]
+atlas = ExtResource("9")
+region = Rect2(0, 70, 24, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c5tbg"]
+atlas = ExtResource("9")
+region = Rect2(48, 70, 24, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1rjm7"]
+atlas = ExtResource("9")
+region = Rect2(24, 70, 24, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pvqer"]
+atlas = ExtResource("9")
+region = Rect2(48, 70, 24, 14)
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 8,
+"conns": PackedInt32Array(10, 0, 97, 96, 2, 0, 0, 20, 0, 97, 98, 2, 2, 15, 1, 0, 21, 0, 97, 98, 2, 2, 1, 25, 0, 22, 0, 97, 98, 2, 2, 4, 31, 0, 23, 0, 97, 98, 2, 2, 32, 101, 0, 24, 0, 97, 98, 2, 2, 20, 102, 0, 38, 0, 100, 99, 2, 0, 0, 40, 0, 97, 101, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Crafting", "z_index", "anchors_preset", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "mouse_filter", "script", "list_container_path", "empty_state_path", "rows_per_frame", "queue_loading", "Frame", "layout_mode", "anchor_left", "anchor_top", "offset_left", "offset_top", "offset_right", "offset_bottom", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "axis_stretch_horizontal", "axis_stretch_vertical", "NinePatchRect", "Container", "theme_override_constants/separation", "VBoxContainer", "Header", "Elements", "size_flags_vertical", "HBoxContainer", "Title", "text", "Skill Icon", "custom_minimum_size", "stretch_mode", "TextureRect", "Skill Level", "Experience", "Skill Gains", "visible", "Close Button", "size_flags_horizontal", "Content", "Categories", "Scroll", "horizontal_scroll_mode", "ScrollContainer", "List", "Recipe Pane", "Recipes", "Items", "Quantity Buttons", "1x", "toggle_mode", "button_pressed", "texture_normal", "texture_pressed", "texture_hover", "texture_focused", "TextureButton", "5x", "10x", "36x", "100x", "Detail Frame", "Detail Inner", "Result", "Item", "Icon", "Result Amount", "theme_type_variation", "horizontal_alignment", "vertical_alignment", "Label", "Name", "autowrap_mode", "Divider", "Requirements", "Crafting Requirement Element", "Lectern", "CheckBox", "Accept", "theme_override_constants/outline_size", "theme_override_styles/normal", "theme_override_styles/pressed", "theme_override_styles/hover", "theme_override_styles/disabled", "theme_override_styles/focus", "Button", "Notification", "hide", "pressed", "handle_quantity", "handle_lectern_toggled", "toggled", "handle_confirm"),
+"node_count": 42,
+"node_ids": PackedInt32Array(2095791124, 1456282938, 422708480, 757434106, 521746745, 1581890482, 811799430, 1892412056, 2128661904, 1840266117, 2142725273, 388066862, 1480020336, 756895669, 709700370, 354152548, 493133547, 504636610, 1607185188, 356493999, 2052444946, 1704946181, 10275130, 566612642, 456766068, 2024459019, 1190152272, 1265511030, 542907467, 369063737, 2034338803, 1759680419, 706652280, 2062953303, 484130031, 1553972463, 1079034007, 636070045, 940369034, 1888618519, 1509830727, 1846032761),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 12, 1, 1, 2, 2, 3, 3, 4, 3, 5, 4, 6, 4, 7, 4, 8, 5, 9, 6, 10, 6, 11, 7, 12, 8, 0, 0, 0, 28, 262157, -1, 21, 1, 1, 14, 1, 2, 9, 15, 10, 16, 10, 3, 10, 4, 10, 17, 11, 18, 12, 19, 13, 20, 14, 5, 4, 6, 4, 7, 15, 21, 16, 22, 9, 23, 9, 24, 9, 25, 9, 26, 1, 27, 1, 0, 1, 0, 31, 262173, -1, 11, 14, 1, 2, 2, 3, 3, 4, 3, 17, 17, 18, 17, 19, 18, 20, 18, 5, 4, 6, 4, 30, 1, 0, 2, 0, 2147483647, 262176, 19, 1, 14, 4, 0, 3, 0, 35, 262177, -1, 2, 14, 4, 34, 20, 0, 4, 0, 2147483647, 262180, 21, 2, 14, 4, 37, 22, 0, 4, 0, 41, 524326, -1, 4, 39, 23, 14, 4, 21, 24, 40, 25, 0, 4, 0, 2147483647, 786474, 21, 3, 39, 26, 14, 4, 37, 27, 0, 4, 0, 2147483647, 1048619, 21, 3, 39, 28, 14, 4, 37, 29, 0, 4, 0, 35, 1310764, -1, 3, 45, 8, 14, 4, 30, 4, 0, 4, 0, 2147483647, 1572910, 30, 2, 14, 4, 47, 31, 0, 2, 0, 35, 524336, -1, 4, 14, 4, 47, 32, 34, 32, 30, 1, 0, 11, 0, 28, 262193, -1, 10, 39, 33, 14, 4, 7, 1, 21, 34, 22, 7, 23, 7, 24, 7, 25, 7, 26, 1, 27, 1, 0, 12, 0, 52, 262194, -1, 11, 14, 1, 2, 2, 3, 3, 4, 3, 17, 35, 18, 35, 19, 36, 20, 36, 5, 4, 6, 4, 51, 15, 0, 13, 0, 31, 262197, -1, 3, 14, 4, 47, 32, 30, 4, 0, 11, 0, 31, 524342, -1, 3, 14, 4, 47, 32, 30, 1, 0, 15, 0, 28, 262199, -1, 11, 14, 4, 47, 32, 34, 32, 7, 1, 21, 34, 22, 7, 23, 7, 24, 7, 25, 7, 26, 1, 27, 1, 0, 16, 0, 52, 262194, -1, 11, 14, 1, 2, 2, 3, 3, 4, 3, 17, 35, 18, 35, 19, 36, 20, 36, 5, 4, 6, 4, 51, 15, 0, 17, 0, 31, 262200, -1, 3, 14, 4, 47, 32, 30, 15, 0, 15, 0, 35, 524345, -1, 2, 39, 37, 14, 4, 0, 19, 0, 65, 262202, -1, 11, 39, 38, 14, 4, 47, 32, 34, 9, 59, 39, 60, 39, 61, 40, 62, 41, 63, 42, 64, 41, 40, 25, 0, 19, 0, 65, 524354, -1, 10, 39, 38, 14, 4, 47, 32, 34, 9, 59, 39, 61, 43, 62, 44, 63, 45, 64, 44, 40, 25, 0, 19, 0, 65, 786499, -1, 10, 39, 38, 14, 4, 47, 32, 34, 9, 59, 39, 61, 46, 62, 47, 63, 48, 64, 47, 40, 25, 0, 19, 0, 65, 1048644, -1, 10, 39, 38, 14, 4, 47, 32, 34, 9, 59, 39, 61, 49, 62, 50, 63, 51, 64, 50, 40, 25, 0, 19, 0, 65, 1310789, -1, 10, 39, 38, 14, 4, 47, 32, 34, 9, 59, 39, 61, 52, 62, 53, 63, 54, 64, 55, 40, 25, 0, 24, 0, 41, 262185, -1, 6, 14, 15, 17, 56, 18, 57, 19, 58, 20, 59, 21, 60, 0, 11, 0, 28, 786502, -1, 10, 39, 61, 14, 4, 7, 1, 21, 34, 22, 7, 23, 7, 24, 7, 25, 7, 26, 1, 27, 1, 0, 26, 0, 31, 262215, -1, 11, 14, 1, 2, 2, 3, 3, 4, 3, 17, 35, 18, 35, 19, 36, 20, 36, 5, 4, 6, 4, 30, 62, 0, 27, 0, 35, 262216, -1, 3, 39, 63, 14, 4, 30, 9, 0, 28, 0, 28, 262217, -1, 10, 39, 64, 14, 4, 47, 15, 34, 20, 7, 1, 21, 65, 22, 62, 23, 20, 24, 62, 25, 20, 0, 29, 0, 41, 262218, -1, 12, 14, 1, 2, 66, 15, 67, 16, 68, 3, 69, 4, 70, 17, 71, 18, 72, 19, 73, 20, 74, 6, 4, 40, 20, 0, 29, 0, 79, 524363, -1, 9, 14, 15, 17, 75, 18, 76, 19, 77, 20, 78, 76, 79, 37, 80, 77, 1, 78, 1, 0, 28, 0, 79, 524368, -1, 7, 39, 81, 14, 4, 47, 32, 76, 82, 37, 83, 78, 1, 81, 4, 0, 27, 0, 41, 524370, -1, 6, 39, 84, 14, 4, 47, 32, 34, 20, 21, 85, 40, 25, 0, 27, 0, 52, 786482, -1, 4, 14, 4, 47, 32, 34, 32, 51, 15, 0, 34, 0, 31, 262227, -1, 4, 14, 4, 47, 32, 34, 32, 30, 15, 0, 35, 0, 2147483647, 262228, 86, 1, 14, 4, 0, 27, 0, 35, 1048661, -1, 7, 45, 8, 39, 87, 14, 4, 47, 20, 30, 20, 8, 88, 37, 89, 0, 37, 0, 2147483647, 262230, 90, 2, 39, 91, 14, 4, 0, 37, 0, 79, 524367, -1, 3, 14, 4, 76, 92, 37, 93, 0, 27, 0, 94, 1310807, -1, 10, 39, 94, 14, 4, 47, 20, 88, 20, 89, 95, 90, 96, 91, 97, 92, 98, 93, 96, 37, 99, 0, 0, 0, 2147483647, 524383, 100, 1, 14, 1, 0),
+"variants": [ExtResource("1"), 1, 15, 1.0, 2, ExtResource("2"), NodePath(""), 32, false, 8, 0.5, -273.0, -140.0, 273.0, 140.0, 0, ExtResource("3"), 6.0, -6.0, ExtResource("4"), 4, ExtResource("5"), "CRAFTING", Vector2(16, 16), ExtResource("6"), 5, Vector2(120, 0), "Level 49 Fletching", Vector2(80, 0), "+35 exp", ExtResource("7"), 10, 3, Vector2(104, 0), ExtResource("8"), 3.0, -3.0, Vector2(0, 26), Vector2(24, 26), true, SubResource("AtlasTexture_ew5jk"), SubResource("AtlasTexture_avjwn"), SubResource("AtlasTexture_ghcmb"), SubResource("AtlasTexture_r0mcu"), SubResource("AtlasTexture_hjiow"), SubResource("AtlasTexture_d58y5"), SubResource("AtlasTexture_vkt6a"), SubResource("AtlasTexture_js771"), SubResource("AtlasTexture_f0n2u"), SubResource("AtlasTexture_injvb"), SubResource("AtlasTexture_dq1cs"), SubResource("AtlasTexture_oo74p"), SubResource("AtlasTexture_64wtn"), SubResource("AtlasTexture_c5tbg"), SubResource("AtlasTexture_1rjm7"), SubResource("AtlasTexture_pvqer"), 5.0, 15.0, 37.0, 31.0, ExtResource("10"), Vector2(236, 0), 6, Vector2(0, 32), Vector2(32, 32), ExtResource("11"), -1, 0.158, 0.156, 0.906, 0.844, -0.0560002, 0.0079999, 0.00799942, -0.00800133, -4.957, 21.54, 38.043, 34.54, &"SlotCount", "x4", Vector2(128, 0), &"Body", "Molten Glass", Vector2(0, 6), ExtResource("12"), ExtResource("13"), Vector2(0, 24), ExtResource("14"), "LECTERN_TO_MAP_TOOLTIP", ExtResource("15"), Vector2(20, 22), &"Row", "LECTERN_TO_MAP", Vector2(112, 24), ExtResource("16"), ExtResource("17"), ExtResource("18"), ExtResource("19"), "Craft", ExtResource("20"), 36, 100],
+"version": 3
+}

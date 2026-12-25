@@ -1,0 +1,28 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="StyleBox" uid="uid://b01atwulb04hi" path="res://styles/guild/list_row.tres" id="1"]
+[ext_resource type="Script" uid="uid://c6tj7okv1re37" path="res://scripts/gui/abstracts/GuildSectionElement.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://dprwm50gvlfj2" path="res://resources/misc/arrow_button_up.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://dhlm0m27mcx0a" path="res://resources/misc/arrow_button_up_pressed.tres" id="4"]
+[ext_resource type="Texture2D" uid="uid://rubem5eudad6" path="res://resources/misc/arrow_button_up_hover.tres" id="5"]
+[ext_resource type="Texture2D" uid="uid://cvodrs52jpo6" path="res://resources/misc/arrow_button_up_disabled.tres" id="6"]
+[ext_resource type="Texture2D" uid="uid://daswn3hl6dhqm" path="res://resources/misc/arrow_button_down.tres" id="7"]
+[ext_resource type="Texture2D" uid="uid://dm7j0xl3bm8pg" path="res://resources/misc/arrow_button_down_pressed.tres" id="8"]
+[ext_resource type="Texture2D" uid="uid://d011nq8t3w4vn" path="res://resources/misc/arrow_button_down_hover.tres" id="9"]
+[ext_resource type="Texture2D" uid="uid://cwryqpwasmfb" path="res://resources/misc/arrow_button_down_disabled.tres" id="10"]
+[ext_resource type="PackedScene" uid="uid://bnsp3fm38bdr4" path="res://resources/checkmark.tscn" id="11"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Guild Section Element", "custom_minimum_size", "theme_override_styles/panel", "script", "PanelContainer", "Container", "layout_mode", "mouse_filter", "theme_override_constants/separation", "HBoxContainer", "Label", "size_flags_horizontal", "theme_type_variation", "autowrap_mode", "Move Up", "size_flags_vertical", "texture_normal", "texture_pressed", "texture_hover", "texture_disabled", "stretch_mode", "TextureButton", "Move Down", "Checkmark"),
+"node_count": 6,
+"node_ids": PackedInt32Array(1380891565, 1376586569, 233326689, 632768393, 399272189, 1867304009),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 4, 0, -1, 3, 1, 0, 2, 1, 3, 2, 0, 0, 0, 9, 5, -1, 3, 6, 3, 7, 3, 8, 4, 0, 1, 0, 10, 10, -1, 4, 6, 3, 11, 5, 12, 6, 13, 3, 0, 1, 0, 21, 14, -1, 8, 1, 7, 6, 3, 15, 4, 16, 8, 17, 9, 18, 10, 19, 11, 20, 12, 0, 1, 0, 21, 22, -1, 8, 1, 7, 6, 3, 15, 4, 16, 13, 17, 14, 18, 15, 19, 16, 20, 12, 0, 1, 0, 2147483647, 23, 17, 2, 1, 18, 6, 3, 0),
+"variants": [Vector2(0, 28), ExtResource("1"), ExtResource("2"), 2, 4, 3, &"Row", Vector2(17, 18), ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6"), 5, ExtResource("7"), ExtResource("8"), ExtResource("9"), ExtResource("10"), ExtResource("11"), Vector2(20, 22)],
+"version": 3
+}

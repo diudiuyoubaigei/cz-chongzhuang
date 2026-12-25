@@ -1,0 +1,22 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dpopupbase001" path="res://scenes/gui/abstracts/popup.tscn" id="1"]
+[ext_resource type="StyleBox" uid="uid://cplate6x4txt" path="res://styles/frames/text_plate.tres" id="2"]
+[ext_resource type="PackedScene" uid="uid://chvcbvhkt6er2" path="res://resources/buttons/collapse_button.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://e8inuknl6d3t" path="res://resources/buttons/expand_button.tscn" id="4"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [PackedInt32Array(1527638007), PackedInt32Array(1514527979)],
+"names": PackedStringArray("Sort Popup", "Frame", "offset_left", "offset_top", "offset_right", "offset_bottom", "Container", "Header", "Elements", "Title", "text", "Close Button", "Content", "Body", "Name", "layout_mode", "size_flags_vertical", "mouse_filter", "theme_override_styles/panel", "PanelContainer", "Row", "custom_minimum_size", "theme_override_constants/separation", "HBoxContainer", "Label", "size_flags_horizontal", "theme_type_variation", "autowrap_mode", "Up", "Down", "Amount", "Rarity", "Type"),
+"node_count": 23,
+"node_ids": PackedInt32Array(1160678067, 258726491, 1415421657, 739577874, 2065428971, 955376846, 918531942, 1876146793, 1721307140, 1386809551, 1973983559, 645820711, 1663891429, 731746414, 65208591, 1200439461, 1098622938, 1111015191, 1947528040, 355796975, 560471012, 795118424, 2034693803),
+"node_paths": [NodePath("Frame/Container/Header/Elements"), NodePath("Frame/Container/Content/Body")],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 0, 0, 0, 0, 2147483647, 262145, -1, 4, 2, 1, 3, 2, 4, 3, 5, 4, 0, 1073741824, 0, 2147483647, 262153, -1, 1, 10, 5, 0, 1073741825, 0, 19, 262158, -1, 4, 15, 6, 16, 7, 17, 6, 18, 8, 0, 3, 0, 23, 262164, -1, 4, 21, 9, 15, 6, 17, 6, 22, 10, 0, 4, 0, 24, 262168, -1, 5, 15, 6, 25, 11, 26, 12, 10, 13, 27, 6, 0, 4, 0, 2147483647, 524316, 14, 2, 15, 6, 16, 10, 0, 4, 0, 2147483647, 786461, 15, 2, 15, 6, 16, 10, 0, 1073741825, 0, 19, 524318, -1, 4, 15, 6, 16, 7, 17, 6, 18, 8, 0, 8, 0, 23, 262164, -1, 4, 21, 9, 15, 6, 17, 6, 22, 10, 0, 9, 0, 24, 262168, -1, 5, 15, 6, 25, 11, 26, 12, 10, 16, 27, 6, 0, 9, 0, 2147483647, 524316, 14, 2, 15, 6, 16, 10, 0, 9, 0, 2147483647, 786461, 15, 2, 15, 6, 16, 10, 0, 1073741825, 0, 19, 786463, -1, 4, 15, 6, 16, 7, 17, 6, 18, 8, 0, 13, 0, 23, 262164, -1, 4, 21, 9, 15, 6, 17, 6, 22, 10, 0, 14, 0, 24, 262168, -1, 5, 15, 6, 25, 11, 26, 12, 10, 17, 27, 6, 0, 14, 0, 2147483647, 524316, 14, 2, 15, 6, 16, 10, 0, 14, 0, 2147483647, 786461, 15, 2, 15, 6, 16, 10, 0, 1073741825, 0, 19, 1048608, -1, 4, 15, 6, 16, 7, 17, 6, 18, 8, 0, 18, 0, 23, 262164, -1, 4, 21, 9, 15, 6, 17, 6, 22, 10, 0, 19, 0, 24, 262168, -1, 5, 15, 6, 25, 11, 26, 12, 10, 18, 27, 6, 0, 19, 0, 2147483647, 524316, 14, 2, 15, 6, 16, 10, 0, 19, 0, 2147483647, 786461, 15, 2, 15, 6, 16, 10, 0),
+"variants": [ExtResource("1"), -140.0, -90.0, 140.0, 90.0, "misc:BANK_SORT_TITLE", 2, 6, ExtResource("2"), Vector2(0, 24), 4, 3, &"Row", "misc:BANK_SORT_NAME", ExtResource("3"), ExtResource("4"), "misc:BANK_SORT_AMOUNT", "misc:BANK_SORT_RARITY", "misc:BANK_SORT_TYPE"],
+"version": 3
+}

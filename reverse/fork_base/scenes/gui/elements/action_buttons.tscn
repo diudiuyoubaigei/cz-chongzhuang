@@ -1,0 +1,37 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://c5wytxrl0csha" path="res://scripts/gui/ActionButtons.gd" id="1"]
+[ext_resource type="Texture2D" path="res://resources/action_buttons/auto_retaliate_enabled.tres" id="2"]
+[ext_resource type="Texture2D" path="res://resources/action_buttons/auto_retaliate_enabled_pressed.tres" id="3"]
+[ext_resource type="Texture2D" path="res://resources/action_buttons/auto_retaliate_enabled_hover.tres" id="4"]
+[ext_resource type="Script" uid="uid://bukrtoh7bbq4o" path="res://scripts/gui/abstracts/Tooltip.gd" id="5"]
+[ext_resource type="Texture2D" path="res://resources/action_buttons/attack_last.tres" id="6"]
+[ext_resource type="Texture2D" path="res://resources/action_buttons/attack_last_pressed.tres" id="7"]
+[ext_resource type="Texture2D" path="res://resources/action_buttons/attack_last_hover.tres" id="8"]
+[ext_resource type="Texture2D" path="res://resources/action_buttons/mount_equip.tres" id="9"]
+[ext_resource type="Texture2D" path="res://resources/action_buttons/mount_equip_pressed.tres" id="10"]
+[ext_resource type="Texture2D" path="res://resources/action_buttons/mount_equip_hover.tres" id="11"]
+[ext_resource type="Texture2D" path="res://resources/action_buttons/fishing.tres" id="12"]
+[ext_resource type="Texture2D" path="res://resources/action_buttons/fishing_pressed.tres" id="13"]
+[ext_resource type="Texture2D" path="res://resources/action_buttons/fishing_hover.tres" id="14"]
+[ext_resource type="Texture2D" path="res://resources/action_buttons/cycle.tres" id="15"]
+[ext_resource type="Texture2D" path="res://resources/action_buttons/cycle_pressed.tres" id="16"]
+[ext_resource type="Texture2D" path="res://resources/action_buttons/interact.tres" id="17"]
+[ext_resource type="Texture2D" path="res://resources/action_buttons/interact_pressed.tres" id="18"]
+[ext_resource type="Texture2D" path="res://resources/action_buttons/drive.tres" id="19"]
+[ext_resource type="Texture2D" path="res://resources/action_buttons/drive_pressed.tres" id="20"]
+
+[resource]
+_bundled = {
+"conn_count": 4,
+"conns": PackedInt32Array(2, 0, 49, 48, 2, 0, 0, 3, 0, 49, 50, 2, 0, 0, 4, 0, 49, 51, 2, 0, 0, 5, 0, 49, 52, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Action Buttons", "layout_mode", "anchors_preset", "anchor_left", "anchor_top", "anchor_right", "anchor_bottom", "offset_left", "offset_top", "grow_horizontal", "grow_vertical", "mouse_filter", "script", "Control", "Desktop", "offset_right", "offset_bottom", "theme_override_constants/separation", "HBoxContainer", "Auto Retaliate", "custom_minimum_size", "texture_normal", "texture_pressed", "texture_hover", "stretch_mode", "text", "centre_text", "vertical_offset", "clamp_to_node", "anchor_point", "TextureButton", "Attack Last", "keybind_action", "Mount", "Fishing", "visible", "Styles", "alignment", "Touch", "Auto Retaliate Touch", "position", "scale", "TouchScreenButton", "Mount Touch", "Attack Last Touch", "Cycle Touch", "Interact Touch", "Astern Touch", "handle_auto_retaliate_pressed", "pressed", "handle_attack_last_pressed", "handle_mount_pressed", "handle_fishing_pressed"),
+"node_count": 14,
+"node_ids": PackedInt32Array(211562331, 211562340, 1131373270, 1131373269, 1161153579, 1161153588, 362258000, 526604700, 1327374949, 1943516105, 767174739, 1981171192, 1630493351, 905768164),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 13, 0, -1, 12, 1, 0, 2, 0, 3, 1, 4, 1, 5, 1, 6, 1, 7, 2, 8, 3, 9, 4, 10, 4, 11, 5, 12, 6, 0, 0, 0, 18, 14, -1, 13, 1, 7, 2, 0, 3, 1, 4, 1, 5, 1, 6, 1, 7, 8, 8, 9, 15, 10, 16, 10, 9, 4, 10, 4, 17, 11, 0, 1, 0, 30, 19, -1, 12, 20, 12, 1, 5, 21, 13, 22, 14, 23, 15, 24, 16, 12, 17, 25, 18, 26, 19, 27, 20, 28, 19, 29, 7, 0, 1, 0, 30, 31, -1, 13, 20, 12, 1, 5, 21, 21, 22, 22, 23, 23, 24, 16, 12, 17, 25, 24, 32, 25, 26, 19, 27, 20, 28, 19, 29, 7, 0, 1, 0, 30, 33, -1, 13, 20, 12, 1, 5, 21, 26, 22, 27, 23, 28, 24, 16, 12, 17, 25, 29, 32, 30, 26, 19, 27, 20, 28, 19, 29, 7, 0, 1, 0, 30, 34, -1, 14, 35, 31, 20, 12, 1, 5, 21, 32, 22, 33, 23, 34, 24, 16, 12, 17, 25, 35, 32, 36, 26, 19, 27, 20, 28, 19, 29, 7, 0, 0, 0, 18, 36, -1, 15, 1, 7, 2, 0, 3, 1, 4, 1, 5, 1, 6, 1, 7, 8, 8, 37, 15, 10, 16, 38, 9, 4, 10, 4, 11, 5, 17, 11, 37, 5, 0, 0, 0, 13, 38, -1, 10, 35, 31, 1, 7, 3, 39, 4, 40, 5, 1, 6, 1, 7, 41, 8, 42, 9, 5, 10, 5, 0, 7, 0, 42, 39, -1, 4, 40, 43, 41, 44, 21, 13, 22, 14, 0, 7, 0, 42, 43, -1, 4, 40, 45, 41, 44, 21, 26, 22, 27, 0, 7, 0, 42, 44, -1, 4, 40, 46, 41, 44, 21, 21, 22, 22, 0, 7, 0, 42, 45, -1, 4, 40, 47, 41, 44, 21, 48, 22, 49, 0, 7, 0, 42, 46, -1, 4, 40, 50, 41, 51, 21, 52, 22, 53, 0, 7, 0, 42, 47, -1, 5, 35, 31, 40, 54, 41, 44, 21, 55, 22, 56, 0),
+"variants": [3, 1.0, -192.0, -102.0, 0, 2, ExtResource("1"), 1, -122.0, -42.0, -6.0, 4, Vector2(36, 36), ExtResource("2"), ExtResource("3"), ExtResource("4"), 5, ExtResource("5"), "ACTION_AUTO_RETALIATE", true, -4.0, ExtResource("6"), ExtResource("7"), ExtResource("8"), "ACTION_ATTACK_LAST", "attack_last", ExtResource("9"), ExtResource("10"), ExtResource("11"), "ACTION_MOUNT", "mount", false, ExtResource("12"), ExtResource("13"), ExtResource("14"), "ACTION_FISHING", "fishing", -77.0, -46.0, 0.036, -0.059, 0.08799999999999919, 0.01800000000000246, Vector2(6, 6), Vector2(1.5, 1.5), Vector2(54, 6), Vector2(6, 54), Vector2(54, 54), ExtResource("15"), ExtResource("16"), Vector2(102, 12), Vector2(3, 3), ExtResource("17"), ExtResource("18"), Vector2(123, -36), ExtResource("19"), ExtResource("20")],
+"version": 3
+}

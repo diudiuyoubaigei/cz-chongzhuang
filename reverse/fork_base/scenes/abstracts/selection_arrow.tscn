@@ -1,0 +1,52 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://cyeow2pbimbql" path="res://scripts/gui/SelectionArrow.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://10rojpt2cts6" path="res://images/interface/misc/arrow_yellow_16.png" id="2"]
+
+[sub_resource type="Animation" id="Animation_loop"]
+resource_name = "loop"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:frame")
+tracks/0/interp = 0
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat64Array(0, 0.125, 0.25, 0.375, 0.5, 0.625, 0.75, 0.875),
+"transitions": PackedFloat64Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3, 4, 5, 6, 7]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat64Array(0, 0.25, 0.5, 0.75, 1),
+"transitions": PackedFloat64Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0, 3.0, 0.0, -3.0, 0.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_lib"]
+_data = {
+&"loop": SubResource("Animation_loop")
+}
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("SelectionArrow", "override_snap_2d_transforms", "script", "Node2D", "Sprite", "z_index", "position", "texture", "offset", "hframes", "frame", "Sprite2D", "AnimationPlayer", "libraries/", "autoplay"),
+"node_count": 3,
+"node_ids": PackedInt32Array(1267144419, 445214472, 234029704),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 3, 0, -1, 2, 1, 0, 2, 1, 0, 0, 0, 11, 4, -1, 7, 5, 2, 1, 0, 6, 3, 7, 4, 8, 5, 9, 6, 10, 7, 0, 0, 0, 12, 12, -1, 2, 13, 8, 14, 9, 0),
+"variants": [true, ExtResource("1"), 10, Vector2(0, -1.1105195), ExtResource("2"), Vector2(0, -24), 8, 4, SubResource("AnimationLibrary_lib"), &"loop"],
+"version": 3
+}

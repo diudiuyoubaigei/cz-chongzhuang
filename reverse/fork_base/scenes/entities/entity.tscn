@@ -1,0 +1,23 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://v84cwirrxcgl" path="res://scripts/entity/Entity.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://dl0pkm728j0ji" path="res://scenes/abstracts/entity_info.tscn" id="2"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_collision"]
+radius = 5.0
+height = 12.0
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Entity", "collision_layer", "script", "CharacterBody2D", "Entity Info", "Collision", "z_index", "position", "shape", "CollisionShape2D"),
+"node_count": 3,
+"node_ids": PackedInt32Array(166797789, 1043577721, 421126746),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 3, 0, -1, 2, 1, 0, 2, 1, 0, 0, 0, 2147483647, 4, 2, 0, 0, 0, 0, 9, 5, -1, 3, 6, 3, 7, 4, 8, 5, 0),
+"variants": [2, ExtResource("1"), ExtResource("2"), 1, Vector2(0, -1), SubResource("CapsuleShape2D_collision")],
+"version": 3
+}

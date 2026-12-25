@@ -1,0 +1,21 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://dxmunmrigb71o" path="res://scripts/teaching/IconBubble.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://jyba6axf6hrm" path="res://images/interface/bubbles/bubble.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://r2ks07fvvv0c" path="res://images/interface/bubbles/bubble_tail.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://dcsa8tte43j8h" path="res://images/interface/bubbles/bubble_tick.png" id="4"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Icon Bubble", "layout_mode", "anchors_preset", "offset_right", "offset_bottom", "mouse_filter", "script", "Control", "Body", "offset_top", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "NinePatchRect", "Icons", "anchor_right", "anchor_bottom", "offset_left", "grow_horizontal", "grow_vertical", "theme_override_constants/separation", "HBoxContainer", "Icon 1", "custom_minimum_size", "expand_mode", "stretch_mode", "TextureRect", "Icon 2", "visible", "Tail", "Tick"),
+"node_count": 7,
+"node_ids": PackedInt32Array(1333860196, 1379836636, 590880859, 1995989895, 183175075, 2035249155, 512347252),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 7, 0, -1, 6, 1, 0, 2, 1, 3, 2, 4, 3, 5, 4, 6, 5, 0, 0, 0, 15, 8, -1, 9, 1, 1, 9, 6, 3, 7, 4, 2, 10, 8, 11, 9, 12, 9, 13, 9, 14, 9, 0, 1, 0, 23, 16, -1, 12, 1, 10, 2, 11, 17, 12, 18, 12, 19, 13, 9, 13, 3, 14, 4, 14, 20, 4, 21, 4, 5, 4, 22, 1, 0, 2, 0, 28, 24, -1, 5, 25, 15, 1, 4, 5, 4, 26, 10, 27, 16, 0, 2, 0, 28, 29, -1, 6, 30, 17, 25, 15, 1, 4, 5, 4, 26, 10, 27, 16, 0, 0, 0, 28, 31, -1, 7, 1, 1, 19, 18, 9, 7, 3, 19, 4, 3, 5, 4, 10, 20, 0, 0, 0, 28, 32, -1, 7, 30, 17, 1, 1, 19, 21, 3, 2, 4, 18, 5, 4, 10, 22, 0),
+"variants": [3, 0, 26.0, 32.0, 2, ExtResource("1"), 2.0, 24.0, ExtResource("2"), 6, 1, 15, 1.0, 4.0, -4.0, Vector2(16, 16), 5, false, 8.0, 18.0, ExtResource("3"), 16.0, ExtResource("4")],
+"version": 3
+}

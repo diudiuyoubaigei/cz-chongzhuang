@@ -1,0 +1,42 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Texture2D" uid="uid://c6gkqukk2ry55" path="res://images/interface/chatui.png" id="1"]
+[ext_resource type="Script" uid="uid://djq8ix2ccxr36" path="res://scripts/gui/abstracts/ChatPlayerElement.gd" id="2"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_4wbwb"]
+load_path = "res://.godot/imported/chatui.png-9a910a5f062659768dd5af094f305282.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_egb11"]
+atlas = SubResource("CompressedTexture2D_4wbwb")
+region = Rect2(2, 61, 65, 19)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p25w1"]
+atlas = ExtResource("1")
+region = Rect2(2, 97, 65, 18)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e1fy8"]
+atlas = ExtResource("1")
+region = Rect2(3, 116, 65, 18)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u7ij0"]
+atlas = ExtResource("1")
+region = Rect2(2, 97, 65, 18)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hmb87"]
+atlas = ExtResource("1")
+region = Rect2(248, 46, 11, 11)
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Chat Player Element", "custom_minimum_size", "offset_right", "offset_bottom", "size_flags_horizontal", "texture_normal", "texture_pressed", "texture_hover", "texture_focused", "stretch_mode", "script", "TextureButton", "Label", "layout_mode", "anchors_preset", "anchor_right", "anchor_bottom", "offset_left", "offset_top", "grow_horizontal", "grow_vertical", "scale", "theme_override_constants/outline_size", "text", "horizontal_alignment", "vertical_alignment", "clip_text", "text_overrun_behavior", "ellipsis_char", "Unread", "z_index", "anchor_left", "texture", "TextureRect", "Amount", "theme_type_variation"),
+"node_count": 4,
+"node_ids": PackedInt32Array(1269622746, 1677676917, 369698418, 2032498811),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 11, 0, -1, 10, 1, 0, 2, 1, 3, 2, 4, 3, 5, 4, 6, 5, 7, 6, 8, 7, 9, 8, 10, 9, 0, 0, 0, 12, 12, -1, 18, 13, 10, 14, 11, 15, 12, 16, 12, 17, 13, 18, 14, 2, 15, 3, 16, 19, 17, 20, 17, 21, 18, 22, 19, 23, 20, 24, 10, 25, 10, 26, 21, 27, 10, 28, 22, 0, 0, 0, 33, 29, -1, 9, 30, 23, 1, 24, 13, 10, 14, 11, 31, 12, 15, 12, 2, 25, 19, 26, 32, 27, 0, 2, 0, 12, 34, -1, 10, 13, 10, 14, 28, 15, 12, 16, 12, 19, 17, 20, 17, 35, 29, 23, 30, 24, 10, 25, 10, 0),
+"variants": [Vector2(66, 24), 66.0, 33.0, 3, SubResource("AtlasTexture_egb11"), SubResource("AtlasTexture_p25w1"), SubResource("AtlasTexture_e1fy8"), SubResource("AtlasTexture_u7ij0"), 5, ExtResource("2"), 1, -1, 1.0, 6.0, 13.0, -1.0, -14.0, 2, Vector2(0.9, 0.9), 4, "Epic Gamer With A Super Long Name", true, "", 4096, Vector2(14, 14), 7.0, 0, SubResource("AtlasTexture_hmb87"), 15, &"Overlay", "0"],
+"version": 3
+}

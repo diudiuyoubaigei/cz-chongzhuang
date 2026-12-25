@@ -1,0 +1,22 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://bt8n0esx4a0qu" path="res://scripts/teaching/LessonReplayRow.gd" id="1"]
+[ext_resource type="StyleBox" uid="uid://oh8xulusgqlm" path="res://styles/simple_buttons/button.tres" id="2"]
+[ext_resource type="StyleBox" uid="uid://cll5d5bmljved" path="res://styles/simple_buttons/button_pressed.tres" id="3"]
+[ext_resource type="StyleBox" uid="uid://h4af57g68edc" path="res://styles/simple_buttons/button_hover.tres" id="4"]
+[ext_resource type="StyleBox" uid="uid://dmsm816luageq" path="res://styles/simple_buttons/button_disabled.tres" id="5"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Lesson Replay Row", "custom_minimum_size", "theme_override_constants/separation", "script", "HBoxContainer", "Icon", "texture_filter", "layout_mode", "size_flags_vertical", "expand_mode", "stretch_mode", "TextureRect", "Line", "size_flags_horizontal", "theme_type_variation", "autowrap_mode", "Label", "Replay", "theme_override_styles/normal", "theme_override_styles/pressed", "theme_override_styles/hover", "theme_override_styles/disabled", "text", "Button"),
+"node_count": 4,
+"node_ids": PackedInt32Array(234538647, 1018472335, 1988360586, 784102784),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 4, 0, -1, 3, 1, 0, 2, 1, 3, 2, 0, 0, 0, 11, 5, -1, 6, 6, 3, 1, 4, 7, 5, 8, 1, 9, 3, 10, 6, 0, 0, 0, 16, 12, -1, 5, 1, 7, 7, 5, 13, 8, 14, 9, 15, 8, 0, 0, 0, 23, 17, -1, 8, 7, 5, 8, 1, 14, 10, 18, 11, 19, 12, 20, 13, 21, 14, 22, 15, 0),
+"variants": [Vector2(0, 24), 4, ExtResource("1"), 1, Vector2(16, 16), 2, 5, Vector2(96, 0), 3, &"Row", &"Body", ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("5"), "lessons:REPLAY"],
+"version": 3
+}

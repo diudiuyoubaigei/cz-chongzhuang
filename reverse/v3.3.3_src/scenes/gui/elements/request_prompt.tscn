@@ -1,0 +1,57 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dmenubasescn1" path="res://scenes/gui/abstracts/menu.tscn" id="1"]
+[ext_resource type="Script" uid="uid://breqprmptpnl1" path="res://scripts/gui/RequestPrompt.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://b3xpbf1mxr2d1" path="res://images/interface/slices/dialog_transparent.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://bmalxx562x372" path="res://resources/player_avatar.tscn" id="4"]
+[ext_resource type="StyleBox" uid="uid://cplate6x4txt" path="res://styles/frames/text_plate.tres" id="5"]
+[ext_resource type="StyleBox" uid="uid://di03qrrn1u8jj" path="res://styles/simple_buttons/button_green.tres" id="6"]
+[ext_resource type="StyleBox" uid="uid://2oakv3sujchy" path="res://styles/simple_buttons/button_green_pressed.tres" id="7"]
+[ext_resource type="StyleBox" uid="uid://bpns6bun56p0q" path="res://styles/simple_buttons/button_green_hover.tres" id="8"]
+[ext_resource type="StyleBox" uid="uid://oh8xulusgqlm" path="res://styles/simple_buttons/button.tres" id="9"]
+[ext_resource type="StyleBox" uid="uid://cll5d5bmljved" path="res://styles/simple_buttons/button_pressed.tres" id="10"]
+[ext_resource type="StyleBox" uid="uid://h4af57g68edc" path="res://styles/simple_buttons/button_hover.tres" id="11"]
+[ext_resource type="PackedScene" uid="uid://dnq5w7xmenpop" path="res://resources/menu_notification.tscn" id="12"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bar"]
+bg_color = Color(0, 0, 0, 1)
+draw_center = false
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+expand_margin_left = 1.0
+expand_margin_top = 1.0
+expand_margin_right = 1.0
+expand_margin_bottom = 1.0
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fill"]
+bg_color = Color(0.901961, 0, 1, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+corner_detail = 16
+anti_aliasing = false
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 3,
+"conns": PackedInt32Array(12, 0, 70, 69, 2, 0, 0, 13, 0, 70, 71, 2, 0, 0, 14, 0, 70, 72, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Request Prompt", "z_index", "anchors_preset", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "mouse_filter", "script", "blocks_close_all", "darken_background", "reset_cursor", "focus_entry", "Frame", "layout_mode", "anchor_left", "offset_left", "offset_top", "offset_right", "offset_bottom", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "NinePatchRect", "Container", "theme_override_constants/separation", "VBoxContainer", "Row", "size_flags_vertical", "HBoxContainer", "Avatar", "visible", "Plate", "size_flags_horizontal", "theme_override_styles/panel", "PanelContainer", "Text", "Title", "theme_override_colors/font_outline_color", "theme_override_constants/outline_size", "horizontal_alignment", "autowrap_mode", "Label", "House", "theme_override_colors/font_color", "Details", "Countdown", "custom_minimum_size", "theme_override_styles/background", "theme_override_styles/fill", "max_value", "step", "value", "show_percentage", "ProgressBar", "Buttons", "alignment", "Accept", "theme_override_styles/normal", "theme_override_styles/pressed", "theme_override_styles/hover", "theme_override_styles/focus", "text", "Button", "Profile", "Decline", "Notification", "handle_accept_button", "pressed", "handle_profile_button", "handle_decline_button"),
+"node_count": 16,
+"node_ids": PackedInt32Array(2064679229, 27464584, 833419842, 1449389016, 1233561957, 1247853093, 524270861, 1015770860, 1628843866, 1043723689, 322627661, 28587618, 1742052598, 34629677, 954131499, 877589073),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 12, 1, 1, 2, 2, 3, 3, 4, 3, 5, 4, 6, 4, 7, 4, 8, 5, 9, 6, 10, 7, 11, 7, 12, 8, 0, 0, 0, 25, 262157, -1, 15, 14, 9, 2, 10, 15, 11, 3, 11, 16, 12, 17, 13, 18, 14, 19, 15, 5, 4, 7, 16, 20, 17, 21, 18, 22, 18, 23, 18, 24, 18, 0, 1, 0, 28, 262170, -1, 12, 14, 9, 2, 2, 3, 3, 4, 3, 16, 19, 17, 19, 18, 20, 19, 20, 5, 4, 6, 4, 7, 4, 27, 4, 0, 2, 0, 31, 262173, -1, 4, 14, 4, 30, 21, 7, 4, 27, 22, 0, 3, 0, 2147483647, 262176, 23, 2, 33, 7, 14, 4, 0, 3, 0, 37, 524322, -1, 4, 14, 4, 35, 21, 7, 4, 36, 24, 0, 5, 0, 28, 262182, -1, 4, 14, 4, 30, 22, 7, 4, 27, 4, 0, 6, 0, 44, 262183, -1, 5, 14, 4, 40, 25, 41, 22, 42, 9, 43, 4, 0, 6, 0, 44, 524333, -1, 7, 33, 7, 14, 4, 46, 26, 40, 25, 41, 22, 42, 9, 43, 4, 0, 6, 0, 44, 786479, -1, 6, 14, 4, 46, 27, 40, 25, 41, 22, 42, 9, 43, 4, 0, 2, 0, 56, 524336, -1, 9, 49, 28, 14, 4, 7, 4, 50, 29, 51, 30, 52, 3, 53, 31, 54, 3, 55, 7, 0, 2, 0, 31, 786489, -1, 4, 49, 32, 14, 4, 27, 33, 58, 9, 0, 11, 0, 65, 262203, -1, 9, 49, 34, 14, 4, 40, 25, 41, 22, 60, 35, 61, 36, 62, 37, 63, 36, 64, 38, 0, 11, 0, 65, 524354, -1, 10, 49, 39, 14, 4, 40, 25, 41, 22, 60, 40, 61, 41, 62, 42, 63, 41, 64, 43, 43, 4, 0, 11, 0, 65, 786499, -1, 9, 49, 34, 14, 4, 40, 25, 41, 22, 60, 40, 61, 41, 62, 42, 63, 41, 64, 44, 0, 0, 0, 2147483647, 524356, 45, 1, 14, 9, 0),
+"variants": [ExtResource("1"), 6, 15, 1.0, 2, ExtResource("2"), true, false, NodePath("Frame/Container/Buttons/Accept"), 1, 5, 0.5, -161.0, 12.0, 161.0, 104.0, 0, ExtResource("3"), 8, 6.0, -6.0, 3, 4, ExtResource("4"), ExtResource("5"), Color(0, 0, 0, 1), Color(0.961, 0.835, 0.212, 1), Color(0.8, 0.8, 0.8, 1), Vector2(0, 3), SubResource("StyleBoxFlat_bar"), SubResource("StyleBoxFlat_fill"), 0.0, Vector2(0, 24), 16, Vector2(80, 24), ExtResource("6"), ExtResource("7"), ExtResource("8"), "ACCEPT", Vector2(100, 24), ExtResource("9"), ExtResource("10"), ExtResource("11"), "VIEW_PROFILE", "DECLINE", ExtResource("12")],
+"version": 3
+}

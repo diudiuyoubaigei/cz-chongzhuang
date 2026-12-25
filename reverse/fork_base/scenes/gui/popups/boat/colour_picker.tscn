@@ -1,0 +1,21 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://bclrpickerpop" path="res://scenes/gui/abstracts/colour_picker_popup.tscn" id="1"]
+[ext_resource type="StyleBox" uid="uid://cll5d5bmljved" path="res://styles/simple_buttons/button_pressed.tres" id="2"]
+[ext_resource type="StyleBox" uid="uid://cplate6x4txt" path="res://styles/frames/text_plate.tres" id="3"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [PackedInt32Array(1527638007), PackedInt32Array(), PackedInt32Array(1514527979)],
+"names": PackedStringArray("Colour Picker Popup", "Frame", "offset_top", "offset_bottom", "Container", "Header", "Elements", "Title", "text", "Close Button", "Content", "Body", "Preview", "Rotate Left", "custom_minimum_size", "layout_mode", "size_flags_vertical", "theme_type_variation", "theme_override_styles/focus", "Button", "Stage", "mouse_filter", "theme_override_styles/panel", "PanelContainer", "Hull", "expand_mode", "stretch_mode", "TextureRect", "Mast", "Rotate Right", "Presets", "Channels", "Locked", "Locked Buttons", "Membership", "Close", "Buttons"),
+"node_count": 9,
+"node_ids": PackedInt32Array(114789844, 258726491, 1415421657, 1266000848, 894421802, 1720174156, 1575019526, 81421177, 0),
+"node_paths": [NodePath("Frame/Container/Header/Elements"), NodePath("Frame/Container/Content/Body/Preview"), NodePath("Frame/Container/Content/Body")],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 0, 0, 0, 0, 2147483647, 262145, -1, 2, 2, 1, 3, 2, 0, 1073741824, 0, 2147483647, 262151, -1, 1, 8, 3, 0, 1073741825, 0, 19, 262157, -1, 6, 14, 4, 15, 5, 16, 6, 17, 7, 18, 8, 8, 9, 0, 1073741825, 0, 23, 524308, -1, 5, 14, 10, 15, 5, 16, 6, 21, 5, 22, 11, 0, 4, 0, 27, 262168, -1, 4, 15, 5, 21, 5, 25, 12, 26, 13, 0, 4, 0, 27, 524316, -1, 4, 15, 5, 21, 5, 25, 12, 26, 13, 0, 1073741825, 0, 19, 786461, -1, 6, 14, 4, 15, 5, 16, 6, 17, 7, 18, 8, 8, 14, 0, 1073741826, 0, 2147483647, 1048608, -1, 1, 8, 15, 0),
+"variants": [ExtResource("1"), -175.0, 175.0, "SHIPYARD_PAINT", Vector2(48, 48), 2, 4, &"Display", ExtResource("2"), "<", Vector2(160, 128), ExtResource("3"), 1, 5, ">", "SHIPYARD_PAINT_LOCKED"],
+"version": 3
+}

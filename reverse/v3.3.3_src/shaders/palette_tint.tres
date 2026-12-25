@@ -1,0 +1,18 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" uid="uid://dl74y5xaqj2ff" path="res://shaders/palette_tint.gdshader" id="1"]
+
+[resource]
+resource_local_to_scene = true
+shader = ExtResource("1")
+shader_parameter/tint_primary = Color(1, 1, 1, 1)
+shader_parameter/material_hue = 0.98
+shader_parameter/material_hue_range = 0.25
+shader_parameter/outline_value = 0.16
+shader_parameter/grey_saturation = 0.06
+shader_parameter/reference_saturation = 0.475
+shader_parameter/reference_value = 0.529
+shader_parameter/saturation_contrast = 1.0
+shader_parameter/value_contrast = 1.0
+shader_parameter/value_shift = 0.0
+shader_parameter/strength = 1.0

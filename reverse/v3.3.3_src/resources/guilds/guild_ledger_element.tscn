@@ -1,0 +1,19 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="StyleBox" uid="uid://b01atwulb04hi" path="res://styles/guild/list_row.tres" id="1"]
+[ext_resource type="Script" uid="uid://dj6kqfgyoimdy" path="res://scripts/gui/abstracts/GuildLedgerElement.gd" id="2"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Guild Ledger Element", "custom_minimum_size", "theme_override_styles/panel", "script", "PanelContainer", "Container", "layout_mode", "mouse_filter", "theme_override_constants/separation", "HBoxContainer", "Direction", "theme_type_variation", "text", "Label", "Info", "size_flags_horizontal", "size_flags_vertical", "VBoxContainer", "Actor", "autowrap_mode", "Detail"),
+"node_count": 6,
+"node_ids": PackedInt32Array(361819178, 737229235, 60482812, 1097573445, 911580919, 90710804),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 4, 0, -1, 3, 1, 0, 2, 1, 3, 2, 0, 0, 0, 9, 5, -1, 3, 6, 3, 7, 3, 8, 4, 0, 1, 0, 13, 10, -1, 4, 1, 5, 6, 3, 11, 6, 12, 7, 0, 1, 0, 17, 14, -1, 5, 6, 3, 15, 8, 16, 4, 7, 3, 8, 3, 0, 3, 0, 13, 18, -1, 4, 6, 3, 11, 6, 12, 9, 19, 3, 0, 3, 0, 13, 20, -1, 4, 6, 3, 11, 6, 12, 10, 19, 3, 0),
+"variants": [Vector2(0, 40), ExtResource("1"), ExtResource("2"), 2, 4, Vector2(32, 0), &"Body", "G_B_DIRECTION_DEPOSIT", 3, "G_B_LEDGER_ACTOR", "G_B_LEDGER_DETAIL"],
+"version": 3
+}

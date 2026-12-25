@@ -1,0 +1,10 @@
+[gd_resource type="StyleBoxTexture" format=3]
+
+[ext_resource type="Texture2D" uid="uid://c6y3qexux0ena" path="res://images/interface/slices/popup_entry_hover.png" id="1"]
+
+[resource]
+texture = ExtResource("1")
+texture_margin_left = 10.0
+texture_margin_top = 10.0
+texture_margin_right = 10.0
+texture_margin_bottom = 10.0

@@ -1,0 +1,20 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dpopupbase001" path="res://scenes/gui/abstracts/popup.tscn" id="1"]
+[ext_resource type="StyleBox" uid="uid://cplate6x4txt" path="res://styles/frames/text_plate.tres" id="2"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [PackedInt32Array(1527638007), PackedInt32Array(1514527979)],
+"names": PackedStringArray("History Info Popup", "Frame", "offset_top", "offset_bottom", "Container", "Header", "Elements", "Title", "text", "Close Button", "Content", "Body", "Order", "layout_mode", "size_flags_vertical", "mouse_filter", "theme_override_styles/panel", "PanelContainer", "Row", "custom_minimum_size", "theme_override_constants/separation", "HBoxContainer", "Label", "theme_type_variation", "vertical_alignment", "Value", "size_flags_horizontal", "horizontal_alignment", "Status", "Amount", "Price", "Total", "Date"),
+"node_count": 27,
+"node_ids": PackedInt32Array(1185603945, 258726491, 1415421657, 1993285259, 495909390, 387777912, 1350770883, 2040340080, 64692378, 1151499438, 1188998565, 1635351408, 1383444076, 251843012, 119507742, 759226503, 2048907185, 1577850434, 2068075035, 1612622979, 1323548539, 4905848, 1142902835, 1848654345, 590335405, 1254047679, 241039891),
+"node_paths": [NodePath("Frame/Container/Header/Elements"), NodePath("Frame/Container/Content/Body")],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 0, 0, 0, 0, 2147483647, 262145, -1, 2, 2, 1, 3, 2, 0, 1073741824, 0, 2147483647, 262151, -1, 1, 8, 3, 0, 1073741825, 0, 17, 262156, -1, 4, 13, 4, 14, 5, 15, 4, 16, 6, 0, 3, 0, 21, 262162, -1, 4, 19, 7, 13, 4, 15, 4, 20, 8, 0, 4, 0, 22, 262166, -1, 5, 19, 9, 13, 4, 23, 10, 8, 11, 24, 12, 0, 4, 0, 22, 524313, -1, 6, 19, 13, 13, 4, 26, 14, 23, 10, 27, 4, 24, 12, 0, 1073741825, 0, 17, 524316, -1, 4, 13, 4, 14, 5, 15, 4, 16, 6, 0, 7, 0, 21, 262162, -1, 4, 19, 7, 13, 4, 15, 4, 20, 8, 0, 8, 0, 22, 262166, -1, 5, 19, 9, 13, 4, 23, 10, 8, 15, 24, 12, 0, 8, 0, 22, 524313, -1, 6, 19, 13, 13, 4, 26, 14, 23, 10, 27, 4, 24, 12, 0, 1073741825, 0, 17, 786461, -1, 4, 13, 4, 14, 5, 15, 4, 16, 6, 0, 11, 0, 21, 262162, -1, 4, 19, 7, 13, 4, 15, 4, 20, 8, 0, 12, 0, 22, 262166, -1, 5, 19, 9, 13, 4, 23, 10, 8, 16, 24, 12, 0, 12, 0, 22, 524313, -1, 6, 19, 13, 13, 4, 26, 14, 23, 10, 27, 4, 24, 12, 0, 1073741825, 0, 17, 1048606, -1, 4, 13, 4, 14, 5, 15, 4, 16, 6, 0, 15, 0, 21, 262162, -1, 4, 19, 7, 13, 4, 15, 4, 20, 8, 0, 16, 0, 22, 262166, -1, 5, 19, 9, 13, 4, 23, 10, 8, 17, 24, 12, 0, 16, 0, 22, 524313, -1, 6, 19, 13, 13, 4, 26, 14, 23, 10, 27, 4, 24, 12, 0, 1073741825, 0, 17, 1310751, -1, 4, 13, 4, 14, 5, 15, 4, 16, 6, 0, 19, 0, 21, 262162, -1, 4, 19, 7, 13, 4, 15, 4, 20, 8, 0, 20, 0, 22, 262166, -1, 5, 19, 9, 13, 4, 23, 10, 8, 18, 24, 12, 0, 20, 0, 22, 524313, -1, 6, 19, 13, 13, 4, 26, 14, 23, 10, 27, 4, 24, 12, 0, 1073741825, 0, 17, 1572896, -1, 4, 13, 4, 14, 5, 15, 4, 16, 6, 0, 23, 0, 21, 262162, -1, 4, 19, 7, 13, 4, 15, 4, 20, 8, 0, 24, 0, 22, 262166, -1, 5, 19, 9, 13, 4, 23, 10, 8, 19, 24, 12, 0, 24, 0, 22, 524313, -1, 6, 19, 13, 13, 4, 26, 14, 23, 10, 27, 4, 24, 12, 0),
+"variants": [ExtResource("1"), -124.0, 124.0, "HISTORY", 2, 6, ExtResource("2"), Vector2(0, 24), 4, Vector2(96, 0), &"Row", "TYPE", 1, Vector2(64, 0), 3, "STATUS", "AMOUNT", "PRICE", "TOTAL", "DATE"],
+"version": 3
+}

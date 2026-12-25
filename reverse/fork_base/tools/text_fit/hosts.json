@@ -1,0 +1,164 @@
+{
+	"about": "List elements under resources/ and the hosts that place them at run time, outermost first. Each step names the scene it is in and either the list the next scene is added to, or the node where the scene already embeds it. The audit measures each element inside its hosts, at the width they give it. Elements not listed are measured alone.",
+	"elements": {
+		"res://resources/adventuring_offer_element.tscn": [
+			{"scene": "res://scenes/gui/elements/adventuring.tscn", "list": "Frame/Container/Content/Panels/Board/Offers Pane/Scroll/List"}
+		],
+		"res://resources/auto_loot/auto_loot_condition_element.tscn": [
+			{"scene": "res://scenes/gui/popups/settings/auto_loot_rule_popup.tscn", "list": "Frame/Container/Content/Body/Conditions/Scroll/List"}
+		],
+		"res://resources/boats/boat_element.tscn": [
+			{"scene": "res://scenes/gui/elements/boat_catalogue.tscn", "list": "Frame/Container/Content/List Pane/Scroll/List"}
+		],
+		"res://resources/chat/chat_player_element.tscn": [
+			{"scene": "res://scenes/gui/elements/chatbox.tscn", "list": "Frame/Background/Scroll/Container"}
+		],
+		"res://resources/collection_log/drop_row.tscn": [
+			{"scene": "res://scenes/gui/elements/collection_log.tscn", "list": "Frame/Container/Content/Panels/Collection/Bestiary Section/Detail/Inner/Drops Scroll/Blocks"},
+			{"scene": "res://resources/collection_log/group_block.tscn", "list": "Body/List"}
+		],
+		"res://resources/collection_log/effect_row.tscn": [
+			{"scene": "res://scenes/gui/elements/collection_log.tscn", "list": "Frame/Container/Content/Panels/Collection/Effects Section/Scroll/Margin/Blocks"},
+			{"scene": "res://resources/collection_log/group_block.tscn", "list": "Body/List"}
+		],
+		"res://resources/collection_log/enchant_row.tscn": [
+			{"scene": "res://scenes/gui/elements/collection_log.tscn", "list": "Frame/Container/Content/Panels/Collection/Enchantments Section/Scroll/Margin/Blocks"},
+			{"scene": "res://resources/collection_log/group_block.tscn", "list": "Body/List"}
+		],
+		"res://resources/collection_log/enchant_rate_row.tscn": [
+			{"scene": "res://scenes/gui/elements/collection_log.tscn", "list": "Frame/Container/Content/Panels/Collection/Enchantments Section/Scroll/Margin/Blocks"},
+			{"scene": "res://resources/collection_log/group_block.tscn", "list": "Body/List"},
+			{"scene": "res://resources/collection_log/enchant_row.tscn", "list": "Margin/Row/Body/Rates"}
+		],
+		"res://resources/collection_log/fish_row.tscn": [
+			{"scene": "res://scenes/gui/elements/collection_log.tscn", "list": "Frame/Container/Content/Panels/Collection/Fishing Section/Inner/Scroll/Margin/Blocks"},
+			{"scene": "res://resources/collection_log/group_block.tscn", "list": "Body/List"}
+		],
+		"res://resources/collection_log/recent_row.tscn": [
+			{"scene": "res://scenes/gui/elements/collection_log.tscn", "list": "Frame/Container/Content/Panels/Collection/Overview Section/Side/Recent/Inner/Scroll/List"}
+		],
+		"res://resources/collection_log/set_row.tscn": [
+			{"scene": "res://scenes/gui/elements/collection_log.tscn", "list": "Frame/Container/Content/Panels/Collection/Sets Section/Scroll/Margin/Blocks"},
+			{"scene": "res://resources/collection_log/group_block.tscn", "list": "Body/List"}
+		],
+		"res://resources/collection_log/set_effect_row.tscn": [
+			{"scene": "res://scenes/gui/elements/collection_log.tscn", "list": "Frame/Container/Content/Panels/Collection/Sets Section/Scroll/Margin/Blocks"},
+			{"scene": "res://resources/collection_log/group_block.tscn", "list": "Body/List"},
+			{"scene": "res://resources/collection_log/set_row.tscn", "list": "Margin/Row/Body/Effects"}
+		],
+		"res://resources/colosseum/repair_row.tscn": [
+			{"scene": "res://scenes/gui/elements/colosseum_repair.tscn", "list": "Frame/Container/Content/Panels/List Pane/Scroll/List"}
+		],
+		"res://resources/debugging_teleport_category.tscn": [
+			{"scene": "res://scenes/gui/elements/debugging.tscn", "list": "Frame/Scroll/List"}
+		],
+		"res://resources/exchange/depth_row.tscn": [
+			{"scene": "res://scenes/gui/elements/exchange.tscn", "list": "Frame/Container/Content/Pages/Market/Item Pane/Inner/Pages/Quote/Chart Group/Stack/Views/Book/Frame/Scroll/List"}
+		],
+		"res://resources/exchange/market_row.tscn": [
+			{"scene": "res://scenes/gui/elements/exchange.tscn", "list": "Frame/Container/Content/Pages/Market/List Pane/List Frame/Scroll/List"}
+		],
+		"res://resources/exchange/offer_card.tscn": [
+			{"scene": "res://scenes/gui/elements/exchange.tscn", "list": "Frame/Container/Content/Pages/Offers/Frame/Scroll/Grid"}
+		],
+		"res://resources/exchange/order_history_element.tscn": [
+			{"scene": "res://scenes/gui/elements/exchange.tscn", "list": "Frame/Container/Content/Pages/History/Frame/Scroll/List"}
+		],
+		"res://resources/exchange/stat_tile.tscn": [
+			{"scene": "res://scenes/gui/elements/exchange.tscn", "instance": "Frame/Container/Content/Pages/Stats/Frame/Scroll/Margin/List/Grid/Tile 1"}
+		],
+		"res://resources/exchange/trade_history_element.tscn": [
+			{"scene": "res://scenes/gui/elements/exchange.tscn", "list": "Frame/Container/Content/Pages/History/Frame/Scroll/List"}
+		],
+		"res://resources/guilds/guild_application_element.tscn": [
+			{"scene": "res://scenes/gui/elements/guilds.tscn", "list": "Frame/Container/Content/View/Overview/Invites/Scroll/Sections/Requests Group/Body/Content/List"}
+		],
+		"res://resources/guilds/guild_area_element.tscn": [
+			{"scene": "res://scenes/gui/elements/guild_housing.tscn", "list": "Frame/Container/Content/Panes/Areas/Body/Scroll/List"}
+		],
+		"res://resources/guilds/guild_bank_rights_element.tscn": [
+			{"scene": "res://scenes/gui/elements/guild_bank.tscn", "list": "Bank Config Popup/Frame/Container/Content/Body/Ranks/Scroll/List"}
+		],
+		"res://resources/guilds/guild_chat_log.tscn": [
+			{"scene": "res://scenes/gui/elements/guilds.tscn", "instance": "Frame/Container/Content/View/Guild View/Chat/Log"}
+		],
+		"res://resources/guilds/guild_chronicle_element.tscn": [
+			{"scene": "res://scenes/gui/elements/guilds.tscn", "list": "Frame/Container/Content/View/Guild View/Info/Sections/Chronicle/Body/List"}
+		],
+		"res://resources/guilds/guild_event_element.tscn": [
+			{"scene": "res://scenes/gui/elements/guilds.tscn", "list": "Frame/Container/Content/View/Guild View/Calendar/Body/Scroll/List"}
+		],
+		"res://resources/guilds/guild_invite_element.tscn": [
+			{"scene": "res://scenes/gui/elements/guilds.tscn", "list": "Frame/Container/Content/View/Overview/Invites/Scroll/Sections/Invitations Group/Body/Content/List"}
+		],
+		"res://resources/guilds/guild_ledger_element.tscn": [
+			{"scene": "res://scenes/gui/elements/guild_bank.tscn", "list": "Frame/Container/Content/Panes/Ledger/Body/Scroll/List"}
+		],
+		"res://resources/guilds/guild_promoted_element.tscn": [
+			{"scene": "res://scenes/gui/elements/guilds.tscn", "list": "Frame/Container/Content/View/Overview/Frame/Elements/Promoted/Slots"}
+		],
+		"res://resources/guilds/guild_rival_element.tscn": [
+			{"scene": "res://scenes/gui/elements/guild_war.tscn", "list": "Frame/Container/Content/Rivals/Body/List/Scroll/Opponents"}
+		],
+		"res://resources/guilds/guild_task_element.tscn": [
+			{"scene": "res://scenes/gui/elements/guilds.tscn", "list": "Frame/Container/Content/View/Guild View/Tasks/Active/Body/Scroll/List"}
+		],
+		"res://resources/guilds/guild_tier_element.tscn": [
+			{"scene": "res://scenes/gui/elements/guild_housing.tscn", "list": "Frame/Container/Content/Panes/Areas/Body/Scroll/List"}
+		],
+		"res://resources/guilds/guild_unlock_element.tscn": [
+			{"scene": "res://scenes/gui/elements/guild_housing.tscn", "list": "Frame/Container/Content/Panes/Unlocks/Body/Scroll/List"}
+		],
+		"res://resources/guilds/guild_war_element.tscn": [
+			{"scene": "res://scenes/gui/elements/guild_war.tscn", "list": "Frame/Container/Content/Panes/Standings/Body/Scroll/List"}
+		],
+		"res://resources/guilds/guild_war_setup_element.tscn": [
+			{"scene": "res://scenes/gui/elements/guild_war.tscn", "list": "Frame/Container/Content/Panes/Setup/Body/Form/Nearby/Scroll/List"}
+		],
+		"res://resources/housing/house_person_element.tscn": [
+			{"scene": "res://scenes/gui/elements/housing.tscn", "list": "Frame/Container/Content/House Info/Columns/Left/Roommates Group/Body/Scroll/List"}
+		],
+		"res://resources/housing/house_preview_element.tscn": [
+			{"scene": "res://scenes/gui/elements/housing.tscn", "list": "Frame/Container/Content/Portal Interface/Browse Pane/Content/Scroll/List"}
+		],
+		"res://resources/leaderboards/player_stat_row.tscn": [
+			{"scene": "res://scenes/gui/elements/collection_log.tscn", "list": "Frame/Container/Content/Panels/Leaderboards/Player View/Inner/Body/Table/Scroll/List"}
+		],
+		"res://resources/leaderboards/rank_plate_row.tscn": [
+			{"scene": "res://scenes/gui/elements/collection_log.tscn", "list": "Frame/Container/Content/Panels/Leaderboards/Boards View/Results Column/Results Pane/Inner/Body/Scroll/List"}
+		],
+		"res://resources/leaderboards/rank_row.tscn": [
+			{"scene": "res://scenes/gui/elements/collection_log.tscn", "list": "Frame/Container/Content/Panels/Leaderboards/Boards View/Results Column/Results Pane/Inner/Body/Scroll/List"}
+		],
+		"res://resources/leaderboards/rank_share_row.tscn": [
+			{"scene": "res://scenes/gui/elements/fishing_records.tscn", "list": "Frame/Container/Content/Pane/Guild Page/Body/Members/Inner/Scroll/List"}
+		],
+		"res://resources/lists/list_static_value_stepper_element.tscn": [
+			{"scene": "res://scenes/gui/elements/fishing_records.tscn", "list": "Guild Payout Popup/Frame/Container/Content/Body/Scroll/List"}
+		],
+		"res://resources/popups/colour_channels.tscn": [
+			{"scene": "res://scenes/gui/abstracts/colour_picker_popup.tscn", "instance": "Frame/Container/Content/Body/Channels"}
+		],
+		"res://resources/popups/duel_restrictions.tscn": [
+			{"scene": "res://scenes/gui/popups/duel/duel_confirm.tscn", "instance": "Frame/Container/Content/Columns/Rules"}
+		],
+		"res://resources/profile/look_entry_element.tscn": [
+			{"scene": "res://scenes/gui/popups/profile/frame_picker_popup.tscn", "list": "Frame/Container/Content/Body/Columns/Scroll/List"}
+		],
+		"res://resources/profile/pet_tile_element.tscn": [
+			{"scene": "res://scenes/gui/elements/profile.tscn", "instance": "Frame/Container/Content/Pets/Body/Summons/Tiles/Tile 1"}
+		],
+		"res://resources/store_element.tscn": [
+			{"scene": "res://scenes/gui/elements/store.tscn", "list": "Frame/Container/Content/Store/Container/Scroll/List"}
+		],
+		"res://resources/trophy_element.tscn": [
+			{"scene": "res://scenes/gui/elements/trophy_store.tscn", "list": "Frame/Container/Content/Catch/Pane/Scroll/List"}
+		],
+		"res://resources/world_map/tablet_row.tscn": [
+			{"scene": "res://scenes/gui/elements/world_map.tscn", "list": "Layout/Rail/Container/Body/Stack/Scroll/List"}
+		],
+		"res://resources/world_map/tablet_tile.tscn": [
+			{"scene": "res://scenes/gui/elements/world_map.tscn", "list": "Layout/Rail/Container/Body/Stack/Tiles Scroll/Tiles"}
+		]
+	}
+}

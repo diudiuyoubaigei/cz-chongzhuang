@@ -1,0 +1,28 @@
+{
+    "description": "A party chat line from an admin with three picks.",
+    "reader": "ChatHandler.read",
+    "captured": "2026-11-29T00:21:43Z",
+    "hex": "1004000e537472657373626f746862316e35002430313966393236312d323162662d373233662d383938302d323361636631353232313732001269636f6e732d70617274792d373033343939000723653630306666040005737461666601000f76616c656e74696e65735f3230323600000a6275675f68756e74657201001377696c645f66697368696e675f77656967687400",
+    "expected": {
+        "chat_type": 4,
+        "message": "icons-party-703499",
+        "name_icons": [
+            {
+                "family": "staff",
+                "tier": 1
+            },
+            {
+                "family": "valentines_2026",
+                "tier": 0
+            },
+            {
+                "family": "bug_hunter",
+                "tier": 1
+            },
+            {
+                "family": "wild_fishing_weight",
+                "tier": 0
+            }
+        ]
+    }
+}

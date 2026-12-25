@@ -1,0 +1,20 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://c00cmiwlrlk28" path="res://scripts/fishing/FishingCast.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://dxgspaaa34lea" path="res://scenes/fishing/cast_arc.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://bi42splbo2123" path="res://scenes/fishing/water_badge.tscn" id="3"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Fishing Cast", "script", "Node2D", "Cast Arc", "Water Badge"),
+"node_count": 3,
+"node_ids": PackedInt32Array(1626073360, 550976469, 329465739),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2, 0, -1, 1, 1, 0, 0, 0, 0, 2147483647, 3, 1, 0, 0, 0, 0, 2147483647, 4, 2, 0, 0),
+"variants": [ExtResource("1"), ExtResource("2"), ExtResource("3")],
+"version": 3
+}

@@ -1,0 +1,6 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" uid="uid://bkp31u5gte87o" path="res://shaders/tilemap.gdshader" id="1"]
+
+[resource]
+shader = ExtResource("1")

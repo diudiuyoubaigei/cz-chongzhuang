@@ -1,0 +1,18 @@
+{
+    "id": "equip_tool",
+    "icon": "sprites/items/copperpickaxe.png",
+    "from_state": true,
+    "steps": [
+        {
+            "target": "inventory",
+            "caption": "lessons:EQUIP_TOOL",
+            "until": "interface:inventory"
+        },
+        {
+            "target": "inventory:weapon",
+            "then": "inventory:equip",
+            "caption": "lessons:EQUIP_TOOL",
+            "until": "item:worn"
+        }
+    ]
+}

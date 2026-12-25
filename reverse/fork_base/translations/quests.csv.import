@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://rikpxph0n2oc"
+
+[deps]
+
+files=["res://translations/quests.ar.translation", "res://translations/quests.de.translation", "res://translations/quests.en.translation", "res://translations/quests.es.translation", "res://translations/quests.fr.translation", "res://translations/quests.hi.translation", "res://translations/quests.id.translation", "res://translations/quests.it.translation", "res://translations/quests.ja.translation", "res://translations/quests.ko.translation", "res://translations/quests.nb.translation", "res://translations/quests.nl.translation", "res://translations/quests.pl.translation", "res://translations/quests.pt.translation", "res://translations/quests.ro.translation", "res://translations/quests.ru.translation", "res://translations/quests.tl.translation", "res://translations/quests.tr.translation", "res://translations/quests.zh.translation"]
+
+source_file="res://translations/quests.csv"
+dest_files=["res://translations/quests.ar.translation", "res://translations/quests.de.translation", "res://translations/quests.en.translation", "res://translations/quests.es.translation", "res://translations/quests.fr.translation", "res://translations/quests.hi.translation", "res://translations/quests.id.translation", "res://translations/quests.it.translation", "res://translations/quests.ja.translation", "res://translations/quests.ko.translation", "res://translations/quests.nb.translation", "res://translations/quests.nl.translation", "res://translations/quests.pl.translation", "res://translations/quests.pt.translation", "res://translations/quests.ro.translation", "res://translations/quests.ru.translation", "res://translations/quests.tl.translation", "res://translations/quests.tr.translation", "res://translations/quests.zh.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

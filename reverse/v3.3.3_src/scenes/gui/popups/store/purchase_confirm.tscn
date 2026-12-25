@@ -1,0 +1,21 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dpopupbase001" path="res://scenes/gui/abstracts/popup.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://cpopuprow001" path="res://resources/popups/popup_row.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://bpopupbtns01" path="res://resources/popups/popup_buttons.tscn" id="3"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [PackedInt32Array(1527638007), PackedInt32Array(1514527979)],
+"names": PackedStringArray("Purchase Confirm", "Frame", "offset_top", "offset_bottom", "Container", "Header", "Elements", "Title", "text", "Close Button", "Content", "Body", "Info", "layout_mode", "size_flags_vertical", "Buttons", "accept_text", "decline_text"),
+"node_count": 5,
+"node_ids": PackedInt32Array(1971062288, 258726491, 1415421657, 521313745, 1029694368),
+"node_paths": [NodePath("Frame/Container/Header/Elements"), NodePath("Frame/Container/Content/Body")],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 0, 0, 0, 0, 2147483647, 262145, -1, 2, 2, 1, 3, 2, 0, 1073741824, 0, 2147483647, 262151, -1, 1, 8, 3, 0, 1073741825, 0, 2147483647, 262156, 4, 2, 13, 5, 14, 6, 0, 1073741825, 0, 2147483647, 524303, 7, 3, 13, 5, 16, 8, 17, 9, 0),
+"variants": [ExtResource("1"), -72.0, 72.0, "CONFIRM", ExtResource("2"), 2, 3, ExtResource("3"), "ACCEPT", "DECLINE"],
+"version": 3
+}

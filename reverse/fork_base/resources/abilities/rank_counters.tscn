@@ -1,0 +1,44 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://gg2awbls68r4" path="res://scripts/gui/abstracts/RankCounters.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://o71qn0gptuxm" path="res://images/interface/abilities/counter_element.png" id="2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_11xk1"]
+resource_local_to_scene = true
+atlas = ExtResource("2")
+region = Rect2(0, 0, 10, 10)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4q5cp"]
+resource_local_to_scene = true
+atlas = ExtResource("2")
+region = Rect2(0, 0, 10, 10)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wv77c"]
+resource_local_to_scene = true
+atlas = ExtResource("2")
+region = Rect2(0, 0, 10, 10)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u1xxv"]
+resource_local_to_scene = true
+atlas = ExtResource("2")
+region = Rect2(0, 0, 10, 10)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y0fxr"]
+resource_local_to_scene = true
+atlas = ExtResource("2")
+region = Rect2(0, 0, 10, 10)
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Rank Counters", "mouse_filter", "theme_override_constants/separation", "alignment", "script", "HBoxContainer", "Counter 1", "custom_minimum_size", "layout_mode", "texture", "stretch_mode", "TextureRect", "Counter 2", "Counter 3", "Counter 4", "Counter 5"),
+"node_count": 6,
+"node_ids": PackedInt32Array(238484693, 1347242813, 1867764666, 1012313334, 1235172567, 2125400942),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 5, 0, -1, 4, 1, 0, 2, 1, 3, 2, 4, 3, 0, 0, 0, 11, 6, -1, 5, 7, 4, 8, 0, 1, 0, 9, 5, 10, 6, 0, 0, 0, 11, 12, -1, 5, 7, 4, 8, 0, 1, 0, 9, 7, 10, 6, 0, 0, 0, 11, 13, -1, 5, 7, 4, 8, 0, 1, 0, 9, 8, 10, 6, 0, 0, 0, 11, 14, -1, 5, 7, 4, 8, 0, 1, 0, 9, 9, 10, 6, 0, 0, 0, 11, 15, -1, 5, 7, 4, 8, 0, 1, 0, 9, 10, 10, 6, 0),
+"variants": [2, -1, 1, ExtResource("1"), Vector2(5, 5), SubResource("AtlasTexture_11xk1"), 5, SubResource("AtlasTexture_4q5cp"), SubResource("AtlasTexture_wv77c"), SubResource("AtlasTexture_u1xxv"), SubResource("AtlasTexture_y0fxr")],
+"version": 3
+}

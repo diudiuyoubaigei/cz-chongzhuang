@@ -1,0 +1,20 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://bjp5ol5g7a88m" path="res://scripts/gui/abstracts/EffectBarElement.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://pwx188np02yb" path="res://images/interface/effecticons/burning.png" id="2"]
+[ext_resource type="Script" uid="uid://bukrtoh7bbq4o" path="res://scripts/gui/abstracts/Tooltip.gd" id="3"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Effect Bar Element", "custom_minimum_size", "layout_mode", "anchors_preset", "offset_right", "offset_bottom", "size_flags_horizontal", "size_flags_vertical", "mouse_filter", "script", "Control", "Icon", "texture", "expand_mode", "stretch_mode", "TextureRect", "Duration", "anchor_top", "anchor_right", "anchor_bottom", "offset_left", "offset_top", "grow_horizontal", "grow_vertical", "theme_type_variation", "text", "horizontal_alignment", "vertical_alignment", "Label", "Strength", "Tooltip", "max_words_per_line"),
+"node_count": 5,
+"node_ids": PackedInt32Array(200130321, 1663733648, 1663733649, 1663733650, 1262684751),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 10, 0, -1, 9, 1, 0, 2, 1, 3, 2, 4, 3, 5, 3, 6, 2, 7, 4, 8, 5, 9, 6, 0, 0, 0, 15, 11, -1, 6, 1, 7, 2, 8, 8, 5, 12, 9, 13, 8, 14, 10, 0, 0, 0, 28, 16, -1, 15, 2, 8, 3, 11, 17, 12, 18, 12, 19, 12, 20, 13, 21, 14, 4, 13, 5, 15, 22, 5, 23, 2, 24, 16, 25, 17, 26, 8, 27, 8, 0, 0, 0, 28, 29, -1, 11, 2, 8, 3, 18, 18, 12, 20, 13, 21, 19, 4, 13, 5, 20, 22, 5, 24, 16, 26, 8, 27, 8, 0, 0, 0, 10, 30, -1, 9, 2, 8, 3, 21, 18, 12, 19, 12, 22, 5, 23, 5, 8, 8, 9, 22, 31, 23, 0),
+"variants": [Vector2(24, 24), 3, 0, 24.0, 4, 2, ExtResource("1"), Vector2(16, 16), 1, ExtResource("2"), 5, 12, 1.0, -4.0, -8.0, 3.0, &"Overlay", "30", 10, 16.0, 27.0, 15, ExtResource("3"), 8],
+"version": 3
+}

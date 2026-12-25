@@ -1,0 +1,1 @@
+{"icon":"sprites/items/small_boat.png","steps":[{"target":"boat:sail","caption":"lessons:BOAT_SAIL","keys":["move"],"strip":"interface/lessons/boat_lesson_sail.png","until":"boat:sailed|seconds:20"}]}

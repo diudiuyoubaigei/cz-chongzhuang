@@ -1,0 +1,58 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Texture2D" uid="uid://c6gkqukk2ry55" path="res://images/interface/chatui.png" id="1"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a57du"]
+atlas = ExtResource("1")
+region = Rect2(230, 27, 50, 19)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_k7jkt"]
+content_margin_top = 4.0
+texture = SubResource("AtlasTexture_a57du")
+texture_margin_left = 8.0
+texture_margin_top = 12.0
+texture_margin_right = 8.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kb5oa"]
+atlas = ExtResource("1")
+region = Rect2(137, 24, 50, 24)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cple0"]
+content_margin_bottom = 5.0
+texture = SubResource("AtlasTexture_kb5oa")
+texture_margin_left = 8.0
+texture_margin_top = 6.0
+texture_margin_right = 8.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_xceu6"]
+content_margin_bottom = 5.0
+texture = SubResource("AtlasTexture_kb5oa")
+texture_margin_left = 8.0
+texture_margin_top = 6.0
+texture_margin_right = 8.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iqmyt"]
+atlas = ExtResource("1")
+region = Rect2(86, 24, 50, 24)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_fet1e"]
+content_margin_bottom = 5.0
+texture = SubResource("AtlasTexture_iqmyt")
+texture_margin_left = 8.0
+texture_margin_top = 6.0
+texture_margin_right = 8.0
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Category Element", "custom_minimum_size", "offset_right", "offset_bottom", "theme_override_constants/outline_size", "theme_override_styles/normal", "theme_override_styles/pressed", "theme_override_styles/hover", "theme_override_styles/focus", "toggle_mode", "Button"),
+"node_count": 1,
+"node_ids": PackedInt32Array(165876076),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 10, 0, -1, 9, 1, 0, 2, 1, 3, 2, 4, 3, 5, 4, 6, 5, 7, 6, 8, 7, 9, 8, 0),
+"variants": [Vector2(56, 32), 38.0, 20.0, 5, SubResource("StyleBoxTexture_k7jkt"), SubResource("StyleBoxTexture_cple0"), SubResource("StyleBoxTexture_xceu6"), SubResource("StyleBoxTexture_fet1e"), true],
+"version": 3
+}

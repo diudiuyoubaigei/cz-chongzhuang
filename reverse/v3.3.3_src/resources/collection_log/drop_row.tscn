@@ -1,0 +1,21 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="StyleBox" uid="uid://c0vgxtrhuavy5" path="res://styles/frames/header_plate.tres" id="1"]
+[ext_resource type="Script" uid="uid://c80ph5k2luds8" path="res://scripts/gui/abstracts/DropRow.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://dmbabf4hix4j8" path="res://resources/slots/slot_common.tres" id="3"]
+[ext_resource type="Script" uid="uid://bukrtoh7bbq4o" path="res://scripts/gui/abstracts/Tooltip.gd" id="4"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Drop Row", "offset_right", "offset_bottom", "mouse_filter", "theme_override_styles/panel", "script", "PanelContainer", "Margin", "layout_mode", "theme_override_constants/margin_left", "theme_override_constants/margin_top", "theme_override_constants/margin_right", "theme_override_constants/margin_bottom", "MarginContainer", "Row", "size_flags_horizontal", "theme_override_constants/separation", "HBoxContainer", "Bed", "custom_minimum_size", "size_flags_vertical", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "NinePatchRect", "Icon", "anchors_preset", "anchor_right", "anchor_bottom", "offset_left", "offset_top", "grow_horizontal", "grow_vertical", "expand_mode", "stretch_mode", "TextureRect", "Body", "VBoxContainer", "Name", "theme_override_colors/font_outline_color", "theme_override_constants/outline_size", "text", "vertical_alignment", "text_overrun_behavior", "Label", "Comp", "theme_override_colors/font_color", "autowrap_mode", "Figures", "Odds", "horizontal_alignment", "Count", "Hover", "Control"),
+"node_count": 12,
+"node_ids": PackedInt32Array(497147494, 727801582, 1235383928, 23975195, 301411533, 1195416992, 1780325872, 1201056656, 863075871, 1904964709, 1956870793, 431938874),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 6, 0, -1, 5, 1, 0, 2, 1, 3, 2, 4, 3, 5, 4, 0, 0, 0, 13, 7, -1, 6, 8, 2, 3, 2, 9, 5, 10, 2, 11, 5, 12, 2, 0, 1, 0, 17, 14, -1, 3, 8, 2, 15, 6, 16, 7, 0, 2, 0, 26, 18, -1, 8, 19, 8, 8, 2, 20, 5, 21, 9, 22, 10, 23, 5, 24, 10, 25, 5, 0, 3, 0, 37, 27, -1, 13, 8, 11, 28, 12, 29, 13, 30, 13, 31, 14, 32, 14, 1, 15, 2, 15, 33, 2, 34, 2, 3, 2, 35, 11, 36, 16, 0, 2, 0, 39, 38, -1, 5, 8, 2, 15, 6, 20, 5, 3, 2, 16, 11, 0, 5, 0, 46, 40, -1, 7, 8, 2, 15, 6, 41, 17, 42, 5, 43, 18, 44, 11, 45, 6, 0, 5, 0, 46, 47, -1, 8, 8, 2, 15, 6, 48, 19, 41, 17, 42, 5, 43, 20, 44, 11, 49, 2, 0, 2, 0, 39, 50, -1, 5, 19, 21, 8, 2, 20, 5, 3, 2, 16, 11, 0, 8, 0, 46, 51, -1, 7, 8, 2, 48, 22, 41, 17, 42, 5, 43, 23, 52, 2, 44, 11, 0, 8, 0, 46, 53, -1, 7, 8, 2, 48, 24, 41, 17, 42, 5, 43, 25, 52, 2, 44, 11, 0, 0, 0, 55, 54, -1, 2, 8, 2, 5, 26, 0),
+"variants": [155.0, 38.0, 2, ExtResource("1"), ExtResource("2"), 4, 3, 8, Vector2(26, 26), ExtResource("3"), 6, 1, 15, 1.0, 4.0, -4.0, 5, Color(0, 0, 0, 1), "Item", Color(0.65, 0.65, 0.65, 1), "Ownership", Vector2(96, 0), Color(1, 1, 0, 1), "1/128", Color(0.8, 0.8, 0.8, 1), "x0", ExtResource("4")],
+"version": 3
+}

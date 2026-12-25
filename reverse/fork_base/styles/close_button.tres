@@ -1,0 +1,10 @@
+[gd_resource type="StyleBoxTexture" format=3]
+
+[ext_resource type="Texture2D" uid="uid://8vujcxvpvpdh" path="res://images/interface/guilds/elements.png" id="1"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pmg8l"]
+atlas = ExtResource("1")
+region = Rect2(64, 0, 11, 11)
+
+[resource]
+texture = SubResource("AtlasTexture_pmg8l")

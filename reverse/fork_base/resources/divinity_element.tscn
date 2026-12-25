@@ -1,0 +1,23 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Texture2D" uid="uid://diwqfc4eemghd" path="res://resources/divinity/accuracyboost.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://dybdbdqn35awv" path="res://resources/divinity/accuracyboost_pressed.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://ctha5dbkgubs0" path="res://resources/divinity/accuracyboost_hover.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://dbwgosfoaq3vs" path="res://resources/divinity/accuracyboost_disabled.tres" id="4"]
+[ext_resource type="Script" uid="uid://d20pac4ajayn7" path="res://scripts/gui/abstracts/DivinityElement.gd" id="5"]
+[ext_resource type="Script" uid="uid://bukrtoh7bbq4o" path="res://scripts/gui/abstracts/Tooltip.gd" id="6"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Divinity Element", "custom_minimum_size", "offset_right", "offset_bottom", "size_flags_horizontal", "size_flags_vertical", "toggle_mode", "texture_normal", "texture_pressed", "texture_hover", "texture_disabled", "stretch_mode", "script", "TextureButton", "Tooltip", "layout_mode", "anchors_preset", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "mouse_filter"),
+"node_count": 2,
+"node_ids": PackedInt32Array(1710935893, 316701493),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 13, 0, -1, 12, 1, 0, 2, 1, 3, 1, 4, 2, 5, 2, 6, 3, 7, 4, 8, 5, 9, 6, 10, 7, 11, 8, 12, 9, 0, 0, 0, 13, 14, -1, 10, 15, 10, 16, 11, 17, 12, 18, 12, 19, 13, 20, 13, 21, 10, 6, 3, 11, 8, 12, 14, 0),
+"variants": [Vector2(24, 24), 48.0, 3, true, ExtResource("1"), ExtResource("2"), ExtResource("3"), ExtResource("4"), 5, ExtResource("5"), 1, 15, 1.0, 2, ExtResource("6")],
+"version": 3
+}

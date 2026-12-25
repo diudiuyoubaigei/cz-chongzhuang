@@ -1,0 +1,25 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://c7jcvw26jslca" path="res://scripts/gui/OrbElement.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://b3j8gx36djgdj" path="res://images/interface/bars/divinity_bar.png" id="2"]
+[ext_resource type="Shader" uid="uid://cxeniommde6nb" path="res://shaders/orb.gdshader" id="3"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_0psrb"]
+resource_local_to_scene = true
+shader = ExtResource("3")
+shader_parameter/threshold = 0.0
+
+[resource]
+_bundled = {
+"conn_count": 2,
+"conns": PackedInt32Array(0, 0, 28, 27, 2, 0, 0, 0, 0, 30, 29, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Orb Element", "custom_minimum_size", "size_flags_horizontal", "size_flags_vertical", "mouse_filter", "script", "sheet", "cell_size", "TextureRect", "Orb", "layout_mode", "anchors_preset", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "stretch_mode", "Fill", "material", "State", "Active", "visible", "Text", "theme_type_variation", "horizontal_alignment", "vertical_alignment", "Label", "handle_mouse_entered", "mouse_entered", "handle_mouse_exited", "mouse_exited"),
+"node_count": 6,
+"node_ids": PackedInt32Array(492463486, 68560183, 166437312, 212892976, 1548209135, 1650365852),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 8, 0, -1, 7, 1, 0, 2, 1, 3, 1, 4, 2, 5, 3, 6, 4, 7, 5, 0, 0, 0, 8, 9, -1, 8, 10, 6, 11, 7, 12, 8, 13, 8, 14, 2, 15, 2, 4, 2, 16, 9, 0, 0, 0, 8, 17, -1, 9, 18, 10, 10, 6, 11, 7, 12, 8, 13, 8, 14, 2, 15, 2, 4, 2, 16, 9, 0, 0, 0, 8, 19, -1, 8, 10, 6, 11, 7, 12, 8, 13, 8, 14, 2, 15, 2, 4, 2, 16, 9, 0, 0, 0, 8, 20, -1, 9, 21, 11, 10, 6, 11, 7, 12, 8, 13, 8, 14, 2, 15, 2, 4, 2, 16, 9, 0, 0, 0, 26, 22, -1, 10, 21, 11, 10, 6, 11, 7, 12, 8, 13, 8, 14, 2, 15, 2, 23, 12, 24, 6, 25, 6, 0),
+"variants": [Vector2(22, 20), 4, 2, ExtResource("1"), ExtResource("2"), 14, 1, 15, 1.0, 5, SubResource("ShaderMaterial_0psrb"), false, &"Overlay"],
+"version": 3
+}

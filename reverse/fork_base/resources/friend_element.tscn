@@ -1,0 +1,21 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="StyleBox" uid="uid://c4olmr5l5wtdq" path="res://styles/list/list_item.tres" id="1"]
+[ext_resource type="StyleBox" uid="uid://dc71p8hu0rrkw" path="res://styles/list/list_item_pressed.tres" id="2"]
+[ext_resource type="StyleBox" uid="uid://g16rmacfayah" path="res://styles/list/list_item_hover.tres" id="3"]
+[ext_resource type="Script" uid="uid://bf4r7qv6p46ct" path="res://scripts/gui/abstracts/FriendElement.gd" id="4"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Friend Element", "custom_minimum_size", "anchor_right", "anchor_bottom", "offset_right", "offset_bottom", "grow_horizontal", "size_flags_horizontal", "focus_mode", "mouse_filter", "theme_override_styles/normal", "theme_override_styles/pressed", "theme_override_styles/hover", "script", "Button", "Name", "layout_mode", "anchors_preset", "anchor_left", "anchor_top", "offset_left", "offset_top", "grow_vertical", "theme_type_variation", "theme_override_constants/line_spacing", "text", "vertical_alignment", "Label", "Status", "theme_override_colors/font_color", "horizontal_alignment"),
+"node_count": 3,
+"node_ids": PackedInt32Array(2036980228, 2089512784, 2037499410),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 14, 0, -1, 13, 1, 0, 2, 1, 3, 2, 4, 3, 5, 4, 6, 5, 7, 6, 8, 7, 9, 8, 10, 9, 11, 10, 12, 11, 13, 12, 0, 0, 0, 27, 15, -1, 17, 16, 8, 17, 13, 18, 14, 19, 15, 2, 16, 3, 17, 20, 18, 21, 19, 4, 20, 5, 21, 6, 5, 22, 5, 9, 8, 23, 22, 24, 23, 25, 24, 26, 8, 0, 0, 0, 27, 28, -1, 19, 16, 8, 17, 13, 18, 25, 19, 15, 2, 26, 3, 17, 20, 27, 21, 19, 4, 28, 5, 21, 6, 5, 22, 5, 9, 8, 23, 22, 29, 29, 24, 23, 25, 30, 30, 5, 26, 8, 0),
+"variants": [Vector2(0, 32), 0.298, 0.089, 0.192001, -14.152, 2, 3, 0, 1, ExtResource("1"), ExtResource("2"), ExtResource("3"), ExtResource("4"), -1, 0.047, 0.219, 0.707, 0.812, 0.0271358, -0.00800037, 0.0252075, 0.0159988, &"Body", -4, "test3", 0.67, 0.967, 0.0889587, 0.388092, Color(0.886275, 0, 0, 1), "World 13"],
+"version": 3
+}

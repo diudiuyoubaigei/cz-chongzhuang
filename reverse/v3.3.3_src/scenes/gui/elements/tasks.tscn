@@ -1,0 +1,42 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dmenubasescn1" path="res://scenes/gui/abstracts/menu.tscn" id="1"]
+[ext_resource type="Script" uid="uid://ch78bbmve1b34" path="res://scripts/gui/Tasks.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://w40t0jdrh8ss" path="res://images/interface/slices/dialog_normal.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://0y3rhof0k7kt" path="res://scenes/gui/abstracts/header.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://buxmgh3dut5ei" path="res://resources/header_label.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://dksqdpprx67bk" path="res://resources/buttons/close_button.tscn" id="6"]
+[ext_resource type="Texture2D" uid="uid://itettydqeua8" path="res://images/interface/slices/inner-container.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://c8l0dxyqm3mjh" path="res://resources/skills/bar.tres" id="8"]
+[ext_resource type="Texture2D" uid="uid://cm124p2odnw21" path="res://resources/skills/progress.tres" id="9"]
+[ext_resource type="Texture2D" uid="uid://uti7gnjtnlrp" path="res://images/interface/checkmarks/checkmark-checked.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://dbuggqj730545" path="res://images/interface/checkmarks/checkmark.png" id="11"]
+[ext_resource type="StyleBox" uid="uid://oh8xulusgqlm" path="res://styles/simple_buttons/button.tres" id="12"]
+[ext_resource type="StyleBox" uid="uid://cll5d5bmljved" path="res://styles/simple_buttons/button_pressed.tres" id="13"]
+[ext_resource type="StyleBox" uid="uid://h4af57g68edc" path="res://styles/simple_buttons/button_hover.tres" id="14"]
+[ext_resource type="StyleBox" uid="uid://dmsm816luageq" path="res://styles/simple_buttons/button_disabled.tres" id="15"]
+[ext_resource type="PackedScene" uid="uid://dnq5w7xmenpop" path="res://resources/menu_notification.tscn" id="16"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_a6344"]
+texture = ExtResource("8")
+texture_margin_left = 8.0
+texture_margin_top = 4.0
+texture_margin_right = 8.0
+texture_margin_bottom = 4.0
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 3,
+"conns": PackedInt32Array(6, 0, 72, 71, 2, 0, 0, 12, 0, 72, 73, 2, 0, 0, 13, 0, 72, 74, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Tasks", "anchors_preset", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "mouse_filter", "script", "Frame", "layout_mode", "anchor_left", "anchor_top", "offset_left", "offset_top", "offset_right", "offset_bottom", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "axis_stretch_horizontal", "axis_stretch_vertical", "NinePatchRect", "Container", "theme_override_constants/separation", "VBoxContainer", "Header", "Elements", "size_flags_vertical", "HBoxContainer", "Title", "text", "Close Button", "size_flags_horizontal", "Sub Frame", "Info", "theme_override_constants/outline_size", "horizontal_alignment", "autowrap_mode", "Label", "Bar", "custom_minimum_size", "focus_mode", "theme_override_styles/normal", "theme_override_styles/pressed", "theme_override_styles/hover", "theme_override_styles/disabled", "theme_override_styles/focus", "Button", "Progress", "value", "nine_patch_stretch", "stretch_margin_left", "stretch_margin_top", "stretch_margin_right", "stretch_margin_bottom", "texture_progress", "TextureProgressBar", "Receive Tasks", "tooltip_text", "theme_override_constants/check_v_offset", "theme_override_icons/checked", "theme_override_icons/unchecked", "icon_alignment", "CheckBox", "Claim Rewards", "theme_type_variation", "disabled", "Remaining", "Notification", "close", "pressed", "handle_toggle_receive_tasks", "handle_claim_reward"),
+"node_count": 16,
+"node_ids": PackedInt32Array(1593132817, 1752376498, 1319636159, 611124593, 2021124148, 687274897, 1095750398, 817513680, 1419713616, 1791128895, 105298647, 1079873575, 1914652671, 1765003707, 1717675712, 1846032761),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 7, 1, 1, 2, 2, 3, 2, 4, 3, 5, 3, 6, 3, 7, 4, 0, 0, 0, 23, 262152, -1, 20, 9, 5, 1, 6, 10, 7, 11, 7, 2, 7, 3, 7, 12, 8, 13, 9, 14, 10, 15, 11, 4, 3, 5, 3, 6, 12, 16, 13, 17, 6, 18, 6, 19, 6, 20, 6, 21, 5, 22, 5, 0, 1, 0, 26, 262168, -1, 11, 9, 5, 1, 1, 2, 2, 3, 2, 12, 14, 13, 14, 14, 15, 15, 15, 4, 3, 5, 3, 25, 5, 0, 2, 0, 2147483647, 262171, 16, 1, 9, 3, 0, 3, 0, 30, 262172, -1, 2, 9, 3, 29, 17, 0, 4, 0, 2147483647, 262175, 18, 2, 9, 3, 32, 19, 0, 4, 0, 2147483647, 524321, 20, 2, 9, 3, 34, 21, 0, 2, 0, 23, 524323, -1, 10, 9, 3, 34, 22, 29, 22, 16, 23, 17, 24, 18, 24, 19, 24, 20, 24, 21, 5, 22, 5, 0, 7, 0, 26, 262168, -1, 12, 9, 5, 1, 25, 10, 26, 11, 27, 2, 28, 3, 29, 12, 30, 13, 31, 14, 32, 15, 33, 4, 3, 5, 3, 0, 8, 0, 40, 262180, -1, 6, 9, 3, 29, 34, 37, 17, 32, 35, 38, 5, 39, 3, 0, 8, 0, 49, 524329, -1, 11, 42, 36, 9, 3, 34, 17, 29, 34, 43, 12, 6, 5, 44, 37, 45, 37, 46, 37, 47, 37, 48, 37, 0, 10, 0, 58, 262194, -1, 18, 9, 5, 1, 25, 10, 38, 11, 39, 2, 38, 3, 39, 12, 40, 13, 41, 14, 42, 4, 3, 5, 3, 51, 43, 52, 44, 53, 17, 54, 3, 55, 17, 56, 3, 57, 45, 0, 8, 0, 65, 786491, -1, 11, 9, 3, 34, 17, 29, 34, 60, 46, 43, 12, 37, 17, 61, 22, 62, 47, 63, 48, 32, 49, 64, 5, 0, 8, 0, 49, 1048642, -1, 13, 42, 50, 9, 3, 34, 17, 29, 34, 43, 12, 67, 51, 44, 52, 45, 53, 46, 54, 47, 55, 68, 44, 32, 56, 64, 5, 0, 8, 0, 40, 1310789, -1, 5, 9, 3, 29, 34, 37, 17, 32, 57, 38, 5, 0, 0, 0, 2147483647, 524358, 58, 1, 9, 5, 0),
+"variants": [ExtResource("1"), 15, 1.0, 2, ExtResource("2"), 1, 8, 0.5, -171.0, -99.0, 172.0, 154.0, 0, ExtResource("3"), 6.0, -6.0, ExtResource("4"), 4, ExtResource("5"), "DAILY_TASK", ExtResource("6"), 10, 3, ExtResource("7"), 32, -1, 0.009, 0.019, 0.991, 0.986, 0.02099999999999946, -0.06599999999999984, -0.021000000000015, -0.00399999999999067, 6, "Your task is to kill 69 Rats.
+0/69", Vector2(198, 0), SubResource("StyleBoxTexture_a6344"), 0.01, 0.625, 0.0571196, -3.0, 196.057, 100.0, true, ExtResource("9"), "DAILY_TASK_RECEIVE_NOTIFICATIONS_TOOLTIP", ExtResource("10"), ExtResource("11"), "DAILY_TASK_RECEIVE_NOTIFICATIONS", Vector2(192, 0), &"Body", ExtResource("12"), ExtResource("13"), ExtResource("14"), ExtResource("15"), "DAILY_TASK_CLAIM_REWARD", "New task in: 4h 30m", ExtResource("16")],
+"version": 3
+}

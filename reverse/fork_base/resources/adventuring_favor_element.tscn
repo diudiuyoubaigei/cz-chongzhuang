@@ -1,0 +1,21 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="StyleBox" uid="uid://cplate6x4txt" path="res://styles/frames/text_plate.tres" id="1"]
+[ext_resource type="Script" uid="uid://vy24hnxges3s" path="res://scripts/gui/abstracts/AdventuringFavorElement.gd" id="2"]
+[ext_resource type="StyleBox" uid="uid://cprogtrack01" path="res://styles/frames/progress_track.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://cm124p2odnw21" path="res://resources/skills/progress.tres" id="4"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Adventuring Favor Element", "size_flags_horizontal", "mouse_filter", "theme_override_styles/panel", "script", "PanelContainer", "Content", "layout_mode", "theme_override_constants/separation", "VBoxContainer", "Top", "HBoxContainer", "Name", "theme_override_colors/font_outline_color", "theme_override_constants/outline_size", "vertical_alignment", "autowrap_mode", "Label", "Favor", "custom_minimum_size", "horizontal_alignment", "Tier", "Bottom", "Track", "size_flags_vertical", "Progress", "nine_patch_stretch", "stretch_margin_left", "stretch_margin_top", "stretch_margin_right", "stretch_margin_bottom", "texture_progress", "TextureProgressBar", "Progress Label", "Bonus", "visible", "theme_override_colors/font_color", "Next Reward"),
+"node_count": 12,
+"node_ids": PackedInt32Array(1183790829, 1459694169, 223853300, 1473750317, 2097011682, 1720409336, 20754512, 1100219101, 65130596, 707855334, 2001744544, 617155317),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 5, 0, -1, 4, 1, 0, 2, 1, 3, 2, 4, 3, 0, 0, 0, 9, 6, -1, 3, 7, 1, 2, 1, 8, 1, 0, 1, 0, 11, 10, -1, 3, 7, 1, 2, 1, 8, 4, 0, 2, 0, 17, 12, -1, 6, 7, 1, 1, 0, 13, 5, 14, 4, 15, 6, 16, 1, 0, 2, 0, 17, 18, -1, 6, 19, 7, 7, 1, 13, 5, 14, 4, 20, 1, 15, 6, 0, 2, 0, 17, 21, -1, 6, 19, 8, 7, 1, 13, 5, 14, 4, 20, 1, 15, 6, 0, 1, 0, 11, 22, -1, 3, 7, 1, 2, 1, 8, 4, 0, 6, 0, 5, 23, -1, 5, 7, 1, 1, 0, 24, 4, 2, 1, 3, 9, 0, 7, 0, 32, 25, -1, 8, 7, 1, 2, 1, 26, 10, 27, 1, 28, 1, 29, 1, 30, 1, 31, 11, 0, 6, 0, 17, 33, -1, 6, 19, 7, 7, 1, 13, 5, 14, 4, 20, 1, 15, 6, 0, 1, 0, 17, 34, -1, 7, 35, 12, 7, 1, 36, 13, 13, 5, 14, 4, 15, 6, 16, 1, 0, 1, 0, 17, 37, -1, 6, 35, 12, 7, 1, 36, 14, 13, 5, 14, 4, 16, 1, 0),
+"variants": [3, 2, ExtResource("1"), ExtResource("2"), 4, Color(0, 0, 0, 1), 1, Vector2(84, 0), Vector2(72, 0), ExtResource("3"), true, ExtResource("4"), false, Color(0.2, 0.9, 0.2, 1), Color(0.7, 0.7, 0.7, 1)],
+"version": 3
+}

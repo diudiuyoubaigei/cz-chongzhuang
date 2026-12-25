@@ -1,0 +1,32 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dmenubasescn1" path="res://scenes/gui/abstracts/menu.tscn" id="1"]
+[ext_resource type="Script" uid="uid://d0oswf8gyhq1y" path="res://scripts/gui/Trade.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://w40t0jdrh8ss" path="res://images/interface/slices/dialog_normal.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://0y3rhof0k7kt" path="res://scenes/gui/abstracts/header.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://buxmgh3dut5ei" path="res://resources/header_label.tscn" id="5"]
+[ext_resource type="StyleBox" uid="uid://oh8xulusgqlm" path="res://styles/simple_buttons/button.tres" id="6"]
+[ext_resource type="StyleBox" uid="uid://cll5d5bmljved" path="res://styles/simple_buttons/button_pressed.tres" id="7"]
+[ext_resource type="StyleBox" uid="uid://h4af57g68edc" path="res://styles/simple_buttons/button_hover.tres" id="8"]
+[ext_resource type="PackedScene" uid="uid://dksqdpprx67bk" path="res://resources/buttons/close_button.tscn" id="9"]
+[ext_resource type="Texture2D" uid="uid://itettydqeua8" path="res://images/interface/slices/inner-container.png" id="10"]
+[ext_resource type="Script" uid="uid://dp5ucrwgk3eq6" path="res://scripts/gui/abstracts/ContainerNode.gd" id="11"]
+[ext_resource type="StyleBox" uid="uid://dmsm816luageq" path="res://styles/simple_buttons/button_disabled.tres" id="12"]
+[ext_resource type="PackedScene" uid="uid://dtradeconfrm" path="res://scenes/gui/popups/trade/trade_confirm.tscn" id="13"]
+[ext_resource type="PackedScene" uid="uid://dnq5w7xmenpop" path="res://resources/menu_notification.tscn" id="14"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 4,
+"conns": PackedInt32Array(6, 0, 76, 75, 2, 0, 0, 7, 0, 76, 77, 2, 0, 0, 8, 0, 76, 78, 2, 0, 0, 22, 0, 76, 79, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Trade", "anchors_preset", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "mouse_filter", "script", "focus_entry", "shift_frame", "shift_max", "Frame", "layout_mode", "anchor_left", "anchor_top", "offset_left", "offset_top", "offset_right", "offset_bottom", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "axis_stretch_horizontal", "axis_stretch_vertical", "NinePatchRect", "Container", "theme_override_constants/separation", "VBoxContainer", "Header", "Elements", "size_flags_vertical", "HBoxContainer", "Title", "text", "Profile Button", "theme_override_colors/font_outline_color", "theme_override_constants/outline_size", "theme_override_styles/normal", "theme_override_styles/pressed", "theme_override_styles/hover", "theme_override_styles/focus", "Button", "Chatbox Button", "visible", "size_flags_horizontal", "focus_mode", "theme_type_variation", "Close Button", "Content", "Offers Group", "Username", "Offers", "Scroll", "follow_focus", "horizontal_scroll_mode", "ScrollContainer", "Grid", "theme_override_constants/h_separation", "theme_override_constants/v_separation", "columns", "GridContainer", "Other Offers Group", "Other Offers", "Status Message", "horizontal_alignment", "vertical_alignment", "autowrap_mode", "Label", "Accept", "theme_override_styles/disabled", "icon_alignment", "Confirmation", "Notification", "handle_profile_pressed", "pressed", "handle_chatbox_request_pressed", "close", "handle_accept"),
+"node_count": 25,
+"node_ids": PackedInt32Array(1518196728, 28256095, 1363968508, 925226932, 2069698740, 1214761290, 1719188113, 202884296, 287175711, 1013511490, 1903895024, 1903895025, 631809787, 421429279, 713842968, 1147071042, 1903895026, 774749944, 1775757005, 106595505, 1119760112, 787885859, 2053246722, 1739488929, 1846032761),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 10, 1, 1, 2, 2, 3, 2, 4, 3, 5, 3, 6, 3, 7, 4, 1073741832, 5, 1073741833, 6, 10, 7, 0, 0, 0, 26, 262155, -1, 20, 12, 8, 1, 9, 13, 10, 14, 10, 2, 10, 3, 10, 15, 11, 16, 12, 17, 13, 18, 14, 4, 3, 5, 3, 6, 15, 19, 16, 20, 9, 21, 9, 22, 9, 23, 9, 24, 8, 25, 8, 0, 1, 0, 29, 262171, -1, 11, 12, 8, 1, 1, 2, 2, 3, 2, 15, 17, 16, 17, 17, 18, 18, 18, 4, 3, 5, 3, 28, 8, 0, 2, 0, 2147483647, 262174, 19, 1, 12, 3, 0, 3, 0, 33, 262175, -1, 2, 12, 3, 32, 20, 0, 4, 0, 2147483647, 262178, 21, 2, 12, 3, 35, 22, 0, 4, 0, 43, 524324, -1, 8, 12, 3, 37, 23, 38, 20, 39, 24, 40, 25, 41, 26, 42, 25, 35, 27, 0, 4, 0, 43, 786476, -1, 9, 45, 28, 12, 3, 46, 3, 47, 15, 48, 29, 39, 24, 40, 25, 41, 26, 35, 30, 0, 4, 0, 2147483647, 1048625, 31, 2, 12, 3, 46, 32, 0, 2, 0, 29, 524338, -1, 4, 12, 3, 46, 33, 32, 33, 28, 8, 0, 9, 0, 33, 262171, -1, 4, 12, 3, 46, 33, 32, 33, 28, 8, 0, 10, 0, 29, 262195, -1, 4, 12, 3, 46, 33, 32, 33, 28, 8, 0, 11, 0, 2147483647, 262196, 21, 1, 12, 3, 0, 11, 0, 26, 524341, -1, 11, 12, 3, 46, 33, 32, 33, 19, 34, 20, 35, 21, 35, 22, 35, 23, 35, 24, 8, 25, 8, 7, 36, 0, 13, 0, 57, 262198, -1, 12, 12, 8, 1, 1, 2, 2, 3, 2, 15, 37, 16, 37, 17, 38, 18, 38, 4, 3, 5, 3, 55, 39, 56, 15, 0, 14, 0, 62, 262202, -1, 6, 12, 3, 46, 40, 32, 40, 59, 15, 60, 20, 61, 41, 0, 10, 0, 29, 524351, -1, 4, 12, 3, 46, 33, 32, 33, 28, 8, 0, 16, 0, 2147483647, 262196, 21, 1, 12, 3, 0, 16, 0, 26, 524352, -1, 11, 12, 3, 46, 33, 32, 33, 19, 34, 20, 35, 21, 35, 22, 35, 23, 35, 24, 8, 25, 8, 7, 36, 0, 18, 0, 57, 262198, -1, 12, 12, 8, 1, 1, 2, 2, 3, 2, 15, 37, 16, 37, 17, 38, 18, 38, 4, 3, 5, 3, 55, 39, 56, 15, 0, 19, 0, 62, 262202, -1, 6, 12, 3, 46, 40, 32, 40, 59, 15, 60, 20, 61, 41, 0, 9, 0, 69, 524353, -1, 5, 12, 3, 48, 29, 66, 8, 67, 8, 68, 3, 0, 9, 0, 43, 786502, -1, 9, 12, 3, 47, 15, 48, 29, 39, 24, 40, 25, 41, 26, 71, 42, 35, 43, 72, 8, 0, 0, 0, 2147483647, 524361, 44, 1, 12, 8, 0, 0, 0, 2147483647, 786506, 45, 1, 12, 8, 0),
+"variants": [ExtResource("1"), 15, 1.0, 2, ExtResource("2"), NodePath("Frame/Container/Content/Accept"), NodePath("Frame"), 256.0, 1, 8, 0.5, -194.0, -167.0, 194.0, 167.0, 0, ExtResource("3"), 6.0, -6.0, ExtResource("4"), 4, ExtResource("5"), "TRADE", Color(0, 0, 0, 1), ExtResource("6"), ExtResource("7"), ExtResource("8"), "VIEW_PROFILE", false, &"Body", "CHAT", ExtResource("9"), 10, 3, ExtResource("10"), 32, ExtResource("11"), 3.0, -3.0, true, 6, 5, ExtResource("12"), "ACCEPT", ExtResource("13"), ExtResource("14")],
+"version": 3
+}

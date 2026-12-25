@@ -1,0 +1,24 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dpopupbase001" path="res://scenes/gui/abstracts/popup.tscn" id="1"]
+[ext_resource type="Script" uid="uid://cuxxguqxkmew1" path="res://scripts/gui/abstracts/ColourPickerPopup.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://bclrchannels1" path="res://resources/popups/colour_channels.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://cpopuprow001" path="res://resources/popups/popup_row.tscn" id="4"]
+[ext_resource type="StyleBox" uid="uid://cll5d5bmljved" path="res://styles/simple_buttons/button_pressed.tres" id="5"]
+[ext_resource type="PackedScene" uid="uid://bpopupbtns01" path="res://resources/popups/popup_buttons.tscn" id="6"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [PackedInt32Array(1527638007), PackedInt32Array(1514527979)],
+"names": PackedStringArray("Colour Picker Popup", "z_index", "script", "Frame", "offset_top", "offset_bottom", "Container", "Header", "Elements", "Title", "text", "Close Button", "Content", "Body", "Preview", "layout_mode", "mouse_filter", "theme_override_constants/separation", "alignment", "HBoxContainer", "Presets", "visible", "size_flags_horizontal", "theme_override_constants/h_separation", "theme_override_constants/v_separation", "columns", "GridContainer", "Channels", "size_flags_vertical", "Locked", "Locked Buttons", "Membership", "custom_minimum_size", "theme_override_constants/outline_size", "theme_override_styles/focus", "autowrap_mode", "Button", "Close", "Buttons"),
+"node_count": 11,
+"node_ids": PackedInt32Array(114789844, 258726491, 1415421657, 2059925573, 19663574, 222170483, 1650395411, 1554636905, 1432510920, 1741359888, 1501869284),
+"node_paths": [NodePath("Frame/Container/Header/Elements"), NodePath("Frame/Container/Content/Body")],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 2, 1, 1, 2, 2, 0, 0, 0, 2147483647, 262147, -1, 2, 4, 3, 5, 4, 0, 1073741824, 0, 2147483647, 262153, -1, 1, 10, 5, 0, 1073741825, 0, 19, 262158, -1, 4, 15, 6, 16, 6, 17, 7, 18, 1, 0, 1073741825, 0, 26, 524308, -1, 7, 21, 8, 15, 6, 22, 9, 16, 6, 23, 9, 24, 9, 25, 10, 0, 1073741825, 0, 2147483647, 786459, 11, 2, 15, 6, 28, 12, 0, 1073741825, 0, 2147483647, 1048605, 13, 3, 21, 8, 15, 6, 28, 12, 0, 1073741825, 0, 19, 1310750, -1, 6, 21, 8, 15, 6, 28, 14, 16, 6, 17, 14, 18, 1, 0, 7, 0, 36, 262175, -1, 6, 32, 15, 15, 6, 33, 10, 34, 16, 10, 17, 35, 6, 0, 7, 0, 36, 524325, -1, 6, 32, 18, 15, 6, 33, 10, 34, 16, 10, 19, 35, 6, 0, 1073741825, 0, 2147483647, 1572902, 20, 1, 15, 6, 0),
+"variants": [ExtResource("1"), 1, ExtResource("2"), -120.0, 120.0, "CUSTOMIZATION_COLOUR", 2, 6, false, 4, 5, ExtResource("3"), 3, ExtResource("4"), 8, Vector2(140, 24), ExtResource("5"), "VIEW_MEMBERSHIP", Vector2(96, 24), "CLOSE", ExtResource("6")],
+"version": 3
+}

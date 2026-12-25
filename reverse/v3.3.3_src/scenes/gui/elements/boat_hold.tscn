@@ -1,0 +1,27 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dmenubasescn1" path="res://scenes/gui/abstracts/menu.tscn" id="1"]
+[ext_resource type="Script" uid="uid://50ox73j3bcqa" path="res://scripts/gui/BoatHold.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://w40t0jdrh8ss" path="res://images/interface/slices/dialog_normal.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://0y3rhof0k7kt" path="res://scenes/gui/abstracts/header.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://buxmgh3dut5ei" path="res://resources/header_label.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://dksqdpprx67bk" path="res://resources/buttons/close_button.tscn" id="6"]
+[ext_resource type="Texture2D" uid="uid://itettydqeua8" path="res://images/interface/slices/inner-container.png" id="7"]
+[ext_resource type="PackedScene" uid="uid://cgbinputmenu1" path="res://scenes/gui/popups/guild/input_menu.tscn" id="8"]
+[ext_resource type="PackedScene" uid="uid://dnq5w7xmenpop" path="res://resources/menu_notification.tscn" id="9"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 1,
+"conns": PackedInt32Array(7, 0, 56, 55, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Boat Hold", "z_index", "anchors_preset", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "mouse_filter", "script", "shift_frame", "shift_max", "Container", "layout_mode", "anchor_left", "anchor_top", "offset_left", "offset_top", "offset_right", "offset_bottom", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "axis_stretch_horizontal", "axis_stretch_vertical", "NinePatchRect", "theme_override_constants/separation", "VBoxContainer", "Header", "Elements", "size_flags_vertical", "HBoxContainer", "Title", "text", "Counter", "custom_minimum_size", "Close Button", "size_flags_horizontal", "Content", "Storage", "Frame", "Scroll", "follow_focus", "horizontal_scroll_mode", "ScrollContainer", "Grid", "theme_override_constants/h_separation", "theme_override_constants/v_separation", "columns", "GridContainer", "Input Menu", "frame_size", "button_width", "Notification", "hide", "pressed"),
+"node_count": 15,
+"node_ids": PackedInt32Array(206804970, 414632752, 587064006, 1361937134, 1619990219, 1177971117, 276868886, 596423654, 1128185160, 1319025238, 335476352, 1053925056, 1812263728, 1195109501, 1846032761),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 10, 1, 1, 2, 2, 3, 3, 4, 3, 5, 4, 6, 4, 7, 4, 8, 5, 1073741833, 6, 10, 7, 0, 0, 0, 26, 262155, -1, 20, 12, 1, 2, 8, 13, 9, 14, 9, 3, 9, 4, 9, 15, 10, 16, 11, 17, 12, 18, 13, 5, 4, 6, 4, 7, 14, 19, 15, 20, 8, 21, 8, 22, 8, 23, 8, 24, 1, 25, 1, 0, 1, 0, 28, 262155, -1, 11, 12, 1, 2, 2, 3, 3, 4, 3, 15, 16, 16, 16, 17, 17, 18, 17, 5, 4, 6, 4, 27, 1, 0, 2, 0, 2147483647, 262173, 18, 1, 12, 4, 0, 3, 0, 32, 262174, -1, 2, 12, 4, 31, 19, 0, 4, 0, 2147483647, 262177, 20, 2, 12, 4, 34, 21, 0, 4, 0, 2147483647, 524323, 20, 3, 36, 22, 12, 4, 34, 23, 0, 4, 0, 2147483647, 786469, 24, 2, 12, 4, 38, 25, 0, 2, 0, 28, 524327, -1, 4, 12, 4, 38, 26, 31, 26, 27, 1, 0, 8, 0, 28, 262184, -1, 4, 12, 4, 38, 26, 31, 26, 27, 1, 0, 9, 0, 26, 262185, -1, 9, 12, 4, 31, 26, 19, 27, 20, 28, 21, 28, 22, 28, 23, 28, 24, 1, 25, 1, 0, 10, 0, 45, 262186, -1, 14, 12, 1, 2, 29, 13, 30, 14, 31, 3, 32, 4, 33, 15, 34, 16, 35, 17, 36, 18, 37, 5, 4, 6, 4, 43, 38, 44, 14, 0, 11, 0, 50, 262190, -1, 6, 12, 4, 38, 39, 31, 14, 47, 4, 48, 39, 49, 40, 0, 1, 0, 2147483647, 524339, 41, 3, 12, 1, 52, 42, 53, 43, 0, 0, 0, 2147483647, 524342, 44, 1, 12, 1, 0),
+"variants": [ExtResource("1"), 1, 15, 1.0, 2, ExtResource("2"), NodePath("Container"), 200.0, 8, 0.5, -177.0, -122.5657902544475, 177.0, 149.5657902544475, 0, ExtResource("3"), 6.0, -6.0, ExtResource("4"), 4, ExtResource("5"), "BOAT_HOLD", Vector2(56, 0), "0/0", ExtResource("6"), 10, 3, ExtResource("7"), 32, -1, 0.009, 0.018, 0.991, 0.987, -0.07800000000000029, -0.0860000000000003, 0.07799999999997453, -0.04900000000000659, true, 6, 9, ExtResource("8"), Vector2(180, 133), 64, ExtResource("9")],
+"version": 3
+}

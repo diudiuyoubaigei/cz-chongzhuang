@@ -1,0 +1,21 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dpopupbase001" path="res://scenes/gui/abstracts/popup.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://cpopuprow001" path="res://resources/popups/popup_row.tscn" id="2"]
+[ext_resource type="StyleBox" uid="uid://cll5d5bmljved" path="res://styles/simple_buttons/button_pressed.tres" id="3"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [PackedInt32Array(1527638007), PackedInt32Array(1514527979)],
+"names": PackedStringArray("Friend Action Popup", "Frame", "offset_top", "offset_bottom", "Container", "Header", "Elements", "Title", "text", "Close Button", "Content", "Body", "Former Names", "visible", "layout_mode", "size_flags_vertical", "fine_print", "Buttons", "mouse_filter", "theme_override_constants/separation", "VBoxContainer", "Message", "custom_minimum_size", "theme_override_constants/outline_size", "theme_override_styles/focus", "autowrap_mode", "Button", "Profile", "Invite", "Remove"),
+"node_count": 9,
+"node_ids": PackedInt32Array(772161082, 258726491, 1415421657, 193277342, 1724103275, 1322502862, 1444574667, 1352562939, 66109484),
+"node_paths": [NodePath("Frame/Container/Header/Elements"), NodePath("Frame/Container/Content/Body")],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 0, 0, 0, 0, 2147483647, 262145, -1, 2, 2, 1, 3, 2, 0, 1073741824, 0, 2147483647, 262151, -1, 1, 8, 3, 0, 1073741825, 0, 2147483647, 262156, 4, 4, 13, 5, 14, 6, 15, 7, 16, 8, 0, 1073741825, 0, 20, 524305, -1, 4, 14, 6, 15, 9, 18, 6, 19, 6, 0, 4, 0, 26, 262165, -1, 6, 22, 10, 14, 6, 23, 11, 24, 12, 8, 13, 25, 6, 0, 4, 0, 26, 524315, -1, 6, 22, 10, 14, 6, 23, 11, 24, 12, 8, 14, 25, 6, 0, 4, 0, 26, 786460, -1, 7, 13, 5, 22, 10, 14, 6, 23, 11, 24, 12, 8, 15, 25, 6, 0, 4, 0, 26, 1048605, -1, 6, 22, 10, 14, 6, 23, 11, 24, 12, 8, 16, 25, 6, 0),
+"variants": [ExtResource("1"), -65.0, 65.0, "USERNAME", ExtResource("2"), false, 2, 6, true, 8, Vector2(0, 24), 5, ExtResource("3"), "MESSAGE", "VIEW_PROFILE", "P_INVITE_ACTION", "REMOVE"],
+"version": 3
+}

@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" uid="uid://c4cbpga4yhgfr" path="res://shaders/sparkle.gdshader" id="1"]
+
+[resource]
+shader = ExtResource("1")
+shader_parameter/particle_count = 30.00000095
+shader_parameter/particle_speed = 0.35900001635398004
+shader_parameter/radius = 0.00700000033249
+shader_parameter/brightness = 0.2550000121125
+shader_parameter/aspect_ratio = 7.630000314925

@@ -1,0 +1,23 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Theme" uid="uid://cstkhwkpajvqu" path="res://addons/gut/gui/GutSceneTheme.tres" id="1"]
+[ext_resource type="Script" uid="uid://blvhsbnsvfyow" path="res://addons/gut/gui/gut_gui.gd" id="2"]
+[ext_resource type="FontFile" uid="uid://bnh0lslf4yh87" path="res://addons/gut/fonts/CourierPrime-Regular.ttf" id="3"]
+[ext_resource type="PackedScene" uid="uid://bvrqqgjpyouse" path="res://addons/gut/gui/ResizeHandle.tscn" id="4"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Large", "custom_minimum_size", "offset_right", "offset_bottom", "theme", "script", "Panel", "MainBox", "layout_mode", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "metadata/_edit_layout_mode", "VBoxContainer", "TitleBar", "TitleBox", "offset_top", "HBoxContainer", "Spacer1", "size_flags_horizontal", "CenterContainer", "Title", "text", "Label", "Spacer2", "TimeLabel", "size_flags_vertical", "OutputBG", "color", "ColorRect", "S2", "TestOutput", "focus_mode", "bbcode_enabled", "scroll_following", "autowrap_mode", "selection_enabled", "RichTextLabel", "S1", "ControlBox", "ProgressBars", "TestBox", "ProgressTest", "value", "ProgressBar", "ScriptBox", "ProgressScript", "PathDisplay", "Path", "theme_override_fonts/font", "theme_override_font_sizes/font_size", "text_overrun_behavior", "S3", "File", "Buttons", "Continue", "Button", "WordWrap", "CheckButton", "BottomPad", "Footer", "SidePad1", "ResizeHandle3", "orientation", "resize_control", "SwitchModes", "ResizeHandle2", "SidePad2", "BottomPad2"),
+"node_count": 42,
+"node_ids": PackedInt32Array(1290968550, 1843722723, 2095337758, 1028104278, 1552451163, 1450191966, 1495824448, 1416773748, 1367519083, 776824165, 2032292754, 206925115, 780605433, 1551483630, 703010043, 1344462389, 1221327683, 1794722704, 912495252, 231708193, 1667332332, 412030224, 1659043884, 188763920, 1091077575, 435168974, 1125072231, 1080986761, 1705999589, 1785990140, 14864071, 1164445757, 501289, 1218391783, 1391507532, 634469077, 100634217, 2019159963, 1135854744, 1232975550, 494595331, 405853356),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 6, 0, -1, 5, 1, 0, 2, 1, 3, 2, 4, 3, 5, 4, 0, 0, 0, 14, 7, -1, 6, 8, 5, 9, 6, 10, 6, 11, 7, 12, 7, 13, 8, 0, 1, 0, 6, 15, -1, 2, 1, 9, 8, 7, 0, 2, 0, 18, 16, -1, 8, 8, 5, 9, 6, 10, 6, 17, 10, 3, 11, 11, 7, 12, 7, 13, 8, 0, 3, 0, 21, 19, -1, 2, 8, 7, 20, 12, 0, 3, 0, 24, 22, -1, 2, 8, 7, 23, 13, 0, 3, 0, 21, 25, -1, 2, 8, 7, 20, 12, 0, 3, 0, 24, 26, -1, 3, 1, 14, 8, 7, 23, 15, 0, 1, 0, 18, 18, -1, 2, 8, 7, 27, 12, 0, 8, 0, 14, 14, -1, 2, 8, 7, 20, 12, 0, 9, 0, 30, 28, -1, 4, 8, 7, 27, 12, 29, 16, 13, 8, 0, 10, 0, 18, 18, -1, 5, 8, 5, 9, 6, 10, 6, 11, 7, 12, 7, 0, 11, 0, 21, 31, -1, 2, 1, 17, 8, 7, 0, 11, 0, 38, 32, -1, 8, 8, 7, 20, 12, 27, 12, 33, 7, 34, 18, 35, 18, 36, 5, 37, 18, 0, 11, 0, 21, 39, -1, 2, 1, 17, 8, 7, 0, 9, 0, 18, 40, -1, 1, 8, 7, 0, 15, 0, 21, 39, -1, 2, 1, 17, 8, 7, 0, 15, 0, 14, 41, -1, 2, 1, 19, 8, 7, 0, 17, 0, 18, 42, -1, 1, 8, 7, 0, 18, 0, 24, 24, -1, 4, 1, 20, 8, 7, 20, 12, 23, 21, 0, 18, 0, 45, 43, -1, 3, 1, 22, 8, 7, 44, 23, 0, 17, 0, 18, 46, -1, 1, 8, 7, 0, 21, 0, 24, 24, -1, 4, 1, 20, 8, 7, 20, 12, 23, 24, 0, 21, 0, 45, 47, -1, 3, 1, 22, 8, 7, 44, 25, 0, 15, 0, 14, 48, -1, 3, 8, 7, 20, 12, 27, 12, 0, 24, 0, 24, 49, -1, 6, 8, 7, 27, 26, 50, 27, 51, 28, 23, 29, 52, 12, 0, 24, 0, 18, 18, -1, 2, 8, 7, 27, 12, 0, 26, 0, 21, 53, -1, 2, 1, 17, 8, 7, 0, 26, 0, 24, 54, -1, 6, 8, 7, 20, 12, 50, 27, 51, 28, 23, 30, 52, 12, 0, 15, 0, 14, 55, -1, 1, 8, 7, 0, 29, 0, 57, 56, -1, 3, 8, 7, 27, 31, 23, 32, 0, 29, 0, 59, 58, -1, 2, 8, 7, 23, 33, 0, 15, 0, 21, 53, -1, 2, 1, 17, 8, 7, 0, 1, 0, 21, 60, -1, 2, 1, 34, 8, 7, 0, 1, 0, 18, 61, -1, 1, 8, 7, 0, 34, 0, 21, 62, -1, 2, 1, 35, 8, 7, 0, 34, 0, 2147483647, 63, 36, 4, 1, 37, 8, 7, 64, 5, 1073741889, 38, 0, 34, 0, 57, 66, -1, 2, 8, 7, 23, 39, 0, 34, 0, 21, 21, -1, 2, 8, 7, 20, 12, 0, 34, 0, 2147483647, 67, 36, 3, 1, 37, 8, 7, 1073741889, 38, 0, 34, 0, 21, 68, -1, 2, 1, 35, 8, 7, 0, 1, 0, 21, 69, -1, 2, 1, 40, 8, 7, 0),
+"variants": [Vector2(500, 150), 632.0, 260.0, ExtResource("1"), ExtResource("2"), 0, 1.0, 2, 1, Vector2(0, 25), 2.0, 3.0, 3, "Title", Vector2(90, 0), "999.999s", Color(0.0745098, 0.0705882, 0.0784314, 1), Vector2(5, 0), true, Vector2(2.08165e-12, 2.08165e-12), Vector2(60, 0), "Tests", Vector2(100, 0), 25.0, "Scripts", 75.0, 6, ExtResource("3"), 14, "res://test/integration/whatever", "test_this_thing.gd", 4, "Continue
+", "Word Wrap", Vector2(0, 5), Vector2(2, 2.08165e-12), ExtResource("4"), Vector2(25, 25), NodePath("../../.."), "Compact
+", Vector2(2.08165e-12, 2)],
+"version": 3
+}

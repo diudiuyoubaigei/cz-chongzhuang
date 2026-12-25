@@ -1,0 +1,32 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dmenubasescn1" path="res://scenes/gui/abstracts/menu.tscn" id="1"]
+[ext_resource type="Script" uid="uid://dpcgmltwfuvy3" path="res://scripts/gui/DivinityAltar.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://w40t0jdrh8ss" path="res://images/interface/slices/dialog_normal.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://0y3rhof0k7kt" path="res://scenes/gui/abstracts/header.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://buxmgh3dut5ei" path="res://resources/header_label.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://dksqdpprx67bk" path="res://resources/buttons/close_button.tscn" id="6"]
+[ext_resource type="Texture2D" uid="uid://dmbabf4hix4j8" path="res://resources/slots/slot_common.tres" id="7"]
+[ext_resource type="Texture2D" uid="uid://ymu2crfkfh4w" path="res://resources/slots/slot_common_pressed.tres" id="8"]
+[ext_resource type="Texture2D" uid="uid://doimduoelqy6n" path="res://resources/slots/slot_common_hover.tres" id="9"]
+[ext_resource type="StyleBox" uid="uid://oh8xulusgqlm" path="res://styles/simple_buttons/button.tres" id="10"]
+[ext_resource type="StyleBox" uid="uid://cll5d5bmljved" path="res://styles/simple_buttons/button_pressed.tres" id="11"]
+[ext_resource type="StyleBox" uid="uid://h4af57g68edc" path="res://styles/simple_buttons/button_hover.tres" id="12"]
+[ext_resource type="StyleBox" uid="uid://dmsm816luageq" path="res://styles/simple_buttons/button_disabled.tres" id="13"]
+[ext_resource type="PackedScene" uid="uid://dnq5w7xmenpop" path="res://resources/menu_notification.tscn" id="14"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 3,
+"conns": PackedInt32Array(6, 0, 68, 67, 2, 0, 0, 10, 0, 68, 69, 2, 0, 0, 17, 0, 68, 70, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Divinity Altar", "anchors_preset", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "mouse_filter", "script", "Frame", "layout_mode", "anchor_left", "anchor_top", "offset_left", "offset_top", "offset_right", "offset_bottom", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "axis_stretch_horizontal", "axis_stretch_vertical", "NinePatchRect", "Container", "theme_override_constants/separation", "VBoxContainer", "Header", "Elements", "size_flags_vertical", "HBoxContainer", "Title", "text", "Close Button", "size_flags_horizontal", "Content", "Right", "alignment", "Buttons", "Slot", "custom_minimum_size", "texture_normal", "texture_pressed", "texture_hover", "stretch_mode", "TextureButton", "Icon", "TextureRect", "Enchantments", "Amount", "theme_type_variation", "horizontal_alignment", "vertical_alignment", "Label", "Skill Selection", "visible", "Skills", "Selected", "Offer", "theme_override_constants/outline_size", "theme_override_styles/normal", "theme_override_styles/pressed", "theme_override_styles/hover", "theme_override_styles/disabled", "theme_override_styles/focus", "Button", "Notification", "hide", "pressed", "handle_selected_slot", "handle_offer"),
+"node_count": 19,
+"node_ids": PackedInt32Array(1112386977, 526108174, 604618313, 296014068, 1989426150, 1159982185, 1885810114, 292281636, 569240960, 846492154, 1535506032, 328361695, 483927073, 686574675, 1699419086, 1401053818, 1626460466, 1586370289, 1846032761),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 7, 1, 1, 2, 2, 3, 2, 4, 3, 5, 3, 6, 3, 7, 4, 0, 0, 0, 23, 262152, -1, 20, 9, 5, 1, 6, 10, 7, 11, 7, 2, 7, 3, 7, 12, 8, 13, 9, 14, 10, 15, 11, 4, 3, 5, 3, 6, 12, 16, 13, 17, 6, 18, 6, 19, 6, 20, 6, 21, 5, 22, 5, 0, 1, 0, 26, 262168, -1, 11, 9, 5, 1, 1, 2, 2, 3, 2, 12, 14, 13, 14, 14, 15, 15, 15, 4, 3, 5, 3, 25, 5, 0, 2, 0, 2147483647, 262171, 16, 1, 9, 3, 0, 3, 0, 30, 262172, -1, 2, 9, 3, 29, 17, 0, 4, 0, 2147483647, 262175, 18, 2, 9, 3, 32, 19, 0, 4, 0, 2147483647, 524321, 20, 2, 9, 3, 34, 21, 0, 2, 0, 26, 524323, -1, 4, 9, 3, 34, 22, 29, 22, 25, 5, 0, 7, 0, 26, 262180, -1, 4, 9, 3, 34, 22, 29, 22, 37, 5, 0, 8, 0, 26, 262182, -1, 4, 9, 3, 29, 23, 25, 12, 37, 5, 0, 9, 0, 45, 262183, -1, 6, 40, 24, 9, 3, 41, 25, 42, 26, 43, 27, 44, 28, 0, 10, 0, 47, 262190, -1, 13, 9, 5, 1, 6, 10, 7, 11, 7, 2, 7, 3, 7, 12, 29, 13, 30, 14, 31, 15, 32, 4, 3, 5, 3, 44, 28, 0, 10, 0, 30, 524336, -1, 14, 9, 5, 1, 33, 10, 34, 11, 35, 2, 36, 3, 37, 12, 38, 13, 39, 14, 40, 15, 41, 4, 12, 5, 12, 25, 5, 37, 3, 0, 9, 0, 53, 524337, -1, 5, 40, 42, 9, 3, 50, 43, 51, 5, 52, 5, 0, 8, 0, 26, 524342, -1, 4, 55, 44, 9, 3, 29, 23, 25, 3, 0, 14, 0, 30, 262200, -1, 4, 9, 3, 34, 17, 25, 17, 37, 5, 0, 14, 0, 53, 524345, -1, 5, 40, 42, 9, 3, 50, 43, 51, 5, 52, 5, 0, 8, 0, 65, 786490, -1, 10, 40, 45, 9, 3, 29, 6, 59, 17, 60, 46, 61, 47, 62, 48, 63, 49, 64, 47, 32, 50, 0, 0, 0, 2147483647, 524354, 51, 1, 9, 5, 0),
+"variants": [ExtResource("1"), 15, 1.0, 2, ExtResource("2"), 1, 8, 0.5, -102.0, -66.0, 102.0, 133.0, 0, ExtResource("3"), 6.0, -6.0, ExtResource("4"), 4, ExtResource("5"), "DIVINITY_ALTAR", ExtResource("6"), 10, 3, 6, Vector2(2.08165e-12, 48), ExtResource("7"), ExtResource("8"), ExtResource("9"), 5, -14.271, -15.096, 12.729, 15.904, -1, 0.056, 0.687, 0.944, 0.854, -0.016, 0.0239983, 0.0159988, 0.00799942, Vector2(0, 16), &"Body", false, Vector2(72, 16), ExtResource("10"), ExtResource("11"), ExtResource("12"), ExtResource("13"), "ALTAR_OFFER", ExtResource("14")],
+"version": 3
+}

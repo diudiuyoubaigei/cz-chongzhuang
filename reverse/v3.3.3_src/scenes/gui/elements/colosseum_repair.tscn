@@ -1,0 +1,64 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dmenubasescn1" path="res://scenes/gui/abstracts/menu.tscn" id="1"]
+[ext_resource type="Script" uid="uid://bs5amm4v13abc" path="res://scripts/gui/ColosseumRepair.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://w40t0jdrh8ss" path="res://images/interface/slices/dialog_normal.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://0y3rhof0k7kt" path="res://scenes/gui/abstracts/header.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://buxmgh3dut5ei" path="res://resources/header_label.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://dksqdpprx67bk" path="res://resources/buttons/close_button.tscn" id="6"]
+[ext_resource type="Texture2D" uid="uid://itettydqeua8" path="res://images/interface/slices/inner-container.png" id="7"]
+[ext_resource type="StyleBox" uid="uid://oh8xulusgqlm" path="res://styles/simple_buttons/button.tres" id="8"]
+[ext_resource type="StyleBox" uid="uid://cll5d5bmljved" path="res://styles/simple_buttons/button_pressed.tres" id="9"]
+[ext_resource type="StyleBox" uid="uid://h4af57g68edc" path="res://styles/simple_buttons/button_hover.tres" id="10"]
+[ext_resource type="StyleBox" uid="uid://dmsm816luageq" path="res://styles/simple_buttons/button_disabled.tres" id="11"]
+[ext_resource type="Texture2D" uid="uid://yxybsbeyic1w" path="res://images/interface/sliders/slider.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://dxsw466figsue" path="res://images/interface/sliders/slider-hover.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://ddlw7xyfshmoj" path="res://images/interface/sliders/grabber.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://dmncpy4jr4sq6" path="res://images/interface/sliders/grabber-highlight.png" id="15"]
+[ext_resource type="StyleBox" uid="uid://di03qrrn1u8jj" path="res://styles/simple_buttons/button_green.tres" id="16"]
+[ext_resource type="StyleBox" uid="uid://2oakv3sujchy" path="res://styles/simple_buttons/button_green_pressed.tres" id="17"]
+[ext_resource type="StyleBox" uid="uid://bpns6bun56p0q" path="res://styles/simple_buttons/button_green_hover.tres" id="18"]
+[ext_resource type="Texture2D" uid="uid://cyulbgwtbbk8i" path="res://images/interface/slices/inner-container-dark.png" id="19"]
+[ext_resource type="PackedScene" uid="uid://dnq5w7xmenpop" path="res://resources/menu_notification.tscn" id="20"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_slider"]
+texture = ExtResource("14")
+texture_margin_left = 8.0
+texture_margin_top = 4.0
+texture_margin_right = 8.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_slider_fill"]
+texture = ExtResource("15")
+texture_margin_left = 8.0
+texture_margin_top = 4.0
+texture_margin_right = 8.0
+texture_margin_bottom = 4.0
+axis_stretch_horizontal = 1
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_footer"]
+content_margin_left = 6.0
+content_margin_top = 4.0
+content_margin_right = 6.0
+content_margin_bottom = 4.0
+texture = ExtResource("19")
+texture_margin_left = 8.0
+texture_margin_top = 8.0
+texture_margin_right = 8.0
+texture_margin_bottom = 8.0
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 1,
+"conns": PackedInt32Array(6, 0, 93, 92, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Colosseum Repair", "z_index", "anchors_preset", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "mouse_filter", "script", "focus_entry", "shift_frame", "Frame", "layout_mode", "anchor_left", "anchor_top", "offset_left", "offset_top", "offset_right", "offset_bottom", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "axis_stretch_horizontal", "axis_stretch_vertical", "NinePatchRect", "Container", "theme_override_constants/separation", "VBoxContainer", "Header", "Elements", "size_flags_vertical", "HBoxContainer", "Title", "text", "Close Button", "size_flags_horizontal", "Content", "Panels", "List Pane", "Scroll", "follow_focus", "horizontal_scroll_mode", "scroll_deadzone", "ScrollContainer", "List", "Empty", "visible", "theme_type_variation", "theme_override_colors/font_color", "horizontal_alignment", "vertical_alignment", "autowrap_mode", "Label", "Detail Pane", "custom_minimum_size", "Detail", "Name", "Price", "Spend", "Picker", "Minus", "theme_override_colors/font_outline_color", "theme_override_constants/outline_size", "theme_override_styles/normal", "theme_override_styles/pressed", "theme_override_styles/hover", "theme_override_styles/disabled", "theme_override_styles/focus", "Button", "Slider", "theme_override_icons/grabber", "theme_override_icons/grabber_highlight", "theme_override_styles/slider", "theme_override_styles/grabber_area", "theme_override_styles/grabber_area_highlight", "min_value", "value", "rounded", "HSlider", "Plus", "Max", "Amount", "Preview", "Cost", "Repair", "Footer", "theme_override_styles/panel", "PanelContainer", "Balance", "Notification", "close", "pressed"),
+"node_count": 31,
+"node_ids": PackedInt32Array(1279913300, 1941912340, 1868872240, 1604760810, 201002816, 1123291338, 1005448518, 1500501528, 628013754, 1869125192, 1862547509, 1736775614, 143625984, 1991948189, 296056922, 1827885366, 196978159, 454928622, 1319359747, 232300374, 16206943, 2844668, 781177663, 893940621, 1989034029, 1643931934, 1817951415, 35617205, 968833190, 1232743987, 1195593006),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 10, 1, 1, 2, 2, 3, 3, 4, 3, 5, 4, 6, 4, 7, 4, 8, 5, 1073741833, 6, 1073741834, 7, 0, 0, 0, 26, 262155, -1, 20, 12, 1, 2, 8, 13, 9, 14, 9, 3, 9, 4, 9, 15, 10, 16, 11, 17, 12, 18, 13, 5, 4, 6, 4, 7, 14, 19, 15, 20, 8, 21, 8, 22, 8, 23, 8, 24, 1, 25, 1, 0, 1, 0, 29, 262171, -1, 11, 12, 1, 2, 2, 3, 3, 4, 3, 15, 16, 16, 16, 17, 17, 18, 17, 5, 4, 6, 4, 28, 1, 0, 2, 0, 2147483647, 262174, 18, 1, 12, 4, 0, 3, 0, 33, 262175, -1, 2, 12, 4, 32, 19, 0, 4, 0, 2147483647, 262178, 20, 2, 12, 4, 35, 21, 0, 4, 0, 2147483647, 524324, 22, 3, 12, 4, 37, 23, 32, 14, 0, 2, 0, 29, 524326, -1, 3, 12, 4, 32, 24, 28, 1, 0, 7, 0, 33, 262183, -1, 3, 12, 4, 32, 24, 28, 1, 0, 8, 0, 26, 262184, -1, 10, 12, 4, 37, 24, 7, 1, 19, 25, 20, 26, 21, 26, 22, 26, 23, 26, 24, 1, 25, 1, 0, 9, 0, 45, 262185, -1, 13, 12, 1, 2, 2, 3, 3, 4, 3, 15, 27, 16, 27, 17, 28, 18, 28, 5, 4, 6, 4, 42, 29, 43, 14, 44, 23, 0, 10, 0, 29, 262190, -1, 3, 12, 4, 37, 24, 28, 4, 0, 9, 0, 54, 524335, -1, 15, 48, 30, 12, 1, 2, 2, 3, 3, 4, 3, 15, 31, 17, 32, 5, 4, 6, 4, 49, 33, 50, 34, 35, 35, 51, 1, 52, 1, 53, 4, 0, 8, 0, 26, 524343, -1, 10, 56, 36, 12, 4, 7, 1, 19, 25, 20, 26, 21, 26, 22, 26, 23, 26, 24, 1, 25, 1, 0, 13, 0, 29, 262201, -1, 11, 12, 1, 2, 2, 3, 3, 4, 3, 15, 31, 16, 16, 17, 32, 18, 32, 5, 4, 6, 4, 28, 19, 0, 14, 0, 54, 262202, -1, 5, 12, 4, 49, 37, 35, 38, 51, 1, 53, 4, 0, 14, 0, 54, 524347, -1, 5, 12, 4, 49, 33, 50, 34, 35, 39, 51, 1, 0, 14, 0, 54, 786492, -1, 3, 12, 4, 49, 40, 35, 41, 0, 14, 0, 33, 1048637, -1, 2, 12, 4, 28, 19, 0, 18, 0, 70, 262206, -1, 10, 56, 42, 12, 4, 63, 43, 64, 19, 65, 44, 66, 45, 67, 46, 68, 47, 69, 45, 35, 48, 0, 18, 0, 80, 524359, -1, 12, 56, 49, 12, 4, 37, 24, 32, 19, 72, 50, 73, 51, 74, 52, 75, 53, 76, 53, 77, 3, 78, 3, 79, 29, 0, 18, 0, 70, 786513, -1, 10, 56, 42, 12, 4, 63, 43, 64, 19, 65, 44, 66, 45, 67, 46, 68, 47, 69, 45, 35, 54, 0, 18, 0, 70, 1048658, -1, 10, 56, 55, 12, 4, 63, 43, 64, 19, 65, 44, 66, 45, 67, 46, 68, 47, 69, 45, 35, 56, 0, 14, 0, 54, 1310803, -1, 5, 12, 4, 49, 40, 50, 57, 35, 58, 51, 1, 0, 14, 0, 54, 1572948, -1, 8, 56, 59, 12, 4, 49, 37, 50, 60, 35, 61, 51, 1, 52, 1, 53, 4, 0, 14, 0, 54, 1835093, -1, 6, 12, 4, 32, 24, 49, 40, 35, 62, 51, 1, 52, 4, 0, 14, 0, 70, 2097238, -1, 10, 56, 63, 12, 4, 63, 43, 64, 19, 65, 64, 66, 65, 67, 66, 68, 47, 69, 65, 35, 67, 0, 7, 0, 89, 524375, -1, 3, 12, 4, 7, 4, 88, 68, 0, 27, 0, 33, 262175, -1, 2, 12, 4, 28, 8, 0, 28, 0, 54, 262234, -1, 5, 12, 4, 37, 24, 49, 40, 50, 57, 35, 69, 0, 0, 0, 2147483647, 524379, 70, 1, 12, 1, 0),
+"variants": [ExtResource("1"), 1, 15, 1.0, 2, ExtResource("2"), NodePath("Frame/Container/Content/Panels/Detail Pane/Detail/Repair"), NodePath("Frame"), 8, 0.5, -250.0, -150.0, 250.0, 150.0, 0, ExtResource("3"), 6.0, -6.0, ExtResource("4"), 4, ExtResource("5"), "COLOSSEUM_REPAIR_TITLE", ExtResource("6"), 10, 3, ExtResource("7"), 32, 5.0, -5.0, true, false, 8.0, -8.0, &"Body", Color(0.76, 0.75, 0.7, 1), "COLOSSEUM_REPAIR_EMPTY", Vector2(224, 0), &"Heading", "Midas Chestplate", "COLOSSEUM_REPAIR_PRICE", &"Row", "COLOSSEUM_REPAIR_SPEND", Vector2(24, 24), Color(0, 0, 0, 1), ExtResource("8"), ExtResource("9"), ExtResource("10"), ExtResource("11"), "-", Vector2(0, 16), ExtResource("12"), ExtResource("13"), SubResource("StyleBoxTexture_slider"), SubResource("StyleBoxTexture_slider_fill"), "+", Vector2(44, 24), "COLOSSEUM_REPAIR_MAX", Color(1, 0.85, 0.35, 1), "1", Vector2(0, 48), Color(0.56, 0.93, 0.56, 1), "COLOSSEUM_REPAIR_FULL", "COLOSSEUM_REPAIR_COST", Vector2(0, 28), ExtResource("16"), ExtResource("17"), ExtResource("18"), "COLOSSEUM_REPAIR_BUTTON", SubResource("StyleBoxTexture_footer"), "COLOSSEUM_REPAIR_BALANCE", ExtResource("20")],
+"version": 3
+}

@@ -1,0 +1,22 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="StyleBox" uid="uid://i86d4p4upvj4" path="res://styles/guild/guild_element.tres" id="1"]
+[ext_resource type="StyleBox" uid="uid://gt54d073l3l6" path="res://styles/guild/guild_element_active.tres" id="2"]
+[ext_resource type="StyleBox" uid="uid://b2dsey3i7vxex" path="res://styles/guild/guild_element_hover.tres" id="3"]
+[ext_resource type="Script" uid="uid://bxlj2w0hikakk" path="res://scripts/gui/abstracts/GuildMemberElement.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://d17fheetur4mw" path="res://resources/guilds/ranks/landlord.tres" id="5"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Guild Member Element", "custom_minimum_size", "anchor_right", "anchor_bottom", "offset_right", "offset_bottom", "grow_horizontal", "mouse_filter", "theme_override_styles/normal", "theme_override_styles/pressed", "theme_override_styles/hover", "script", "Button", "Banner", "layout_mode", "anchors_preset", "anchor_left", "anchor_top", "offset_left", "offset_top", "grow_vertical", "texture", "stretch_mode", "TextureRect", "Username", "theme_override_colors/font_outline_color", "theme_override_constants/line_spacing", "theme_override_constants/outline_size", "text", "vertical_alignment", "autowrap_mode", "Label", "Status", "theme_type_variation", "theme_override_colors/font_color", "horizontal_alignment"),
+"node_count": 4,
+"node_ids": PackedInt32Array(609073602, 1535347243, 853080104, 1992975900),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 12, 0, -1, 11, 1, 0, 2, 1, 3, 2, 4, 3, 5, 4, 6, 5, 7, 6, 8, 7, 9, 8, 10, 9, 11, 10, 0, 0, 0, 23, 13, -1, 13, 14, 6, 15, 11, 16, 12, 17, 13, 2, 14, 3, 15, 18, 16, 19, 17, 4, 18, 5, 19, 20, 5, 21, 20, 22, 21, 0, 0, 0, 31, 24, -1, 18, 14, 6, 15, 11, 16, 22, 17, 23, 2, 24, 3, 25, 18, 26, 19, 27, 4, 28, 5, 26, 20, 5, 7, 6, 25, 29, 26, 30, 27, 31, 28, 32, 29, 6, 30, 6, 0, 0, 0, 31, 32, -1, 19, 14, 6, 15, 11, 16, 33, 17, 23, 2, 34, 3, 25, 18, 35, 19, 27, 4, 36, 5, 26, 20, 5, 7, 6, 33, 37, 34, 38, 26, 11, 28, 39, 35, 5, 29, 6, 30, 6, 0),
+"variants": [Vector2(0, 22), 0.734, 0.047, -0.20000000000004547, -0.14999999999999858, 2, 1, ExtResource("1"), ExtResource("2"), ExtResource("3"), ExtResource("4"), -1, 0.003, 0.091, 0.031, 0.8220000000000001, 0.23899999999999988, -0.00199999999999977, -0.1969999999999992, 0.01099999999999568, ExtResource("5"), 5, 0.046, 0.238, 0.652, 0.762, -0.00199999999999889, 0.00199999999999977, 0.27600000000001046, Color(0, 0, 0, 1), -5, 4, "USERNAME", 0.729, 0.967, 0.07699999999999818, 0.14601269999991473, &"Body", Color(0.713726, 0, 0, 1), "WORLD"],
+"version": 3
+}

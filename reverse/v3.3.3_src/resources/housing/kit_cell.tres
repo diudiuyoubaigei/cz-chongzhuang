@@ -1,0 +1,9 @@
+[gd_resource type="GradientTexture2D" format=3]
+
+[sub_resource type="Gradient" id="Gradient_kit_cell"]
+colors = PackedColorArray(1, 1, 1, 0.35, 1, 1, 1, 0.35)
+
+[resource]
+gradient = SubResource("Gradient_kit_cell")
+width = 16
+height = 16

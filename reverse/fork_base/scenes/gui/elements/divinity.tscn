@@ -1,0 +1,23 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dmenubasescn1" path="res://scenes/gui/abstracts/menu.tscn" id="1"]
+[ext_resource type="Script" uid="uid://5j0wikuv24w8" path="res://scripts/gui/Divinity.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://b3xpbf1mxr2d1" path="res://images/interface/slices/dialog_transparent.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://dpopnotice001" path="res://scenes/gui/popups/misc/notice_popup.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://dnq5w7xmenpop" path="res://resources/menu_notification.tscn" id="5"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Divinity", "anchors_preset", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "mouse_filter", "script", "darken_background", "Frame", "layout_mode", "anchor_left", "anchor_top", "offset_left", "offset_top", "offset_right", "offset_bottom", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "NinePatchRect", "Grid", "layout_direction", "theme_override_constants/h_separation", "theme_override_constants/v_separation", "columns", "GridContainer", "Quick Divinity Popup", "Notification"),
+"node_count": 5,
+"node_ids": PackedInt32Array(1717586324, 1773661921, 1916129017, 44665519, 1846032761),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 8, 1, 1, 2, 2, 3, 2, 4, 3, 5, 3, 6, 3, 7, 4, 8, 5, 0, 0, 0, 22, 262153, -1, 16, 10, 6, 1, 7, 11, 2, 12, 2, 2, 2, 3, 2, 13, 8, 14, 9, 15, 10, 16, 11, 6, 12, 17, 13, 18, 14, 19, 14, 20, 14, 21, 14, 0, 1, 0, 28, 262167, -1, 15, 10, 6, 1, 7, 11, 15, 12, 16, 2, 17, 3, 18, 13, 19, 14, 20, 15, 21, 16, 22, 5, 3, 24, 3, 25, 12, 26, 12, 27, 23, 0, 0, 0, 2147483647, 524317, 24, 1, 10, 6, 0, 0, 0, 2147483647, 786462, 25, 1, 10, 6, 0),
+"variants": [ExtResource("1"), 15, 1.0, 2, ExtResource("2"), false, 1, -1, -263.0, -271.0, -40.0, -106.0, 0, ExtResource("3"), 26, 0.039, 0.066, 0.961, 0.954, 0.0380001, -0.0939999, -0.0379944, -0.0860138, 5, ExtResource("4"), ExtResource("5")],
+"version": 3
+}

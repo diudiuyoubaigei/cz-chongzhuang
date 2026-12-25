@@ -1,0 +1,19 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://d2t22kc8roakb" path="res://scripts/gui/Hotbar.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://dgovjpmv338ee" path="res://resources/hotbar/hotbar_element.tscn" id="2"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Hotbar", "theme_override_constants/separation", "script", "darken_background", "HBoxContainer", "Layer Badges", "visible", "layout_mode", "mouse_filter", "Control", "Utility Badge", "modulate", "anchor_top", "anchor_bottom", "offset_left", "offset_top", "offset_right", "offset_bottom", "grow_horizontal", "grow_vertical", "Label", "anchors_preset", "anchor_right", "theme_type_variation", "text", "horizontal_alignment", "vertical_alignment", "Hotbar Badge", "Slots", "Slot 1", "keep_name", "Slot 2", "Slot 3", "Slot 4", "Slot 5", "Slot 6", "Slot 7", "Slot 8", "Slot 9"),
+"node_count": 16,
+"node_ids": PackedInt32Array(1502330001, 20885026, 1642272174, 579200466, 1884504519, 467378514, 1502330024, 1502330002, 1502330003, 1502330004, 1502330005, 1502330006, 1502330007, 1502330008, 1502330009, 1502330025),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 4, 0, -1, 3, 1, 0, 2, 1, 3, 2, 0, 0, 0, 9, 5, -1, 3, 6, 2, 7, 3, 8, 3, 0, 1, 0, 9, 10, -1, 11, 11, 4, 7, 0, 12, 5, 13, 5, 14, 6, 15, 7, 16, 8, 17, 9, 18, 10, 19, 3, 8, 3, 0, 2, 0, 20, 20, -1, 10, 7, 0, 21, 11, 22, 12, 13, 12, 18, 3, 19, 3, 23, 13, 24, 14, 25, 0, 26, 0, 0, 1, 0, 9, 27, -1, 11, 11, 4, 7, 0, 12, 5, 13, 5, 14, 15, 15, 7, 16, 16, 17, 9, 18, 10, 19, 3, 8, 3, 0, 4, 0, 20, 20, -1, 10, 7, 0, 21, 11, 22, 12, 13, 12, 18, 3, 19, 3, 23, 13, 24, 17, 25, 0, 26, 0, 0, 0, 0, 4, 28, -1, 2, 7, 3, 1, 0, 0, 6, 0, 2147483647, 29, 18, 2, 7, 3, 30, 19, 0, 6, 0, 2147483647, 31, 18, 2, 7, 3, 30, 19, 0, 6, 0, 2147483647, 32, 18, 2, 7, 3, 30, 19, 0, 6, 0, 2147483647, 33, 18, 2, 7, 3, 30, 19, 0, 6, 0, 2147483647, 34, 18, 2, 7, 3, 30, 19, 0, 6, 0, 2147483647, 35, 18, 2, 7, 3, 30, 19, 0, 6, 0, 2147483647, 36, 18, 2, 7, 3, 30, 19, 0, 6, 0, 2147483647, 37, 18, 2, 7, 3, 30, 19, 0, 6, 0, 2147483647, 38, 18, 2, 7, 3, 30, 19, 0),
+"variants": [1, ExtResource("1"), false, 2, Color(1, 1, 1, 0.45), 0.5, -77.0, -10.0, -57.0, 10.0, 0, 15, 1.0, &"Overlay", "RB", -53.0, -33.0, "LB", ExtResource("2"), true],
+"version": 3
+}

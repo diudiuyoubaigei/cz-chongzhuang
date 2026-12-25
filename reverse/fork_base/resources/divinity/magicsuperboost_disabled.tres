@@ -1,0 +1,7 @@
+[gd_resource type="AtlasTexture" format=3]
+
+[ext_resource type="Texture2D" uid="uid://pblj8rgen3g2" path="res://images/interface/divinity_icons.png" id="1"]
+
+[resource]
+atlas = ExtResource("1")
+region = Rect2(60, 140, 20, 20)

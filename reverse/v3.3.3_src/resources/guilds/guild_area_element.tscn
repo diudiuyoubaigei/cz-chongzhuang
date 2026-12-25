@@ -1,0 +1,21 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://swqbsfkht5vc" path="res://scripts/gui/abstracts/GuildAreaElement.gd" id="1"]
+[ext_resource type="StyleBox" uid="uid://c4olmr5l5wtdq" path="res://styles/list/list_item.tres" id="2"]
+[ext_resource type="StyleBox" uid="uid://dc71p8hu0rrkw" path="res://styles/list/list_item_pressed.tres" id="3"]
+[ext_resource type="StyleBox" uid="uid://g16rmacfayah" path="res://styles/list/list_item_hover.tres" id="4"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Guild Area Element", "custom_minimum_size", "theme_override_constants/separation", "script", "HBoxContainer", "Select", "layout_mode", "size_flags_horizontal", "focus_mode", "mouse_filter", "theme_override_styles/normal", "theme_override_styles/pressed", "theme_override_styles/hover", "theme_override_styles/focus", "toggle_mode", "Button", "Info", "anchors_preset", "anchor_right", "anchor_bottom", "offset_left", "offset_top", "offset_right", "offset_bottom", "grow_horizontal", "grow_vertical", "VBoxContainer", "Name", "theme_override_colors/font_outline_color", "theme_override_constants/line_spacing", "theme_override_constants/outline_size", "text", "vertical_alignment", "autowrap_mode", "Label", "Detail", "theme_type_variation", "Action", "size_flags_vertical"),
+"node_count": 6,
+"node_ids": PackedInt32Array(256180048, 188174798, 950658067, 20198281, 684707113, 970919067),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 4, 0, -1, 3, 1, 0, 2, 1, 3, 2, 0, 0, 0, 15, 5, -1, 10, 1, 0, 6, 3, 7, 4, 8, 5, 9, 6, 10, 7, 11, 8, 12, 9, 13, 8, 14, 10, 0, 1, 0, 26, 16, -1, 12, 6, 6, 17, 11, 18, 12, 19, 12, 20, 13, 21, 14, 22, 15, 23, 16, 24, 3, 25, 3, 9, 3, 2, 5, 0, 2, 0, 34, 27, -1, 7, 6, 3, 28, 17, 29, 18, 30, 1, 31, 19, 32, 6, 33, 3, 0, 2, 0, 34, 35, -1, 6, 6, 3, 36, 20, 29, 18, 31, 21, 32, 6, 33, 3, 0, 0, 0, 15, 37, -1, 5, 1, 22, 6, 3, 38, 1, 30, 23, 31, 24, 0),
+"variants": [Vector2(0, 36), 4, ExtResource("1"), 2, 3, 0, 1, ExtResource("2"), ExtResource("3"), ExtResource("4"), true, 15, 1.0, 4.0, 2.0, -4.0, -2.0, Color(0, 0, 0, 1), -4, "GUILD_AREA_NAME", &"Body", "GUILD_AREA_DETAIL", Vector2(96, 24), 5, "GUILD_AREA_BUY"],
+"version": 3
+}

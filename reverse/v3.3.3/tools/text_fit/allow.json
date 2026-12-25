@@ -1,0 +1,13 @@
+{
+	"about": "Findings the gate accepts. Each entry: scene, path (or *), locale (or *), kind (or *), the reason, and the date the owner approved it. Entries without an approval date are listed but not honoured.",
+	"entries": [
+		{
+			"scene": "res://resources/character_select_element.tscn",
+			"path": "*",
+			"locale": "*",
+			"kind": "*",
+			"reason": "measured alone: its host is the title menu (scenes/main.tscn), which the audit cannot open headless",
+			"approved": ""
+		}
+	]
+}

@@ -1,0 +1,47 @@
+[gd_resource type="AnimatedTexture" format=3]
+
+[ext_resource type="Texture2D" uid="uid://dcnk84v341pn1" path="res://images/interface/emojis/queenkiss/queenkiss_01.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://c5u0lr3lrxus3" path="res://images/interface/emojis/queenkiss/queenkiss_02.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://ctjt6k4hk51wb" path="res://images/interface/emojis/queenkiss/queenkiss_11.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://dlp55imk5irhc" path="res://images/interface/emojis/queenkiss/queenkiss_12.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://vvcbe4cwsioy" path="res://images/interface/emojis/queenkiss/queenkiss_13.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://baqjw3k2u8t7j" path="res://images/interface/emojis/queenkiss/queenkiss_14.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://bceomjv2brtd" path="res://images/interface/emojis/queenkiss/queenkiss_03.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://ds2avr08rjyte" path="res://images/interface/emojis/queenkiss/queenkiss_04.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://dolwjqhb6bvym" path="res://images/interface/emojis/queenkiss/queenkiss_05.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://d3r7vfylnb3vx" path="res://images/interface/emojis/queenkiss/queenkiss_06.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://bjt848jn2d2tm" path="res://images/interface/emojis/queenkiss/queenkiss_07.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://dsi85q5ryibwg" path="res://images/interface/emojis/queenkiss/queenkiss_08.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://oqwuigoeqx7m" path="res://images/interface/emojis/queenkiss/queenkiss_09.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://cuplaicde02iv" path="res://images/interface/emojis/queenkiss/queenkiss_10.png" id="14"]
+
+[resource]
+frames = 14
+frame_0/texture = ExtResource("1")
+frame_0/duration = 0.2
+frame_1/texture = ExtResource("2")
+frame_1/duration = 0.2
+frame_2/texture = ExtResource("7")
+frame_2/duration = 0.2
+frame_3/texture = ExtResource("8")
+frame_3/duration = 0.2
+frame_4/texture = ExtResource("9")
+frame_4/duration = 0.2
+frame_5/texture = ExtResource("10")
+frame_5/duration = 0.2
+frame_6/texture = ExtResource("11")
+frame_6/duration = 0.2
+frame_7/texture = ExtResource("12")
+frame_7/duration = 0.2
+frame_8/texture = ExtResource("13")
+frame_8/duration = 0.2
+frame_9/texture = ExtResource("14")
+frame_9/duration = 0.2
+frame_10/texture = ExtResource("3")
+frame_10/duration = 0.2
+frame_11/texture = ExtResource("4")
+frame_11/duration = 0.2
+frame_12/texture = ExtResource("5")
+frame_12/duration = 0.2
+frame_13/texture = ExtResource("6")
+frame_13/duration = 0.2

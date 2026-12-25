@@ -1,0 +1,11 @@
+{
+  "id": "workbench",
+  "icon": "interface/lessons/lesson_workbench.png",
+  "steps": [
+    {
+      "caption": "lessons:WORKBENCH",
+      "map": "abilityshrine",
+      "until": "interface:ability_workbench|interface:abilities|seconds:12"
+    }
+  ]
+}

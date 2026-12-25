@@ -1,0 +1,19 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://bqk1w855c4j1w" path="res://scripts/gui/abstracts/RatingStars.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://h3esj7britiw" path="res://images/interface/icons/rating_star_empty.png" id="2"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Rating Stars", "mouse_filter", "theme_override_constants/separation", "script", "HBoxContainer", "Star1", "custom_minimum_size", "layout_mode", "size_flags_vertical", "texture", "stretch_mode", "TextureRect", "Star2", "Star3", "Star4", "Star5"),
+"node_count": 6,
+"node_ids": PackedInt32Array(1494740746, 642433295, 307473972, 882767028, 1377371183, 1424290212),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 4, 0, -1, 3, 1, 0, 2, 1, 3, 2, 0, 0, 0, 11, 5, -1, 6, 6, 3, 7, 0, 8, 4, 1, 0, 9, 5, 10, 6, 0, 0, 0, 11, 12, -1, 6, 6, 3, 7, 0, 8, 4, 1, 0, 9, 5, 10, 6, 0, 0, 0, 11, 13, -1, 6, 6, 3, 7, 0, 8, 4, 1, 0, 9, 5, 10, 6, 0, 0, 0, 11, 14, -1, 6, 6, 3, 7, 0, 8, 4, 1, 0, 9, 5, 10, 6, 0, 0, 0, 11, 15, -1, 6, 6, 3, 7, 0, 8, 4, 1, 0, 9, 5, 10, 6, 0),
+"variants": [2, 0, ExtResource("1"), Vector2(16, 16), 4, ExtResource("2"), 5],
+"version": 3
+}

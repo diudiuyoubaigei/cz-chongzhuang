@@ -1,0 +1,1 @@
+{"icon":"sprites/items/woodenshield.png","from_state":true,"steps":[{"target":"inventory","caption":"lessons:EQUIP_SHIELD","until":"interface:inventory"},{"target":"inventory:weapon","then":"inventory:equip","caption":"lessons:EQUIP_SHIELD","until":"item:worn"}]}

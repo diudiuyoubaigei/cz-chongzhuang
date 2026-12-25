@@ -1,0 +1,24 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/entities/boat.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://sjlm857dsa6f" path="res://images/sprites/vehicles/boats/ferry_hull.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://c22asnxfdq13f" path="res://images/sprites/vehicles/boats/ferry_mast.png" id="3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pick"]
+size = Vector2(176, 134)
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [PackedInt32Array(), PackedInt32Array()],
+"names": PackedStringArray("Boat", "direction_rows", "frames_per_direction", "animation_fps", "idle_animation_fps", "idle_frames", "pet_north_lift", "deck_trim", "deck_centres", "Entity Info", "Collision", "Hull", "texture", "hframes", "vframes", "frame", "Wake", "wake_offset", "bow_reach", "half_beam", "wake_scale", "Mast", "position", "offset", "MastCollision", "Shape", "disabled", "Area2D", "CollisionShape2D", "shape", "DeckBounds", "collision_layer", "collision_mask", "StaticBody2D", "North", "visible", "build_mode", "polygon", "CollisionPolygon2D", "NorthEast", "East", "SouthEast", "South", "HullBounds"),
+"node_count": 18,
+"node_ids": PackedInt32Array(1377014452, 0, 0, 0, 0, 0, 1892890044, 249613458, 1727015690, 682386213, 1505299394, 1960176252, 782996311, 1269302030, 1837976047, 1963701732, 847838239, 933391594),
+"node_paths": [NodePath("MastCollision"), NodePath("Area2D")],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 8, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 0, 0, 0, 2147483647, 786443, -1, 4, 12, 9, 13, 2, 14, 1, 15, 2, 0, 1, 0, 2147483647, 262160, -1, 4, 17, 10, 18, 11, 19, 12, 20, 13, 0, 0, 0, 2147483647, 1048597, -1, 6, 22, 14, 12, 15, 23, 16, 13, 2, 14, 1, 15, 2, 0, 1073741824, 0, 2147483647, 262169, -1, 1, 26, 17, 0, 1073741825, 0, 2147483647, 262172, -1, 2, 22, 14, 29, 18, 0, 0, 0, 33, 1835038, -1, 2, 31, 19, 32, 19, 0, 6, 0, 38, 262178, -1, 3, 35, 20, 36, 21, 37, 22, 0, 6, 0, 38, 524327, -1, 3, 35, 20, 36, 21, 37, 23, 0, 6, 0, 38, 786472, -1, 3, 35, 20, 36, 21, 37, 24, 0, 6, 0, 38, 1048617, -1, 3, 35, 20, 36, 21, 37, 25, 0, 6, 0, 38, 1310762, -1, 3, 35, 20, 36, 21, 37, 26, 0, 0, 0, 33, 2097195, -1, 2, 31, 19, 32, 19, 0, 12, 0, 38, 262178, -1, 2, 35, 20, 37, 27, 0, 12, 0, 38, 524327, -1, 2, 35, 20, 37, 28, 0, 12, 0, 38, 786472, -1, 2, 35, 20, 37, 29, 0, 12, 0, 38, 1048617, -1, 2, 35, 20, 37, 30, 0, 12, 0, 38, 1310762, -1, 2, 35, 20, 37, 31, 0),
+"variants": [ExtResource("1"), 5, 8, 8.0, 3.3333333, 4, 6.0, Vector2(0, 12), PackedVector2Array(0, 2, -8, 0, -12, -7, -8, -11, 0, -14), ExtResource("2"), Vector2(0, -38), 71.0, 13.0, 1.5, Vector2(0, 6), ExtResource("3"), Vector2(0, -6), true, SubResource("RectangleShape2D_pick"), 0, false, 1, PackedVector2Array(-24, 30, -13, 29, -13, 16, -21, 15, -17, 14, -17, 6, 8, 6, 8, -8, -17, -8, -15, -16, -1, -17, -1, -22, 16, -15, 16, -11, 22, -4, 24, 5, 24, 38, 5, 38, 5, 34, -5, 34, -5, 38, -14, 38, -14, 35, -18, 35, -19, 32, -24, 32), PackedVector2Array(-42, 16, -37, 16, -21, 5, -19, 1, -15, 1, -10, -2, -10, 4, -4, 8, 5, 8, 10, 5, 10, -6, 4, -9, 4, -11, 10, -11, 17, -14, 37, -14, 35, -10, 31, -9, 31, -6, 26, -2, 21, 0, 21, 3, 16, 6, 12, 7, 11, 11, 1, 14, -1, 19, -11, 22, -12, 26, -23, 30, -25, 35, -31, 34, -41, 27, -41, 22, -45, 21), PackedVector2Array(-68, 2, -64, 2, -64, -7, -45, -7, -43, -4, -28, -4, -27, -6, -10, -6, -9, 7, 9, 7, 10, -5, 24, -4, 24, 0, 28, 3, 35, 3, 32, 7, 20, 7, 15, 9, 4, 9, 3, 12, 0, 12, -1, 10, -12, 10, -16, 12, -17, 10, -28, 10, -32, 12, -33, 10, -48, 11, -49, 9, -65, 10, -68, 8), PackedVector2Array(-53, -21, -34, -31, -27, -27, -22, -27, -21, -23, -15, -19, -10, -19, -9, -15, -4, -12, 0, -12, 2, -9, -4, -9, -10, -5, -10, 4, -5, 8, 6, 8, 11, 4, 11, -4, 18, 3, 22, 3, 24, 6, 22, 6, 22, 17, 35, 18, 35, 21, 22, 22, 20, 19, 6, 18, 5, 14, -7, 12, -7, 9, -19, 5, -20, 1, -30, -2, -32, -7, -42, -10, -43, -14, -48, -14, -53, -18), PackedVector2Array(-24, -33, -19, -36, -19, -38, -6, -40, 18, -39, 18, -35, 24, -33, 24, -31, 13, -30, 13, -17, 22, -16, 17, -14, 17, -8, -8, -8, -8, 6, 17, 6, 17, 16, 3, 15, 1, 16, 1, 26, -7, 26, -15, 21, -15, 17, -20, 13, -24, -4), PackedVector2Array(18, 62, 18, 25, 17, 3, 12, -12, -12, -12, -17, 3, -18, 25, -18, 62), PackedVector2Array(-35, 58, -23, 50, 5, 32, 28, 15, 40, 2, 23, -9, 4, -1, -21, 14, -49, 33, -61, 41), PackedVector2Array(-68, 28, -12, 28, 22, 27, 44, 23, 44, 8, 22, 4, -12, 3, -68, 3), PackedVector2Array(-61, -6, -49, 2, -21, 21, 4, 36, 23, 44, 40, 33, 28, 20, 5, 3, -23, -15, -35, -23), PackedVector2Array(-18, -28, -18, 9, -17, 31, -12, 46, 12, 46, 17, 31, 18, 9, 18, -28)],
+"version": 3
+}

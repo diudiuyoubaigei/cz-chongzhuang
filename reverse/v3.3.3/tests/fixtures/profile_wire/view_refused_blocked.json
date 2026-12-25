@@ -1,0 +1,9 @@
+{
+    "description": "A viewer the card's owner has blocked.",
+    "reader": "ProfileHandler.read",
+    "captured": "2026-11-29T00:22:32Z",
+    "hex": "500003",
+    "expected": {
+        "reason": 3
+    }
+}

@@ -1,0 +1,18 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://daq31kp7m5btj" path="res://scripts/gui/abstracts/Bubble.gd" id="1"]
+
+[resource]
+_bundled = {
+"conn_count": 1,
+"conns": PackedInt32Array(2, 0, 33, 32, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Bubble", "z_index", "scale", "script", "Node2D", "Label", "y_sort_enabled", "clip_contents", "anchors_preset", "anchor_left", "anchor_top", "anchor_right", "anchor_bottom", "offset_left", "offset_top", "offset_right", "grow_horizontal", "grow_vertical", "size_flags_horizontal", "size_flags_vertical", "theme_override_constants/line_separation", "theme_override_constants/paragraph_separation", "theme_override_constants/outline_size", "bbcode_enabled", "fit_content", "scroll_active", "autowrap_mode", "horizontal_alignment", "vertical_alignment", "RichTextLabel", "Timer", "one_shot", "handle_timer_timeout", "timeout"),
+"node_count": 3,
+"node_ids": PackedInt32Array(1187642160, 1135644064, 1644434102),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 4, 0, -1, 3, 1, 0, 2, 1, 3, 2, 0, 0, 0, 29, 5, -1, 24, 1, 3, 6, 4, 7, 5, 8, 6, 9, 7, 10, 8, 11, 7, 12, 8, 13, 9, 14, 10, 15, 11, 16, 12, 17, 13, 18, 14, 19, 15, 20, 16, 21, 14, 22, 16, 23, 4, 24, 4, 25, 5, 26, 13, 27, 3, 28, 12, 0, 0, 0, 30, 30, -1, 1, 31, 4, 0),
+"variants": [999, Vector2(0.75, 0.75), ExtResource("1"), 1, true, false, 7, 0.5, 1.0, -282.0, -30.0, 282.0, 2, 0, 3, 10, 4],
+"version": 3
+}

@@ -1,0 +1,27 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://b0entitybase" path="res://scenes/entities/entity.tscn" id="1"]
+[ext_resource type="Script" uid="uid://y7foq4wucntc" path="res://scripts/entity/Boat.gd" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/entities/boat_wake.tscn" id="3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mast"]
+size = Vector2(6, 10)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pick"]
+size = Vector2(64, 32)
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 3,
+"conns": PackedInt32Array(7, 0, 30, 29, 2, 0, 0, 7, 0, 31, 31, 2, 0, 0, 7, 0, 32, 32, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Boat", "y_sort_enabled", "override_snap_2d_transforms", "collision_layer", "collision_mask", "script", "direction_rows", "frames_per_direction", "animation_fps", "idle_animation_fps", "idle_frames", "pet_north_lift", "deck_trim", "deck_centres", "type", "Entity Info", "Collision", "disabled", "Hull", "Sprite2D", "Wake", "Mast", "z_index", "MastCollision", "StaticBody2D", "Shape", "shape", "CollisionShape2D", "Area2D", "handle_input_event", "input_event", "mouse_entered", "mouse_exited"),
+"node_count": 9,
+"node_ids": PackedInt32Array(958749926, 0, 1473508667, 1629400298, 994264105, 942486608, 2041322173, 1111645333, 704337693),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 14, 1, 1, 2, 1, 3, 2, 4, 2, 5, 3, 6, 4, 7, 5, 8, 6, 9, 7, 10, 8, 11, 9, 12, 10, 13, 11, 14, 12, 0, 0, 0, 2147483647, 524304, -1, 1, 17, 1, 0, 0, 0, 19, 786450, -1, 1, 2, 1, 0, 2, 0, 2147483647, 262164, 13, 0, 0, 0, 0, 19, 1048597, -1, 3, 22, 14, 1, 1, 2, 1, 0, 0, 0, 24, 1310743, -1, 2, 3, 5, 4, 2, 0, 5, 0, 27, 262169, -1, 1, 26, 15, 0, 0, 0, 28, 1572892, -1, 2, 3, 8, 4, 2, 0, 7, 0, 27, 262171, -1, 1, 26, 16, 0),
+"variants": [ExtResource("1"), true, 0, ExtResource("2"), 5, 8, 8.0, 3.3333333, 4, 6.0, Vector2(0, 0), null, 16, ExtResource("3"), 1, SubResource("RectangleShape2D_mast"), SubResource("RectangleShape2D_pick")],
+"version": 3
+}

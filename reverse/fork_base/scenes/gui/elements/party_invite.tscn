@@ -1,0 +1,55 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dmenubasescn1" path="res://scenes/gui/abstracts/menu.tscn" id="1"]
+[ext_resource type="Script" uid="uid://bptyinvpanl1" path="res://scripts/gui/PartyInvite.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://b3xpbf1mxr2d1" path="res://images/interface/slices/dialog_transparent.png" id="3"]
+[ext_resource type="StyleBox" uid="uid://di03qrrn1u8jj" path="res://styles/simple_buttons/button_green.tres" id="4"]
+[ext_resource type="StyleBox" uid="uid://2oakv3sujchy" path="res://styles/simple_buttons/button_green_pressed.tres" id="5"]
+[ext_resource type="StyleBox" uid="uid://bpns6bun56p0q" path="res://styles/simple_buttons/button_green_hover.tres" id="6"]
+[ext_resource type="StyleBox" uid="uid://oh8xulusgqlm" path="res://styles/simple_buttons/button.tres" id="7"]
+[ext_resource type="StyleBox" uid="uid://cll5d5bmljved" path="res://styles/simple_buttons/button_pressed.tres" id="8"]
+[ext_resource type="StyleBox" uid="uid://h4af57g68edc" path="res://styles/simple_buttons/button_hover.tres" id="9"]
+[ext_resource type="PackedScene" uid="uid://dnq5w7xmenpop" path="res://resources/menu_notification.tscn" id="10"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bar"]
+bg_color = Color(0, 0, 0, 1)
+draw_center = false
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+expand_margin_left = 1.0
+expand_margin_top = 1.0
+expand_margin_right = 1.0
+expand_margin_bottom = 1.0
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fill"]
+bg_color = Color(0.901961, 0, 1, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+corner_detail = 16
+anti_aliasing = false
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 3,
+"conns": PackedInt32Array(7, 0, 63, 62, 2, 0, 0, 8, 0, 63, 64, 2, 0, 0, 9, 0, 63, 65, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Party Invite", "z_index", "anchors_preset", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "mouse_filter", "script", "blocks_close_all", "darken_background", "reset_cursor", "focus_entry", "Frame", "layout_mode", "anchor_left", "offset_left", "offset_top", "offset_right", "offset_bottom", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "NinePatchRect", "Container", "theme_override_constants/separation", "VBoxContainer", "Title", "theme_override_colors/font_outline_color", "theme_override_constants/outline_size", "horizontal_alignment", "autowrap_mode", "Label", "Details", "size_flags_vertical", "theme_type_variation", "theme_override_colors/font_color", "theme_override_constants/line_spacing", "Countdown", "custom_minimum_size", "theme_override_styles/background", "theme_override_styles/fill", "max_value", "step", "value", "show_percentage", "ProgressBar", "Buttons", "alignment", "HBoxContainer", "Accept", "theme_override_styles/normal", "theme_override_styles/pressed", "theme_override_styles/hover", "theme_override_styles/focus", "text", "Button", "Profile", "Decline", "Notification", "handle_accept_button", "pressed", "handle_profile_button", "handle_decline_button"),
+"node_count": 11,
+"node_ids": PackedInt32Array(763764327, 1418927602, 103974508, 1180361758, 117509402, 1306759377, 943994014, 953566547, 134304372, 523495847, 926037820),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 12, 1, 1, 2, 2, 3, 3, 4, 3, 5, 4, 6, 4, 7, 4, 8, 5, 9, 6, 10, 7, 11, 7, 12, 8, 0, 0, 0, 25, 262157, -1, 15, 14, 9, 2, 10, 15, 11, 3, 11, 16, 12, 17, 13, 18, 14, 19, 15, 5, 4, 7, 16, 20, 17, 21, 18, 22, 18, 23, 18, 24, 18, 0, 1, 0, 28, 262170, -1, 12, 14, 9, 2, 2, 3, 3, 4, 3, 16, 19, 17, 19, 18, 20, 19, 20, 5, 4, 6, 4, 7, 4, 27, 4, 0, 2, 0, 34, 262173, -1, 5, 14, 4, 30, 21, 31, 22, 32, 9, 33, 4, 0, 2, 0, 34, 524323, -1, 7, 14, 4, 36, 23, 37, 24, 38, 25, 39, 16, 32, 9, 33, 4, 0, 2, 0, 48, 786472, -1, 9, 41, 26, 14, 4, 7, 4, 42, 27, 43, 28, 44, 3, 45, 29, 46, 3, 47, 7, 0, 2, 0, 51, 1048625, -1, 4, 41, 30, 14, 4, 27, 31, 50, 9, 0, 6, 0, 58, 262196, -1, 9, 41, 32, 14, 4, 30, 21, 31, 22, 53, 33, 54, 34, 55, 35, 56, 34, 57, 36, 0, 6, 0, 58, 524347, -1, 10, 41, 37, 14, 4, 30, 21, 31, 22, 53, 38, 54, 39, 55, 40, 56, 39, 57, 41, 33, 4, 0, 6, 0, 58, 786492, -1, 9, 41, 32, 14, 4, 30, 21, 31, 22, 53, 38, 54, 39, 55, 40, 56, 39, 57, 42, 0, 0, 0, 2147483647, 524349, 43, 1, 14, 9, 0),
+"variants": [ExtResource("1"), 6, 15, 1.0, 2, ExtResource("2"), true, false, NodePath("Frame/Container/Buttons/Accept"), 1, 5, 0.5, -161.0, 12.0, 161.0, 116.0, 0, ExtResource("3"), 8, 6.0, -6.0, Color(0, 0, 0, 1), 4, 3, &"Fine", Color(0.8, 0.8, 0.8, 1), Vector2(0, 3), SubResource("StyleBoxFlat_bar"), SubResource("StyleBoxFlat_fill"), 0.0, Vector2(0, 24), 16, Vector2(80, 24), ExtResource("4"), ExtResource("5"), ExtResource("6"), "ACCEPT", Vector2(100, 24), ExtResource("7"), ExtResource("8"), ExtResource("9"), "VIEW_PROFILE", "DECLINE", ExtResource("10")],
+"version": 3
+}

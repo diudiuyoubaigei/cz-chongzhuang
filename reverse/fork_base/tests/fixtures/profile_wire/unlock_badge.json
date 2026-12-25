@@ -1,0 +1,11 @@
+{
+    "description": "The UNLOCK a /badge grant raises.",
+    "reader": "ProfileHandler.read",
+    "captured": "2026-11-29T00:22:32Z",
+    "hex": "500400000f76616c656e74696e65735f3230323600",
+    "expected": {
+        "kind": 0,
+        "key": "valentines_2026",
+        "tier": 0
+    }
+}

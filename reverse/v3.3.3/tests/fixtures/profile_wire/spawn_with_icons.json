@@ -1,0 +1,30 @@
+{
+    "description": "An ENTITY packet spawning an admin with three picks.",
+    "reader": "EntityHandler.read",
+    "captured": "2026-12-01T05:59:21Z",
+    "hex": "0c040e00000f000000000101000e312d323836363939383134343533ffff0000805200015d06010100dc0201000000008d00000e37000000000e537472657373626f746862316e35000200040005737461666601000f76616c656e74696e65735f3230323600000a6275675f68756e74657201001377696c645f66697368696e675f7765696768740000000b5400000b54000004b0000004b00000015400000154ffff0000000178cf67ff000c686269636f6e733536323830000c486249636f6e733536323830ffa8b5b200fff2791600ffa8b5b200000000000000000000000e6e696768746361705f6c696c61630204000e66697368696e675f726f645f743100000001ff00000000050010686f6f6b5f736d616c6c5f656d70747900000001ff000000ffff010000",
+    "expected": {
+        "instance": "1-286699814453",
+        "name_lower": "stressbothb1n5",
+        "rank": 2,
+        "account_type": 0,
+        "name_icons": [
+            {
+                "family": "staff",
+                "tier": 1
+            },
+            {
+                "family": "valentines_2026",
+                "tier": 0
+            },
+            {
+                "family": "bug_hunter",
+                "tier": 1
+            },
+            {
+                "family": "wild_fishing_weight",
+                "tier": 0
+            }
+        ]
+    }
+}

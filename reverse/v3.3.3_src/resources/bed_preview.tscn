@@ -1,0 +1,19 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Texture2D" uid="uid://itettydqeua8" path="res://images/interface/slices/inner-container.png" id="1"]
+[ext_resource type="Script" uid="uid://kx84uuor8x4o" path="res://scripts/gui/abstracts/BedPreview.gd" id="2"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Bed Preview", "custom_minimum_size", "offset_right", "offset_bottom", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "axis_stretch_horizontal", "axis_stretch_vertical", "script", "NinePatchRect", "Stage", "clip_contents", "layout_mode", "anchors_preset", "anchor_right", "anchor_bottom", "offset_left", "offset_top", "grow_horizontal", "grow_vertical", "mouse_filter", "Control", "Art", "Node2D", "Bed", "Sprite2D", "Sleeper"),
+"node_count": 5,
+"node_ids": PackedInt32Array(741477615, 1018569245, 990737862, 88955751, 146294131),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 12, 0, -1, 11, 1, 0, 2, 1, 3, 1, 4, 2, 5, 3, 6, 3, 7, 3, 8, 3, 9, 4, 10, 4, 11, 5, 0, 0, 0, 24, 13, -1, 12, 14, 6, 15, 4, 16, 7, 17, 8, 18, 8, 19, 9, 20, 9, 2, 10, 3, 10, 21, 11, 22, 11, 23, 11, 0, 1, 0, 26, 25, -1, 0, 0, 2, 0, 28, 27, -1, 0, 0, 2, 0, 26, 29, -1, 0, 0),
+"variants": [Vector2(120, 120), 120.0, ExtResource("1"), 32, 1, ExtResource("2"), true, 15, 1.0, 3.0, -3.0, 2],
+"version": 3
+}

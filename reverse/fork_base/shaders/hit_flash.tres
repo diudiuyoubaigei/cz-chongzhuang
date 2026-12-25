@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" uid="uid://cdm0ljmn24ppm" path="res://shaders/hit_flash.gdshader" id="1"]
+
+[resource]
+resource_local_to_scene = true
+shader = ExtResource("1")
+shader_parameter/flash_intensity = 0.0
+shader_parameter/flash_color = Color(1, 0.2, 0.2, 1)
+shader_parameter/chromatic_intensity = 0.0
+shader_parameter/chromatic_direction = Vector2(1, 0)

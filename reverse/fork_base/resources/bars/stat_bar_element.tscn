@@ -1,0 +1,34 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://jh18tkkcvy28" path="res://scripts/gui/abstracts/StatBarElement.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dmyp74c5hmy" path="res://images/sprites/skills/health_smaller.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://c8lgsdxpg7ula" path="res://images/interface/bars/bar_fill.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://bqavfe3jtw2jc" path="res://images/interface/bars/health_bar.png" id="4"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8m7y6"]
+texture = ExtResource("3")
+texture_margin_left = 4.0
+texture_margin_right = 4.0
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_kgwsl"]
+texture = ExtResource("4")
+texture_margin_left = 4.0
+texture_margin_right = 4.0
+axis_stretch_horizontal = 2
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Stat Bar Element", "offset_right", "offset_bottom", "mouse_filter", "theme_override_constants/separation", "script", "HBoxContainer", "Icon", "custom_minimum_size", "layout_mode", "size_flags_horizontal", "size_flags_vertical", "texture", "stretch_mode", "TextureRect", "ProgressBar", "theme_override_styles/background", "theme_override_styles/fill", "value", "show_percentage", "Value", "anchors_preset", "anchor_top", "anchor_right", "anchor_bottom", "offset_left", "offset_top", "grow_horizontal", "grow_vertical", "theme_type_variation", "text", "horizontal_alignment", "vertical_alignment", "Label"),
+"node_count": 4,
+"node_ids": PackedInt32Array(1904772301, 1904772302, 625166226, 1904772304),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 6, 0, -1, 5, 1, 0, 2, 1, 3, 2, 4, 3, 5, 4, 0, 0, 0, 14, 7, -1, 7, 8, 5, 9, 2, 10, 6, 11, 7, 3, 2, 12, 8, 13, 9, 0, 0, 0, 15, 15, -1, 7, 9, 2, 10, 10, 11, 3, 16, 11, 17, 12, 18, 13, 19, 14, 0, 2, 0, 33, 20, -1, 15, 9, 3, 21, 15, 22, 16, 23, 17, 24, 17, 25, 17, 26, 18, 1, 17, 2, 19, 27, 2, 28, 2, 29, 20, 30, 21, 31, 3, 32, 3, 0),
+"variants": [83.0, 14.0, 2, 1, ExtResource("1"), Vector2(12, 10), 0, 4, ExtResource("2"), 5, 3, SubResource("StyleBoxTexture_8m7y6"), SubResource("StyleBoxTexture_kgwsl"), 50.0, false, -1, 0.2, 1.0, -0.8000000000000003, -0.8000000000000007, &"Overlay", "69/69"],
+"version": 3
+}

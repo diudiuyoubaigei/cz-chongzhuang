@@ -1,0 +1,18 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://ck8km053hopb8" path="res://scripts/entity/AbilitySheet.gd" id="1"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("AbilitySheet", "script", "Node2D", "Back", "visible", "z_index", "Sprite2D", "Front"),
+"node_count": 3,
+"node_ids": PackedInt32Array(2046915789, 681814627, 869397946),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2, 0, -1, 1, 1, 0, 0, 0, 0, 6, 3, -1, 2, 4, 1, 5, 2, 0, 0, 0, 6, 7, -1, 1, 5, 3, 0),
+"variants": [ExtResource("1"), false, 2, 5],
+"version": 3
+}

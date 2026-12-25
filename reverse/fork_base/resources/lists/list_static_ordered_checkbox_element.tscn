@@ -1,0 +1,20 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://bfyln1803ixlu" path="res://resources/lists/list_static_checkbox_element.tscn" id="1"]
+[ext_resource type="Script" uid="uid://cv726avbsltes" path="res://scripts/gui/abstracts/ListStaticOrderedCheckboxElement.gd" id="2"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("List Static Ordered Checkbox Element", "mouse_filter", "script", "presses_anywhere", "Row", "Label", "Checkmark"),
+"node_count": 1,
+"node_ids": PackedInt32Array(1478586194),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 3, 1, 1, 2, 2, 3, 3, 0),
+"variants": [ExtResource("1"), 1, ExtResource("2"), false],
+"version": 3
+}

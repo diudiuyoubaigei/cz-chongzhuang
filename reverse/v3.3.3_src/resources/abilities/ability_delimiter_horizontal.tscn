@@ -1,0 +1,18 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Texture2D" uid="uid://c70gj85gsfiup" path="res://images/interface/delimiter/ability_delimiter_horizontal.png" id="1"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Ability Delimiter Horizontal", "custom_minimum_size", "custom_maximum_size", "offset_right", "offset_bottom", "size_flags_horizontal", "texture", "patch_margin_left", "patch_margin_right", "axis_stretch_horizontal", "NinePatchRect"),
+"node_count": 1,
+"node_ids": PackedInt32Array(2018396539),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 10, 0, -1, 9, 1, 0, 2, 1, 3, 2, 4, 3, 5, 4, 6, 5, 7, 6, 8, 6, 9, 7, 0),
+"variants": [Vector2(24, 16), Vector2(-1, 16), 105.0, 16.0, 3, ExtResource("1"), 24, 2],
+"version": 3
+}

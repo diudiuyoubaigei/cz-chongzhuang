@@ -1,0 +1,23 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dpopupbase001" path="res://scenes/gui/abstracts/popup.tscn" id="1"]
+[ext_resource type="Script" uid="uid://d3gtpcuwtuh14" path="res://scripts/gui/abstracts/NightcapConfirm.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://cbedpreview01" path="res://resources/bed_preview.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://cpopuprow001" path="res://resources/popups/popup_row.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://bpopupbtns01" path="res://resources/popups/popup_buttons.tscn" id="5"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [PackedInt32Array(1527638007), PackedInt32Array(1514527979)],
+"names": PackedStringArray("Nightcap Confirm", "script", "green_accept", "light_dismiss", "Frame", "offset_left", "offset_top", "offset_right", "offset_bottom", "Container", "Header", "Elements", "Title", "auto_translate_mode", "size_flags_horizontal", "text", "Close Button", "Content", "Body", "Columns", "layout_mode", "size_flags_vertical", "mouse_filter", "theme_override_constants/separation", "HBoxContainer", "Preview", "custom_minimum_size", "Lines", "VBoxContainer", "Info", "Worn", "visible", "Buttons", "accept_text"),
+"node_count": 10,
+"node_ids": PackedInt32Array(908989755, 258726491, 1415421657, 1679018213, 614070490, 211679173, 245855761, 1206867713, 1601183545, 1856138229),
+"node_paths": [NodePath("Frame/Container/Header/Elements"), NodePath("Frame/Container/Content/Body")],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 3, 1, 1, 2, 2, 3, 2, 0, 0, 0, 2147483647, 262148, -1, 4, 5, 3, 6, 4, 7, 5, 8, 6, 0, 1073741824, 0, 2147483647, 262156, -1, 3, 13, 7, 14, 8, 15, 9, 0, 1073741824, 0, 2147483647, 524304, -1, 1, 14, 10, 0, 1073741825, 0, 24, 262163, -1, 4, 20, 7, 21, 8, 22, 7, 23, 7, 0, 4, 0, 2147483647, 262169, 11, 2, 26, 12, 20, 7, 0, 4, 0, 28, 524315, -1, 5, 20, 7, 14, 8, 21, 8, 22, 7, 23, 7, 0, 6, 0, 2147483647, 262173, 13, 2, 20, 7, 21, 8, 0, 6, 0, 2147483647, 524318, 13, 4, 31, 14, 20, 7, 21, 8, 15, 15, 0, 1073741825, 0, 2147483647, 524320, 16, 2, 20, 7, 33, 17, 0),
+"variants": [ExtResource("1"), ExtResource("2"), true, -168.0, -120.0, 168.0, 120.0, 2, 3, "NIGHTCAP", 8, ExtResource("3"), Vector2(160, 0), ExtResource("4"), false, "NIGHTCAP_WORN", ExtResource("5"), "NIGHTCAP_WEAR"],
+"version": 3
+}

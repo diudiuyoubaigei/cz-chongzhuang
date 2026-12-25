@@ -1,0 +1,35 @@
+[gd_resource type="AnimatedTexture" format=3]
+
+[ext_resource type="Texture2D" uid="uid://kjlcojvtu17t" path="res://images/interface/emojis/goblin_gf_kiss/goblin_gf_kiss_01.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://byci7r4gethqu" path="res://images/interface/emojis/goblin_gf_kiss/goblin_gf_kiss_02.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bnum0ml61ba11" path="res://images/interface/emojis/goblin_gf_kiss/goblin_gf_kiss_03.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://q2ppkuifydhj" path="res://images/interface/emojis/goblin_gf_kiss/goblin_gf_kiss_04.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://cngcelx64x7xx" path="res://images/interface/emojis/goblin_gf_kiss/goblin_gf_kiss_05.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://dysoa03b572pt" path="res://images/interface/emojis/goblin_gf_kiss/goblin_gf_kiss_06.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://dvbebnurblty5" path="res://images/interface/emojis/goblin_gf_kiss/goblin_gf_kiss_07.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://cle87f4htnfew" path="res://images/interface/emojis/goblin_gf_kiss/goblin_gf_kiss_08.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://da0su17uwgcpv" path="res://images/interface/emojis/goblin_gf_kiss/goblin_gf_kiss_09.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://c3oth5je5xc0i" path="res://images/interface/emojis/goblin_gf_kiss/goblin_gf_kiss_10.png" id="10"]
+
+[resource]
+frames = 10
+frame_0/texture = ExtResource("1")
+frame_0/duration = 0.2
+frame_1/texture = ExtResource("2")
+frame_1/duration = 0.2
+frame_2/texture = ExtResource("3")
+frame_2/duration = 0.2
+frame_3/texture = ExtResource("4")
+frame_3/duration = 0.2
+frame_4/texture = ExtResource("5")
+frame_4/duration = 0.2
+frame_5/texture = ExtResource("6")
+frame_5/duration = 0.2
+frame_6/texture = ExtResource("7")
+frame_6/duration = 0.2
+frame_7/texture = ExtResource("8")
+frame_7/duration = 0.2
+frame_8/texture = ExtResource("9")
+frame_8/duration = 0.2
+frame_9/texture = ExtResource("10")
+frame_9/duration = 0.2

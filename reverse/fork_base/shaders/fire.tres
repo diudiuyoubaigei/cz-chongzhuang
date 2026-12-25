@@ -1,0 +1,23 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" uid="uid://bvfc6q00x7eo0" path="res://shaders/fire.gdshader" id="1"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_lafcw"]
+frequency = 0.0055
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_caseq"]
+width = 1024
+height = 1024
+noise = SubResource("FastNoiseLite_lafcw")
+
+[resource]
+shader = ExtResource("1")
+shader_parameter/color1 = Color(0.886275, 0, 0, 0.647059)
+shader_parameter/color2 = Color(0.470588, 0, 0, 1)
+shader_parameter/brightness = -0.5
+shader_parameter/noise = SubResource("NoiseTexture2D_caseq")
+shader_parameter/timeOffset = 0.4
+shader_parameter/timeRate = 4.0
+shader_parameter/noiseAmount = 0.1
+shader_parameter/offsetX = 0.0
+shader_parameter/flickerT = 100.0

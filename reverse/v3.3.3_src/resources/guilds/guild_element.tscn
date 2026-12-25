@@ -1,0 +1,21 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="StyleBox" uid="uid://i86d4p4upvj4" path="res://styles/guild/guild_element.tres" id="1"]
+[ext_resource type="StyleBox" uid="uid://gt54d073l3l6" path="res://styles/guild/guild_element_active.tres" id="2"]
+[ext_resource type="StyleBox" uid="uid://b2dsey3i7vxex" path="res://styles/guild/guild_element_hover.tres" id="3"]
+[ext_resource type="Script" uid="uid://b4w5rgll1ywlx" path="res://scripts/gui/abstracts/GuildElement.gd" id="4"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Guild Element", "custom_minimum_size", "anchor_right", "anchor_bottom", "offset_bottom", "grow_horizontal", "mouse_filter", "theme_override_styles/normal", "theme_override_styles/pressed", "theme_override_styles/hover", "script", "Button", "Banner", "layout_mode", "anchors_preset", "anchor_left", "anchor_top", "offset_top", "offset_right", "grow_vertical", "TextureRect", "Outline", "Name", "auto_translate_mode", "theme_type_variation", "theme_override_constants/line_spacing", "text", "vertical_alignment", "autowrap_mode", "Label", "Count", "offset_left", "horizontal_alignment", "Policy", "modulate"),
+"node_count": 6,
+"node_ids": PackedInt32Array(1875805764, 1517126359, 1576242118, 60176702, 1463170901, 555325130),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 11, 0, -1, 10, 1, 0, 2, 1, 3, 2, 4, 3, 5, 4, 6, 5, 7, 6, 8, 7, 9, 8, 10, 9, 0, 0, 0, 20, 12, -1, 10, 13, 5, 14, 10, 15, 11, 16, 12, 2, 13, 3, 14, 17, 15, 18, 16, 4, 17, 19, 4, 0, 1, 0, 20, 21, -1, 7, 13, 5, 14, 10, 2, 18, 3, 18, 5, 4, 19, 4, 6, 4, 0, 0, 0, 29, 22, -1, 17, 23, 4, 13, 5, 14, 10, 15, 19, 16, 20, 2, 21, 3, 22, 17, 23, 18, 24, 4, 23, 19, 4, 6, 5, 24, 25, 25, 10, 26, 26, 27, 5, 28, 5, 0, 0, 0, 29, 30, -1, 18, 13, 5, 14, 10, 15, 27, 16, 20, 2, 28, 3, 22, 31, 29, 17, 23, 18, 30, 4, 23, 19, 4, 6, 5, 24, 25, 25, 10, 26, 31, 32, 4, 27, 5, 28, 5, 0, 0, 0, 29, 33, -1, 15, 34, 32, 13, 5, 14, 10, 15, 33, 16, 20, 2, 34, 3, 22, 19, 4, 6, 5, 24, 35, 25, 36, 26, 37, 32, 4, 27, 5, 28, 4, 0),
+"variants": [Vector2(72, 22), 0.5, 0.049, -0.05000000000000071, 2, 1, ExtResource("1"), ExtResource("2"), ExtResource("3"), ExtResource("4"), -1, 0.005, 0.091, 0.038, 0.8180000000000001, -0.00199999999999977, -0.1999999999999993, 0.00399999999999778, 1.0, 0.065, 0.227, 0.631, 0.727, 0.00600000000000022, -0.11097899999998616, &"Body", "GUILD", 0.868, 0.938, -0.19999999999998863, 0.12799999999992906, "66/69", Color(1, 1, 1, 0.8), 0.64, 0.86, &"Fine", 0, "GUILD_JOIN_POLICY_EVERYONE"],
+"version": 3
+}

@@ -1,0 +1,115 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://fdgraqv82m0w" path="res://scripts/gui/Transition.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://c8l0dxyqm3mjh" path="res://resources/skills/bar.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://c2645ymwjy3wg" path="res://images/interface/progress_bar_long.png" id="3"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_frame"]
+texture = ExtResource("2")
+texture_margin_left = 8.0
+texture_margin_top = 4.0
+texture_margin_right = 8.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="Animation" id="Animation_8nnqa"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat64Array(0),
+"transitions": PackedFloat64Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_knuoo"]
+resource_name = "transition_to_alpha"
+length = 1.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat64Array(0, 1.4),
+"transitions": PackedFloat64Array(1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 1), Color(0, 0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_okvv4"]
+resource_name = "transition_to_alpha_fast"
+length = 0.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat64Array(0, 0.3),
+"transitions": PackedFloat64Array(1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 1), Color(0, 0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_cea1y"]
+resource_name = "transition_to_black"
+length = 0.4
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat64Array(0, 0.4),
+"transitions": PackedFloat64Array(1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 0), Color(0, 0, 0, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_3eweh"]
+resource_name = "transition_to_black_fast"
+length = 0.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat64Array(0, 0.3),
+"transitions": PackedFloat64Array(1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 0), Color(0, 0, 0, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_40gp1"]
+_data = {
+&"RESET": SubResource("Animation_8nnqa"),
+&"transition_to_alpha": SubResource("Animation_knuoo"),
+&"transition_to_alpha_fast": SubResource("Animation_okvv4"),
+&"transition_to_black": SubResource("Animation_cea1y"),
+&"transition_to_black_fast": SubResource("Animation_3eweh")
+}
+
+[resource]
+_bundled = {
+"conn_count": 1,
+"conns": PackedInt32Array(5, 0, 43, 42, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Transition", "script", "CanvasLayer", "ColorRect", "anchors_preset", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "mouse_filter", "color", "Status", "visible", "anchor_left", "anchor_top", "offset_left", "offset_top", "offset_right", "offset_bottom", "theme_type_variation", "theme_override_constants/outline_size", "horizontal_alignment", "vertical_alignment", "autowrap_mode", "Label", "Bar", "custom_minimum_size", "theme_override_styles/panel", "Panel", "ProgressBar", "layout_mode", "nine_patch_stretch", "stretch_margin_left", "stretch_margin_top", "stretch_margin_right", "stretch_margin_bottom", "texture_progress", "TextureProgressBar", "Animation", "root_node", "libraries/", "AnimationPlayer", "handle_animation_player_animation_finished", "animation_finished"),
+"node_count": 6,
+"node_ids": PackedInt32Array(798415638, 485302623, 612044801, 612044802, 612044803, 171799113),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2, 0, -1, 1, 1, 0, 0, 0, 0, 3, 3, -1, 7, 4, 1, 5, 2, 6, 2, 7, 3, 8, 3, 9, 3, 10, 4, 0, 0, 0, 24, 11, -1, 17, 12, 5, 4, 6, 13, 7, 14, 7, 5, 7, 6, 7, 15, 8, 16, 9, 17, 10, 18, 11, 7, 3, 8, 3, 19, 12, 20, 13, 21, 14, 22, 14, 23, 3, 0, 0, 0, 28, 25, -1, 15, 12, 5, 26, 15, 4, 6, 13, 7, 14, 7, 5, 7, 6, 7, 15, 16, 16, 17, 17, 18, 18, 19, 7, 3, 8, 3, 9, 3, 27, 20, 0, 3, 0, 37, 29, -1, 18, 30, 13, 13, 21, 14, 22, 5, 21, 6, 22, 15, 23, 16, 24, 17, 25, 18, 2, 7, 3, 8, 3, 9, 3, 31, 26, 32, 3, 33, 3, 34, 3, 35, 3, 36, 27, 0, 0, 0, 41, 38, -1, 2, 39, 28, 40, 29, 0),
+"variants": [ExtResource("1"), 15, 1.0, 2, Color(0, 0, 0, 0), false, 8, 0.5, -320.0, -20.0, 320.0, 20.0, &"Title", 0, 1, Vector2(400, 8), -200.0, 40.0, 200.0, 50.0, SubResource("StyleBoxTexture_frame"), 0.01, 0.625, -1.15, -3.0, 394.0, true, ExtResource("3"), NodePath("../ColorRect"), SubResource("AnimationLibrary_40gp1")],
+"version": 3
+}

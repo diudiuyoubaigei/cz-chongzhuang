@@ -1,0 +1,538 @@
+{
+    "format": "Each case is rows of ground and structure characters, named by the legend. '#' on the ground is a classic floor and '.' is empty. 'expect' lists every cell that draws, as x,y from the top left: 'material:slot' draws on the cell, 'material^slot' is an overhang drawn over characters, and '!' means the cell collides. Cells not listed draw nothing. 'origin' moves the grid for the variation hash.",
+    "materials": {
+        "oak_floor": {
+            "kind": "floor",
+            "group": "floor"
+        },
+        "stone_floor": {
+            "kind": "floor",
+            "group": "floor"
+        },
+        "dirt_path": {
+            "kind": "floor",
+            "group": "path"
+        },
+        "oak_wall": {
+            "kind": "wall",
+            "group": "wall"
+        },
+        "stone_wall": {
+            "kind": "wall",
+            "group": "wall"
+        },
+        "oak_door": {
+            "kind": "door",
+            "group": "wall"
+        },
+        "oak_window": {
+            "kind": "window",
+            "group": "wall"
+        },
+        "fence": {
+            "kind": "wall",
+            "group": "fence"
+        }
+    },
+    "legend": {
+        "o": "oak_floor",
+        "s": "stone_floor",
+        "p": "dirt_path",
+        "W": "oak_wall",
+        "S": "stone_wall",
+        "D": "oak_door",
+        "N": "oak_window",
+        "F": "fence"
+    },
+    "cases": [
+        {
+            "name": "A lone post",
+            "ground": [
+                "...",
+                "...",
+                "..."
+            ],
+            "structure": [
+                "...",
+                ".W.",
+                "..."
+            ],
+            "expect": {
+                "1,0": "oak_wall^0",
+                "1,1": "oak_wall:16 !"
+            }
+        },
+        {
+            "name": "An east-west run ends in caps and varies its straight faces",
+            "ground": [
+                ".......",
+                ".......",
+                "......."
+            ],
+            "structure": [
+                ".......",
+                ".WWWWW.",
+                "......."
+            ],
+            "expect": {
+                "1,0": "oak_wall^2",
+                "2,0": "oak_wall^24",
+                "3,0": "oak_wall^10",
+                "4,0": "oak_wall^25",
+                "5,0": "oak_wall^8",
+                "1,1": "oak_wall:18 !",
+                "2,1": "oak_wall:26 !",
+                "3,1": "oak_wall:19 !",
+                "4,1": "oak_wall:27 !",
+                "5,1": "oak_wall:17 !"
+            }
+        },
+        {
+            "name": "A north-south run",
+            "ground": [
+                "...",
+                "...",
+                "...",
+                "...",
+                "..."
+            ],
+            "structure": [
+                "...",
+                ".W.",
+                ".W.",
+                ".W.",
+                "..."
+            ],
+            "expect": {
+                "1,0": "oak_wall^4",
+                "1,1": "oak_wall^5 !",
+                "1,2": "oak_wall^1 !",
+                "1,3": "oak_wall:16 !"
+            }
+        },
+        {
+            "name": "Every wall mask in one lattice",
+            "ground": [
+                ".......",
+                ".......",
+                ".......",
+                ".......",
+                ".......",
+                ".......",
+                "......."
+            ],
+            "structure": [
+                ".......",
+                ".W.WWW.",
+                "...WWW.",
+                "..WWWW.",
+                ".W.W...",
+                ".W.WWW.",
+                "......."
+            ],
+            "expect": {
+                "1,0": "oak_wall^0",
+                "3,0": "oak_wall^6",
+                "4,0": "oak_wall^14",
+                "5,0": "oak_wall^12",
+                "1,1": "oak_wall:16 !",
+                "3,1": "oak_wall:22 oak_wall^7 !",
+                "4,1": "oak_wall:23 oak_wall^15 !",
+                "5,1": "oak_wall:21 oak_wall^13 !",
+                "2,2": "oak_wall^2",
+                "3,2": "oak_wall:22 oak_wall^15 !",
+                "4,2": "oak_wall:23 oak_wall^11 !",
+                "5,2": "oak_wall:21 oak_wall^9 !",
+                "1,3": "oak_wall^4",
+                "2,3": "oak_wall:18 !",
+                "3,3": "oak_wall:23 oak_wall^5 !",
+                "4,3": "oak_wall:19 !",
+                "5,3": "oak_wall:17 !",
+                "1,4": "oak_wall^1 !",
+                "3,4": "oak_wall^3 !",
+                "4,4": "oak_wall^10",
+                "5,4": "oak_wall^8",
+                "1,5": "oak_wall:16 !",
+                "3,5": "oak_wall:18 !",
+                "4,5": "oak_wall:19 !",
+                "5,5": "oak_wall:17 !"
+            }
+        },
+        {
+            "name": "A floored room with walls on bare ground borrows its edges, its top corners from the floor diagonally below",
+            "ground": [
+                "......",
+                "......",
+                "..oo..",
+                "..oo..",
+                "......",
+                "......"
+            ],
+            "structure": [
+                "......",
+                ".WWWW.",
+                ".W..W.",
+                ".W..W.",
+                ".WWWW.",
+                "......"
+            ],
+            "expect": {
+                "1,0": "oak_wall^6",
+                "2,0": "oak_wall^24",
+                "3,0": "oak_wall^10",
+                "4,0": "oak_wall^12",
+                "1,1": "oak_floor:51 oak_wall:22 oak_wall^5 !",
+                "2,1": "oak_floor:52 oak_wall:26 !",
+                "3,1": "oak_floor:52 oak_wall:19 !",
+                "4,1": "oak_floor:50 oak_wall:21 oak_wall^5 !",
+                "1,2": "oak_floor:51 oak_wall^5 !",
+                "2,2": "oak_floor:46",
+                "3,2": "oak_floor:47",
+                "4,2": "oak_floor:50 oak_wall^5 !",
+                "1,3": "oak_floor:51 oak_wall^3 !",
+                "2,3": "oak_floor:49 oak_wall^25",
+                "3,3": "oak_floor:48 oak_wall^24",
+                "4,3": "oak_floor:50 oak_wall^9 !",
+                "1,4": "oak_wall:18 !",
+                "2,4": "oak_wall:27 !",
+                "3,4": "oak_wall:26 !",
+                "4,4": "oak_wall:17 !"
+            }
+        },
+        {
+            "name": "A doorway across a wall line, with floor both sides",
+            "ground": [
+                ".....",
+                ".ooo.",
+                ".....",
+                ".ooo.",
+                "....."
+            ],
+            "structure": [
+                ".....",
+                ".....",
+                ".WDW.",
+                ".....",
+                "....."
+            ],
+            "expect": {
+                "1,1": "oak_floor:10 oak_wall^2",
+                "2,1": "oak_floor:31 oak_door^0",
+                "3,1": "oak_floor:26 oak_wall^8",
+                "1,2": "oak_floor:52 oak_wall:18 !",
+                "2,2": "oak_floor:46 oak_door:1",
+                "3,2": "oak_floor:52 oak_wall:17 !",
+                "1,3": "oak_floor:4",
+                "2,3": "oak_floor:36",
+                "3,3": "oak_floor:34"
+            }
+        },
+        {
+            "name": "A doorway along a wall line shortens the overhang south of it",
+            "ground": [
+                ".....",
+                ".....",
+                ".....",
+                ".....",
+                ".....",
+                "....."
+            ],
+            "structure": [
+                ".....",
+                "..W..",
+                "..D..",
+                "..W..",
+                "..W..",
+                "....."
+            ],
+            "expect": {
+                "2,0": "oak_wall^4",
+                "2,1": "oak_door^2 !",
+                "2,2": "oak_wall^30",
+                "2,3": "oak_wall^1 !",
+                "2,4": "oak_wall:16 !"
+            }
+        },
+        {
+            "name": "Over a doorway along the line the wall borrows a whole floor, and the wall under it keeps its arms' cap",
+            "ground": [
+                ".......",
+                "..o.o..",
+                ".......",
+                ".......",
+                "......."
+            ],
+            "structure": [
+                ".......",
+                "...W...",
+                "...D...",
+                ".WWWW..",
+                "......."
+            ],
+            "expect": {
+                "3,0": "oak_wall^4",
+                "2,1": "oak_floor:2",
+                "3,1": "oak_floor:46 oak_door^2 !",
+                "4,1": "oak_floor:13",
+                "1,2": "oak_wall^2",
+                "2,2": "oak_wall^10",
+                "3,2": "oak_wall^10",
+                "4,2": "oak_wall^8",
+                "1,3": "oak_wall:18 !",
+                "2,3": "oak_wall:19 !",
+                "3,3": "oak_wall:19 !",
+                "4,3": "oak_wall:17 !"
+            }
+        },
+        {
+            "name": "A lone doorway lies across, and one at a corner follows its east neighbour",
+            "ground": [
+                ".......",
+                ".o.....",
+                ".......",
+                "......."
+            ],
+            "structure": [
+                ".......",
+                ".......",
+                ".D..DW.",
+                "....W.."
+            ],
+            "expect": {
+                "1,1": "oak_floor:5 oak_door^0",
+                "4,1": "oak_door^0",
+                "5,1": "oak_wall^8",
+                "1,2": "oak_floor:49 oak_door:1",
+                "4,2": "oak_door:1 oak_wall^1",
+                "5,2": "oak_wall:17 !",
+                "4,3": "oak_wall:16 !"
+            }
+        },
+        {
+            "name": "Windows across and along, both blocking",
+            "ground": [
+                ".......",
+                ".......",
+                ".......",
+                ".......",
+                "......."
+            ],
+            "structure": [
+                ".......",
+                ".WNW.W.",
+                ".....N.",
+                ".....W.",
+                "......."
+            ],
+            "expect": {
+                "1,0": "oak_wall^2",
+                "2,0": "oak_window^0",
+                "3,0": "oak_wall^8",
+                "5,0": "oak_wall^4",
+                "1,1": "oak_wall:18 !",
+                "2,1": "oak_window:1 !",
+                "3,1": "oak_wall:17 !",
+                "5,1": "oak_window^2 !",
+                "5,2": "oak_wall^1 !",
+                "5,3": "oak_wall:16 !"
+            }
+        },
+        {
+            "name": "A floor island, an inner corner and a diagonal that does not join",
+            "ground": [
+                "........",
+                ".ooo....",
+                ".ooo....",
+                ".oo.....",
+                "....o...",
+                ".....o..",
+                "........"
+            ],
+            "structure": [
+                "........",
+                "........",
+                "........",
+                "........",
+                "........",
+                "........",
+                "........"
+            ],
+            "expect": {
+                "1,1": "oak_floor:10",
+                "2,1": "oak_floor:31",
+                "3,1": "oak_floor:26",
+                "1,2": "oak_floor:12",
+                "2,2": "oak_floor:44",
+                "3,2": "oak_floor:34",
+                "1,3": "oak_floor:4",
+                "2,3": "oak_floor:34",
+                "4,4": "oak_floor:0",
+                "5,5": "oak_floor:0"
+            }
+        },
+        {
+            "name": "Groups that do not join: a path beside a floor and a fence beside a wall",
+            "ground": [
+                ".......",
+                ".oopp..",
+                ".oopp..",
+                ".......",
+                "......."
+            ],
+            "structure": [
+                ".......",
+                ".......",
+                ".......",
+                ".WWFF..",
+                "......."
+            ],
+            "expect": {
+                "1,1": "oak_floor:10",
+                "2,1": "oak_floor:26",
+                "3,1": "dirt_path:10",
+                "4,1": "dirt_path:26",
+                "1,2": "oak_floor:12 oak_wall^2",
+                "2,2": "oak_floor:42 oak_wall^8",
+                "3,2": "dirt_path:12 fence^2",
+                "4,2": "dirt_path:42 fence^8",
+                "1,3": "oak_wall:18 !",
+                "2,3": "oak_wall:17 !",
+                "3,3": "fence:18 !",
+                "4,3": "fence:17 !"
+            }
+        },
+        {
+            "name": "Oak and stone join within their groups",
+            "ground": [
+                ".....",
+                ".oss.",
+                ".oss.",
+                ".....",
+                "....."
+            ],
+            "structure": [
+                ".....",
+                ".....",
+                ".....",
+                ".WSW.",
+                "....."
+            ],
+            "expect": {
+                "1,1": "oak_floor:10",
+                "2,1": "stone_floor:31",
+                "3,1": "stone_floor:26",
+                "1,2": "oak_floor:12 oak_wall^2",
+                "2,2": "stone_floor:46 stone_wall^10",
+                "3,2": "stone_floor:42 oak_wall^8",
+                "1,3": "oak_wall:18 !",
+                "2,3": "stone_wall:19 !",
+                "3,3": "oak_wall:17 !"
+            }
+        },
+        {
+            "name": "Classic floors join kit floors",
+            "ground": [
+                ".....",
+                ".#o#.",
+                ".ooo.",
+                ".#o..",
+                "....."
+            ],
+            "structure": [
+                ".....",
+                ".....",
+                ".....",
+                ".....",
+                "....."
+            ],
+            "expect": {
+                "2,1": "oak_floor:31",
+                "1,2": "oak_floor:12",
+                "2,2": "oak_floor:44",
+                "3,2": "oak_floor:34",
+                "2,3": "oak_floor:34"
+            }
+        },
+        {
+            "name": "A doorway borrows from north, then west, when south is bare",
+            "ground": [
+                ".....",
+                "..o..",
+                ".....",
+                "s....",
+                "....."
+            ],
+            "structure": [
+                ".....",
+                ".....",
+                "..D..",
+                ".D...",
+                "....."
+            ],
+            "expect": {
+                "2,1": "oak_floor:5 oak_door^0",
+                "1,2": "oak_door^0",
+                "2,2": "oak_floor:46 oak_door:1",
+                "0,3": "stone_floor:2",
+                "1,3": "stone_floor:46 oak_door:1"
+            }
+        },
+        {
+            "name": "Variants at a real housing position",
+            "origin": [
+                1600,
+                500
+            ],
+            "ground": [
+                "..........",
+                ".oooooooo.",
+                ".oooooooo.",
+                ".oooooooo.",
+                "..........",
+                ".........."
+            ],
+            "structure": [
+                "..........",
+                "..........",
+                "..........",
+                "..........",
+                ".WWWWWWWW.",
+                ".........."
+            ],
+            "expect": {
+                "1,1": "oak_floor:10",
+                "2,1": "oak_floor:31",
+                "3,1": "oak_floor:31",
+                "4,1": "oak_floor:31",
+                "5,1": "oak_floor:31",
+                "6,1": "oak_floor:31",
+                "7,1": "oak_floor:31",
+                "8,1": "oak_floor:26",
+                "1,2": "oak_floor:12",
+                "2,2": "oak_floor:46",
+                "3,2": "oak_floor:47",
+                "4,2": "oak_floor:48",
+                "5,2": "oak_floor:49",
+                "6,2": "oak_floor:46",
+                "7,2": "oak_floor:47",
+                "8,2": "oak_floor:42",
+                "1,3": "oak_floor:12 oak_wall^2",
+                "2,3": "oak_floor:49 oak_wall^24",
+                "3,3": "oak_floor:48 oak_wall^24",
+                "4,3": "oak_floor:47 oak_wall^10",
+                "5,3": "oak_floor:46 oak_wall^10",
+                "6,3": "oak_floor:49 oak_wall^10",
+                "7,3": "oak_floor:48 oak_wall^25",
+                "8,3": "oak_floor:42 oak_wall^8",
+                "1,4": "oak_wall:18 !",
+                "2,4": "oak_wall:26 !",
+                "3,4": "oak_wall:26 !",
+                "4,4": "oak_wall:19 !",
+                "5,4": "oak_wall:19 !",
+                "6,4": "oak_wall:19 !",
+                "7,4": "oak_wall:27 !",
+                "8,4": "oak_wall:17 !"
+            }
+        }
+    ]
+}

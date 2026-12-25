@@ -1,0 +1,23 @@
+[gd_resource type="AnimatedTexture" format=3]
+
+[ext_resource type="Texture2D" uid="uid://6bhd3eimcjxd" path="res://images/sprites/misc/spawn_1.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://cupmecy54mkad" path="res://images/sprites/misc/spawn_2.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cdsp7h20h3mw8" path="res://images/sprites/misc/spawn_3.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://c171skooxu57s" path="res://images/sprites/misc/spawn_4.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://dtsohckw7dtv3" path="res://images/sprites/misc/spawn_5.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://bpc51e4tbhyms" path="res://images/sprites/misc/spawn_6.png" id="6"]
+
+[resource]
+frames = 6
+frame_0/texture = ExtResource("1")
+frame_0/duration = 0.15
+frame_1/texture = ExtResource("2")
+frame_1/duration = 0.15
+frame_2/texture = ExtResource("3")
+frame_2/duration = 0.15
+frame_3/texture = ExtResource("4")
+frame_3/duration = 0.15
+frame_4/texture = ExtResource("5")
+frame_4/duration = 0.15
+frame_5/texture = ExtResource("6")
+frame_5/duration = 0.15

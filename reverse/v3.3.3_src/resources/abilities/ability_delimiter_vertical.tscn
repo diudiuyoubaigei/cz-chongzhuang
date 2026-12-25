@@ -1,0 +1,18 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Texture2D" uid="uid://cku3arfyavy3x" path="res://images/interface/delimiter/ability_delimiter_vertical.png" id="1"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Ability Delimiter Vertical", "custom_minimum_size", "custom_maximum_size", "offset_right", "offset_bottom", "texture", "patch_margin_top", "patch_margin_bottom", "axis_stretch_vertical", "NinePatchRect"),
+"node_count": 1,
+"node_ids": PackedInt32Array(2018396539),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 9, 0, -1, 8, 1, 0, 2, 1, 3, 2, 4, 3, 5, 4, 6, 5, 7, 5, 8, 6, 0),
+"variants": [Vector2(16, 24), Vector2(16, -1), 16.0, 51.0, ExtResource("1"), 24, 2],
+"version": 3
+}

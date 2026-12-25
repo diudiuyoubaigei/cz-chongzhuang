@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://shypj0pca11i"
+
+[deps]
+
+files=["res://translations/achievements.ar.translation", "res://translations/achievements.de.translation", "res://translations/achievements.en.translation", "res://translations/achievements.es.translation", "res://translations/achievements.fr.translation", "res://translations/achievements.hi.translation", "res://translations/achievements.id.translation", "res://translations/achievements.it.translation", "res://translations/achievements.ja.translation", "res://translations/achievements.ko.translation", "res://translations/achievements.nb.translation", "res://translations/achievements.nl.translation", "res://translations/achievements.pl.translation", "res://translations/achievements.pt.translation", "res://translations/achievements.ro.translation", "res://translations/achievements.ru.translation", "res://translations/achievements.tl.translation", "res://translations/achievements.tr.translation", "res://translations/achievements.zh.translation"]
+
+source_file="res://translations/achievements.csv"
+dest_files=["res://translations/achievements.ar.translation", "res://translations/achievements.de.translation", "res://translations/achievements.en.translation", "res://translations/achievements.es.translation", "res://translations/achievements.fr.translation", "res://translations/achievements.hi.translation", "res://translations/achievements.id.translation", "res://translations/achievements.it.translation", "res://translations/achievements.ja.translation", "res://translations/achievements.ko.translation", "res://translations/achievements.nb.translation", "res://translations/achievements.nl.translation", "res://translations/achievements.pl.translation", "res://translations/achievements.pt.translation", "res://translations/achievements.ro.translation", "res://translations/achievements.ru.translation", "res://translations/achievements.tl.translation", "res://translations/achievements.tr.translation", "res://translations/achievements.zh.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

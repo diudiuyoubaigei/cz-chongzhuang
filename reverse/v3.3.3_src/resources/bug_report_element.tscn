@@ -1,0 +1,22 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="StyleBox" uid="uid://c4olmr5l5wtdq" path="res://styles/list/list_item.tres" id="1"]
+[ext_resource type="StyleBox" uid="uid://dc71p8hu0rrkw" path="res://styles/list/list_item_pressed.tres" id="2"]
+[ext_resource type="StyleBox" uid="uid://g16rmacfayah" path="res://styles/list/list_item_hover.tres" id="3"]
+[ext_resource type="StyleBox" uid="uid://c5hsqpfr8jmeb" path="res://styles/list/list_item_disabled.tres" id="4"]
+[ext_resource type="Script" uid="uid://c8df1xk7mtvmd" path="res://scripts/gui/abstracts/BugReportElement.gd" id="5"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Bug Report Element", "custom_minimum_size", "offset_right", "offset_bottom", "size_flags_horizontal", "focus_mode", "mouse_filter", "theme_override_styles/normal", "theme_override_styles/pressed", "theme_override_styles/hover", "theme_override_styles/disabled", "script", "Button", "Content", "layout_mode", "anchors_preset", "anchor_left", "anchor_top", "anchor_right", "anchor_bottom", "offset_left", "offset_top", "grow_horizontal", "grow_vertical", "theme_override_constants/separation", "VBoxContainer", "Header", "HBoxContainer", "Type", "theme_type_variation", "theme_override_colors/font_color", "theme_override_constants/line_spacing", "text", "Label", "Meta", "Date", "horizontal_alignment", "Status", "Severity", "Description", "text_overrun_behavior"),
+"node_count": 9,
+"node_ids": PackedInt32Array(1190309103, 1949074363, 724181466, 1300087523, 489345295, 577663518, 238607661, 999000001, 1812552493),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 12, 0, -1, 11, 1, 0, 2, 1, 3, 2, 4, 3, 5, 4, 6, 5, 7, 6, 8, 7, 9, 8, 10, 9, 11, 10, 0, 0, 0, 25, 13, -1, 14, 14, 5, 15, 11, 16, 12, 17, 13, 18, 14, 19, 15, 20, 16, 21, 17, 2, 18, 3, 19, 22, 20, 23, 20, 6, 20, 24, 4, 0, 1, 0, 27, 26, -1, 3, 14, 20, 4, 3, 6, 20, 0, 2, 0, 33, 28, -1, 5, 14, 20, 29, 21, 30, 22, 31, 4, 32, 23, 0, 2, 0, 25, 34, -1, 4, 14, 20, 4, 3, 6, 20, 24, 4, 0, 4, 0, 33, 35, -1, 6, 14, 20, 29, 21, 30, 22, 31, 4, 32, 24, 36, 20, 0, 4, 0, 33, 37, -1, 6, 14, 20, 29, 21, 30, 25, 31, 4, 32, 26, 36, 20, 0, 4, 0, 33, 38, -1, 6, 14, 20, 29, 21, 30, 22, 31, 4, 32, 27, 36, 20, 0, 1, 0, 33, 39, -1, 7, 14, 20, 4, 3, 29, 21, 30, 22, 31, 4, 32, 28, 40, 3, 0),
+"variants": [Vector2(0, 68), 356.0, 64.0, 3, 0, 1, ExtResource("1"), ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("5"), -1, 0.017, 0.109, 0.983, 0.922, -0.05200000000000049, 0.02400000000000002, 0.05200000000002092, -4.008000000000003, 2, &"Body", Color(0.8, 0.8, 0.8, 1), "Movement", "Jan 1, 2026", Color(0.42, 0.68, 1, 1), "Open", "High  +100", "Description of the reported bug."],
+"version": 3
+}

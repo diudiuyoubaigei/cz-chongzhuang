@@ -1,0 +1,32 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="StyleBox" uid="uid://c4olmr5l5wtdq" path="res://styles/list/list_item.tres" id="1"]
+[ext_resource type="StyleBox" uid="uid://dc71p8hu0rrkw" path="res://styles/list/list_item_pressed.tres" id="2"]
+[ext_resource type="StyleBox" uid="uid://g16rmacfayah" path="res://styles/list/list_item_hover.tres" id="3"]
+[ext_resource type="Script" uid="uid://dy5iuecd1y83i" path="res://scripts/gui/abstracts/HousePreviewElement.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://byhmis68dydg0" path="res://images/interface/icons/portal.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://7spu0hfvfjfx" path="res://images/interface/icons/privacy_public.png" id="6"]
+[ext_resource type="Script" uid="uid://bukrtoh7bbq4o" path="res://scripts/gui/abstracts/Tooltip.gd" id="7"]
+[ext_resource type="StyleBox" path="res://styles/frames/home_dot.tres" id="8"]
+[ext_resource type="Texture2D" uid="uid://boh2utn04pbq8" path="res://images/sprites/decorations/winterlight_door_wreath.png" id="9"]
+[ext_resource type="PackedScene" path="res://resources/housing/rating_stars.tscn" id="10"]
+[ext_resource type="Texture2D" uid="uid://c2yj5l51oxmna" path="res://images/interface/icons/visitor.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://mb0nteb5o1vl" path="res://images/interface/icons/heart.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://cpwuruc5egpu7" path="res://images/interface/icons/heart_empty.png" id="13"]
+[ext_resource type="Script" uid="uid://bhsin1ygs51il" path="res://scripts/gui/elements/AnimatedSpriteSheet.gd" id="14"]
+[ext_resource type="Texture2D" uid="uid://gmo5b3rbwfal" path="res://images/interface/icons/heart_pop.png" id="15"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("House Preview Element", "custom_minimum_size", "size_flags_horizontal", "size_flags_vertical", "focus_mode", "mouse_filter", "theme_override_styles/normal", "theme_override_styles/pressed", "theme_override_styles/hover", "theme_override_styles/focus", "script", "Button", "Content", "layout_mode", "anchors_preset", "anchor_right", "anchor_bottom", "offset_left", "offset_top", "offset_right", "offset_bottom", "grow_horizontal", "grow_vertical", "theme_override_constants/separation", "HBoxContainer", "Icon", "texture", "expand_mode", "stretch_mode", "TextureRect", "Info", "alignment", "VBoxContainer", "Name Row", "Privacy", "visible", "Tooltip", "Control", "Owner Name", "theme_override_colors/font_outline_color", "theme_override_constants/outline_size", "text", "vertical_alignment", "text_overrun_behavior", "Label", "Home", "theme_override_styles/panel", "PanelContainer", "Decorated", "Stars", "Rating Row", "Ratings", "theme_override_colors/font_color", "Visitors Icon", "Visitors", "Favourites Icon", "Favourites", "Stats", "Favorite Button", "toggle_mode", "texture_normal", "texture_pressed", "texture_hover", "ignore_texture_size", "TextureButton", "Pop", "spritesheet", "frame_size", "frame_count", "fps", "loop"),
+"node_count": 23,
+"node_ids": PackedInt32Array(565128265, 1598048300, 1186561296, 449232987, 735674393, 169047617, 1507620812, 1286379712, 650499782, 1103528129, 1624963502, 767451595, 1814689632, 1728444245, 354408371, 2084873382, 1772320080, 1450170984, 1526729012, 1363365441, 883197218, 2131093351, 1625775906),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 11, 0, -1, 10, 1, 0, 2, 1, 3, 2, 4, 2, 5, 3, 6, 4, 7, 5, 8, 6, 9, 5, 10, 7, 0, 0, 0, 24, 12, -1, 12, 13, 3, 14, 8, 15, 9, 16, 9, 17, 10, 18, 11, 19, 12, 20, 13, 21, 14, 22, 14, 5, 14, 23, 15, 0, 1, 0, 29, 25, -1, 7, 1, 16, 13, 14, 3, 17, 5, 14, 26, 18, 27, 3, 28, 19, 0, 1, 0, 32, 30, -1, 5, 13, 14, 2, 1, 5, 14, 23, 2, 31, 3, 0, 3, 0, 24, 33, -1, 3, 13, 14, 5, 14, 23, 17, 0, 4, 0, 29, 34, -1, 6, 35, 20, 1, 21, 13, 14, 3, 17, 26, 22, 28, 19, 0, 5, 0, 37, 36, -1, 8, 13, 3, 14, 8, 15, 9, 16, 9, 21, 14, 22, 14, 5, 3, 10, 23, 0, 4, 0, 44, 38, -1, 8, 13, 14, 2, 1, 5, 3, 39, 24, 40, 17, 41, 25, 42, 3, 43, 1, 0, 4, 0, 47, 45, -1, 6, 35, 20, 1, 26, 13, 14, 3, 17, 5, 3, 46, 27, 0, 8, 0, 37, 36, -1, 4, 13, 14, 5, 3, 10, 23, 41, 28, 0, 4, 0, 29, 48, -1, 6, 35, 20, 1, 21, 13, 14, 3, 17, 26, 29, 28, 19, 0, 10, 0, 37, 36, -1, 9, 13, 3, 14, 8, 15, 9, 16, 9, 21, 14, 22, 14, 5, 3, 10, 23, 41, 30, 0, 4, 0, 2147483647, 49, 31, 1, 13, 14, 0, 3, 0, 24, 50, -1, 3, 13, 14, 5, 14, 23, 17, 0, 13, 0, 44, 51, -1, 7, 13, 14, 5, 3, 52, 32, 39, 24, 40, 17, 41, 33, 42, 3, 0, 13, 0, 29, 53, -1, 6, 1, 21, 13, 14, 3, 17, 5, 14, 26, 34, 28, 19, 0, 13, 0, 44, 54, -1, 7, 13, 14, 5, 3, 52, 32, 39, 24, 40, 17, 41, 35, 42, 3, 0, 13, 0, 29, 55, -1, 6, 1, 21, 13, 14, 3, 17, 5, 14, 26, 36, 28, 19, 0, 13, 0, 44, 56, -1, 7, 13, 14, 5, 3, 52, 32, 39, 24, 40, 17, 41, 35, 42, 3, 0, 3, 0, 44, 57, -1, 8, 13, 14, 5, 3, 52, 37, 39, 24, 40, 17, 41, 38, 42, 3, 43, 1, 0, 1, 0, 64, 58, -1, 9, 1, 16, 13, 14, 3, 17, 59, 39, 60, 40, 61, 36, 62, 36, 63, 39, 28, 19, 0, 20, 0, 29, 65, -1, 16, 35, 20, 13, 3, 14, 8, 15, 9, 16, 9, 21, 14, 22, 14, 5, 14, 27, 3, 28, 19, 10, 41, 66, 42, 67, 43, 68, 2, 69, 44, 70, 20, 0, 20, 0, 37, 36, -1, 9, 13, 3, 14, 8, 15, 9, 16, 9, 21, 14, 22, 14, 5, 3, 10, 23, 41, 45, 0),
+"variants": [Vector2(0, 66), 3, 0, 1, ExtResource("1"), ExtResource("2"), ExtResource("3"), ExtResource("4"), 15, 1.0, 6.0, 3.0, -6.0, -3.0, 2, 8, Vector2(32, 32), 4, ExtResource("5"), 5, false, Vector2(16, 16), ExtResource("6"), ExtResource("7"), Color(0, 0, 0, 1), "PlayerName", Vector2(8, 8), ExtResource("8"), "HOUSING_OWNER_HOME", ExtResource("9"), "HOUSING_DECORATED", ExtResource("10"), Color(0.75, 0.75, 0.75, 1), "(3)", ExtResource("11"), "0", ExtResource("12"), Color(0.6, 0.8, 0.6, 1), "47 decorations | Open 5m 30s", true, ExtResource("13"), ExtResource("14"), ExtResource("15"), Vector2i(16, 16), 18.0, "HOUSING_FAVOURITE_TIP"],
+"version": 3
+}

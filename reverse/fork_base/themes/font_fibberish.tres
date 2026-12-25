@@ -1,0 +1,12 @@
+[gd_resource type="FontVariation" format=3]
+
+[ext_resource type="FontFile" uid="uid://l3r2vsvpsvhi" path="res://fonts/fibberish.ttf" id="1"]
+[ext_resource type="FontFile" uid="uid://buavpcoeew87g" path="res://fonts/monogram.ttf" id="2"]
+[ext_resource type="FontVariation" uid="uid://05pa60jjw4h3" path="res://themes/fonts/cjk_zh.tres" id="3"]
+[ext_resource type="FontVariation" uid="uid://fnndtpw1p6yc" path="res://themes/fonts/cjk_ja.tres" id="4"]
+[ext_resource type="FontFile" uid="uid://b87vo8ehqpgge" path="res://fonts/bitpotion-full.ttf" id="5"]
+[ext_resource type="FontFile" uid="uid://borvvkv1wwi5l" path="res://fonts/korean.ttf" id="6"]
+
+[resource]
+fallbacks = [ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6")]
+base_font = ExtResource("1")

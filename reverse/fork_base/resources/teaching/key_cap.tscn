@@ -1,0 +1,19 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://bxarrx016bsf" path="res://scripts/teaching/KeyCap.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://chv16q8gg7p0y" path="res://images/interface/keycaps/key_24.png" id="2"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Key Cap", "custom_minimum_size", "layout_mode", "anchors_preset", "offset_right", "offset_bottom", "mouse_filter", "script", "Control", "Plate", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "NinePatchRect", "Text", "auto_translate_mode", "offset_left", "offset_top", "theme_type_variation", "theme_override_colors/font_color", "theme_override_colors/font_shadow_color", "theme_override_constants/shadow_offset_x", "theme_override_constants/shadow_offset_y", "horizontal_alignment", "vertical_alignment", "Label", "Picture", "visible", "stretch_mode", "TextureRect"),
+"node_count": 4,
+"node_ids": PackedInt32Array(867686562, 1040676872, 821199344, 2043914226),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 8, 0, -1, 7, 1, 0, 2, 1, 3, 2, 4, 3, 5, 3, 6, 4, 7, 5, 0, 0, 0, 19, 9, -1, 11, 2, 6, 3, 7, 10, 8, 11, 8, 12, 4, 13, 4, 14, 9, 15, 10, 16, 11, 17, 10, 18, 12, 0, 1, 0, 31, 20, -1, 18, 21, 4, 2, 6, 3, 7, 10, 8, 11, 8, 22, 13, 23, 14, 4, 15, 5, 16, 12, 4, 13, 4, 24, 17, 25, 18, 26, 19, 27, 2, 28, 6, 29, 6, 30, 6, 0, 0, 0, 35, 32, -1, 9, 33, 20, 2, 6, 3, 7, 10, 8, 11, 8, 12, 4, 13, 4, 6, 4, 34, 21, 0),
+"variants": [Vector2(24, 24), 3, 0, 24.0, 2, ExtResource("1"), 1, 15, 1.0, ExtResource("2"), 4, 7, 12, 3.0, 4.0, -3.0, -7.0, &"Plain", Color(1, 1, 1, 1), Color(0.337255, 0.25098, 0.392157, 1), false, 5],
+"version": 3
+}

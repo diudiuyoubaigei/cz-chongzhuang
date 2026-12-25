@@ -1,0 +1,21 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Texture2D" uid="uid://ivy37u433v82" path="res://resources/actions/addfriend.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://cw4vem6v8iqoc" path="res://resources/actions/addfriend_pressed.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://k21h28hsjdij" path="res://resources/actions/addfriend_hover.tres" id="3"]
+[ext_resource type="Script" uid="uid://bfmpejbn7t3d0" path="res://scripts/gui/abstracts/ActionButton.gd" id="4"]
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("ActionButton", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "size_flags_horizontal", "size_flags_vertical", "texture_normal", "texture_pressed", "texture_hover", "stretch_mode", "script", "TextureButton"),
+"node_count": 1,
+"node_ids": PackedInt32Array(32439824),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 12, 0, -1, 11, 1, 0, 2, 0, 3, 1, 4, 1, 5, 2, 6, 2, 7, 3, 8, 4, 9, 5, 10, 6, 11, 7, 0),
+"variants": [1.0, 2, 3, ExtResource("1"), ExtResource("2"), ExtResource("3"), 5, ExtResource("4")],
+"version": 3
+}

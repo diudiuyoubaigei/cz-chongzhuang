@@ -1,0 +1,21 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://c0trimovement" path="res://scenes/entities/character.tscn" id="1"]
+[ext_resource type="Script" uid="uid://buwtdripooxqi" path="res://scripts/entity/Pet.gd" id="2"]
+[ext_resource type="Script" uid="uid://wlwfgfp0251j" path="res://scripts/entity/NPCAnimation.gd" id="3"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Pet", "script", "type", "Entity Info", "Animation", "Effects", "Area2D", "CollisionShape2D", "Collision"),
+"node_count": 2,
+"node_ids": PackedInt32Array(199569711, 873257835),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 2, 1, 1, 2, 2, 0, 0, 0, 2147483647, 524292, -1, 1, 1, 3, 0),
+"variants": [ExtResource("1"), ExtResource("2"), 8, ExtResource("3")],
+"version": 3
+}

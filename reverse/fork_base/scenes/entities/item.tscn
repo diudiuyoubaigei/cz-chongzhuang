@@ -1,0 +1,48 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://cju6pl7fa1xb5" path="res://scripts/entity/Item.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bgu53kiqe3xeo" path="res://images/sprites/shadow.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bqkq1ii5qfmbu" path="res://images/sprites/noted2.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://dsl8kllso36co" path="res://images/sprites/items/orange.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://cgrowsshjdwnv" path="res://images/sprites/sparks.png" id="5"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_lljet"]
+radius = 12.0
+
+[sub_resource type="Animation" id="Animation_l8dym"]
+resource_name = "spark"
+length = 0.6
+loop_mode = 1
+step = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sparkles:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat64Array(0, 0.1, 0.2, 0.3, 0.4, 0.5),
+"transitions": PackedFloat64Array(1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3, 4, 5]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_qg0gr"]
+_data = {
+&"spark": SubResource("Animation_l8dym")
+}
+
+[resource]
+_bundled = {
+"conn_count": 3,
+"conns": PackedInt32Array(8, 0, 30, 29, 2, 0, 0, 8, 0, 32, 31, 2, 0, 0, 8, 0, 34, 33, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("ItemObject", "y_sort_enabled", "collision_layer", "collision_mask", "script", "type", "CharacterBody2D", "Shadow", "texture", "Sprite2D", "Note Sprite", "visible", "position", "offset", "Base Sprite", "z_index", "Mask Sprite", "modulate", "Sparkles", "hframes", "Timer", "Blink Timer", "Area2D", "CollisionShape2D", "shape", "debug_color", "AnimationPlayer", "libraries/", "autoplay", "handle_input_event", "input_event", "handle_mouse_entered", "mouse_entered", "handle_mouse_exited", "mouse_exited"),
+"node_count": 11,
+"node_ids": PackedInt32Array(698576282, 447295830, 1327928281, 1972610106, 1088240042, 660714432, 77387160, 336219873, 1608234886, 1892007478, 333010960),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 6, 0, -1, 5, 1, 0, 2, 1, 3, 1, 4, 2, 5, 3, 0, 0, 0, 9, 7, -1, 1, 8, 4, 0, 0, 0, 9, 10, -1, 4, 11, 5, 12, 6, 8, 7, 13, 8, 0, 0, 0, 9, 14, -1, 5, 15, 9, 1, 0, 12, 6, 8, 10, 13, 8, 0, 0, 0, 9, 16, -1, 5, 17, 11, 15, 12, 1, 0, 12, 6, 13, 8, 0, 0, 0, 9, 18, -1, 4, 15, 3, 8, 13, 13, 14, 19, 15, 0, 0, 0, 20, 20, -1, 0, 0, 0, 0, 20, 21, -1, 0, 0, 0, 0, 22, 22, -1, 2, 2, 12, 3, 1, 0, 8, 0, 23, 23, -1, 3, 12, 16, 24, 17, 25, 18, 0, 0, 0, 26, 26, -1, 2, 27, 19, 28, 20, 0),
+"variants": [true, 0, ExtResource("1"), 3, ExtResource("2"), false, Vector2(0, 4), ExtResource("3"), Vector2(0, -8), 2, ExtResource("4"), Color(1, 1, 1, 0.376471), 4, ExtResource("5"), Vector2(0, -2), 6, Vector2(0, -3), SubResource("CircleShape2D_lljet"), Color(0, 0.6, 0.701961, 0.419608), SubResource("AnimationLibrary_qg0gr"), &"spark"],
+"version": 3
+}

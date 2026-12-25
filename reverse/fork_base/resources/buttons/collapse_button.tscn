@@ -1,0 +1,30 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Texture2D" uid="uid://dcngwmue1doca" path="res://images/interface/collapse_button.png" id="1"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d2x6a"]
+atlas = ExtResource("1")
+region = Rect2(0, 0, 19, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a5c75"]
+atlas = ExtResource("1")
+region = Rect2(38, 0, 19, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u8l73"]
+atlas = ExtResource("1")
+region = Rect2(19, 0, 19, 22)
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Collapse Button", "custom_minimum_size", "offset_right", "offset_bottom", "texture_normal", "texture_pressed", "texture_hover", "stretch_mode", "TextureButton"),
+"node_count": 1,
+"node_ids": PackedInt32Array(781105049),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 8, 0, -1, 7, 1, 0, 2, 1, 3, 1, 4, 2, 5, 3, 6, 4, 7, 5, 0),
+"variants": [Vector2(22, 22), 22.0, SubResource("AtlasTexture_d2x6a"), SubResource("AtlasTexture_a5c75"), SubResource("AtlasTexture_u8l73"), 5],
+"version": 3
+}

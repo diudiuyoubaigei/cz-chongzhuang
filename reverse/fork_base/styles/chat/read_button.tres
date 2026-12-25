@@ -1,0 +1,10 @@
+[gd_resource type="StyleBoxTexture" format=3]
+
+[ext_resource type="Texture2D" uid="uid://c6gkqukk2ry55" path="res://images/interface/chatui.png" id="1"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_velhl"]
+atlas = ExtResource("1")
+region = Rect2(2, 61, 65, 19)
+
+[resource]
+texture = SubResource("AtlasTexture_velhl")

@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://cui4as1ylay62"
+
+[deps]
+
+files=["res://translations/descriptions.ar.translation", "res://translations/descriptions.de.translation", "res://translations/descriptions.en.translation", "res://translations/descriptions.es.translation", "res://translations/descriptions.fr.translation", "res://translations/descriptions.hi.translation", "res://translations/descriptions.id.translation", "res://translations/descriptions.it.translation", "res://translations/descriptions.ja.translation", "res://translations/descriptions.ko.translation", "res://translations/descriptions.nb.translation", "res://translations/descriptions.nl.translation", "res://translations/descriptions.pl.translation", "res://translations/descriptions.pt.translation", "res://translations/descriptions.ro.translation", "res://translations/descriptions.ru.translation", "res://translations/descriptions.tl.translation", "res://translations/descriptions.tr.translation", "res://translations/descriptions.zh.translation"]
+
+source_file="res://translations/descriptions.csv"
+dest_files=["res://translations/descriptions.ar.translation", "res://translations/descriptions.de.translation", "res://translations/descriptions.en.translation", "res://translations/descriptions.es.translation", "res://translations/descriptions.fr.translation", "res://translations/descriptions.hi.translation", "res://translations/descriptions.id.translation", "res://translations/descriptions.it.translation", "res://translations/descriptions.ja.translation", "res://translations/descriptions.ko.translation", "res://translations/descriptions.nb.translation", "res://translations/descriptions.nl.translation", "res://translations/descriptions.pl.translation", "res://translations/descriptions.pt.translation", "res://translations/descriptions.ro.translation", "res://translations/descriptions.ru.translation", "res://translations/descriptions.tl.translation", "res://translations/descriptions.tr.translation", "res://translations/descriptions.zh.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

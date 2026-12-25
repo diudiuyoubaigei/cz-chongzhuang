@@ -1,0 +1,21 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://clistrowbase1" path="res://resources/lists/list_static_element.tscn" id="1"]
+[ext_resource type="Script" uid="uid://bs044uueubhf4" path="res://scripts/gui/abstracts/ListStaticCheckboxElement.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://bnsp3fm38bdr4" path="res://resources/checkmark.tscn" id="3"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [PackedInt32Array()],
+"names": PackedStringArray("List Static Checkbox Element", "script", "presses_anywhere", "Row", "Label", "Checkmark", "custom_minimum_size", "layout_mode"),
+"node_count": 2,
+"node_ids": PackedInt32Array(987806002, 1085879442),
+"node_paths": [NodePath("Row")],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 2, 1, 1, 2, 2, 0, 1073741824, 0, 2147483647, 524293, 3, 2, 6, 4, 7, 5, 0),
+"variants": [ExtResource("1"), ExtResource("2"), false, ExtResource("3"), Vector2(20, 22), 2],
+"version": 3
+}

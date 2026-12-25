@@ -1,0 +1,21 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dpopupbase001" path="res://scenes/gui/abstracts/popup.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://cpopuprow001" path="res://resources/popups/popup_row.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://bpopupbtns01" path="res://resources/popups/popup_buttons.tscn" id="3"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [PackedInt32Array(1527638007), PackedInt32Array(1514527979)],
+"names": PackedStringArray("Guild Payout Popup", "Frame", "offset_left", "offset_top", "offset_right", "offset_bottom", "Container", "Header", "Elements", "Title", "text", "Close Button", "Content", "Body", "Pot", "layout_mode", "Remaining", "Estimated", "visible", "align_left", "fine_print", "Scroll", "size_flags_vertical", "follow_focus", "horizontal_scroll_mode", "ScrollContainer", "List", "size_flags_horizontal", "mouse_filter", "theme_override_constants/separation", "alignment", "VBoxContainer", "Empty", "Rules", "Buttons"),
+"node_count": 11,
+"node_ids": PackedInt32Array(656354119, 258726491, 1415421657, 1417971963, 609150996, 520790874, 1197760097, 2005408756, 1492341043, 2052107613, 361152380),
+"node_paths": [NodePath("Frame/Container/Header/Elements"), NodePath("Frame/Container/Content/Body")],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 0, 0, 0, 0, 2147483647, 262145, -1, 4, 2, 1, 3, 2, 4, 3, 5, 4, 0, 1073741824, 0, 2147483647, 262153, -1, 1, 10, 5, 0, 1073741825, 0, 2147483647, 262158, 6, 2, 15, 7, 10, 8, 0, 1073741825, 0, 2147483647, 524304, 6, 2, 15, 7, 10, 9, 0, 1073741825, 0, 2147483647, 786449, 6, 5, 18, 10, 15, 7, 10, 11, 19, 12, 20, 12, 0, 1073741825, 0, 25, 1048597, -1, 4, 15, 7, 22, 13, 23, 12, 24, 14, 0, 6, 0, 31, 262170, -1, 5, 15, 7, 27, 13, 28, 7, 29, 7, 30, 15, 0, 1073741825, 0, 2147483647, 1310752, 6, 3, 18, 10, 15, 7, 10, 16, 0, 1073741825, 0, 2147483647, 1572897, 6, 4, 15, 7, 10, 17, 19, 12, 20, 12, 0, 1073741825, 0, 2147483647, 1835042, 18, 1, 15, 7, 0),
+"variants": [ExtResource("1"), -200.0, -160.0, 200.0, 160.0, "F_RECORDS_GUILD_PAYOUT", ExtResource("2"), 2, "F_RECORDS_GUILD_POT", "F_RECORDS_GUILD_REMAINING", false, "F_RECORDS_GUILD_ESTIMATED", true, 3, 0, 1, "F_RECORDS_GUILD_NO_MEMBERS", "F_RECORDS_GUILD_PAYOUT_RULES", ExtResource("3")],
+"version": 3
+}

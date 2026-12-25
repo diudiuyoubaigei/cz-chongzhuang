@@ -1,0 +1,87 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://dalkx8jo34jyd" path="res://scripts/Game.gd" id="1"]
+[ext_resource type="Script" uid="uid://ckhothctff2f2" path="res://scripts/Audio.gd" id="2"]
+[ext_resource type="Script" uid="uid://cmfmky88kjpb" path="res://scripts/map/Map.gd" id="3"]
+[ext_resource type="TileSet" path="res://map/tileset.tres" id="4"]
+[ext_resource type="Script" uid="uid://b4mfepgscdl2h" path="res://scripts/map/EmissionLayer.gd" id="5"]
+[ext_resource type="TileSet" uid="uid://b2ecu0pn5r1b5" path="res://map/tileset_misc.tres" id="6"]
+[ext_resource type="Script" uid="uid://bdcagx77oao61" path="res://scripts/entity/EntityController.gd" id="7"]
+[ext_resource type="Script" uid="uid://gc8lbisfviic" path="res://scripts/entity/Pool.gd" id="8"]
+[ext_resource type="PackedScene" uid="uid://dfgb65eou3gut" path="res://scenes/entities/mob.tscn" id="9"]
+[ext_resource type="PackedScene" uid="uid://vbf1eact842e" path="res://scenes/entities/player.tscn" id="10"]
+[ext_resource type="PackedScene" uid="uid://bklbp3qycwa14" path="res://scenes/entities/tree.tscn" id="11"]
+[ext_resource type="PackedScene" uid="uid://b6jondd8w4knk" path="res://scenes/entities/item.tscn" id="12"]
+[ext_resource type="PackedScene" uid="uid://bt3430cb0kv1v" path="res://scenes/entities/bush.tscn" id="13"]
+[ext_resource type="Script" uid="uid://by31222j4nups" path="res://scripts/pointer/PointerController.gd" id="14"]
+[ext_resource type="Script" uid="uid://cqmpa0wr6qs3w" path="res://scripts/lighting/Lights.gd" id="15"]
+[ext_resource type="Script" uid="uid://cmvcthghw65dt" path="res://scripts/lighting/ShadowController.gd" id="16"]
+[ext_resource type="Material" path="res://shaders/shadow_composite.tres" id="17"]
+[ext_resource type="Script" uid="uid://c2tane00pht3d" path="res://scripts/lighting/GlowController.gd" id="18"]
+[ext_resource type="Material" path="res://shaders/emission_mask.tres" id="19"]
+[ext_resource type="Material" path="res://shaders/glow.tres" id="20"]
+[ext_resource type="Material" uid="uid://bhevg7vyxxwtu" path="res://shaders/glow_composite.tres" id="21"]
+[ext_resource type="Texture2D" uid="uid://bw0b4627rb3k4" path="res://images/clouds/cloud_light_1.png" id="22"]
+[ext_resource type="Script" uid="uid://cfjuieyfhb17h" path="res://scripts/utils/CloudTransitions.gd" id="23"]
+[ext_resource type="Texture2D" uid="uid://v225i76ekwp0" path="res://images/clouds/cloud_light_2.png" id="24"]
+[ext_resource type="Texture2D" uid="uid://dkrben0oq11ua" path="res://images/clouds/cloud_light_3.png" id="25"]
+[ext_resource type="Texture2D" uid="uid://croyrv13e7qls" path="res://images/clouds/cloud_light_4.png" id="26"]
+[ext_resource type="Texture2D" uid="uid://bg1sqb5r0ckpi" path="res://images/clouds/cloud_light_5.png" id="27"]
+[ext_resource type="Texture2D" uid="uid://ckbauh5wpl1tj" path="res://images/clouds/cloud_light_6.png" id="28"]
+[ext_resource type="Texture2D" uid="uid://c8vsiinh6c0fm" path="res://images/clouds/cloud_light_7.png" id="29"]
+[ext_resource type="Texture2D" uid="uid://c3kqepxoqm02d" path="res://images/clouds/cloud_light_8.png" id="30"]
+[ext_resource type="Texture2D" uid="uid://ct5cx2tily8c5" path="res://images/clouds/cloud_light_9.png" id="31"]
+[ext_resource type="Script" uid="uid://b35qpn0k6dn17" path="res://scripts/lighting/OverlayEffect.gd" id="32"]
+[ext_resource type="Shader" uid="uid://dyhog70fi0tnx" path="res://shaders/overlay_underwater.gdshader" id="33"]
+[ext_resource type="PackedScene" uid="uid://bd4re3n0vq6fs" path="res://scenes/transition.tscn" id="34"]
+[ext_resource type="PackedScene" uid="uid://bv6xsrfdni42p" path="res://scenes/gui/gui.tscn" id="35"]
+
+[sub_resource type="Gradient" id="Gradient_bubble"]
+offsets = PackedFloat32Array(0, 0.18, 0.72, 1)
+colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 0.85, 1, 1, 1, 0.7, 1, 1, 1, 0)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ovlfx"]
+shader = ExtResource("33")
+shader_parameter/strength = 0.0
+shader_parameter/master_opacity = 0.8
+shader_parameter/tint = Color(0.13, 0.42, 0.58, 1)
+shader_parameter/world_origin = Vector2(0, 0)
+shader_parameter/world_extent = Vector2(800, 450)
+shader_parameter/effect_time = 0.0
+shader_parameter/surface_parallax = 1.4
+shader_parameter/surface_drift = Vector2(7, 4)
+shader_parameter/refraction_pixels = 1.5
+shader_parameter/refraction_wavelength_a = 112.0
+shader_parameter/refraction_wavelength_b = 64.0
+shader_parameter/refraction_speed = 0.9
+shader_parameter/caustic_strength = 0.55
+shader_parameter/caustic_scale = 320.0
+shader_parameter/caustic_speed = 0.42
+shader_parameter/caustic_drift = Vector2(4, 2.5)
+shader_parameter/caustic_folds = 5
+shader_parameter/patch_scale = 340.0
+shader_parameter/patch_depth = 0.62
+shader_parameter/shaft_strength = 0.35
+shader_parameter/shaft_parallax = 1.15
+shader_parameter/shaft_angle = 0.32
+shader_parameter/shaft_wavelength = 128.0
+shader_parameter/shaft_sharpness = 4.0
+shader_parameter/shaft_reach = 0.85
+shader_parameter/absorption = 0.34
+shader_parameter/vignette = 0.42
+shader_parameter/headroom_falloff = 1.6
+
+[resource]
+_bundled = {
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Game", "y_sort_enabled", "script", "Node2D", "Audio", "volume_db", "max_polyphony", "AudioStreamPlayer", "Combat", "AudioStreamPlayer2D", "CombatSecondary", "Gathering", "Crafting", "UI", "Walking", "Armour", "Notifications", "Map", "Layer0", "tile_set", "navigation_enabled", "TileMapLayer", "Emission", "Interaction Map", "z_index", "format", "layer_0/navigation_enabled", "layer_1/name", "layer_1/modulate", "layer_1/z_index", "layer_1/navigation_enabled", "TileMap", "Entities", "Mob Pool", "child_object", "Player Pool", "entity_count", "Trees Pool", "Item Pool", "Bushes Pool", "Player", "main_player", "Camera2D", "override_snap_2d_transforms", "zoom", "process_callback", "position_smoothing_enabled", "Pointers", "top_level", "Lights", "Shadows", "Shadow Mask", "disable_3d", "transparent_bg", "handle_input_locally", "size", "render_target_update_mode", "SubViewport", "World", "Shadow Composite", "material", "centered", "Sprite2D", "Glow", "CanvasLayer", "Emission Buffer", "Emission Source", "Glow Blur", "offset_right", "offset_bottom", "mouse_filter", "ColorRect", "Glow Composite", "z_as_relative", "texture_filter", "Overlay", "visible", "CanvasModulate", "Clouds", "follow_viewport_enabled", "Scroller", "repeat_size", "autoscroll", "repeat_times", "Parallax2D", "Cloud", "modulate", "position", "texture", "Scroller 2", "scroll_offset", "Scroller 3", "Scroller 4", "Scroller 5", "Scroller 6", "Scroller 7", "Scroller 8", "Scroller 9", "Bubbles", "emitting", "amount", "lifetime", "lifetime_randomness", "emission_shape", "emission_sphere_radius", "direction", "spread", "gravity", "initial_velocity_min", "initial_velocity_max", "scale_amount_min", "scale_amount_max", "color_ramp", "CPUParticles2D", "Overlay Effect", "Buffer", "copy_mode", "BackBufferCopy", "Quad", "anchors_preset", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "Transition", "start_from_black", "fade_duration", "wait_for_ready", "GUI"),
+"node_count": 60,
+"node_ids": PackedInt32Array(1268026760, 606022869, 1403323453, 935665523, 1707178191, 1642466844, 2131132110, 1764518592, 1541087297, 1208706800, 122178864, 1227893060, 1923960775, 604158157, 1517599667, 469177156, 991636430, 1382403989, 1292709893, 1292709892, 43252329, 1375877090, 1163763553, 1811629402, 1706973644, 532023438, 1406038241, 616614437, 392138637, 500415813, 599160923, 1531536387, 363090448, 825432684, 524368242, 1098136685, 1385842293, 123100906, 1557001185, 1759873014, 473819418, 92248965, 1221580341, 1267538332, 920154800, 1753373333, 1774536764, 1440706555, 722372358, 1405852469, 754107780, 1982036292, 1092172890, 1642295926, 1602884713, 1477320851, 884215063, 1955603247, 630288620, 1246835957),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 3, 0, -1, 2, 1, 0, 2, 1, 0, 0, 0, 7, 4, -1, 3, 5, 2, 6, 3, 2, 4, 0, 1, 0, 9, 8, -1, 0, 0, 1, 0, 9, 10, -1, 0, 0, 1, 0, 9, 11, -1, 0, 0, 1, 0, 9, 12, -1, 0, 0, 1, 0, 7, 13, -1, 0, 0, 1, 0, 9, 14, -1, 0, 0, 1, 0, 9, 15, -1, 0, 0, 1, 0, 7, 16, -1, 0, 0, 0, 0, 3, 17, -1, 2, 1, 0, 2, 5, 0, 10, 0, 21, 18, -1, 2, 19, 6, 20, 7, 0, 0, 0, 21, 22, -1, 2, 20, 7, 2, 8, 0, 0, 0, 31, 23, -1, 8, 24, 3, 19, 9, 25, 3, 26, 7, 27, 10, 28, 11, 29, 12, 30, 7, 0, 0, 0, 3, 32, -1, 2, 1, 0, 2, 13, 0, 14, 0, 3, 33, -1, 3, 1, 0, 2, 14, 34, 15, 0, 14, 0, 3, 35, -1, 4, 1, 0, 2, 14, 36, 16, 34, 17, 0, 14, 0, 3, 37, -1, 4, 24, 18, 1, 0, 2, 14, 34, 19, 0, 14, 0, 3, 38, -1, 4, 1, 0, 2, 14, 36, 20, 34, 21, 0, 14, 0, 3, 39, -1, 4, 24, 18, 1, 0, 2, 14, 34, 22, 0, 14, 0, 2147483647, 40, 17, 1, 41, 0, 0, 20, 0, 42, 42, -1, 4, 43, 0, 44, 23, 45, 24, 46, 0, 0, 0, 0, 3, 47, -1, 3, 48, 0, 24, 25, 2, 26, 0, 0, 0, 3, 49, -1, 1, 2, 27, 0, 0, 0, 3, 50, -1, 1, 2, 28, 0, 24, 0, 57, 51, -1, 5, 52, 0, 53, 0, 54, 7, 55, 29, 56, 24, 0, 25, 0, 3, 58, -1, 1, 43, 0, 0, 24, 0, 62, 59, -1, 4, 24, 18, 60, 30, 43, 0, 61, 7, 0, 0, 0, 64, 63, -1, 1, 2, 31, 0, 28, 0, 57, 65, -1, 5, 52, 0, 53, 0, 54, 7, 55, 29, 56, 24, 0, 29, 0, 3, 58, -1, 1, 43, 0, 0, 30, 0, 21, 66, -1, 2, 60, 32, 20, 7, 0, 29, 0, 71, 67, -1, 4, 60, 33, 68, 34, 69, 35, 70, 3, 0, 0, 0, 62, 72, -1, 6, 24, 36, 73, 7, 74, 3, 60, 37, 43, 0, 61, 7, 0, 0, 0, 77, 75, -1, 1, 76, 7, 0, 0, 0, 64, 78, -1, 2, 76, 7, 79, 0, 0, 35, 0, 84, 80, -1, 4, 43, 0, 81, 38, 82, 39, 83, 12, 0, 36, 0, 62, 85, -1, 6, 86, 40, 24, 18, 43, 0, 87, 41, 88, 42, 2, 43, 0, 35, 0, 84, 89, -1, 5, 43, 0, 90, 44, 81, 38, 82, 39, 83, 12, 0, 38, 0, 62, 85, -1, 6, 86, 40, 24, 18, 43, 0, 87, 45, 88, 46, 2, 43, 0, 35, 0, 84, 91, -1, 5, 43, 0, 90, 47, 81, 38, 82, 48, 83, 12, 0, 40, 0, 62, 85, -1, 6, 86, 40, 24, 18, 43, 0, 87, 49, 88, 50, 2, 43, 0, 35, 0, 84, 92, -1, 5, 43, 0, 90, 51, 81, 38, 82, 39, 83, 12, 0, 42, 0, 62, 85, -1, 6, 86, 40, 24, 18, 43, 0, 87, 52, 88, 53, 2, 43, 0, 35, 0, 84, 93, -1, 5, 43, 0, 90, 54, 81, 38, 82, 39, 83, 12, 0, 44, 0, 62, 85, -1, 6, 86, 40, 24, 18, 43, 0, 87, 55, 88, 56, 2, 43, 0, 35, 0, 84, 94, -1, 5, 43, 0, 90, 57, 81, 38, 82, 39, 83, 12, 0, 46, 0, 62, 85, -1, 6, 86, 40, 24, 18, 43, 0, 87, 58, 88, 59, 2, 43, 0, 35, 0, 84, 95, -1, 5, 43, 0, 90, 60, 81, 38, 82, 39, 83, 12, 0, 48, 0, 62, 85, -1, 5, 86, 40, 24, 18, 43, 0, 87, 55, 88, 61, 0, 35, 0, 84, 96, -1, 5, 43, 0, 90, 62, 81, 38, 82, 39, 83, 12, 0, 50, 0, 62, 85, -1, 6, 86, 40, 24, 18, 43, 0, 87, 55, 88, 63, 2, 43, 0, 35, 0, 84, 97, -1, 5, 43, 0, 90, 64, 81, 38, 82, 39, 83, 12, 0, 52, 0, 62, 85, -1, 6, 86, 40, 24, 18, 43, 0, 87, 65, 88, 66, 2, 43, 0, 0, 0, 113, 98, -1, 16, 24, 67, 73, 7, 99, 7, 100, 68, 101, 69, 102, 70, 103, 18, 104, 71, 105, 72, 106, 73, 107, 74, 108, 75, 109, 76, 110, 77, 111, 78, 112, 79, 0, 0, 0, 64, 114, -1, 2, 76, 7, 2, 80, 0, 55, 0, 117, 115, -1, 1, 116, 3, 0, 55, 0, 71, 118, -1, 7, 60, 81, 119, 82, 120, 83, 121, 83, 122, 3, 123, 3, 70, 3, 0, 0, 0, 2147483647, 124, 84, 3, 125, 0, 126, 85, 127, 0, 0, 0, 0, 2147483647, 128, 86, 0, 0),
+"variants": [true, ExtResource("1"), -20.0, 2, ExtResource("2"), ExtResource("3"), ExtResource("4"), false, ExtResource("5"), ExtResource("6"), "Layer1", Color(1, 1, 1, 0.243137), 3, ExtResource("7"), ExtResource("8"), ExtResource("9"), 4, ExtResource("10"), 1, ExtResource("11"), 24, ExtResource("12"), ExtResource("13"), Vector2(0.6, 0.6), 0, 10, ExtResource("14"), ExtResource("15"), ExtResource("16"), Vector2i(320, 180), ExtResource("17"), ExtResource("18"), ExtResource("19"), ExtResource("20"), 320.0, 180.0, 5, ExtResource("21"), Vector2(1024, 1024), Vector2(15, 0), Color(0, 0, 0, 0.364706), Vector2(88, 169), ExtResource("22"), ExtResource("23"), Vector2(-80, -240), Vector2(29, 158), ExtResource("24"), Vector2(-120, -480), Vector2(15, 1), Vector2(366, -142), ExtResource("25"), Vector2(-120, 240), Vector2(-100, 34), ExtResource("26"), Vector2(200, 600), Vector2(93.5, 69), ExtResource("27"), Vector2(860, 600), Vector2(39, 77), ExtResource("28"), Vector2(-640, -320), ExtResource("29"), Vector2(500, 500), ExtResource("30"), Vector2(400, 900), Vector2(105, 199), ExtResource("31"), 6, 16, 2.6, 0.4, 5.0, Vector2(0, -1), 22.0, Vector2(0, -14), 14.0, 32.0, 0.8, 1.5, SubResource("Gradient_bubble"), ExtResource("32"), SubResource("ShaderMaterial_ovlfx"), 15, 1.0, ExtResource("34"), 3.5, ExtResource("35")],
+"version": 3
+}

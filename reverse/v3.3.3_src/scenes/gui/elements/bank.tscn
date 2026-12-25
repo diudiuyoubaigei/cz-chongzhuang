@@ -1,0 +1,66 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dmenubasescn1" path="res://scenes/gui/abstracts/menu.tscn" id="1"]
+[ext_resource type="Script" uid="uid://cv2r1eyk2gpfc" path="res://scripts/gui/Bank.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://w40t0jdrh8ss" path="res://images/interface/slices/dialog_normal.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://dxyvml6ylt1a6" path="res://images/interface/buttons/store.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://np0xly0wddn8" path="res://images/bubble.png" id="5"]
+[ext_resource type="StyleBox" uid="uid://c5yeq64r5ibc3" path="res://styles/bank_search.tres" id="6"]
+[ext_resource type="Texture2D" uid="uid://74n8i6klgrm" path="res://resources/bank/bank_note.tres" id="7"]
+[ext_resource type="Texture2D" uid="uid://b55o5vq8ch7s0" path="res://resources/bank/bank_note_pressed.tres" id="8"]
+[ext_resource type="Texture2D" uid="uid://bgewhehk7b7nc" path="res://resources/bank/bank_note_hover.tres" id="9"]
+[ext_resource type="Texture2D" uid="uid://dkf7r2m4t8pnx" path="res://resources/bank/bank_swap.tres" id="10"]
+[ext_resource type="Texture2D" uid="uid://c5qw3v8hj6a2y" path="res://resources/bank/bank_swap_pressed.tres" id="11"]
+[ext_resource type="Texture2D" uid="uid://b8xn4k6rw2e1q" path="res://resources/bank/bank_swap_hover.tres" id="12"]
+[ext_resource type="Texture2D" uid="uid://cfh2bav7x3k6n" path="res://resources/bank/bank_insert.tres" id="13"]
+[ext_resource type="Texture2D" uid="uid://b4yt6e1rn8w5p" path="res://resources/bank/bank_insert_pressed.tres" id="14"]
+[ext_resource type="Texture2D" uid="uid://dv6s3q8m2j7ky" path="res://resources/bank/bank_insert_hover.tres" id="15"]
+[ext_resource type="Texture2D" uid="uid://bldvyk0cclvri" path="res://resources/bank/sort.tres" id="16"]
+[ext_resource type="Texture2D" uid="uid://s35e5c882jbf" path="res://resources/bank/sort_pressed.tres" id="17"]
+[ext_resource type="Texture2D" uid="uid://d130cnimafyo1" path="res://resources/bank/sort_hover.tres" id="18"]
+[ext_resource type="Texture2D" uid="uid://cx6fccnuir3ex" path="res://resources/bank/bank_buy_slots.tres" id="19"]
+[ext_resource type="Texture2D" uid="uid://bfy5b672ycilu" path="res://resources/bank/bank_buy_slots_pressed.tres" id="20"]
+[ext_resource type="Texture2D" uid="uid://d32cvjjvk8yqo" path="res://resources/bank/bank_buy_slots_hover.tres" id="21"]
+[ext_resource type="Texture2D" uid="uid://itettydqeua8" path="res://images/interface/slices/inner-container.png" id="22"]
+[ext_resource type="PackedScene" uid="uid://cgbinputmenu1" path="res://scenes/gui/popups/guild/input_menu.tscn" id="23"]
+[ext_resource type="PackedScene" uid="uid://dksqdpprx67bk" path="res://resources/buttons/close_button.tscn" id="24"]
+[ext_resource type="PackedScene" uid="uid://bx22hnl2u6b4a" path="res://resources/buttons/info_button.tscn" id="25"]
+[ext_resource type="PackedScene" uid="uid://cbkinformat01" path="res://scenes/gui/popups/bank/information.tscn" id="26"]
+[ext_resource type="PackedScene" uid="uid://dbkpurchslot1" path="res://scenes/gui/popups/bank/purchase_slots.tscn" id="27"]
+[ext_resource type="PackedScene" uid="uid://bbksortpopup1" path="res://scenes/gui/popups/bank/sort.tscn" id="28"]
+[ext_resource type="PackedScene" uid="uid://dnq5w7xmenpop" path="res://resources/menu_notification.tscn" id="29"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_store_n"]
+atlas = ExtResource("4")
+region = Rect2(0, 0, 110, 47)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_store_p"]
+atlas = ExtResource("4")
+region = Rect2(0, 94, 110, 47)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_store_h"]
+atlas = ExtResource("4")
+region = Rect2(0, 47, 110, 47)
+
+[sub_resource type="Gradient" id="Gradient_88kts"]
+colors = PackedColorArray(0.803922, 0.356863, 0.623529, 1, 0.803922, 0.356863, 0.623529, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_elevj"]
+gradient = SubResource("Gradient_88kts")
+width = 6
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 5,
+"conns": PackedInt32Array(9, 0, 104, 103, 2, 0, 0, 13, 0, 106, 105, 2, 0, 0, 14, 0, 106, 107, 2, 0, 0, 28, 0, 106, 108, 2, 0, 0, 29, 0, 106, 109, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Bank", "z_index", "anchors_preset", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "mouse_filter", "script", "shift_frame", "shift_max", "Container", "modulate", "layout_mode", "anchor_left", "anchor_top", "offset_left", "offset_top", "offset_right", "offset_bottom", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "axis_stretch_horizontal", "axis_stretch_vertical", "NinePatchRect", "Store Button", "focus_mode", "texture_normal", "texture_pressed", "texture_hover", "stretch_mode", "TextureButton", "Tooltip", "visible", "top_level", "Control", "size_flags_horizontal", "size_flags_vertical", "alignment", "VBoxContainer", "Label", "clip_contents", "bbcode_enabled", "text", "fit_content", "scroll_active", "autowrap_mode", "RichTextLabel", "Frame", "show_behind_parent", "region_rect", "theme_override_constants/separation", "Header", "HBoxContainer", "Search", "theme_type_variation", "theme_override_styles/normal", "theme_override_styles/focus", "placeholder_text", "LineEdit", "Note", "custom_minimum_size", "toggle_mode", "Swap", "Insert", "Sort", "Buy Slots", "Counter", "Current", "theme_override_constants/line_spacing", "theme_override_constants/outline_size", "horizontal_alignment", "Divider", "TextureRect", "Total", "Scroll", "follow_focus", "horizontal_scroll_mode", "ScrollContainer", "Content", "Grid", "theme_override_constants/h_separation", "theme_override_constants/v_separation", "columns", "GridContainer", "Search Sections", "Tabs", "Membership", "theme_override_constants/paragraph_spacing", "Tab Hint", "Input Menu", "frame_size", "button_width", "Close Button", "Info Button", "Loading", "Information Popup", "Purchase Slots Popup", "Sort Popup", "Notification", "handle_search_text_changed", "text_changed", "handle_sort_pressed", "pressed", "handle_purchase_slots_pressed", "hide", "handle_info_pressed"),
+"node_count": 35,
+"node_ids": PackedInt32Array(1279290953, 131765117, 1081398313, 1384744906, 640076372, 686516411, 283231903, 1389873373, 1611656854, 1757433162, 1766815293, 1053316757, 1053316758, 1730000001, 112583834, 1574785015, 1479534819, 706667535, 1545418881, 378101436, 743910025, 1730000024, 1265624250, 1730000025, 778002893, 1928374650, -546676240, 296683482, 1745075408, 851654475, 816931044, 941345572, 801860212, 1730000002, 1846032761),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 10, 1, 1, 2, 2, 3, 3, 4, 3, 5, 4, 6, 4, 7, 4, 8, 5, 1073741833, 6, 10, 7, 0, 0, 0, 27, 262155, -1, 21, 12, 8, 13, 1, 2, 9, 14, 10, 15, 10, 3, 10, 4, 10, 16, 11, 17, 12, 18, 13, 19, 14, 5, 4, 6, 4, 7, 15, 20, 16, 21, 9, 22, 9, 23, 9, 24, 9, 25, 1, 26, 1, 0, 1, 0, 34, 262172, -1, 14, 13, 1, 2, 17, 14, 10, 3, 10, 16, 18, 17, 19, 18, 20, 19, 21, 5, 4, 29, 15, 30, 22, 31, 23, 32, 24, 33, 15, 0, 2, 0, 38, 262179, -1, 5, 36, 25, 37, 26, 1, 27, 2, 15, 7, 4, 0, 3, 0, 42, 262155, -1, 6, 13, 1, 18, 20, 19, 28, 39, 29, 40, 9, 41, 1, 0, 4, 0, 50, 262187, -1, 9, 1, 1, 44, 25, 13, 4, 40, 30, 45, 26, 46, 31, 47, 26, 48, 25, 49, 15, 0, 5, 0, 27, 786483, -1, 18, 52, 26, 13, 1, 2, 32, 3, 3, 4, 3, 16, 33, 17, 34, 18, 28, 19, 35, 5, 4, 6, 4, 20, 36, 53, 37, 21, 38, 22, 38, 23, 38, 24, 38, 25, 4, 0, 1, 0, 42, 524288, -1, 13, 13, 1, 2, 32, 14, 39, 15, 40, 3, 41, 4, 42, 16, 43, 17, 44, 18, 45, 19, 46, 5, 4, 6, 4, 54, 1, 0, 7, 0, 56, 262199, -1, 1, 13, 4, 0, 8, 0, 62, 262201, -1, 6, 13, 4, 39, 29, 58, 47, 59, 48, 60, 48, 61, 49, 0, 8, 0, 34, 524351, -1, 7, 64, 50, 13, 4, 65, 26, 30, 51, 31, 52, 32, 53, 33, 15, 0, 8, 0, 34, 786498, -1, 6, 64, 54, 13, 4, 30, 55, 31, 56, 32, 57, 33, 15, 0, 8, 0, 34, 1048643, -1, 7, 36, 25, 64, 54, 13, 4, 30, 58, 31, 59, 32, 60, 33, 15, 0, 8, 0, 34, 1310788, -1, 6, 64, 50, 13, 4, 30, 61, 31, 62, 32, 63, 33, 15, 0, 8, 0, 34, 1572933, -1, 6, 64, 50, 13, 4, 30, 64, 31, 65, 32, 66, 33, 15, 0, 8, 0, 42, 1835078, -1, 3, 64, 50, 13, 4, 54, 4, 0, 15, 0, 43, 262215, -1, 5, 13, 4, 72, 4, 73, 17, 46, 67, 74, 1, 0, 15, 0, 76, 524363, -1, 2, 13, 4, 20, 68, 0, 15, 0, 43, 786509, -1, 5, 13, 4, 72, 4, 73, 17, 46, 67, 74, 1, 0, 7, 0, 27, 524339, -1, 9, 13, 4, 40, 29, 20, 69, 21, 70, 22, 70, 23, 70, 24, 70, 25, 1, 26, 1, 0, 19, 0, 81, 262222, -1, 14, 13, 1, 2, 32, 14, 71, 15, 72, 3, 73, 4, 74, 16, 75, 17, 76, 18, 77, 19, 78, 5, 4, 6, 4, 79, 26, 80, 15, 0, 20, 0, 42, 262226, -1, 3, 13, 4, 39, 29, 40, 15, 0, 21, 0, 87, 262227, -1, 6, 13, 4, 39, 79, 40, 15, 84, 4, 85, 15, 86, 80, 0, 21, 0, 42, 524376, -1, 3, 36, 25, 13, 4, 54, 79, 0, 7, 0, 87, 786521, -1, 2, 13, 4, 86, 9, 0, 7, 0, 43, 1048666, -1, 7, 36, 25, 13, 4, 58, 47, 72, 15, 91, 81, 74, 1, 49, 29, 0, 7, 0, 43, 1310812, -1, 7, 36, 25, 13, 4, 58, 47, 72, 15, 91, 81, 74, 1, 49, 29, 0, 1, 0, 2147483647, 786525, 82, 3, 13, 1, 94, 83, 95, 84, 0, 1, 0, 2147483647, 1048672, 85, 9, 13, 1, 2, 1, 14, 3, 3, 3, 16, 86, 17, 87, 18, 88, 19, 89, 5, 15, 0, 1, 0, 2147483647, 1310817, 90, 7, 36, 25, 64, 91, 13, 15, 16, 92, 17, 93, 18, 94, 19, 95, 0, 0, 0, 43, 524386, -1, 16, 36, 25, 13, 1, 2, 9, 14, 10, 15, 10, 3, 10, 4, 10, 16, 96, 17, 97, 18, 98, 19, 99, 5, 4, 6, 4, 58, 100, 46, 101, 74, 1, 0, 0, 0, 2147483647, 786531, 102, 1, 13, 1, 0, 0, 0, 2147483647, 1048676, 103, 1, 13, 1, 0, 0, 0, 2147483647, 1310821, 104, 1, 13, 1, 0, 0, 0, 2147483647, 1572966, 105, 1, 13, 1, 0),
+"variants": [ExtResource("1"), 1, 15, 1.0, 2, ExtResource("2"), NodePath("Container"), 200.0, Color(0.270222, 0.270222, 0.270222, 1), 8, 0.5, -206.0, -141.5, 206.0, 176.0, 0, ExtResource("3"), 5, -66.0, -48.5, 66.0, 2.5, SubResource("AtlasTexture_store_n"), SubResource("AtlasTexture_store_p"), SubResource("AtlasTexture_store_h"), false, true, 999, 13.0, 3, 10, "Click it, I dare you", -1, -13.0, -12.0, 12.0, ExtResource("5"), Rect2(0, 0, 48, 48), 16, 0.018, 0.024, 0.982, 0.978, -0.1640000000000077, -0.11999999999999832, 0.16399999999998727, -0.01499999999998635, &"Body", ExtResource("6"), "SEARCH_ITEM", Vector2(32, 0), ExtResource("7"), ExtResource("8"), ExtResource("9"), Vector2(40, 0), ExtResource("10"), ExtResource("11"), ExtResource("12"), ExtResource("13"), ExtResource("14"), ExtResource("15"), ExtResource("16"), ExtResource("17"), ExtResource("18"), ExtResource("19"), ExtResource("20"), ExtResource("21"), "0", SubResource("GradientTexture1D_elevj"), ExtResource("22"), 32, 0.008, 0.015, 0.992, 0.993, -0.07200000000000806, -0.1100000000000012, 0.07200000000000273, -0.08199999999999363, 6, 11, -8, ExtResource("23"), Vector2(180, 133), 64, ExtResource("24"), -14.000000000000057, -9.5, 7.999999999999943, 14.5, ExtResource("25"), Vector2(36, 36), -14.0, -16.0, 22.0, 20.0, -114.0, -5.0, 114.0, 21.0, &"Title", "Bank is loading: 0%", ExtResource("26"), ExtResource("27"), ExtResource("28"), ExtResource("29")],
+"version": 3
+}

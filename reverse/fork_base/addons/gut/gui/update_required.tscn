@@ -1,0 +1,18 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://bpj4k0w6ft550" path="res://addons/gut/gui/update_required.gd" id="1"]
+
+[resource]
+_bundled = {
+"conn_count": 3,
+"conns": PackedInt32Array(0, 0, 11, 10, 2, 0, 0, 0, 0, 13, 12, 2, 0, 0, 0, 0, 15, 14, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("UpdateRequired", "oversampling_override", "title", "position", "size", "visible", "exclusive", "ok_button_text", "script", "AcceptDialog", "_on_canceled", "canceled", "_on_close_requested", "close_requested", "_on_confirmed", "confirmed"),
+"node_count": 1,
+"node_ids": PackedInt32Array(125541884),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 9, 0, -1, 8, 1, 0, 2, 1, 3, 2, 4, 3, 5, 4, 6, 5, 7, 6, 8, 7, 0),
+"variants": [1.0, "Invalid GUT Version", Vector2i(0, 36), Vector2i(600, 300), true, false, "Continue", ExtResource("1")],
+"version": 3
+}

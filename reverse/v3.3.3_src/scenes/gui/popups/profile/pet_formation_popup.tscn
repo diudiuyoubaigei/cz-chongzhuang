@@ -1,0 +1,25 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dpopupbase001" path="res://scenes/gui/abstracts/popup.tscn" id="1"]
+[ext_resource type="Script" uid="uid://d1lyiyx7h66vu" path="res://scripts/gui/abstracts/PetFormationPopup.gd" id="2"]
+[ext_resource type="StyleBox" uid="uid://cplate6x4txt" path="res://styles/frames/text_plate.tres" id="3"]
+[ext_resource type="Script" uid="uid://df60b1u6q2tp" path="res://scripts/gui/abstracts/PetFormationPreview.gd" id="4"]
+[ext_resource type="Script" uid="uid://bukrtoh7bbq4o" path="res://scripts/gui/abstracts/Tooltip.gd" id="5"]
+[ext_resource type="PackedScene" uid="uid://bnsp3fm38bdr4" path="res://resources/checkmark.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://bpopupbtns01" path="res://resources/popups/popup_buttons.tscn" id="7"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [PackedInt32Array(1527638007), PackedInt32Array(1514527979)],
+"names": PackedStringArray("Pet Formation Popup", "script", "Frame", "offset_left", "offset_top", "offset_right", "offset_bottom", "Container", "Header", "Elements", "Title", "text", "Close Button", "Content", "Body", "Columns", "layout_mode", "size_flags_vertical", "mouse_filter", "theme_override_constants/separation", "HBoxContainer", "Scroll", "custom_minimum_size", "follow_focus", "horizontal_scroll_mode", "scroll_deadzone", "ScrollContainer", "List", "size_flags_horizontal", "VBoxContainer", "Preview", "Stage", "theme_override_styles/panel", "PanelContainer", "Bed", "clip_contents", "Control", "Arrange", "Lines", "Row", "Slots", "Random", "max_words_per_line", "Label", "theme_type_variation", "vertical_alignment", "Check", "Help", "auto_translate_mode", "modulate", "autowrap_mode", "Detail", "Name", "Status", "Buttons", "accept_text"),
+"node_count": 23,
+"node_ids": PackedInt32Array(1856191194, 258726491, 1415421657, 160018721, 63100482, 652858761, 1283591869, 1149437478, 1510887881, 2024447647, 1260705122, 546086419, 630055325, 1212332565, 667056543, 968620615, 1994892367, 730175436, 1467029645, 197740652, 885486454, 536785271, 1416683971),
+"node_paths": [NodePath("Frame/Container/Header/Elements"), NodePath("Frame/Container/Content/Body")],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 1, 1, 1, 0, 0, 0, 2147483647, 262146, -1, 4, 3, 2, 4, 3, 5, 4, 6, 5, 0, 1073741824, 0, 2147483647, 262154, -1, 1, 11, 6, 0, 1073741825, 0, 20, 262159, -1, 4, 16, 7, 17, 8, 18, 7, 19, 9, 0, 3, 0, 26, 262165, -1, 6, 22, 10, 16, 7, 17, 8, 23, 11, 24, 12, 25, 13, 0, 4, 0, 29, 262171, -1, 5, 16, 7, 28, 8, 17, 8, 18, 7, 19, 7, 0, 3, 0, 29, 524318, -1, 4, 16, 7, 28, 8, 18, 7, 19, 7, 0, 6, 0, 33, 262175, -1, 4, 16, 7, 17, 8, 18, 7, 32, 14, 0, 7, 0, 36, 262178, -1, 5, 35, 11, 22, 15, 16, 7, 18, 7, 1, 16, 0, 6, 0, 33, 524325, -1, 3, 16, 7, 18, 7, 32, 14, 0, 9, 0, 29, 262182, -1, 3, 16, 7, 18, 7, 19, 7, 0, 10, 0, 20, 262183, -1, 4, 22, 17, 16, 7, 18, 7, 19, 9, 0, 11, 0, 20, 262184, -1, 4, 16, 7, 28, 8, 18, 7, 19, 7, 0, 11, 0, 20, 524329, -1, 4, 16, 7, 19, 7, 1, 18, 42, 19, 0, 13, 0, 43, 262187, -1, 5, 16, 7, 18, 20, 44, 21, 11, 22, 45, 20, 0, 13, 0, 2147483647, 524334, 23, 2, 22, 24, 16, 7, 0, 10, 0, 43, 524335, -1, 5, 48, 7, 49, 25, 16, 7, 44, 21, 50, 7, 0, 6, 0, 33, 786483, -1, 4, 22, 26, 16, 7, 18, 7, 32, 14, 0, 17, 0, 29, 262182, -1, 4, 16, 7, 17, 9, 18, 7, 19, 7, 0, 18, 0, 43, 262196, -1, 4, 48, 7, 16, 7, 44, 21, 50, 7, 0, 18, 0, 43, 524335, -1, 5, 48, 7, 49, 25, 16, 7, 44, 21, 50, 7, 0, 18, 0, 43, 786485, -1, 4, 48, 7, 16, 7, 44, 21, 50, 7, 0, 1073741825, 0, 2147483647, 524342, 27, 2, 16, 7, 55, 28, 0),
+"variants": [ExtResource("1"), ExtResource("2"), -260.0, -198.0, 260.0, 198.0, "PETS_FORMATION", 2, 3, 4, Vector2(196, 0), true, 0, 10, ExtResource("3"), Vector2(0, 120), ExtResource("4"), Vector2(0, 32), ExtResource("5"), 8, 1, &"Row", "PETS_ARRANGE_RANDOM", ExtResource("6"), Vector2(20, 22), Color(0.8, 0.8, 0.8, 1), Vector2(0, 66), ExtResource("7"), "PETS_FORMATION_WEAR"],
+"version": 3
+}

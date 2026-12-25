@@ -1,0 +1,11 @@
+{
+  "id": "eat_hotbar",
+  "icon": "interface/bubbles/action_eat.png",
+  "steps": [
+    {
+      "target": "hotbar:food",
+      "caption": "lessons:HOTBAR",
+      "until": "item_eaten"
+    }
+  ]
+}

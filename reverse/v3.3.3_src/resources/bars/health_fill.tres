@@ -1,0 +1,7 @@
+[gd_resource type="AtlasTexture" format=3]
+
+[ext_resource type="Texture2D" uid="uid://bf5kk0qg34w1q" path="res://images/interface/bars/divinity_orb.png" id="1"]
+
+[resource]
+atlas = ExtResource("1")
+region = Rect2(37, 4, 22, 20)

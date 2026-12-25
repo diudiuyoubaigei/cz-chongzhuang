@@ -1,0 +1,33 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Texture2D" uid="uid://b5pq6jgcyhw0o" path="res://images/interface/slices/text-container-special.png" id="1"]
+[ext_resource type="Script" uid="uid://1nigiclaoadx" path="res://scripts/gui/abstracts/GuildPromotedElement.gd" id="2"]
+[ext_resource type="StyleBox" uid="uid://i86d4p4upvj4" path="res://styles/guild/guild_element.tres" id="3"]
+[ext_resource type="StyleBox" uid="uid://gt54d073l3l6" path="res://styles/guild/guild_element_active.tres" id="4"]
+[ext_resource type="StyleBox" uid="uid://b2dsey3i7vxex" path="res://styles/guild/guild_element_hover.tres" id="5"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_promoted"]
+content_margin_left = 6.0
+content_margin_top = 3.0
+content_margin_right = 6.0
+content_margin_bottom = 3.0
+texture = ExtResource("1")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[resource]
+_bundled = {
+"conn_count": 1,
+"conns": PackedInt32Array(1, 0, 46, 45, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Guild Promoted Element", "custom_minimum_size", "offset_right", "offset_bottom", "theme_override_styles/panel", "script", "PanelContainer", "Card", "layout_mode", "mouse_filter", "theme_override_styles/normal", "theme_override_styles/pressed", "theme_override_styles/hover", "theme_override_styles/disabled", "Button", "Container", "anchors_preset", "anchor_left", "anchor_right", "anchor_bottom", "offset_left", "grow_horizontal", "grow_vertical", "theme_override_constants/separation", "HBoxContainer", "Banner", "size_flags_vertical", "expand_mode", "stretch_mode", "TextureRect", "Outline", "Name", "auto_translate_mode", "size_flags_horizontal", "theme_type_variation", "text", "text_overrun_behavior", "Label", "Members", "modulate", "horizontal_alignment", "Policy", "Empty", "visible", "vertical_alignment", "handle_card_pressed", "pressed"),
+"node_count": 9,
+"node_ids": PackedInt32Array(1741009301, 1741009302, 1741009303, 1741009304, 1741009305, 1741009306, 1741009307, 1596265292, 1741009309),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 6, 0, -1, 5, 1, 0, 2, 1, 3, 2, 4, 3, 5, 4, 0, 0, 0, 14, 7, -1, 7, 1, 5, 8, 6, 9, 7, 10, 8, 11, 9, 12, 10, 13, 8, 0, 1, 0, 24, 15, -1, 11, 8, 7, 16, 11, 17, 12, 18, 13, 19, 14, 20, 15, 2, 16, 21, 6, 22, 6, 9, 6, 23, 17, 0, 2, 0, 29, 25, -1, 6, 1, 18, 8, 6, 26, 19, 9, 6, 27, 7, 28, 20, 0, 3, 0, 29, 30, -1, 9, 8, 7, 16, 21, 18, 14, 19, 14, 21, 6, 22, 6, 9, 6, 27, 7, 28, 20, 0, 2, 0, 37, 31, -1, 6, 32, 6, 8, 6, 33, 22, 34, 23, 35, 24, 36, 22, 0, 2, 0, 37, 38, -1, 5, 39, 25, 8, 6, 34, 23, 35, 26, 40, 6, 0, 2, 0, 37, 41, -1, 5, 39, 27, 8, 6, 34, 23, 35, 28, 40, 6, 0, 2, 0, 37, 42, -1, 9, 43, 29, 39, 30, 8, 6, 33, 22, 34, 23, 35, 31, 40, 7, 44, 7, 36, 22, 0),
+"variants": [Vector2(0, 28), 227.0, 28.0, SubResource("StyleBoxTexture_promoted"), ExtResource("2"), Vector2(0, 22), 2, 1, ExtResource("3"), ExtResource("4"), ExtResource("5"), -1, 0.014, 0.949, 1.0, -3.01, 11.964999999999977, 6, Vector2(14, 18), 4, 5, 15, 3, &"Fine", "GUILD", Color(1, 1, 1, 0.7), "0/0", Color(1, 1, 1, 0.8), "GUILD_JOIN_POLICY_EVERYONE", false, Color(1, 1, 1, 0.75), "GUILD_ADVERTISE_SLOT_EMPTY"],
+"version": 3
+}

@@ -1,0 +1,23 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dpopupbase001" path="res://scenes/gui/abstracts/popup.tscn" id="1"]
+[ext_resource type="StyleBox" uid="uid://cll5d5bmljved" path="res://styles/simple_buttons/button_pressed.tres" id="2"]
+[ext_resource type="PackedScene" uid="uid://dpopupfield01" path="res://resources/popups/popup_field.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://cpopuprow001" path="res://resources/popups/popup_row.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://bpopupbtns01" path="res://resources/popups/popup_buttons.tscn" id="5"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [PackedInt32Array(1527638007), PackedInt32Array(1514527979)],
+"names": PackedStringArray("Event Create Prompt", "visible", "Frame", "offset_top", "offset_bottom", "Container", "Header", "Elements", "Title", "text", "Close Button", "Content", "Body", "Types", "layout_mode", "size_flags_vertical", "mouse_filter", "theme_override_constants/separation", "HBoxContainer", "Event", "custom_minimum_size", "size_flags_horizontal", "theme_override_constants/outline_size", "theme_override_styles/focus", "toggle_mode", "button_pressed", "autowrap_mode", "Button", "Announcement", "Title Field", "placeholder_text", "max_length", "Detail Field", "Starts Field", "Hint", "fine_print", "Error", "Buttons"),
+"node_count": 12,
+"node_ids": PackedInt32Array(1022666520, 258726491, 1415421657, 604291320, 673282098, 1095394098, 1145071359, 1903247471, 1507992879, 1761872138, 924299167, 383452770),
+"node_paths": [NodePath("Frame/Container/Header/Elements"), NodePath("Frame/Container/Content/Body")],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 1, 1, 1, 0, 0, 0, 2147483647, 262146, -1, 2, 3, 2, 4, 3, 0, 1073741824, 0, 2147483647, 262152, -1, 1, 9, 4, 0, 1073741825, 0, 18, 262157, -1, 4, 14, 5, 15, 6, 16, 5, 17, 7, 0, 3, 0, 27, 262163, -1, 9, 20, 8, 14, 5, 21, 9, 22, 10, 23, 11, 24, 1, 25, 1, 9, 12, 26, 5, 0, 3, 0, 27, 524316, -1, 8, 20, 8, 14, 5, 21, 9, 22, 10, 23, 11, 24, 1, 9, 13, 26, 5, 0, 1073741825, 0, 2147483647, 524317, 14, 4, 14, 5, 15, 6, 30, 15, 31, 16, 0, 1073741825, 0, 2147483647, 786464, 14, 4, 14, 5, 15, 6, 30, 17, 31, 18, 0, 1073741825, 0, 2147483647, 1048609, 14, 4, 14, 5, 15, 6, 30, 19, 31, 20, 0, 1073741825, 0, 2147483647, 1310754, 21, 4, 14, 5, 15, 6, 9, 22, 35, 1, 0, 1073741825, 0, 2147483647, 1572900, 21, 5, 1, 23, 14, 5, 15, 6, 9, 24, 35, 1, 0, 1073741825, 0, 2147483647, 1835045, 25, 1, 14, 5, 0),
+"variants": [ExtResource("1"), true, -120.0, 120.0, "GUILD_EVENT_SCHEDULE", 2, 6, 1, Vector2(0, 24), 3, 5, ExtResource("2"), "GUILD_EVENT_TYPE_EVENT", "GUILD_EVENT_TYPE_ANNOUNCEMENT", ExtResource("3"), "GUILD_EVENT_TITLE", 48, "GUILD_EVENT_DETAIL", 200, "GUILD_EVENT_STARTS_FORMAT", 16, ExtResource("4"), "GUILD_EVENT_STARTS_HINT", false, "GUILD_EVENT_INVALID_DATE", ExtResource("5")],
+"version": 3
+}

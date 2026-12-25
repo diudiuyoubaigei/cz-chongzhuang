@@ -1,0 +1,56 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://dmenubasescn1" path="res://scenes/gui/abstracts/menu.tscn" id="1"]
+[ext_resource type="Script" uid="uid://bcolodraftsc1" path="res://scripts/gui/ColosseumDraft.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://b3xpbf1mxr2d1" path="res://images/interface/slices/dialog_transparent.png" id="3"]
+[ext_resource type="StyleBox" uid="uid://oh8xulusgqlm" path="res://styles/simple_buttons/button.tres" id="4"]
+[ext_resource type="StyleBox" uid="uid://cll5d5bmljved" path="res://styles/simple_buttons/button_pressed.tres" id="5"]
+[ext_resource type="StyleBox" uid="uid://h4af57g68edc" path="res://styles/simple_buttons/button_hover.tres" id="6"]
+[ext_resource type="StyleBox" uid="uid://dmsm816luageq" path="res://styles/simple_buttons/button_disabled.tres" id="7"]
+[ext_resource type="StyleBox" uid="uid://di03qrrn1u8jj" path="res://styles/simple_buttons/button_green.tres" id="8"]
+[ext_resource type="StyleBox" uid="uid://2oakv3sujchy" path="res://styles/simple_buttons/button_green_pressed.tres" id="9"]
+[ext_resource type="StyleBox" uid="uid://bpns6bun56p0q" path="res://styles/simple_buttons/button_green_hover.tres" id="10"]
+[ext_resource type="PackedScene" uid="uid://dnq5w7xmenpop" path="res://resources/menu_notification.tscn" id="11"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bar"]
+bg_color = Color(0, 0, 0, 1)
+draw_center = false
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+expand_margin_left = 1.0
+expand_margin_top = 1.0
+expand_margin_right = 1.0
+expand_margin_bottom = 1.0
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fill"]
+bg_color = Color(1, 0.85, 0.35, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+corner_detail = 16
+anti_aliasing = false
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 3,
+"conns": PackedInt32Array(10, 0, 68, 67, 2, 0, 0, 14, 0, 68, 69, 2, 0, 0, 15, 0, 68, 70, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Colosseum Draft", "z_index", "anchors_preset", "anchor_right", "anchor_bottom", "grow_horizontal", "grow_vertical", "mouse_filter", "script", "blocks_close_all", "darken_background", "reset_cursor", "focus_entry", "Frame", "layout_mode", "anchor_left", "offset_left", "offset_top", "offset_right", "offset_bottom", "texture", "patch_margin_left", "patch_margin_top", "patch_margin_right", "patch_margin_bottom", "NinePatchRect", "Container", "theme_override_constants/separation", "VBoxContainer", "Title", "theme_override_colors/font_outline_color", "theme_override_constants/outline_size", "horizontal_alignment", "autowrap_mode", "Label", "Details", "theme_override_colors/font_color", "Offers", "Offer 1", "custom_minimum_size", "theme_override_styles/normal", "theme_override_styles/pressed", "theme_override_styles/hover", "theme_override_styles/focus", "Button", "Offer 2", "Offer 3", "Reroll Detail", "visible", "Reroll", "theme_override_styles/disabled", "text", "Countdown", "theme_override_styles/background", "theme_override_styles/fill", "max_value", "step", "value", "show_percentage", "ProgressBar", "Ready", "Buttons", "alignment", "HBoxContainer", "Hub", "Cash Out", "Notification", "handle_reroll_button", "pressed", "handle_hub_button", "handle_cash_out_button"),
+"node_count": 17,
+"node_ids": PackedInt32Array(1009265905, 719645928, 1892563971, 1542472372, 1424563739, 1809896591, 883439059, 1412185188, 1252571583, 920409270, 354171961, 111391023, 1369190462, 54661878, 1826003031, 384183848, 431223658),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 12, 1, 1, 2, 2, 3, 3, 4, 3, 5, 4, 6, 4, 7, 4, 8, 5, 9, 6, 10, 7, 11, 7, 12, 8, 0, 0, 0, 25, 262157, -1, 15, 14, 9, 2, 10, 15, 11, 3, 11, 16, 12, 17, 13, 18, 14, 19, 15, 5, 4, 7, 16, 20, 17, 21, 18, 22, 18, 23, 18, 24, 18, 0, 1, 0, 28, 262170, -1, 12, 14, 9, 2, 2, 3, 3, 4, 3, 16, 19, 17, 19, 18, 20, 19, 20, 5, 4, 6, 4, 7, 4, 27, 4, 0, 2, 0, 34, 262173, -1, 5, 14, 4, 30, 21, 31, 22, 32, 9, 33, 4, 0, 2, 0, 34, 524323, -1, 6, 14, 4, 36, 23, 30, 21, 31, 24, 32, 9, 33, 4, 0, 2, 0, 28, 786469, -1, 3, 14, 4, 7, 4, 27, 4, 0, 5, 0, 44, 262182, -1, 9, 39, 25, 14, 4, 30, 21, 31, 22, 40, 26, 41, 27, 42, 28, 43, 27, 33, 4, 0, 5, 0, 44, 524333, -1, 9, 39, 25, 14, 4, 30, 21, 31, 22, 40, 26, 41, 27, 42, 28, 43, 27, 33, 4, 0, 5, 0, 44, 786478, -1, 9, 39, 25, 14, 4, 30, 21, 31, 22, 40, 26, 41, 27, 42, 28, 43, 27, 33, 4, 0, 5, 0, 34, 1048623, -1, 7, 48, 7, 14, 4, 36, 23, 30, 21, 31, 24, 32, 9, 33, 4, 0, 5, 0, 44, 1310769, -1, 11, 48, 7, 39, 25, 14, 4, 30, 21, 31, 22, 40, 26, 41, 27, 42, 28, 50, 29, 43, 27, 51, 30, 0, 2, 0, 59, 1048628, -1, 9, 39, 31, 14, 4, 7, 4, 53, 32, 54, 33, 55, 3, 56, 34, 57, 3, 58, 7, 0, 2, 0, 44, 1310780, -1, 10, 39, 35, 14, 4, 30, 21, 31, 22, 40, 36, 41, 37, 42, 38, 50, 29, 43, 37, 51, 39, 0, 2, 0, 63, 1572925, -1, 4, 39, 25, 14, 4, 27, 40, 62, 9, 0, 13, 0, 44, 262208, -1, 9, 39, 41, 14, 4, 30, 21, 31, 22, 40, 26, 41, 27, 42, 28, 43, 27, 51, 42, 0, 13, 0, 44, 524353, -1, 9, 39, 41, 14, 4, 30, 21, 31, 22, 40, 26, 41, 27, 42, 28, 43, 27, 51, 43, 0, 0, 0, 2147483647, 524354, 44, 1, 14, 9, 0),
+"variants": [ExtResource("1"), 6, 15, 1.0, 2, ExtResource("2"), true, false, NodePath("Frame/Container/Offers/Offer 1"), 1, 5, 0.5, -161.0, 12.0, 161.0, 160.0, 0, ExtResource("3"), 8, 6.0, -6.0, Color(0, 0, 0, 1), 4, Color(0.8, 0.8, 0.8, 1), 3, Vector2(0, 24), ExtResource("4"), ExtResource("5"), ExtResource("6"), ExtResource("7"), "COLOSSEUM_HUB_REROLL", Vector2(0, 3), SubResource("StyleBoxFlat_bar"), SubResource("StyleBoxFlat_fill"), 0.0, Vector2(0, 28), ExtResource("8"), ExtResource("9"), ExtResource("10"), "COLOSSEUM_HUB_READY", 12, Vector2(116, 24), "COLOSSEUM_HUB_OPEN", "COLOSSEUM_CASH_OUT", ExtResource("11")],
+"version": 3
+}

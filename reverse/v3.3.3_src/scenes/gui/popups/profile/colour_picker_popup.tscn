@@ -1,0 +1,20 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="PackedScene" uid="uid://bclrpickerpop" path="res://scenes/gui/abstracts/colour_picker_popup.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://bprofminicard" path="res://resources/profile/profile_mini_card.tscn" id="2"]
+
+[resource]
+_bundled = {
+"base_scene": 0,
+"conn_count": 0,
+"conns": PackedInt32Array(),
+"editable_instances": [],
+"id_paths": [PackedInt32Array(1527638007), PackedInt32Array(), PackedInt32Array(1514527979)],
+"names": PackedStringArray("Colour Picker Popup", "Frame", "offset_left", "offset_top", "offset_right", "offset_bottom", "Container", "Header", "Elements", "Title", "text", "Close Button", "Content", "Body", "Preview", "Mini Card", "custom_minimum_size", "layout_mode", "Presets", "columns", "Channels", "Locked", "Locked Buttons", "Membership", "Close", "Buttons"),
+"node_count": 6,
+"node_ids": PackedInt32Array(114789844, 258726491, 1415421657, 1679601254, 0, 0),
+"node_paths": [NodePath("Frame/Container/Header/Elements"), NodePath("Frame/Container/Content/Body/Preview"), NodePath("Frame/Container/Content/Body")],
+"nodes": PackedInt32Array(-1, -1, 2147483647, 0, -1, 0, 0, 0, 0, 2147483647, 262145, -1, 4, 2, 1, 3, 2, 4, 3, 5, 4, 0, 1073741824, 0, 2147483647, 262153, -1, 1, 10, 5, 0, 1073741825, 0, 2147483647, 262159, 6, 2, 16, 7, 17, 8, 0, 1073741826, 0, 2147483647, 524306, -1, 1, 19, 9, 0, 1073741826, 0, 2147483647, 1048597, -1, 1, 10, 10, 0),
+"variants": [ExtResource("1"), -224.0, -196.0, 224.0, 196.0, "PROFILE_PRIMARY", ExtResource("2"), Vector2(196, 0), 2, 9, "PROFILE_COLOUR_MEMBERSHIP"],
+"version": 3
+}

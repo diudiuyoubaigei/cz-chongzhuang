@@ -1,0 +1,57 @@
+[gd_resource type="PackedScene" format=3]
+
+[ext_resource type="Script" uid="uid://d04l6sbwm6evl" path="res://scripts/entity/EntityInfo.gd" id="1"]
+[ext_resource type="Script" uid="uid://bof0ny0pyxx3m" path="res://scripts/gui/base/NameIconRow.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://c48xkkkmvw7db" path="res://images/interface/skills/smelting.png" id="3"]
+[ext_resource type="StyleBox" uid="uid://blm33jpopxkgg" path="res://styles/frames/bar_frame.tres" id="4"]
+[ext_resource type="Texture2D" uid="uid://beb81demw5o8l" path="res://images/interface/guilds/banners-small.png" id="5"]
+[ext_resource type="Script" uid="uid://cwar40cs71v5c" path="res://scripts/entity/ElementStatusRow.gd" id="6"]
+[ext_resource type="Texture2D" uid="uid://osdcejxabuuf" path="res://images/interface/abilities/icons/magic/hydromancy.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://cqmklu3awjnn0" path="res://images/interface/abilities/icons/magic/geomancy.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://dnxja1uw1eylm" path="res://images/interface/abilities/icons/magic/aeromancy.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://cyqgnc6cooako" path="res://images/interface/abilities/icons/magic/pyromancy.png" id="10"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bar_bed"]
+bg_color = Color(0.035, 0.039, 0.078, 0.85)
+anti_aliasing = false
+
+[sub_resource type="Gradient" id="Gradient_sheen"]
+colors = PackedColorArray(1, 1, 1, 1, 0.72, 0.72, 0.72, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_sheen"]
+gradient = SubResource("Gradient_sheen")
+width = 1
+height = 5
+fill_to = Vector2(0, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_green"]
+texture = SubResource("GradientTexture2D_sheen")
+modulate_color = Color(0.51, 0.83, 0.33, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bbfv8"]
+atlas = ExtResource("5")
+region = Rect2(2, 4, 12, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sgwjf"]
+atlas = ExtResource("5")
+region = Rect2(115, 21, 12, 8)
+margin = Rect2(1, 1, 0, 0)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_red"]
+texture = SubResource("GradientTexture2D_sheen")
+modulate_color = Color(0.93, 0.16, 0.13, 1)
+
+[resource]
+_bundled = {
+"conn_count": 1,
+"conns": PackedInt32Array(40, 0, 79, 78, 2, 0, 0),
+"editable_instances": [],
+"id_paths": [],
+"names": PackedStringArray("Entity Info", "z_index", "layout_mode", "anchors_preset", "scale", "script", "Control", "Container", "custom_minimum_size", "anchor_left", "anchor_top", "anchor_right", "anchor_bottom", "offset_left", "offset_top", "offset_right", "grow_horizontal", "grow_vertical", "mouse_filter", "theme_override_constants/separation", "alignment", "VBoxContainer", "Icons", "visible", "HBoxContainer", "Icon 1", "stretch_mode", "TextureRect", "Icon 2", "Icon 3", "Icon 4", "Icon 5", "Name", "size_flags_vertical", "theme_override_colors/font_outline_color", "theme_override_constants/outline_size", "horizontal_alignment", "vertical_alignment", "Label", "Progress", "z_as_relative", "Icon", "texture", "Action", "text", "Item", "Remaining", "Progress Frame", "theme_override_styles/panel", "PanelContainer", "Progress Bar", "theme_override_styles/background", "theme_override_styles/fill", "value", "show_percentage", "ProgressBar", "Level", "theme_type_variation", "Flag", "Banner", "offset_bottom", "Outline", "Guild Name", "auto_translate_mode", "Element Statuses", "Water", "expand_mode", "Count", "Earth", "Air", "Fire", "Health Frame", "size_flags_horizontal", "Health", "Tier", "Dock Notice", "Timer", "one_shot", "handle_health_timeout", "timeout"),
+"node_count": 41,
+"node_ids": PackedInt32Array(389541284, 1658540341, 1943974439, 926225682, 65606348, 295314560, 1619581503, 1072586134, 1418287944, 1414335539, 1720745450, 2017542695, 227639618, 429354133, 894941926, 1907288030, 1407906569, 915784739, 1037090269, 762769048, 1794313652, 444037479, 965989123, 127462265, 1787389680, 1986012425, 364232379, 1549115057, 1710963931, 409895954, 1269706181, 1809526487, 1687194872, 1387104923, 397657239, 2006400555, 1812840172, 701462966, 1725770868, 2087341209, 562320484),
+"node_paths": [],
+"nodes": PackedInt32Array(-1, -1, 6, 0, -1, 5, 1, 0, 2, 1, 3, 2, 4, 3, 5, 4, 0, 0, 0, 21, 7, -1, 15, 8, 5, 2, 6, 3, 7, 9, 8, 10, 9, 11, 8, 12, 9, 13, 10, 14, 11, 15, 12, 16, 13, 17, 2, 18, 13, 19, 2, 20, 13, 0, 1, 0, 24, 22, -1, 6, 23, 14, 2, 13, 18, 13, 19, 13, 20, 6, 5, 15, 0, 2, 0, 27, 25, -1, 4, 23, 14, 2, 13, 18, 13, 26, 0, 0, 2, 0, 27, 28, -1, 4, 23, 14, 2, 13, 18, 13, 26, 0, 0, 2, 0, 27, 29, -1, 4, 23, 14, 2, 13, 18, 13, 26, 0, 0, 2, 0, 27, 30, -1, 4, 23, 14, 2, 13, 18, 13, 26, 0, 0, 2, 0, 27, 31, -1, 4, 23, 14, 2, 13, 18, 13, 26, 0, 0, 1, 0, 38, 32, -1, 6, 2, 13, 33, 16, 34, 17, 35, 18, 36, 6, 37, 6, 0, 1, 0, 24, 39, -1, 6, 23, 14, 1, 19, 40, 14, 2, 13, 33, 2, 20, 6, 0, 9, 0, 27, 41, -1, 2, 2, 13, 42, 20, 0, 9, 0, 38, 43, -1, 3, 2, 13, 35, 0, 44, 21, 0, 9, 0, 27, 45, -1, 2, 2, 13, 42, 20, 0, 9, 0, 38, 46, -1, 2, 2, 13, 35, 0, 0, 1, 0, 49, 47, -1, 8, 23, 14, 1, 19, 40, 14, 8, 22, 2, 13, 33, 23, 18, 13, 48, 24, 0, 14, 0, 55, 50, -1, 6, 8, 25, 2, 13, 51, 26, 52, 27, 53, 28, 54, 14, 0, 1, 0, 38, 56, -1, 7, 23, 14, 2, 13, 33, 16, 57, 29, 44, 30, 36, 6, 37, 6, 0, 1, 0, 6, 6, -1, 5, 23, 14, 8, 31, 2, 13, 33, 16, 18, 13, 0, 17, 0, 24, 24, -1, 7, 2, 6, 3, 32, 11, 9, 12, 9, 16, 13, 17, 13, 20, 6, 0, 18, 0, 6, 58, -1, 2, 8, 33, 2, 13, 0, 19, 0, 27, 59, -1, 11, 2, 6, 3, 34, 10, 35, 11, 9, 12, 36, 14, 37, 60, 38, 16, 13, 17, 13, 42, 39, 26, 0, 0, 19, 0, 27, 61, -1, 11, 2, 6, 3, 34, 10, 35, 11, 9, 12, 36, 14, 37, 60, 38, 16, 13, 17, 13, 42, 40, 26, 0, 0, 18, 0, 38, 62, -1, 6, 63, 13, 2, 13, 34, 17, 35, 18, 44, 41, 37, 6, 0, 1, 0, 24, 64, -1, 6, 23, 14, 2, 13, 18, 13, 19, 18, 20, 6, 5, 42, 0, 23, 0, 24, 65, -1, 4, 23, 14, 2, 13, 18, 13, 19, 6, 0, 24, 0, 27, 41, -1, 6, 8, 43, 2, 13, 18, 13, 42, 44, 66, 6, 26, 0, 0, 24, 0, 38, 67, -1, 3, 2, 13, 57, 29, 37, 6, 0, 23, 0, 24, 68, -1, 4, 23, 14, 2, 13, 18, 13, 19, 6, 0, 27, 0, 27, 41, -1, 6, 8, 43, 2, 13, 18, 13, 42, 45, 66, 6, 26, 0, 0, 27, 0, 38, 67, -1, 3, 2, 13, 57, 29, 37, 6, 0, 23, 0, 24, 69, -1, 4, 23, 14, 2, 13, 18, 13, 19, 6, 0, 30, 0, 27, 41, -1, 6, 8, 43, 2, 13, 18, 13, 42, 46, 66, 6, 26, 0, 0, 30, 0, 38, 67, -1, 3, 2, 13, 57, 29, 37, 6, 0, 23, 0, 24, 70, -1, 4, 23, 14, 2, 13, 18, 13, 19, 6, 0, 33, 0, 27, 41, -1, 6, 8, 43, 2, 13, 18, 13, 42, 47, 66, 6, 26, 0, 0, 33, 0, 38, 67, -1, 3, 2, 13, 57, 29, 37, 6, 0, 1, 0, 49, 71, -1, 7, 23, 14, 8, 48, 2, 13, 72, 18, 33, 16, 18, 13, 48, 24, 0, 36, 0, 55, 73, -1, 6, 8, 49, 2, 13, 51, 26, 52, 50, 53, 28, 54, 14, 0, 1, 0, 24, 74, -1, 4, 23, 14, 2, 13, 33, 2, 20, 6, 0, 1, 0, 38, 75, -1, 6, 23, 14, 2, 13, 72, 18, 35, 0, 44, 51, 36, 6, 0, 0, 0, 76, 76, -1, 1, 77, 52, 0),
+"variants": [5, 3, 0, Vector2(0.5, 0.5), ExtResource("1"), Vector2(176, 0), 1, 7, 0.5, 1.0, -88.0, -24.0, 88.0, 2, false, ExtResource("2"), 10, Color(0, 0, 0, 1), 4, 21, ExtResource("3"), "Smelting", Vector2(68, 9), 8, ExtResource("4"), Vector2(64, 5), SubResource("StyleBoxFlat_bar_bed"), SubResource("StyleBoxTexture_green"), 16.0, &"Body", "Level 69", Vector2(0, 12), 15, Vector2(12, 10), -1, 0.083, 1.083, 0.00399995, 0.00399971, SubResource("AtlasTexture_bbfv8"), SubResource("AtlasTexture_sgwjf"), "Dev Guild", ExtResource("6"), Vector2(16, 16), ExtResource("7"), ExtResource("8"), ExtResource("9"), ExtResource("10"), Vector2(60, 9), Vector2(56, 5), SubResource("StyleBoxTexture_red"), "NEAR_A_DOCK", true],
+"version": 3
+}

@@ -1,0 +1,1 @@
+{"icon":"interface/bubbles/action_pickup.png","replay":false,"steps":[{"target":"world:interact","caption":"lessons:INTERACT_CYCLE","keys":["cycle_target"],"okay":true,"until":"key:cycle_target"}]}

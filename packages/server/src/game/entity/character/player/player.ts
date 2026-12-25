@@ -13,6 +13,7 @@ import Trade from './trade';
 import Incoming from './incoming';
 
 import Mana from '../points/mana';
+import Stamina from '../points/stamina';
 import Character from '../character';
 import Item from '../../objects/item';
 import Formulas from '../../../../info/formulas';
@@ -98,6 +99,7 @@ export default class Player extends Character {
     public skills: Skills;
     public equipment: Equipments;
     public mana: Mana;
+    public stamina: Stamina;
     public statistics: Statistics;
     public daily: Daily = new Daily(this);
     public friends: Friends;
@@ -182,6 +184,12 @@ export default class Player extends Character {
     public party?: Party;
     public partyInvites = true; // Whether other players can invite us to their party.
     public lastCombatActivity = 0; // When we last attacked, or got attacked.
+
+    // Movement speed
+    public running = false;
+    private runningSteps = 0;
+    private previousSpeed: number = Modules.Defaults.MOVEMENT_SPEED;
+    private lastSpeedChange = 0;
     public team?: Team;
 
     // Currently open store of the player.
@@ -220,6 +228,7 @@ export default class Player extends Character {
         this.skills = new Skills(this);
         this.equipment = new Equipments(this);
         this.mana = new Mana(Formulas.getMaxMana(this.level));
+        this.stamina = new Stamina(Formulas.getMaxStamina(1));
         this.statistics = new Statistics(this);
         this.friends = new Friends(this);
         this.trade = new Trade(this);
@@ -267,6 +276,7 @@ export default class Player extends Character {
 
         this.hitPoints.updateHitPoints(data.hitPoints);
         this.mana.updateMana(data.mana);
+        this.stamina.updateStamina(data.stamina ?? this.stamina.getStamina());
 
         this.friends.load(data.friends);
         this.daily.load(data.daily);
@@ -475,6 +485,7 @@ export default class Player extends Character {
 
         this.hitPoints.reset();
         this.mana.reset();
+        this.stamina.reset();
 
         this.sync();
     }
@@ -756,6 +767,10 @@ export default class Player extends Character {
 
         // Firstly ensure that the last step was behaving normally, within a 5% margin of error.
         let movementSpeed = this.getMovementSpeed();
+
+        // The client may not have been told to slow down yet.
+        if (this.isPreviousSpeedValid())
+            movementSpeed = Math.min(movementSpeed, this.previousSpeed);
 
         if (stepDiff > movementSpeed - ~~(movementSpeed * 0.05)) return false;
 
@@ -1241,7 +1256,10 @@ export default class Player extends Character {
         this.movementStart = Date.now();
 
         // Invalid movement speed reported by the client.
-        if (speed !== this.getMovementSpeed())
+        if (
+            speed !== this.getMovementSpeed() &&
+            !(speed === this.previousSpeed && this.isPreviousSpeedValid())
+        )
             this.incrementCheatScore(`${this.username} Received incorrect movement speed.`);
 
         // Stop combat and skills every time thre is movement.
@@ -1296,10 +1314,83 @@ export default class Player extends Character {
                 }ms/tile (latency: ${latency}ms)`
             );
 
+        if (x !== this.x || y !== this.y) this.handleStep();
+
         this.setPosition(x, y);
         this.resetTalk();
 
         this.lastStep = Date.now() - latency;
+    }
+
+    /**
+     * Called for every tile that the player walks. It trains athletics, and running costs stamina.
+     */
+
+    private handleStep(): void {
+        this.statistics.steps++;
+
+        if (this.statistics.steps % Modules.Constants.ATHLETICS_STEPS === 0)
+            this.skills
+                .get(Modules.Skills.Athletics)
+                .addExperience(Modules.Constants.ATHLETICS_EXPERIENCE, false);
+
+        // Running costs stamina every other step.
+        if (!this.running || ++this.runningSteps % 2 !== 0) return;
+
+        if (this.isExhausted()) return this.run(false);
+
+        this.stamina.decrement(Modules.Constants.RUNNING_COST);
+    }
+
+    /**
+     * Starts or stops running. Besides the new speed, which everyone around us receives,
+     * we have to let our own client know whether or not that worked.
+     * @param running Whether the player wants to run.
+     */
+
+    public run(running: boolean): void {
+        if (running && this.isExhausted()) {
+            this.notify('你太累了，走一会儿再跑吧。');
+
+            running = false;
+        }
+
+        this.running = running;
+
+        // Calculating the movement speed is what sends it to everyone.
+        this.getMovementSpeed();
+
+        this.send(new MovementPacket(Opcodes.Movement.Run, { instance: this.instance, running }));
+    }
+
+    /**
+     * Gives the player some of their stamina back unless they are running at the moment.
+     */
+
+    public recover(): void {
+        if (this.stamina.isFull() || (this.running && this.moving)) return;
+
+        let { level } = this.skills.get(Modules.Skills.Athletics);
+
+        this.stamina.increment(Formulas.getStaminaHeal(level));
+    }
+
+    /**
+     * @returns Whether the player doesn't have enough stamina to continue running.
+     */
+
+    private isExhausted(): boolean {
+        return this.stamina.getStamina() < Modules.Constants.RUNNING_COST;
+    }
+
+    /**
+     * It takes a moment for the client to receive a new movement speed. Until then
+     * the player continues with the previous one, which isn't cheating.
+     * @returns Whether the client may still be using the previous speed.
+     */
+
+    private isPreviousSpeedValid(): boolean {
+        return Date.now() - this.lastSpeedChange < Modules.Constants.SPEED_TIMEOUT;
     }
 
     /**
@@ -1507,6 +1598,9 @@ export default class Player extends Character {
         // Apply a 10% speed boost if the player running effect is present.
         if (this.status.has(Modules.Effects.Running)) speed = Math.floor(speed * 0.9);
 
+        // Unlike the effect above, which comes from an ability, this is what the player uses stamina for.
+        if (this.running) speed = Math.floor(speed * Modules.Constants.RUNNING_SPEED);
+
         // Apply a 20% speed boost if the player is using the hot sauce.
         if (this.status.has(Modules.Effects.HotSauce)) speed = Math.floor(speed * 0.8);
 
@@ -1536,6 +1630,9 @@ export default class Player extends Character {
      */
 
     public setMovementSpeed(movementSpeed: number): void {
+        this.previousSpeed = this.movementSpeed;
+        this.lastSpeedChange = Date.now();
+
         this.movementSpeed = movementSpeed;
 
         // Sync to other players in the region.
@@ -2480,6 +2577,8 @@ export default class Player extends Character {
         if (withMana) {
             data.mana = this.mana.getMana();
             data.maxMana = this.mana.getMaxMana();
+            data.stamina = this.stamina.getStamina();
+            data.maxStamina = this.stamina.getMaxStamina();
         }
 
         return data;

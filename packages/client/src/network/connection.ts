@@ -468,6 +468,11 @@ export default class Connection {
                 entity.movementSpeed = info.movementSpeed!;
                 break;
             }
+
+            case Opcodes.Movement.Run: {
+                this.game.player.setRunning(info.running!);
+                break;
+            }
         }
     }
 
@@ -668,6 +673,8 @@ export default class Connection {
         if (!character || character.dead) return;
 
         if (info.mana) character.setMana(info.mana, info.maxMana);
+
+        if (info.stamina !== undefined) character.setStamina(info.stamina, info.maxStamina);
 
         if (info.hitPoints) {
             character.setHitPoints(info.hitPoints, info.maxHitPoints);

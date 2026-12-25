@@ -32,6 +32,7 @@ export interface PlayerInfo {
     effects: SerializedEffects;
     hitPoints: number;
     mana: number;
+    stamina?: number;
     orientation: Modules.Orientation;
     ban: number;
     jail: number;
@@ -316,6 +317,7 @@ export default class Creator {
             effects: player.status.serialize(),
             hitPoints: player.hitPoints.getHitPoints(),
             mana: player.mana.getMana(),
+            stamina: player.stamina.getStamina(),
             orientation: player.orientation,
             ban: player.ban,
             mute: player.mute,

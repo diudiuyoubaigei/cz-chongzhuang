@@ -24,6 +24,9 @@ export interface PlayerData extends EntityData {
     mana?: number;
     maxMana?: number;
 
+    stamina?: number;
+    maxStamina?: number;
+
     equipments: EquipmentData[];
 }
 

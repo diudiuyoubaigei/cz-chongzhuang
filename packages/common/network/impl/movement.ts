@@ -13,6 +13,7 @@ export interface MovementPacketData {
     orientation?: Modules.Orientation;
     state?: boolean; // State about stun/freeze.
     movementSpeed?: number; // Movement speed of the entity.
+    running?: boolean; // Whether the player is running, only sent to the player itself.
 }
 
 export type MovementPacketCallback = (opcode: Opcodes.Movement, info: MovementPacketData) => void;

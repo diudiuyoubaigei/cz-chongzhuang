@@ -341,6 +341,7 @@ export default class Incoming {
                 movementSpeed,
                 targetInstance,
                 orientation,
+                running,
                 timestamp
             } = data,
             entity: Entity;
@@ -360,6 +361,10 @@ export default class Incoming {
         if (this.world.map.isOutOfBounds(playerX!, playerY!)) return;
 
         switch (opcode) {
+            case Opcodes.Movement.Run: {
+                return this.player.run(!!running);
+            }
+
             case Opcodes.Movement.Request: {
                 return this.player.handleMovementRequest(playerX!, playerY!, targetInstance!);
             }

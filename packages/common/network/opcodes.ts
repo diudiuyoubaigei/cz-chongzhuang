@@ -24,7 +24,8 @@ export enum Movement {
     Move,
     Follow,
     Entity,
-    Speed
+    Speed,
+    Run
 }
 
 export enum Target {

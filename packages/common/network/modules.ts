@@ -241,7 +241,8 @@ export enum Skills {
     Foraging,
     Eating,
     Loitering,
-    Alchemy
+    Alchemy,
+    Athletics
 }
 
 // It's easier to define and swap order around here.
@@ -262,6 +263,7 @@ export let SkillsOrder = [
     Skills.Smithing,
     Skills.Alchemy,
     Skills.Eating,
+    Skills.Athletics,
     Skills.Loitering
 ];
 
@@ -547,6 +549,10 @@ export let SkillExpColours = {
     [Skills.Alchemy]: {
         fill: 'rgb(255, 215, 0)',
         stroke: 'rgb(218, 165, 0)'
+    },
+    [Skills.Athletics]: {
+        fill: 'rgb(255, 160, 90)',
+        stroke: 'rgb(200, 100, 40)'
     }
 };
 
@@ -609,7 +615,8 @@ export let SkillNames: { [key in Skills]: string } = {
     [Skills.Foraging]: '采集',
     [Skills.Eating]: '进食',
     [Skills.Loitering]: '闲逛',
-    [Skills.Alchemy]: '炼金'
+    [Skills.Alchemy]: '炼金',
+    [Skills.Athletics]: '体能'
 };
 
 // Names of the enchantments as displayed to the player.
@@ -722,6 +729,11 @@ export const Constants = {
     COLD_EFFECT_DAMAGE: 10,
     BURNING_EFFECT_DAMAGE: 20,
     ATTACKER_TIMEOUT: 20_000, // 20 seconds
+    SPEED_TIMEOUT: 3000, // 3 seconds for the client to learn about its new movement speed
+    RUNNING_SPEED: 0.8, // Running makes each step take 20% less time
+    RUNNING_COST: 2, // Stamina that is used every two steps while running
+    ATHLETICS_STEPS: 30, // Every how many steps the player receives athletics experience
+    ATHLETICS_EXPERIENCE: 10,
     TELEPORT_TIMEOUT: 5000, // 5 seconds before we assume that the client missed a teleport
     DAY_OFFSET: 28_800_000, // Days begin at midnight in UTC+8, no matter where the server is.
     MAX_GUILD_MEMBERS: 50, // Maximum number of members in a guild

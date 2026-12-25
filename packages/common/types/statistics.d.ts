@@ -5,6 +5,7 @@ export interface StatisticsData {
     mobExamines: string[];
     resources: { [key: string]: number };
     drops: { [key: string]: number };
+    steps?: number;
 
     creationTime: number;
     totalTimePlayed: number;

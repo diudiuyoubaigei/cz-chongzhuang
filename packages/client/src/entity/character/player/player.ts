@@ -22,6 +22,7 @@ import type { EquipmentData } from '@kaetram/common/network/impl/equipment';
 
 type AbilityCallback = (key: string, level: number, quickSlot: number) => void;
 type PoisonCallback = (status: boolean) => void;
+type StaminaCallback = () => void;
 type ManaCallback = (mana: number, maxMana: number) => void;
 
 export default class Player extends Character {
@@ -53,6 +54,10 @@ export default class Player extends Character {
     public override mana = 0;
     public override maxMana = 0;
 
+    public stamina = 0;
+    public maxStamina = 0;
+    public running = false;
+
     protected override attackAnimationSpeed = 120;
     protected override walkAnimationSpeed = 160;
 
@@ -69,6 +74,7 @@ export default class Player extends Character {
     private poisonCallback?: PoisonCallback;
     private abilityCallback?: AbilityCallback;
     private manaCallback?: ManaCallback;
+    private staminaCallback?: StaminaCallback;
 
     public constructor(instance: string, game: Game) {
         super(instance, Modules.EntityType.Player, game);
@@ -121,6 +127,9 @@ export default class Player extends Character {
         this.setHitPoints(data.hitPoints!, data.maxHitPoints);
 
         this.setMana(data.mana!, data.maxMana);
+
+        // Only included for our own player.
+        if (data.stamina !== undefined) this.setStamina(data.stamina, data.maxStamina);
 
         if (data.equipments) this.loadEquipments(data.equipments);
     }
@@ -701,6 +710,30 @@ export default class Player extends Character {
     }
 
     /**
+     * Sets the stamina, which the player needs for running.
+     * @param stamina The current amount of stamina.
+     * @param maxStamina Optional parameter passed if we want to update the max stamina.
+     */
+
+    public setStamina(stamina: number, maxStamina = this.maxStamina): void {
+        this.stamina = stamina;
+        this.maxStamina = maxStamina;
+
+        this.staminaCallback?.();
+    }
+
+    /**
+     * Updates whether the player is running, the server has the final say about that.
+     * @param running The new running state.
+     */
+
+    public setRunning(running: boolean): void {
+        this.running = running;
+
+        this.staminaCallback?.();
+    }
+
+    /**
      * Updates the experience of the skill or create a new one first if it doesn't exist.
      * @param arg0 Contains skill data such as type, experience, level, etc.
      */
@@ -1078,5 +1111,14 @@ export default class Player extends Character {
 
     public onMana(callback: ManaCallback): void {
         this.manaCallback = callback;
+    }
+
+    /**
+     * Callback for when the stamina changes, or when the player starts or stops running.
+     * @param callback Has no parameters, all the information is part of the player.
+     */
+
+    public onStamina(callback: StaminaCallback): void {
+        this.staminaCallback = callback;
     }
 }

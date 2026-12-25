@@ -116,6 +116,7 @@ export default class Handler {
 
         // Mana callback
         this.player.mana.onMana(this.handleMana.bind(this));
+        this.player.stamina.onStamina(this.handleStamina.bind(this));
     }
 
     /**
@@ -126,6 +127,7 @@ export default class Handler {
     public startUpdateInterval(): void {
         this.updateInterval = setInterval(() => {
             if (this.isTickInterval(4)) this.detectAggro();
+            if (this.isTickInterval(8)) this.player.recover();
             if (this.isTickInterval(32)) {
                 this.player.loiter();
                 this.player.cheatScore = 0;
@@ -833,6 +835,20 @@ export default class Handler {
                 instance: this.player.instance,
                 mana: this.player.mana.getMana(),
                 maxMana: this.player.mana.getMaxMana()
+            })
+        );
+    }
+
+    /**
+     * Callback for when the player's stamina changes, nobody else gets to know about it.
+     */
+
+    private handleStamina(): void {
+        this.player.send(
+            new PointsPacket({
+                instance: this.player.instance,
+                stamina: this.player.stamina.getStamina(),
+                maxStamina: this.player.stamina.getMaxStamina()
             })
         );
     }

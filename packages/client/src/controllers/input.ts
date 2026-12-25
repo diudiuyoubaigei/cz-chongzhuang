@@ -102,6 +102,7 @@ export default class InputController {
 
         this.app.onLeftClick(this.handleLeftClick.bind(this));
         this.app.onRightClick(this.handleRightClick.bind(this));
+        this.game.menu.header.onRun(this.toggleRunning.bind(this));
 
         this.app.onKeyDown(this.handleKeyDown.bind(this));
         this.app.onKeyUp(this.handleKeyUp.bind(this));
@@ -172,6 +173,17 @@ export default class InputController {
             ]);
 
         this.move(this.getCoords());
+    }
+
+    /**
+     * Lets the server know that we want to run, or walk if we are running already.
+     */
+
+    private toggleRunning(): void {
+        this.game.socket.send(Packets.Movement, {
+            opcode: Opcodes.Movement.Run,
+            running: !this.player.running
+        });
     }
 
     /**
@@ -259,6 +271,12 @@ export default class InputController {
             case 'в':
             case 'ArrowRight': {
                 this.player.moveRight = true;
+                return;
+            }
+
+            case 'Shift': {
+                // Holding the key down doesn't toggle it back and forth.
+                if (!event.repeat) this.toggleRunning();
                 return;
             }
 

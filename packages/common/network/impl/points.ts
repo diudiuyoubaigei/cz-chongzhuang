@@ -8,6 +8,8 @@ export interface PointsPacketData {
     maxHitPoints?: number;
     mana?: number;
     maxMana?: number;
+    stamina?: number; // Only sent to the player itself.
+    maxStamina?: number;
 }
 
 export type PointsPacketCallback = (info: PointsPacketData) => void;

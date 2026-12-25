@@ -12,6 +12,7 @@ export default class Statistics {
     public mobExamines: string[] = [];
     public resources: { [key: string]: number } = {};
     public drops: { [key: string]: number } = {};
+    public steps = 0; // Tiles that the player has walked.
 
     public creationTime = this.getTime(); // Time of game's creation.
     public totalTimePlayed = 0; // Total time played in milliseconds.
@@ -36,6 +37,7 @@ export default class Statistics {
         this.mobExamines = data.mobExamines || this.mobExamines;
         this.resources = data.resources || this.resources;
         this.drops = data.drops || this.drops;
+        this.steps = data.steps || this.steps;
 
         this.creationTime = data.creationTime || this.creationTime;
         this.totalTimePlayed = data.totalTimePlayed || this.totalTimePlayed;
@@ -159,6 +161,7 @@ export default class Statistics {
             mobExamines: this.mobExamines,
             resources: this.resources,
             drops: this.drops,
+            steps: this.steps,
             creationTime: this.creationTime,
             totalTimePlayed: this.totalTimePlayed,
             averageTimePlayed: this.averageTimePlayed,

@@ -10,19 +10,23 @@ export default class Header {
     // Containers used for dimension calculations.
     private health: HTMLElement = document.querySelector('#health')!; // The health bar container element
     private mana: HTMLElement = document.querySelector('#mana')!; // The mana bar container element
+    private stamina: HTMLElement = document.querySelector('#stamina')!; // The stamina bar, clicking it toggles running.
 
     // Masks used to display remaining hit points and mana.
     private healthMask: HTMLElement = document.querySelector('#health-mask')!; // The red element within the health bar.
     private manaMask: HTMLElement = document.querySelector('#mana-mask')!;
+    private staminaMask: HTMLElement = document.querySelector('#stamina-mask')!;
 
     // Text properties for the health and mana bars.
     private healthText: HTMLElement = this.health.querySelector('.health-text')!; // Numerical value of the health bar.
     private manaText: HTMLElement = this.mana.querySelector('.mana-text')!;
+    private staminaText: HTMLElement = this.stamina.querySelector('.stamina-text')!;
 
     public constructor(private player: Player) {
         this.player.onHitPoints(this.handleHitPoints.bind(this));
         this.player.onMana(this.handleMana.bind(this));
         this.player.onPoison(this.handlePoison.bind(this));
+        this.player.onStamina(this.handleStamina.bind(this));
     }
 
     /**
@@ -54,6 +58,28 @@ export default class Header {
     }
 
     /**
+     * Updates the stamina bar on the game screen, it's highlighted while the player is running.
+     */
+
+    public handleStamina(): void {
+        let { stamina, maxStamina, running } = this.player;
+
+        this.setPoints(this.stamina, this.staminaMask, this.staminaText, stamina, maxStamina);
+
+        this.stamina.classList.toggle('running', running);
+        this.stamina.title = running ? '正在跑步，点一下改成走路' : '点一下开始跑步（Shift）';
+    }
+
+    /**
+     * Callback for when the player clicks on the stamina bar.
+     * @param callback Toggles between walking and running.
+     */
+
+    public onRun(callback: () => void): void {
+        this.stamina.addEventListener('click', callback);
+    }
+
+    /**
      * Updates the poison status by changing the colour of the health bar.
      * @param status The current status of the player's poison.
      */
@@ -70,6 +96,7 @@ export default class Header {
     public resize(): void {
         this.handleHitPoints(this.player.hitPoints, this.player.maxHitPoints);
         this.handleMana(this.player.mana, this.player.maxMana);
+        this.handleStamina();
     }
 
     /**

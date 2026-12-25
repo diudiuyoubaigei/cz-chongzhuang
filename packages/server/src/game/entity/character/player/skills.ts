@@ -14,6 +14,7 @@ import Fletching from './skill/impl/fletching';
 import Foraging from './skill/impl/foraging';
 import Eating from './skill/impl/eating';
 import Loitering from './skill/impl/loitering';
+import Athletics from './skill/impl/athletics';
 import Alchemy from './skill/impl/alchemy';
 
 import Formulas from '../../../../info/formulas';
@@ -45,6 +46,7 @@ export default class Skills {
     private eating: Eating = new Eating();
     private loitering: Loitering = new Loitering();
     private alchemy: Alchemy = new Alchemy();
+    private athletics: Athletics = new Athletics();
 
     private skills: { [key: string]: Skill } = {
         [Modules.Skills.Accuracy]: this.accuracy,
@@ -64,7 +66,8 @@ export default class Skills {
         [Modules.Skills.Foraging]: this.foraging,
         [Modules.Skills.Eating]: this.eating,
         [Modules.Skills.Loitering]: this.loitering,
-        [Modules.Skills.Alchemy]: this.alchemy
+        [Modules.Skills.Alchemy]: this.alchemy,
+        [Modules.Skills.Athletics]: this.athletics
     };
 
     private loadCallback?: () => void;
@@ -110,6 +113,7 @@ export default class Skills {
         // Update max hit points and mana.
         this.player.hitPoints.setMaxHitPoints(Formulas.getMaxHitPoints(health.level));
         this.player.mana.setMaxMana(Formulas.getMaxMana(magic.level));
+        this.player.stamina.setMaxStamina(Formulas.getMaxStamina(this.athletics.level));
 
         // Update the player's level.
         let previousLevel = this.player.level;
@@ -180,6 +184,9 @@ export default class Skills {
 
             // Update the player's level if they have gained a level in a combat skill.
             this.sync();
+
+            // The player is well rested after gaining a level.
+            if (type === Modules.Skills.Athletics) this.player.stamina.reset();
 
             // Some quests require a certain level, the new one may make them available.
             this.player.updateEntities();

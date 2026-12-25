@@ -29,6 +29,7 @@ describe('movement around a teleport', () => {
             lastStep: 0,
             combat: { started: false, stop() {} },
             skills: { stop() {} },
+            statistics: { steps: 0 },
             map: { isDoor: () => false, isColliding: () => false },
             world: { cleanCombat() {} },
             isStunned: () => false,

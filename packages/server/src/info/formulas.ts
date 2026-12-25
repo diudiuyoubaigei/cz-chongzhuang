@@ -377,6 +377,24 @@ export default {
     },
 
     /**
+     * @param level The level of the athletics skill.
+     * @returns The most stamina that the player can have.
+     */
+
+    getMaxStamina(level: number): number {
+        return 100 + level * 2;
+    },
+
+    /**
+     * @param level The level of the athletics skill.
+     * @returns How much stamina the player gets back every five seconds while not running.
+     */
+
+    getStaminaHeal(level: number): number {
+        return Math.floor(2 + level / 10);
+    },
+
+    /**
      * Probability is calculated using the primary skill for dealing damage. For example
      * the player's strength if using a sword, or the archery if using a bow. 235 is picked
      * such that the maximum attainable poison chance is a random integer between 1 and 100.

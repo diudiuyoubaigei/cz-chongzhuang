@@ -40,6 +40,7 @@ export interface MovementPacket {
     orientation?: Modules.Orientation;
     frozen?: boolean;
     direction?: Modules.Orientation;
+    running?: boolean;
     timestamp?: number;
 }
 

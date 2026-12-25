@@ -23,7 +23,7 @@ import Pathfinder from './utils/pathfinder';
 import Utils from './utils/util';
 import { agent, supportsWebGl } from './utils/detect';
 
-import { Modules, Packets } from '@kaetram/common/network';
+import { Modules, Packets } from '@cz/common/network';
 
 import type App from './app';
 import type Entity from './entity/entity';

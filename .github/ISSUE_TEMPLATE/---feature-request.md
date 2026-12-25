@@ -1,29 +1,29 @@
 ---
-name: ✍️ Feature Request
-about: Suggest an idea for this project
+name: ✍️ 功能建议
+about: 为本项目提出一个想法或建议
 title: '[Feature]'
 labels: '[3] phase: features, enhancement'
 ---
 
-Please, provide as much information as possible, Don't worry if some sections remind empty. Thank you for your support :)
+请尽可能多地提供信息。某些小节留空也没关系，感谢你的支持 :)
 
-## About
+## 问题描述
 
-A clear and concise description of what the problem or expectation is: Ex.
+清晰、简洁地描述你遇到的问题或期望，例如：
 
-- I'm always frustrated when [...]
-- I would love to have/see/be able to
+- 我每次遇到 […] 都很困扰
+- 我希望能够 …
 
-### Possible implementation
+### 可能的实现方式
 
-**Describe the solution you'd like**
-A clear and concise description of what you want to happen.
+**描述你期望的解决方案**
+清晰、简洁地描述你希望发生什么。
 
-### Alternative implementation
+### 备选实现方式
 
-**Describe alternatives you've considered**
-A clear and concise description of any alternative solutions or features you've considered.
+**描述你考虑过的其他方案**
+清晰、简洁地描述你考虑过的其他解决方案或特性。
 
-### Additional context
+### 其他补充信息
 
-Add any other context or screenshots about the feature request here.
+在这里补充任何与该功能建议有关的上下文或截图。

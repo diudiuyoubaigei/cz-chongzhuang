@@ -1,10 +1,10 @@
 import Menu from './menu';
 
-import { Spells as SpellList } from '@kaetram/common/util/spells';
-import { Modules, Packets } from '@kaetram/common/network';
+import { Spells as SpellList } from '@cz/common/util/spells';
+import { Modules, Packets } from '@cz/common/network';
 
 import type Game from '../game';
-import type { SpellInfo } from '@kaetram/common/util/spells';
+import type { SpellInfo } from '@cz/common/util/spells';
 
 /**
  * The spellbook, clicking on a spell adds it to the attacks with a magic weapon.

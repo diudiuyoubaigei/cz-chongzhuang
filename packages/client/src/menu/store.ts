@@ -4,11 +4,11 @@ import log from '../lib/log';
 import Util from '../utils/util';
 import { isMobile } from '../utils/detect';
 
-import { Modules, Opcodes } from '@kaetram/common/network';
+import { Modules, Opcodes } from '@cz/common/network';
 
 import type Inventory from './inventory';
-import type { StorePacketData } from '@kaetram/common/types/messages/outgoing';
-import type { SerializedStoreItem } from '@kaetram/common/network/impl/store';
+import type { StorePacketData } from '@cz/common/types/messages/outgoing';
+import type { SerializedStoreItem } from '@cz/common/network/impl/store';
 
 type SelectCallback = (opcode: Opcodes.Store, key: string, index: number, count?: number) => void;
 

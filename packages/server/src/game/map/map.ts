@@ -1,3 +1,6 @@
+/* eslint-disable unicorn/consistent-destructuring -- `map.data` is reassigned below, so the
+   module-level map object is kept intact instead of being destructured into separate bindings. */
+
 import fs from 'node:fs';
 
 import AreasIndex from './areas';
@@ -12,7 +15,7 @@ import characters from '../../../data/characters.json';
 import type World from '../world';
 import type Areas from './areas/areas';
 import type Player from '../entity/character/player/player';
-import type { ProcessedArea, ProcessedDoor, ProcessedMap } from '@kaetram/common/types/map';
+import type { ProcessedArea, ProcessedDoor, ProcessedMap } from '@cz/common/types/map';
 import type Entity from '../entity/entity';
 
 // Read at startup rather than bundled with the code, otherwise a second copy stays in memory.
@@ -21,10 +24,9 @@ let map: ProcessedMap = JSON.parse(fs.readFileSync('./data/map/world.json', 'utf
 // The map doesn't have any questboards of its own, so we place signs next to the bankers.
 const QUESTBOARD_TILE = 4153;
 
-let questboards = new Set(dailies.boards.map(({ x, y }) => y * map.width + x));
-
-// Clients store the map, a different version is what makes them load what we have added.
-let version = map.version;
+let questboards = new Set(dailies.boards.map(({ x, y }) => y * map.width + x)),
+    // Clients store the map, a different version is what makes them load what we have added.
+    { version } = map;
 
 /**
  * Places a tile on top of those that the map already has at a position.

@@ -16,20 +16,19 @@ import Network from '../network/network';
 import Client from '../network/client';
 import Events from '../controllers/events';
 
-import config from '@kaetram/common/config';
-import log from '@kaetram/common/util/log';
-import Discord from '@kaetram/common/api/discord';
-import { ChatPacket, GuildPacket } from '@kaetram/common/network/impl';
-import { Modules, Opcodes } from '@kaetram/common/network';
-import { PacketType } from '@kaetram/common/network/modules';
+import config from '@cz/common/config';
+import log from '@cz/common/util/log';
+import { ChatPacket, GuildPacket } from '@cz/common/network/impl';
+import { Modules, Opcodes } from '@cz/common/network';
+import { PacketType } from '@cz/common/network/modules';
 
 import type Grids from './map/grids';
 import type Connection from '../network/connection';
 import type Character from './entity/character/character';
 import type SocketHandler from '../network/sockethandler';
 import type Player from './entity/character/player/player';
-import type Packet from '@kaetram/common/network/packet';
-import type MongoDB from '@kaetram/common/database/mongodb/mongodb';
+import type Packet from '@cz/common/network/packet';
+import type MongoDB from '@cz/common/database/mongodb/mongodb';
 
 export interface PacketData {
     packet: Packet;
@@ -58,8 +57,6 @@ export default class World {
     public client: Client;
     public events: Events;
 
-    public discord: Discord = new Discord(config.hubEnabled);
-
     private maxPlayers = config.maxPlayers;
 
     public allowConnections = true;
@@ -81,8 +78,6 @@ export default class World {
         this.guilds = new Guilds(this);
         this.client = new Client(this);
         this.events = new Events(this);
-
-        this.discord.onMessage(this.globalMessage.bind(this));
 
         this.onConnection(this.network.handleConnection.bind(this.network));
 

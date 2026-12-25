@@ -3,8 +3,8 @@
         "name": "Royal Drama"
     },
     "description": {
-        "en": "The king of Kaetram is in need of your help.|The king of Kaetram is missing and no one knows about his whereabouts. Perhaps you should go speak to the guards and see what they might not know about him.",
-        "zh": "{Kaetram}的国王需要你的帮助。|{Kaetram}的国王失踪了，没人知道他在哪儿。也许你该去找卫兵聊聊，看看有什么是他们也不知道的。"
+        "en": "The king of Chongzhuang is in need of your help.|The king of Chongzhuang is missing and no one knows about his whereabouts. Perhaps you should go speak to the guards and see what they might not know about him.",
+        "zh": "{Chongzhuang}的国王需要你的帮助。|{Chongzhuang}的国王失踪了，没人知道他在哪儿。也许你该去找卫兵聊聊，看看有什么是他们也不知道的。"
     },
     "rewards/0": {
         "en": "Access to the castle",

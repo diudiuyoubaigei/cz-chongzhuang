@@ -17,7 +17,7 @@ export interface DivinityInfo {
 
 /**
  * Abilities that players switch on and off, only one of them can be active at a time. The levels,
- * costs, and effects are those of wiki.kaetram.com/skills/divinity. Death's grace isn't
+ * costs, and effects are those of the project wiki/skills/divinity. Death's grace isn't
  * included since players don't lose their equipment upon dying.
  */
 

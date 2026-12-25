@@ -1,10 +1,10 @@
 {
     "name": {
-        "name": "Welcome to Kaetram"
+        "name": "Welcome to Chongzhuang"
     },
     "description": {
-        "en": "Teaching you the very basics of Kaetram.|This tutorial will teach you how to move around, attack, interact with objects and use ranged weapons. Follow the arrows and talk to the NPCs if you are stuck.",
-        "zh": "教你{Kaetram}最基本的玩法。|这个教程会教你怎么移动、攻击、和物体互动，以及使用远程武器。卡住了就跟着箭头走，找 NPC 聊聊。"
+        "en": "Teaching you the very basics of Chongzhuang.|This tutorial will teach you how to move around, attack, interact with objects and use ranged weapons. Follow the arrows and talk to the NPCs if you are stuck.",
+        "zh": "教你{Chongzhuang}最基本的玩法。|这个教程会教你怎么移动、攻击、和物体互动，以及使用远程武器。卡住了就跟着箭头走，找 NPC 聊聊。"
     },
     "rewards/0": {
         "en": "Knowledge of the game :)",
@@ -71,8 +71,8 @@
         "zh": "哦，真好，又来一——算了。"
     },
     "stages/2/text/1": {
-        "en": "Welcome to the world of Kaetram.",
-        "zh": "欢迎来到{Kaetram}的世界。"
+        "en": "Welcome to the world of Chongzhuang.",
+        "zh": "欢迎来到{Chongzhuang}的世界。"
     },
     "stages/2/text/2": {
         "en": "I'm here to teach you about skills and combat.",

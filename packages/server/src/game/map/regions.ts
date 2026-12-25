@@ -2,9 +2,9 @@ import Region from './region';
 
 import Character from '../entity/character/character';
 
-import log from '@kaetram/common/util/log';
-import { Modules, Opcodes } from '@kaetram/common/network';
-import { ListPacket, MapPacket, SpawnPacket, UpdatePacket } from '@kaetram/common/network/impl';
+import log from '@cz/common/util/log';
+import { Modules, Opcodes } from '@cz/common/network';
+import { ListPacket, MapPacket, SpawnPacket, UpdatePacket } from '@cz/common/network/impl';
 
 import type Map from './map';
 import type World from '../world';
@@ -12,8 +12,8 @@ import type Area from './areas/area';
 import type Entity from '../entity/entity';
 import type Dynamic from './areas/impl/dynamic';
 import type Player from '../entity/character/player/player';
-import type { EntityDisplayInfo } from '@kaetram/common/types/entity';
-import type { RegionData, RegionTileData } from '@kaetram/common/types/map';
+import type { EntityDisplayInfo } from '@cz/common/types/entity';
+import type { RegionData, RegionTileData } from '@cz/common/types/map';
 
 /**
  * Class responsible for chunking up the map.

@@ -1,7 +1,7 @@
 import Container from '../container';
 
-import BankEn from '@kaetram/common/text/en/bank';
-import { Modules } from '@kaetram/common/network';
+import BankEn from '@cz/common/text/en/bank';
+import { Modules } from '@cz/common/network';
 
 import type Item from '../../../../objects/item';
 

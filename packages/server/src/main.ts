@@ -6,12 +6,12 @@ import Loader from './info/loader';
 import SocketHandler from './network/sockethandler';
 import Args from './args';
 
-import log from '@kaetram/common/util/log';
-import config from '@kaetram/common/config';
-import Database from '@kaetram/common/database/database';
+import log from '@cz/common/util/log';
+import config from '@cz/common/config';
+import Database from '@cz/common/database/database';
 
 import type Connection from './network/connection';
-import type MongoDB from '@kaetram/common/database/mongodb/mongodb';
+import type MongoDB from '@cz/common/database/mongodb/mongodb';
 
 class Main {
     private world?: World;
@@ -21,8 +21,6 @@ class Main {
     private ready = false;
 
     public constructor(private params: string[] = process.argv) {
-        if (!this.handleLicensing()) return;
-
         log.info(`Initializing ${config.name} game engine...`);
 
         this.socketHandler.onConnection(this.handleConnection.bind(this));
@@ -116,27 +114,10 @@ class Main {
         // Save all players
         this.world?.save();
 
-        log.info(`Shutting down Kaetram game engine.`);
+        log.info(`Shutting down game engine.`);
 
         // Actually exit the process.
         setTimeout(() => exit(0), 2000);
-    }
-
-    /**
-     * Ensures that the license agreements have been accepted before
-     * starting the server.
-     */
-
-    private handleLicensing(): boolean {
-        if (!config.acceptLicense) {
-            log.critical(
-                `You must read and accept both MPL2.0 and OPL licensing agreements. Once you've done so, toggle ACCEPT_LICENSE in your environment variables.`
-            );
-
-            return false;
-        }
-
-        return true;
     }
 }
 

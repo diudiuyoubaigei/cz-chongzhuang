@@ -1,10 +1,10 @@
 import Menu from './menu';
 
-import { Divinities } from '@kaetram/common/util/divinities';
-import { Modules, Opcodes, Packets } from '@kaetram/common/network';
+import { Divinities } from '@cz/common/util/divinities';
+import { Modules, Opcodes, Packets } from '@cz/common/network';
 
 import type Game from '../game';
-import type { DivinityInfo } from '@kaetram/common/util/divinities';
+import type { DivinityInfo } from '@cz/common/util/divinities';
 
 /**
  * The list of divinity abilities, clicking on one of them switches it on or off.

@@ -8,11 +8,11 @@ import Spawns from '../../../../../data/spawns.json';
 import dropTables from '../../../../../data/tables.json';
 import PluginIndex from '../../../../../data/plugins/mobs';
 
-import log from '@kaetram/common/util/log';
-import Utils from '@kaetram/common/util/utils';
-import { Modules, Opcodes } from '@kaetram/common/network';
-import { HealPacket, MovementPacket, TeleportPacket } from '@kaetram/common/network/impl';
-import { SpecialEntityTypes } from '@kaetram/common/network/modules';
+import log from '@cz/common/util/log';
+import Utils from '@cz/common/util/utils';
+import { Modules, Opcodes } from '@cz/common/network';
+import { HealPacket, MovementPacket, TeleportPacket } from '@cz/common/network/impl';
+import { SpecialEntityTypes } from '@cz/common/network/modules';
 
 import type Area from '../../../map/areas/area';
 import type Areas from '../../../map/areas/areas';
@@ -20,7 +20,7 @@ import type World from '../../../world';
 import type Chest from '../../objects/chest';
 import type Player from '../player/player';
 import type DefaultPlugin from '../../../../../data/plugins/mobs/default';
-import type { Bonuses, Stats } from '@kaetram/common/types/item';
+import type { Bonuses, Stats } from '@cz/common/types/item';
 import type {
     RawMobData,
     MobData,
@@ -28,8 +28,8 @@ import type {
     MobDrop,
     MobDropTable,
     ItemDrop
-} from '@kaetram/common/types/mob';
-import type { EntityData, EntityDisplayInfo } from '@kaetram/common/types/entity';
+} from '@cz/common/types/mob';
+import type { EntityData, EntityDisplayInfo } from '@cz/common/types/entity';
 
 export default class Mob extends Character {
     private data: MobData;

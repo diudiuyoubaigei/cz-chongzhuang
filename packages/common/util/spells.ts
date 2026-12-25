@@ -11,7 +11,7 @@ export interface SpellInfo {
 
 /**
  * Spells that players add to the attacks of their magic weapon. The numbers are those of
- * wiki.kaetram.com/skills/magic. Walking Wallet isn't included, it's paid for with scrolls
+ * the project wiki/skills/magic. Walking Wallet isn't included, it's paid for with scrolls
  * that the game doesn't have. The keys are also the names of the projectiles.
  */
 

@@ -1,6 +1,6 @@
 import Skill from '../skill';
 
-import { Modules } from '@kaetram/common/network';
+import { Modules } from '@cz/common/network';
 
 /**
  * Athletics is trained by walking. It determines how much stamina

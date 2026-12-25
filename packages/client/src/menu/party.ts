@@ -1,10 +1,10 @@
 import Util from '../utils/util';
 
-import { Modules, Opcodes, Packets } from '@kaetram/common/network';
+import { Modules, Opcodes, Packets } from '@cz/common/network';
 
 import type Game from '../game';
-import type { PartyMember, PartyPacketData } from '@kaetram/common/network/impl/party';
-import type { PartyPacket } from '@kaetram/common/types/messages/incoming';
+import type { PartyMember, PartyPacketData } from '@cz/common/network/impl/party';
+import type { PartyPacket } from '@cz/common/types/messages/incoming';
 
 // A question that the player has to respond to within a certain time.
 interface Prompt {
@@ -13,7 +13,7 @@ interface Prompt {
     decline: string;
     expiration: number;
     username?: string; // Only for invites.
-    callback: (accepted: boolean) => void;
+    callback(accepted: boolean): void;
 }
 
 /**

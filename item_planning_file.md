@@ -1,219 +1,219 @@
-> this file is in constant flux. Let octo know if art was done for it so it can be updated
+> 本文件持续变动中。素材制作完成后请更新对应条目。
 
-`[_]` - todo \
-`[o]` - being worked on, or revised \
-`[x]` - completed \
-`[-]` - cancelled, removed, in list for historical reasons
+`[_]` - 待办 \
+`[o]` - 制作中或正在修改 \
+`[x]` - 已完成 \
+`[-]` - 已取消或移除，仅为历史记录保留
 
-- states 
-  - solids
-    - rod
-    - plate
-    - gear
-    - block
-    - dust
+- 状态形态 
+  - 固态
+    - 棒状
+    - 板状
+    - 齿轮状
+    - 块状
+    - 粉末状
     
-  - gems 
-    - inherit solids
-    - shard
-    - gem
+  - 宝石 
+    - 继承固态
+    - 碎块
+    - 整颗
     
-  - metals 
-    - inherit solids 
-    - nugget
-    - ingot
+  - 金属 
+    - 继承固态 
+    - 矿粒
+    - 锭
     
-  - radioactives 
-    - inherit metals 
+  - 放射性 
+    - 继承金属 
     
-  - other 
-     - rod
-     - plate
-     - gear
+  - 其他 
+     - 棒状
+     - 板状
+     - 齿轮状
     
-  - foodstuff 
-    - raw
-    - cooked
-    - spoiled
-    - golden
+  - 食材 
+    - 生
+    - 熟
+    - 腐败
+    - 黄金（稀有掉落形态）
           
-    - meats 
-      - steak
-      - nugget
-      - meatball
-      - sausage
-      - bacon
+    - 肉类 
+      - 牛排
+      - 肉粒
+      - 肉丸
+      - 香肠
+      - 培根
   
-    - fish 
-      - filet
-      - finger
-      - whole
+    - 鱼类 
+      - 鱼柳
+      - 鱼指
+      - 整鱼
 
 ---
 
-- materials          
-  - gems             
-    - citrine        
-    - jasper         
-    - ruby           
-    - amethyst       
-    - topaz          
-    - peridot        
-    - quartz         
-    - onyx           
-    - diamond        
-    - emerald                     
+- 材料          
+  - 宝石             
+    - 黄水晶        
+    - 碧玉         
+    - 红宝石           
+    - 紫水晶       
+    - 黄玉          
+    - 橄榄石        
+    - 石英         
+    - 缟玛瑙           
+    - 钻石        
+    - 祖母绿                     
   
-  - metals 
-    - iron
-    - steel
-    - pyrite
-    - tungsten
-    - aluminum
-    - brass
-    - cobalt
-    - copper
-    - electrum
-    - gold
-    - lead
-    - osmium
-    - platinum
-    - silver
-    - tin
-    - titanium
-    - zinc
-    - magnesium
+  - 金属 
+    - 铁
+    - 钢
+    - 黄铁矿
+    - 钨
+    - 铝
+    - 黄铜
+    - 钴
+    - 铜
+    - 银金矿
+    - 金
+    - 铅
+    - 锇
+    - 铂
+    - 银
+    - 锡
+    - 钛
+    - 锌
+    - 镁
   
-  - radioactives 
-    - thorium
-    - palladium
-    - plutonium
-    - iridium
-    - uranium
+  - 放射性 
+    - 钍
+    - 钯
+    - 钚
+    - 铱
+    - 铀
   
-  - other 
-    - stone
-    - wood
-    - bone
-    - flint
+  - 其他 
+    - 石头
+    - 木材
+    - 骨头
+    - 燧石
   
-  - foodstuff 
-    - vegetables 
-      - pumpkin
-      - peas
-      - corn
-      - asparagus
-      - tomato
-      - yellow bell pepper
-      - orange bell pepper
-      - green bell pepper
-      - red bell pepper
-      - potato
-      - carrot
-      - turnip
-      - onion
-      - garlic
-      - leek
-      - lentils
-      - beet
-      - bean
-      - broccoli
-      - cucumber
-      - lettuce
-      - spinach
-      - radish
-      - parsnip
-      - ginger
-      - eggplant
+  - 食材 
+    - 蔬菜 
+      - 南瓜
+      - 豌豆
+      - 玉米
+      - 芦笋
+      - 番茄
+      - 黄甜椒
+      - 橙甜椒
+      - 青椒
+      - 红甜椒
+      - 土豆
+      - 胡萝卜
+      - 芜菁
+      - 洋葱
+      - 大蒜
+      - 大葱
+      - 扁豆
+      - 甜菜
+      - 菜豆
+      - 西兰花
+      - 黄瓜
+      - 生菜
+      - 菠菜
+      - 萝卜
+      - 欧防风
+      - 姜
+      - 茄子
     
-    - fruits 
-      - tree
-        - apple
-        - plum
-        - orange
-        - fig
-        - avocado
-        - mango
-        - kiwi
-        - peach
-        - banana
-        - cherry
-        - coconut
-        - lemon
-        - pear
-        - dragonfruit
+    - 水果 
+      - 乔木
+        - 苹果
+        - 李子
+        - 橙子
+        - 无花果
+        - 牛油果
+        - 芒果
+        - 猕猴桃
+        - 桃子
+        - 香蕉
+        - 樱桃
+        - 椰子
+        - 柠檬
+        - 梨
+        - 火龙果
         
-      - bush
-        - blueberry
-        - gooseberry
-        - strawberry
-        - raspberry
-        - blackberry
-        - mullberry
-        - cloudberry
-        - pineapple
+      - 灌木
+        - 蓝莓
+        - 醋栗
+        - 草莓
+        - 树莓
+        - 黑莓
+        - 桑葚
+        - 越橘
+        - 菠萝
         
-      - vine
-        - grape
-        - watermelon
+      - 藤本
+        - 葡萄
+        - 西瓜
     
-    - meats 
-      - tofu
-      - chicken
-      - pork
-      - beef
-      - veal
-      - lamb
-      - turkey
-      - duck
-      - rabbit
-      - goat
-      - boar
-      - pheasant
-      - venison
-      - mutton
+    - 肉类 
+      - 豆腐
+      - 鸡肉
+      - 猪肉
+      - 牛肉
+      - 小牛肉
+      - 羊肉
+      - 火鸡肉
+      - 鸭肉
+      - 兔肉
+      - 山羊肉
+      - 野猪肉
+      - 野鸡肉
+      - 鹿肉
+      - 绵羊肉
 
-    - helpers
-      - cheese
-      - broth
-      - milk
-      - cilantro
-      - egg
+    - 辅料
+      - 奶酪
+      - 高汤
+      - 牛奶
+      - 香菜
+      - 鸡蛋
 
-    - spices
-      - pepper
-      - salt
-      - cinnamon
-      - cumin
-      - ginger
-      - paprika
-      - bay leaf
-      - basil
-      - mustard
-      - cayenne
-      - horseradish
-      - lavender
-      - sage
-      - rosemary
-      - vanilla
-      - mint
+    - 香料
+      - 辣椒
+      - 盐
+      - 肉桂
+      - 孜然
+      - 姜
+      - 红椒粉
+      - 月桂叶
+      - 罗勒
+      - 芥末
+      - 辣椒粉
+      - 辣根
+      - 薰衣草
+      - 鼠尾草
+      - 迷迭香
+      - 香草
+      - 薄荷
 
-    - grain
-      - oat
-      - rice
-      - corn
-      - quinoa
-      - wheat
-      - barley
+    - 谷物
+      - 燕麦
+      - 大米
+      - 玉米
+      - 藜麦
+      - 小麦
+      - 大麦
     
-    - fish 
-      - salmon
-      - cod
-      - tuna
-      - tilapia
-      - shrimp
-      - sardine
-      - herring
-      - anchovy
-      - bass
-      - snapper
+    - 鱼类 
+      - 三文鱼
+      - 鳕鱼
+      - 金枪鱼
+      - 罗非鱼
+      - 虾
+      - 沙丁鱼
+      - 鲱鱼
+      - 鳀鱼
+      - 鲈鱼
+      - 鲷鱼

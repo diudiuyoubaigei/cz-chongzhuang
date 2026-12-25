@@ -1,13 +1,13 @@
 import cors from 'cors';
 import express from 'express';
-import mobs from '@kaetram/server/data/mobs.json';
-import config from '@kaetram/common/config';
-import log from '@kaetram/common/util/log';
+import mobs from '@cz/server/data/mobs.json';
+import config from '@cz/common/config';
+import log from '@cz/common/util/log';
 import Stripe from 'stripe';
 import * as Sentry from '@sentry/node';
 import * as Tracing from '@sentry/tracing';
-import Utils from '@kaetram/common/util/utils';
-import { Modules } from '@kaetram/common/network';
+import Utils from '@cz/common/util/utils';
+import { Modules } from '@cz/common/network';
 
 import type Cache from './cache';
 import type Server from '../model/server';
@@ -21,7 +21,7 @@ import type {
     PvpAggregate,
     SkillExperience,
     TotalExperience
-} from '@kaetram/common/types/leaderboards';
+} from '@cz/common/types/leaderboards';
 
 // Initialize stripe
 const stripe = new Stripe(config.stripeSecretKey, {
@@ -29,7 +29,7 @@ const stripe = new Stripe(config.stripeSecretKey, {
 });
 
 /**
- * We use the API format from `@kaetram/server`.
+ * We use the API format from `@cz/server`.
  */
 export default class API {
     public constructor(
@@ -252,7 +252,8 @@ export default class API {
      */
 
     private handleRequestReset(request: Request, response: Response): void {
-        let { email } = request.body;
+        let { email } = request.body,
+            clientHost = config.clientRemoteHost || config.host;
 
         // Verify the email address is valid.
         if (!email || !Utils.isEmail(email)) {
@@ -271,8 +272,8 @@ export default class API {
             // Send the email to the user.
             this.mailer.send(
                 email,
-                'Kaetram Account Password Reset',
-                `Hello there, you have requested a password reset for your account. Please use the following link to reset your password: https://kaetram.com/reset/?token=${token}&id=${id}`
+                '重装纪元 账号密码重置',
+                `你好，你申请了重置账号密码。请点击以下链接完成重置：${clientHost}/reset/?token=${token}&id=${id}`
             );
 
             // Send a response back to the client.

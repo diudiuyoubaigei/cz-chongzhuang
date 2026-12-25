@@ -2,10 +2,10 @@ import Menu from './menu';
 
 import Util from '../utils/util';
 
-import { Modules, Opcodes, Packets } from '@kaetram/common/network';
+import { Modules, Opcodes, Packets } from '@cz/common/network';
 
 import type Game from '../game';
-import type { DailyPacketData, DailyReward } from '@kaetram/common/network/impl/daily';
+import type { DailyPacketData, DailyReward } from '@cz/common/network/impl/daily';
 
 /**
  * The questboard, it displays the daily quest and what the player gets for finishing it.

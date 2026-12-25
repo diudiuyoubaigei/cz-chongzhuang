@@ -12,10 +12,10 @@ import Lumberjacking from '../src/game/entity/character/player/skill/impl/lumber
 import Mining from '../src/game/entity/character/player/skill/impl/mining';
 import Inventory from '../src/game/entity/character/player/containers/impl/inventory';
 
-import { Modules } from '@kaetram/common/network';
+import { Modules } from '@cz/common/network';
 
 import type Player from '../src/game/entity/character/player/player';
-import type { AnimationPacket } from '@kaetram/common/network/impl';
+import type { AnimationPacket } from '@cz/common/network/impl';
 
 const { Axe, Pickaxe, FishingRod, Weapon, Shield } = Modules.Equipment;
 

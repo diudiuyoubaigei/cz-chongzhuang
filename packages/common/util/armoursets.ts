@@ -1,6 +1,6 @@
-import { Modules } from '@kaetram/common/network';
+import { Modules } from '@cz/common/network';
 
-import type { Light } from '@kaetram/common/types/item';
+import type { Light } from '@cz/common/types/item';
 
 export interface ArmourSet {
     name: string;
@@ -15,7 +15,7 @@ export interface ArmourSet {
 }
 
 /**
- * The bonuses are those of wiki.kaetram.com/mechanics/armour-sets. Some of the pieces (the boots
+ * The bonuses are those of the project wiki/mechanics/armour-sets. Some of the pieces (the boots
  * of the copper set for example) don't exist in the open source version, all of those that do
  * exist have to be worn.
  */

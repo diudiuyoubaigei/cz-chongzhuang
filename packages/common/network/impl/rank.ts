@@ -1,8 +1,8 @@
 import Packet from '../packet';
 
-import { Packets } from '@kaetram/common/network';
+import { Packets } from '@cz/common/network';
 
-import type { Modules } from '@kaetram/common/network';
+import type { Modules } from '@cz/common/network';
 
 export type RankPacketCallback = (rank: Modules.Ranks) => void;
 

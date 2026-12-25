@@ -1,7 +1,7 @@
 {
     "king": {
         "name": "国王",
-        "text": ["欢迎来到凯特拉姆王国！", "你一路远道而来，我敬你是条好汉。"]
+        "text": ["欢迎来到重装纪元王国！", "你一路远道而来，我敬你是条好汉。"]
     },
 
     "king2": {
@@ -286,8 +286,8 @@
             "嘿，你好！",
             "我是章鱼猫，我和程序员",
             "可是老熟人了。",
-            "也许你还不知道，Kaetram 是完全开源的。",
-            "你可以<a target=\"_blank\" href=\"https://github.com/Kaetram/Kaetram-Open\">到 GitHub 上看源代码！</a>"
+            "也许你还不知道，重装纪元是完全开源的。",
+            "你可以<a target=\"_blank\" href=\"https://github.com/diudiuyoubaigei/cz-chongzhuang\">到 GitHub 上看源代码！</a>"
         ]
     },
 

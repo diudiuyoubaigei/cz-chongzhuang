@@ -1,8 +1,8 @@
 import Packet from '../packet';
 
-import { Packets } from '@kaetram/common/network';
+import { Packets } from '@cz/common/network';
 
-import type { EntityDisplayInfo } from '@kaetram/common/types/entity';
+import type { EntityDisplayInfo } from '@cz/common/types/entity';
 
 export type UpdatePacketCallback = (info: EntityDisplayInfo[]) => void;
 

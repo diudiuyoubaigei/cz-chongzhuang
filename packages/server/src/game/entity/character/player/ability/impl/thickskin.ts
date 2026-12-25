@@ -1,6 +1,6 @@
 import Ability from '../ability';
 
-import { Modules } from '@kaetram/common/network';
+import { Modules } from '@cz/common/network';
 
 import type Player from '../../player';
 

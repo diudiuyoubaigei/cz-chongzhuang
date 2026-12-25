@@ -1,19 +1,19 @@
 import '../src/game/world';
 
+import assert from 'node:assert/strict';
+import { describe, it } from 'node:test';
+
 import LootBag from '../src/game/entity/objects/lootbag';
 import Inventory from '../src/game/entity/character/player/containers/impl/inventory';
 import Statistics from '../src/game/entity/character/player/statistics';
 import Item from '../src/game/entity/objects/item';
 
-import assert from 'node:assert/strict';
-import { describe, it } from 'node:test';
-
-import { Modules, Opcodes } from '@kaetram/common/network';
+import { Modules, Opcodes } from '@cz/common/network';
 
 import type World from '../src/game/world';
 import type Player from '../src/game/entity/character/player/player';
-import type { LootBagPacket } from '@kaetram/common/network/impl';
-import type { LootBagPacketData } from '@kaetram/common/network/impl/lootbag';
+import type { LootBagPacket } from '@cz/common/network/impl';
+import type { LootBagPacketData } from '@cz/common/network/impl/lootbag';
 
 const drops = ['coppersword', 'apple', 'beryl'];
 

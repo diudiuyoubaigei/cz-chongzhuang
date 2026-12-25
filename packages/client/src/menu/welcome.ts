@@ -1,7 +1,7 @@
 import Menu from './menu';
 
-import Updates from '@kaetram/common/text/updates.json';
-import { Modules } from '@kaetram/common/network';
+import Updates from '@cz/common/text/updates.json';
+import { Modules } from '@cz/common/network';
 
 import type Game from '../game';
 

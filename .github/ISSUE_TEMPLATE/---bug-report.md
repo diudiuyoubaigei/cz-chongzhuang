@@ -1,40 +1,41 @@
 ---
-name: 🐛 Bug Report
-about: Report a bug or regression to help us improve
+name: 🐛 问题反馈
+about: 报告一个缺陷或回归问题，帮助我们改进
 title: '[Bug]'
 labels: bug
 ---
 
-Please, provide as much information as possible, Don't worry if some sections remind empty. Thank you for your support :-)
+请尽可能多地提供信息。某些小节留空也没关系，感谢你的支持 :-)
 
-## About
+## 问题描述
 
-A clear and concise description of what the bug is.
+清晰、简洁地描述一下这个缺陷。
 
-### How to Reproduce
+### 复现步骤
 
-Steps to reproduce the behavior:
+复现该行为的步骤：
 
-1. Go to '...'
-2. Click on '....'
-3. Scroll down to '....'
-4. See error
+1. 打开「……」
+2. 点击「……」
+3. 向下滚动到「……」
+4. 出现错误
 
-### Expected behavior
+### 预期行为
 
-A clear and concise description of what you expected to happen.
+清晰、简洁地描述你期望发生什么。
 
-### Screenshots
+### 截图
 
-If applicable, add screenshots to help explain your problem.
+如果适用，请附上截图以帮助说明问题。
 
-### Environment
+### 环境信息
 
-- Device: [e.g. PC, Mac, iPhone6]
-- OS: [e.g. iOS8.1]
-- Browser [e.g. stock browser, safari]
-- Kaetram Version [e.g. 22]
+- 设备：[例如 PC、Mac、iPhone 6]
+- 操作系统：[例如 iOS 8.1]
+- 浏览器：[例如 Chrome、Safari]
+- 重装纪元版本号：[例如 0.5.5]
+- 部署方式：[例如官方部署、自建服务端]
 
-### Additional context
+### 其他补充信息
 
-Add any other context about the problem here.
+在这里补充任何与该问题有关的上下文。

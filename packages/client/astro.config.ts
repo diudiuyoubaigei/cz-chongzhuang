@@ -14,11 +14,11 @@ import { imageSize } from 'image-size';
 import { defineConfig } from 'astro/config';
 import { VitePWA as pwa } from 'vite-plugin-pwa';
 import { sentryVitePlugin } from '@sentry/vite-plugin';
-import config, { exposedConfig } from '@kaetram/common/config';
+import config, { exposedConfig } from '@cz/common/config';
 import { i18n } from 'astro-i18n-aut/integration';
-import { locales, defaultLocale, dir, t, type Locale } from '@kaetram/common/i18n';
+import { locales, defaultLocale, dir, t, type Locale } from '@cz/common/i18n';
 
-export let env = exposedConfig('name', 'host', 'ssl', 'serverId', 'sentryDsn', 'acceptLicense');
+export let env = exposedConfig('name', 'host', 'ssl', 'serverId', 'sentryDsn');
 
 let clientHost = config.clientRemoteHost || (config.hubEnabled ? config.hubHost : config.host),
     clientPort = config.clientRemotePort || (config.hubEnabled ? config.hubPort : config.port),
@@ -112,7 +112,7 @@ if (import.meta.env.PROD)
 // https://astro.build/config
 export default defineConfig({
     srcDir: './',
-    site: 'https://kaetram.com/',
+    site: 'https://diudiuyoubaigei.github.io/cz-chongzhuang/',
     trailingSlash: 'always',
     integrations,
     server: { host: true, port: 9000 },

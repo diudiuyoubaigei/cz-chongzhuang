@@ -1,10 +1,10 @@
 import Packet from '../packet';
 
-import { Packets } from '@kaetram/common/network';
+import { Packets } from '@cz/common/network';
 
-import type { Opcodes } from '@kaetram/common/network';
-import type { Stats } from '@kaetram/common/types/item';
-import type { BestiaryRecord, BestiaryStage, ResearchTask } from '@kaetram/common/util/bestiary';
+import type { Opcodes } from '@cz/common/network';
+import type { Stats } from '@cz/common/types/item';
+import type { BestiaryRecord, BestiaryStage, ResearchTask } from '@cz/common/util/bestiary';
 
 export interface CollectionMonster {
     key: string;

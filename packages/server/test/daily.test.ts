@@ -1,16 +1,16 @@
 import '../src/game/world';
 
-import Daily from '../src/game/entity/character/player/daily';
-import data from '../data/dailies.json';
-
 import assert from 'node:assert/strict';
 import { describe, it, mock } from 'node:test';
 
-import { Opcodes } from '@kaetram/common/network';
+import Daily from '../src/game/entity/character/player/daily';
+import data from '../data/dailies.json';
+
+import { Opcodes } from '@cz/common/network';
 
 import type Item from '../src/game/entity/objects/item';
 import type Player from '../src/game/entity/character/player/player';
-import type { DailyPacketData } from '@kaetram/common/network/impl/daily';
+import type { DailyPacketData } from '@cz/common/network/impl/daily';
 
 /**
  * Creates a daily quest for a player that only exists as much as the quest requires them to.

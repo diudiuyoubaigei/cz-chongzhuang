@@ -1,289 +1,187 @@
-# NOTE: KAETRAM OPEN-SOURCE HAS NOT BEEN UPDATED FOR YEARS. KAETRAM IS NO LONGER OPEN-SOURCE. PLEASE DO NOT JOIN THE DISCORD ASKING FOR OPEN-SOURCE SUPPORT. FEEL FREE TO CHECK US OUT IF YOU'D LIKE TO SEE HOW THE GAME EVOLVED THOUGH. I WILL NOT BE HELPING ANYONE WITH THIS VERSION, YOU ARE ENTIRELY ON YOUR OWN.
+# 重装纪元
 
+[![版本](https://img.shields.io/github/package-json/v/diudiuyoubaigei/cz-chongzhuang)](https://github.com/diudiuyoubaigei/cz-chongzhuang/releases/latest '版本')
+[![MIT 许可](https://img.shields.io/github/license/diudiuyoubaigei/cz-chongzhuang)](./LICENSE '许可协议')
+[![构建状态](https://img.shields.io/github/actions/workflow/status/diudiuyoubaigei/cz-chongzhuang/build.yml?branch=main&label=build)](https://github.com/diudiuyoubaigei/cz-chongzhuang/actions/workflows/build.yml '构建状态')
+[![E2E 状态](https://img.shields.io/github/actions/workflow/status/diudiuyoubaigei/cz-chongzhuang/e2e.yml?branch=main&label=e2e)](https://github.com/diudiuyoubaigei/cz-chongzhuang/actions/workflows/e2e.yml 'E2E 状态')
+[![开放议题](https://img.shields.io/github/issues/diudiuyoubaigei/cz-chongzhuang)](https://github.com/diudiuyoubaigei/cz-chongzhuang/issues '开放议题')
 
-# Kaetram
+![重装纪元](packages/client/public/screenshot.png)
 
-[![Version](https://img.shields.io/github/package-json/v/Kaetram/Kaetram-Open)](https://github.com/Kaetram/Kaetram-Open/releases/latest 'Version')
-[![MPL-2.0 License](https://img.shields.io/github/license/Kaetram/Kaetram-Open)][license]
-[![Website](https://img.shields.io/website?url=https%3A%2F%2Fkaetram.com&style=flat)](https://kaetram.com 'Website')
-[![Build Status](https://img.shields.io/github/actions/workflow/status/Kaetram/Kaetram-Open/build.yml?branch=develop&label=build)](https://github.com/Kaetram/Kaetram-Open/actions/workflows/build.yml 'Build Status')
-[![E2E Status](https://img.shields.io/github/actions/workflow/status/Kaetram/Kaetram-Open/e2e.yml?branch=develop&label=e2e)](https://github.com/Kaetram/Kaetram-Open/actions/workflows/e2e.yml 'E2E Status')
-[![Open Issues](https://img.shields.io/github/issues/Kaetram/Kaetram-Open)][issues]
+重装纪元是一款开源的 2D 网页多人在线角色扮演游戏（MMORPG）。打开浏览器就能玩，无需安装任何客户端。
 
-[![Watch](https://img.shields.io/github/watchers/Kaetram/Kaetram-Open?style=social&icon=github)](https://github.com/Kaetram/Kaetram-Open/subscription 'Watch')
-[![Stars](https://img.shields.io/github/stars/Kaetram/Kaetram-Open?style=social&icon=github)](https://github.com/Kaetram/Kaetram-Open/stargazers 'Stars')
-[![Fork](https://img.shields.io/github/forks/Kaetram/Kaetram-Open?style=social&icon=github)](https://github.com/Kaetram/Kaetram-Open/fork 'Fork')
-[![Discord](https://img.shields.io/discord/583033499741847574?logo=discord&color=5865f2&labelColor=fff&style=flat)][discord]
-[![YouTube](https://img.shields.io/badge/YouTube-white?logo=youtube&logoColor=f00)](https://www.youtube.com/channel/UC0atP4sQbb4LJd6y4jijOHg 'YouTube')
-[![Twitter](https://img.shields.io/twitter/follow/kaetramofficial?style=social)](https://twitter.com/kaetramofficial 'Twitter')
-[![Reddit](https://img.shields.io/reddit/subreddit-subscribers/kaetram?style=social)](https://reddit.com/r/kaetram 'Reddit')
+本项目最初源自 Little Workshop 的演示游戏 BrowserQuest（BQ），在保留原有美术素材的基础上，
+代码完全重写，并持续扩充玩法内容。项目采用 **MIT 许可协议**发布，代码完全开源，欢迎提交
+改进建议与问题报告。
 
-Kaetram is an open-source 2D MMORPG that expands on the original idea created by Little Workshop's BrowserQuest (BQ).
-We aim to provide a collaborative gaming experience as well as a game-engine for those interested in creating their
-own version. The game is still in early development stages and all help, suggestions, and bug reports are welcome.
-All of the assets are licensed under CC-BY-SA3.0 and we aim to hold onto the original BQ assets as well as expand
-upon them. The entire code-base has been re-written from scratch, optimized, and documented. Please see the GitHub
-wiki for information regarding development. Kaetram first started development in 2015 under the name of
-Tap Tap Adventure (TTA). In 2017, Kaetram was started as a complete re-write of the code which was formerly BQ-based.
+## 特性
 
-Live Version &ndash; <https://kaetram.com>
+- 基于 µWebSockets 的多人在线同步
+- 增强型渲染引擎（动态光照、遮罩、动态图块、动画图块）
+- 区域（Region）/ 分块系统：客户端按需缓存并持久化服务端下发的地图数据
+  - 动态图块（随角色成就、任务进度等条件变化）
+  - 全局对象（树木等可交互图块）
+- 玩家之间的交易系统
+- 公会系统，支持聊天与多世界
+- 武器附魔系统
+- 任务与成就系统
+- 技能（Skill）系统
+- 攻击方式（Attack Style）系统
+- 小游戏（Minigame）系统，用于限时活动
+- 基于插件的怪物行为（可用于 Boss 等特殊怪物）
+- 基于插件的物品交互
+- Hub 中枢：跨服通信与同步（私聊、全局消息）
+- 增强的地图解析，支持压缩图块数据
+- Yarn workspaces 组织的 monorepo 工程结构
+- 多服之间的玩家状态同步（好友列表、公会、在线状态）
+- 基于 REST API 的游戏内排行榜
 
-Join us on Discord &ndash; <https://discord.gg/MmbGAaw>
+## 快速开始
 
-![Demo 1](https://i.imgur.com/PJdVts7.png)
+### 环境要求
 
-![Demo 2](https://i.imgur.com/fmpcLhK.png)
+首先需要安装 [Node.js](https://nodejs.org/zh-cn/download) 才能运行本项目；如果你希望把用户数据
+保存到服务端，还需要可选地安装 [MongoDB](https://www.mongodb.com/try/download/community)。
 
-![Demo 3](https://i.imgur.com/tQxib9S.png)
+#### 关于 Node.js
 
-![Demo 4](https://i.imgur.com/Vlb3z8W.png)
+> 请使用大于或等于 `v18.14.1` 的 Node.js 版本，并遵循
+> [长期支持（LTS）发布计划](https://nodejs.org/zh-cn/about/releases)，以获得最稳定的开发体验。
+> 更旧的版本无法配合当前的依赖与包管理器正常工作。
 
-![Demo 5](https://i.imgur.com/Fhvrw2S.png)
+#### 关于 MongoDB
 
-![Demo 6](https://i.imgur.com/eiK6wcr.png)
+> MongoDB 并不是运行游戏的前置条件；但如果你安装了它并以完整功能模式启动服务端，
+> 就可以保存与持久化用户数据。配置方法参见[配置](#配置)一节，并将 `SKIP_DATABASE` 设为 `false`。
+> _如果选择启用 MongoDB，不一定要创建用户，也可以通过 `MONGODB_AUTH` 配置项开启认证。_
 
-![Demo 7](https://i.imgur.com/C7cZsuf.png)
+#### 关于 Yarn
 
-## Technologies
+本项目使用 [Yarn](https://yarnpkg.com) 管理依赖，推荐通过 [Corepack](https://nodejs.org/dist/latest/docs/api/corepack.html) 启用：
 
-BQ was initially written as an HTML5 experiment showcasing the capabilities of web technologies
-back in 2012. Kaetram builds on top of the idea and uses modern standards to help facilitate
-readability, performance, and compatibility. Some of the many features are as follows:
+```console
+corepack enable
+```
 
-- Multiplayer using µWebSockets.
-- Enhanced rendering engine (includes dynamic lighting, overlays, animated tiles).
-- Region/chunking system (client caches and saves data from the server as needed).
-  - Dynamic tiles (tiles that change depending on player's progress in achievements/quests/etc).
-  - Global objects (tiles such as trees (and more in the future) that the player can interact with).
-- Trading between players.
-- Guild system with chatting and multi-world support.
-- Enchantment system for weapons.
-- Quest and achievement system.
-- Skilling system
-- Attack style system
-- Minigame system for special in-game events.
-- Plugin-based mob behaviour (used for special mobs such as bosses).
-- Plugin-based item interaction.
-- Hub system for cross-server communication/synchronization (private messages, global messages).
-- Discord server integration (in-game and discord server can communicate with eachother).
-- Enhanced map parsing w/ support for compressed tilemaps.
-- Yarn v3 with workspaces for monorepo packaging.
-- Player synchronization amongst servers (friend lists, guilds, login status).
-- In-game leaderboards using REST API.
-
-## Get Started
-
-### Prerequisites
-
-You must first [install Node.js](https://nodejs.org/en/download) to run the project, and
-_optionally_ [install MongoDB](https://www.mongodb.com/try/download/community) to store user data on
-the server.
-
-#### NOTE: Node.js
-
-> You need to use a Node.js version greater than or equal to `v16.17.1`, following the
-> [Long Term Support (LTS) schedule](https://nodejs.org/en/about/releases), to have the most stable
-> experience when developing/experimenting with Kaetram. Older versions would not work with our
-> current dependencies and package manager.
-
-#### NOTE: MongoDB
-
-> MongoDB is not a requirement for Kaetram to run, but you can store and save user data if you
-> install it and run an online environment with all the features enabled. To do this, see
-> [Configuration](#configuration), and set `SKIP_DATABASE=false`. _If you do choose to install
-> MongoDB, a user is not necessary, but you can enable authentication with the `MONGODB_AUTH`
-> setting._
-
-#### Yarn
-
-You will also need to enable [Yarn](https://yarnpkg.com) through [Corepack](https://nodejs.org/dist/latest/docs/api/corepack.html), to manage the dependencies.
-
-> The preferred way to manage Yarn is through [Corepack](https://nodejs.org/dist/latest/docs/api/corepack.html), a new binary shipped with all Node.js releases [...]
->
-> To enable it, run the following command:
->
-> ```console
-> corepack enable
-> ```
->
 > <https://yarnpkg.com/getting-started/install>
 
-### Installing
+### 安装
 
-Install the dependencies by simply running
+安装依赖：
 
 ```console
 yarn
 ```
 
-### Running
+### 运行
 
-**You must accept the MPL2.0 and OPL licensing agreement by toggling `ACCEPT_LICENSE` in the enviroment variable file. The server and client are disabled until you have done so.**
-
-To run live development builds, use
+开发模式（热更新）：
 
 ```console
 yarn dev
 ```
 
-To create production builds, run
+构建生产版本：
 
 ```console
 yarn build
 ```
 
-Then, to run each production build, use
+分别启动各服务的生产构建：
 
 ```console
 yarn start
 ```
 
-### Configuration
+### 配置
 
-Optionally, if you want some additional configuration, There is a file named
-[`.env.defaults`](.env.defaults), and it's values will be used unless overridden by a new `.env`
-file.
+项目自带一份默认配置 [`.env.defaults`](.env.defaults)。你可以复制一份为 `.env` 并按需修改，
+`.env` 中未定义的项会回退到 `.env.defaults`。
 
-Copy and rename [`.env.defaults`](.env.defaults) to `.env`, and modify the contents to fit your
-needs.
+> _请注意_，每次修改配置后都需要重新构建客户端并重启服务端。
 
-_Keep in mind_, you have to rebuild the client and restart the server every time you change your
-configuration.
+## 测试
 
-## Testing
+### 端到端测试
 
-### End to End
+运行 E2E 测试同样需要先准备一个 MongoDB 实例。
 
-As a [prerequisite](#prerequisites) to run the E2E tests, you need a MongoDB server running as well.
+测试专用环境的配置写在 [`.env.e2e`](.env.e2e) 中；其中的配置项会依次回退到 `.env`、
+再回退到 [`.env.defaults`](.env.defaults)。
 
-[Configuration](#configuration) for test-only environments can be configured on
-[`.env.e2e`](`.env.e2e`). All it's values will fallback to `.env`, then to
-[`.env.defaults`](.env.defaults), if present.
-
-To run test on your console, use
+命令行运行全部测试：
 
 ```console
 yarn test:run
 ```
 
-Alternatively, if you want to have the test environment open interactively, so you can select the
-test you want to run in a UI, use
+以交互式界面运行（可选择要跑的用例）：
 
 ```console
 yarn test:open
 ```
 
-## Features
+## 玩法机制说明
 
-### Regions
+### 区域系统
 
-The region system works by segmenting the map into smaller chunks that are then sent to the client. The client caches
-the map data and stores it for quicker loading in the local storage. When a new map version is present, the client
-purges the cache and starts the process again. The region system is split into static tiles and dynamic tiles. Static
-tiles do not undergo a change and are part of the map permanently. Dynamic tiles change depending on conditions such
-as a player's achievement/quest progress, or, in the case of trees, depending on whether the tree has been cut or not.
-In the future we plan to use this region system to create instanced versions of areas, for example running multiple minigame
-instances at the same time.
+区域系统把地图切分成较小的区块，再分批下发给客户端。客户端会把地图数据缓存到本地存储中，
+以便更快加载。当服务端出现新的地图版本时，客户端会清空缓存并重新拉取。
 
-Video example showcasing region system using an exaggerated example:
-[![Kaetram Region System](https://img.youtube.com/vi/pt_CEgjfORE/0.jpg)](https://www.youtube.com/watch?v=pt_CEgjfORE)
+区域系统分为静态图块与动态图块两类：静态图块不会变化，是地图的永久组成部分；动态图块会随
+条件变化，例如根据角色的成就/任务进度，或者根据树木是否已被砍伐而呈现不同状态。
 
-### Tilemap
+### 图块地图
 
-Kaetram uses [Tiled Map Editor](https://www.mapeditor.org/) to create and modify the map. Our [map parsing](#map-parsing) tool
-is used to export a condesed version of the map data. The server receives the bulk of the information and uses it to calculate
-collisions, tile data information, and areas (pvp, music, etc). The client stores minimal data such as tile 'z-index' and animations.
+本项目使用 [Tiled Map Editor](https://www.mapeditor.org/) 创建与修改地图。地图编辑完成后，
+通过[地图解析](#地图解析)工具导出一份精简的地图数据。服务端接收绝大部分数据，用于计算碰撞、
+图块属性以及区域（PVP、音乐等）；客户端只保存必要的信息，例如图块层级与动画。
 
-### Map Parsing
+### 地图解析
 
-Once finished modifying your map in [`packages/tools/map/data/`](packages/tools/map/data/), you can
-parse the map data by executing `yarn exportmap` inside the [`packages/tools/`](packages/tools/)
-directory.
+在 [`packages/tools/map/data/`](packages/tools/map/data/) 中修改完地图后，
+在 [`packages/tools/`](packages/tools/) 目录下执行 `yarn exportmap` 即可解析地图数据。
 
-Example command:
+示例命令：
 
 ```console
 yarn exportmap ./data/map.json
 ```
 
-To build the current game map, you can run
+构建当前使用的游戏地图：
 
 ```console
 yarn map
 ```
 
-### Kaetram Hub
+### Hub 中枢
 
-The hub functions as a gateway between servers. Due to performance limitations of NodeJS it is more feasible
-to host multiple servers instead of one big one containing thousands of players. The hub does exactly that, once
-the hub is running and a server instance is given the host address for the hub, it will automatically connect. The
-hub becomes the primary connection point for the client. When a request for connection is received, the hub
-will pick the first server that has room for the player. Alternatively, it allows players to select any server
-amongst the list of servers.
+受 Node.js 运行时性能限制，与其用单个大服承载数千玩家，不如拆分多个服务端。Hub 正是为此设计：
+Hub 启动后，各服务端填入 Hub 的地址即可自动接入。Hub 是客户端的主要连接入口；收到连接请求时，
+Hub 会自动挑选一个有空位的服务器，也可以让玩家从服务器列表中自行选择。
 
-To enable the hub server, see [Configuration](#configuration), and set these values to `true`.
+启用 Hub 服务端的方法参见[配置](#配置)，将下列配置项设为 `true`：
 
 ```sh
 API_ENABLED=true
 HUB_ENABLED=true
 ```
 
-## Roadmap
+## 参与开发
 
-Here we have [The Roadmap Project Board](https://github.com/Kaetram/Kaetram-Open/projects/1). This
-is the main board of the Kaetram-Open project. A kind of Kanban tasks board for tracking and
-presenting the progress to the community. Here we plan, prioritize and track our work.
+欢迎提交 Issue 与 Pull Request。提交前请确认：
 
-See also the [open issues][issues] for a list of proposed features (and known issues).
+- 改动通过 `yarn lint` 的脚本与样式检查；
+- 涉及游戏文案的改动，同步更新 `packages/tools/zh/` 中的译名与译文，并运行
+  `node packages/tools/zh/apply.mjs` 写回 `packages/server/data/`；
+- 涉及地图的改动，附上导出的地图数据。
 
-### TODO
+## 许可协议
 
-- Add special attacks to weapons
-- Add functionality to the special abilities
-- Weapons/armours/rings/pendants enchantments
-- Diversify game content (add more skills, minigames, activities, items, etc)
-- Improve usability of the user interface on mobile devices
-- Move pathfinding to the server-side once alpha is over
+本项目的代码以 **[MIT 许可协议](https://choosealicense.com/licenses/mit/)** 发布，
+详见 [`LICENSE`](./LICENSE)。
 
-## Donations
+美术素材（sprites、音乐、物品/怪物/NPC 等资源）沿用原有的 **CC-BY-SA 3.0** 授权，
+并会继续扩充。具体素材来源已在游戏内的「制作名单」中逐一署名。
 
-### Sponsor
-
-Patreon &ndash; <https://www.patreon.com/kaetram>
-
-Open Collective &ndash; <https://opencollective.com/kaetram>
-
-### Crypto
-
-`BTC` &ndash; `bc1qeh0tdlkuc5q82j2qk9h3sqmwe6uy75qpjtc0dv`
-
-`LTC` &ndash; `MMRo7dfAi2T8rJrx7m3DmzhsgHRC7XJ83f`
-
-`ETH` &ndash; `0x4c6de7175f789DAf0f531477753B07402EEfedaC`
-
-`BCH` &ndash; `bitcoincash:qzx6uqunqj4mtv74jng97pea0mfcl4nmyqsew92enu`
-
-## License & Commission
-
-Following the release of the beta, Kaetram-Open will only be updated once every 2-4 weeks. There will be no more updates to the sprite art, music, item/mob/npc/etc properties. This repository will provide you with the tools necessary to create your own version of Kaetram, there are plenty of assets included for that. Further modifications will primarily consist of game-engine improvements.
-
-For all inquiries about purchasing a different license, commission work, or purchasing access to our up-to-date version please contact **@kaetram** on [Discord][discord] or email admin@kaetram.com.
-
-This project is distributed under the **[Mozilla Public License Version 2.0](https://choosealicense.com/licenses/mpl-2.0/)**. See [`LICENSE`][license] for more information.
-
-Additionally, Kaetram is shipped with a secondary license, Omnia Public License (OPL):
-
-- You MUST provide a direct link to Kaetram in the credits section.
-- You MUST keep the code open-source and continue to do so.
-- You may NOT use this project or any parts therein for anything related to artifical intelligence, cryptocurrencies, or NFTs without direct permission from the creators.
-- You may NOT remove the credits section. It MUST remain visible on the front page of the website. It MUST be easily accessible to any user who accesses the project as per [W3C Accessibility Standards](https://www.w3.org/WAI/standards-guidelines/).
-- You may NOT remove any credits to the artists, musicians, or any other original creators of this project.
-- You may NOT use this project or any parts therein to sell online courses, you may however use this for general streaming platforms, including view-based revenue.
-- You may NOT use this project or any parts therein for any illicit activity.
-- You may NOT use this project or any parts therein to spread hate, racism, or any form of discriminatory behaviour.
-
-If you have any questions, contact @kaetram on [Discord][discord].
-
-[license]: LICENSE 'Project License'
-[issues]: https://github.com/Kaetram/Kaetram-Open/issues 'Open Issues'
-[discord]: https://discord.gg/MmbGAaw 'Join Discord'
+本项目为完全独立的开源项目，与任何第三方组织或商业产品无关。

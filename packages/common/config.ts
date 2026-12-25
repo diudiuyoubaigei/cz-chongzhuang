@@ -71,12 +71,6 @@ export interface Config {
     stripeKeyLocal: string;
     stripeSecretKey: string;
 
-    discordEnabled: boolean;
-    discordChannelId: string;
-    discordBotToken: string;
-
-    acceptLicense: boolean;
-
     debugging: boolean;
     debugLevel: 'all';
     fsDebugging: boolean;

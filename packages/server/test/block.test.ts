@@ -8,11 +8,11 @@ import Trade from '../src/game/entity/character/player/trade';
 import Parties from '../src/controllers/parties';
 import Guilds from '../src/controllers/guilds';
 
-import { Modules, Opcodes } from '@kaetram/common/network';
+import { Modules, Opcodes } from '@cz/common/network';
 
-import type { Packets } from '@kaetram/common/network';
+import type { Packets } from '@cz/common/network';
 import type Player from '../src/game/entity/character/player/player';
-import type { FriendsPacketData } from '@kaetram/common/network/impl/friends';
+import type { FriendsPacketData } from '@cz/common/network/impl/friends';
 
 interface Sent {
     id: Packets;

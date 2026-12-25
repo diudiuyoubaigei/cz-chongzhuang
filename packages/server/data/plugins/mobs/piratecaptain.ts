@@ -1,9 +1,9 @@
 import Default from './default';
 
-import Utils from '@kaetram/common/util/utils';
+import Utils from '@cz/common/util/utils';
 
-import type Mob from '@kaetram/server/src/game/entity/character/mob/mob';
-import type Character from '@kaetram/server/src/game/entity/character/character';
+import type Mob from '@cz/server/src/game/entity/character/mob/mob';
+import type Character from '@cz/server/src/game/entity/character/character';
 
 const MAX_MINIONS = 8,
     TELEPORT_CHANCE = 12,

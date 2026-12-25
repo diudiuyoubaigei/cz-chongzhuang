@@ -2,17 +2,17 @@ import Menu from './menu';
 
 import Util from '../utils/util';
 
-import { BestiaryStage } from '@kaetram/common/util/bestiary';
-import { Modules, Opcodes, Packets } from '@kaetram/common/network';
+import { BestiaryStage } from '@cz/common/util/bestiary';
+import { Modules, Opcodes, Packets } from '@cz/common/network';
 
 import type Game from '../game';
-import type { ResearchTask } from '@kaetram/common/util/bestiary';
+import type { ResearchTask } from '@cz/common/util/bestiary';
 import type {
     CollectionDrop,
     CollectionEntry,
     CollectionMonster,
     CollectionPacketData
-} from '@kaetram/common/network/impl/collection';
+} from '@cz/common/network/impl/collection';
 
 type Tab = 'monsters' | 'items' | 'statistics';
 

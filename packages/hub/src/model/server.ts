@@ -1,17 +1,17 @@
 import Model from '.';
 
-import Packet from '@kaetram/common/network/packet';
-import { Opcodes, Packets } from '@kaetram/common/network';
-import log from '@kaetram/common/util/log';
-import { GuildPacket, FriendsPacket, ChatPacket } from '@kaetram/common/network/impl';
+import Packet from '@cz/common/network/packet';
+import { Opcodes, Packets } from '@cz/common/network';
+import log from '@cz/common/util/log';
+import { GuildPacket, FriendsPacket, ChatPacket } from '@cz/common/network/impl';
 
-import type { PlayerPacketData } from '@kaetram/common/network/impl/player';
-import type { HandshakePacketData } from '@kaetram/common/network/impl/handshake';
-import type { Member } from '@kaetram/common/network/impl/guild';
-import type { Friend } from '@kaetram/common/network/impl/friends';
-import type { ChatPacketData, FriendsPacketData } from '@kaetram/common/types/messages/hub';
-import type { SerializedServer } from '@kaetram/common/types/network';
-import type { GuildPacketData } from '@kaetram/common/types/messages/outgoing';
+import type { PlayerPacketData } from '@cz/common/network/impl/player';
+import type { HandshakePacketData } from '@cz/common/network/impl/handshake';
+import type { Member } from '@cz/common/network/impl/guild';
+import type { Friend } from '@cz/common/network/impl/friends';
+import type { ChatPacketData, FriendsPacketData } from '@cz/common/types/messages/hub';
+import type { SerializedServer } from '@cz/common/types/network';
+import type { GuildPacketData } from '@cz/common/types/messages/outgoing';
 
 export default class Server extends Model {
     public id = -1;

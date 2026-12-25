@@ -1,19 +1,19 @@
-### Motivation
+### 动机
 
-Provide issue number which is resolved by the PR or describe what your changes provide
+说明本 PR 解决了哪个 Issue（填写编号），或描述你的改动带来了什么。
 
-**How to test (feature)**
+**如何测试（新功能）**
 
-- Step 1
-- Step 2
-- ...
+- 步骤 1
+- 步骤 2
+- …
 
-**How to test (potential regressions)**
+**如何测试（可能引入的回归）**
 
-- Step 1
-- Step 2
-- ...
+- 步骤 1
+- 步骤 2
+- …
 
-### Changes
+### 改动说明
 
-Please describe any changes to the code you have made.
+请描述你对代码所做的改动。

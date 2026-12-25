@@ -1,6 +1,6 @@
 import Packet from '../packet';
 
-import { Packets } from '@kaetram/common/network';
+import { Packets } from '@cz/common/network';
 
 export interface SpellPacketData {
     key: string; // The spell that the player's attacks use, empty if there is none.

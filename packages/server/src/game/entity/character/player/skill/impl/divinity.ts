@@ -1,6 +1,6 @@
 import Skill from '../skill';
 
-import { Modules } from '@kaetram/common/network';
+import { Modules } from '@cz/common/network';
 
 /**
  * Divinity is trained by offering souls at an altar. It determines how many points

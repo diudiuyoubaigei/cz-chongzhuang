@@ -1,4 +1,4 @@
-import { Modules } from '@kaetram/common/network';
+import { Modules } from '@cz/common/network';
 
 export default {
     INVALID_WEAPON(type: Modules.Skills) {

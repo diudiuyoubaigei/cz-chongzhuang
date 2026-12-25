@@ -1,8 +1,8 @@
 import Packet from '../packet';
 
-import { Packets } from '@kaetram/common/network';
+import { Packets } from '@cz/common/network';
 
-import type { Opcodes } from '@kaetram/common/network';
+import type { Opcodes } from '@cz/common/network';
 
 /**
  * An item in the inventory that can be offered at an altar.

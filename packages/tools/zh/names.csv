@@ -5,13 +5,13 @@
 地名,Crullfeld,克鲁菲尔德
 地名,Lakesworld,湖境
 地名,Yontil Pass,永蒂尔山口
-地名,Kingdom of Kaetram,凯特拉姆王国
+地名,Kingdom of Chongzhuang,重装纪元王国
 地名,Chymos,凯莫斯
 地名,Hellgate Marsh,地狱门沼泽
 地名,Zanrik Plains,赞里克平原
 地名,Valus Temples,瓦鲁斯神庙
 地名,Mystic Woods,秘林
-地名,Kaetram,凯特拉姆
+地名,Chongzhuang,重装纪元
 怪物,Rat,老鼠
 怪物,Batterfly,蝙蝶
 怪物,Crab,螃蟹
@@ -228,7 +228,7 @@ NPC,Lena,莉娜
 任务,Scientist's Potion,科学家的药水
 任务,Sea Activities,海底活动
 任务,Sorcery and Stuff,魔法那些事
-任务,Welcome to Kaetram,欢迎来到凯特拉姆
+任务,Welcome to Chongzhuang,欢迎来到重装纪元
 成就,First Rock,第一块矿
 成就,First Fish,第一条鱼
 成就,Generic Task 1,普通任务 1
@@ -263,7 +263,7 @@ NPC,Lena,莉娜
 成就,Get Max Level!,直接满级！
 成就,Road to Hell,地狱之路
 成就,Grave Mystery,墓碑之谜
-成就,Kaetram's Dungeon,凯特拉姆地牢
+成就,Chongzhuang's Dungeon,重装纪元地牢
 成就,Master of Crafts,制作大师
 成就,Gilded Hands,点金之手
 成就,Globe Trotter,环游四方
@@ -546,6 +546,7 @@ NPC,Lena,莉娜
 物品,Bronze Ring,青铜戒指
 物品,Iron Ring,铁戒指
 物品,Beryl Gold Ring,绿柱石黄金戒指
+物品,Beryl Bronze Ring,绿柱石青铜戒指
 物品,Emerald Bronze Ring,祖母绿青铜戒指
 物品,Pythar Bronze Ring,派萨青铜戒指
 物品,Ruby Bronze Ring,红宝石青铜戒指
@@ -560,6 +561,7 @@ NPC,Lena,莉娜
 物品,Ruby Gold Ring,红宝石黄金戒指
 物品,Sapphire Gold Ring,蓝宝石黄金戒指
 物品,Beryl Gold Pendant,绿柱石黄金项链
+物品,Beryl Bronze Pendant,绿柱石青铜项链
 物品,Emerald Bronze Pendant,祖母绿青铜项链
 物品,Pythar Bronze Pendant,派萨青铜项链
 物品,Ruby Bronze Pendant,红宝石青铜项链

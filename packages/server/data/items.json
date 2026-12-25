@@ -8544,31 +8544,31 @@
         "type": "object",
         "name": "水灵木原木",
         "price": 350,
-        "description": "凯特拉姆森林里的神秘原木，能做出强力的弓，前提是你得够格。"
+        "description": "重装纪元森林里的神秘原木，能做出强力的弓，前提是你得够格。"
     },
     "alkythnlogs": {
         "type": "object",
         "name": "阿尔基辛原木",
         "price": 350,
-        "description": "凯特拉姆森林里的神秘原木，能做出强力的弓，前提是你得够格。"
+        "description": "重装纪元森林里的神秘原木，能做出强力的弓，前提是你得够格。"
     },
     "heliphatitlogs": {
         "type": "object",
         "name": "赫利法提原木",
         "price": 350,
-        "description": "凯特拉姆森林里的神秘原木，能做出强力的弓，前提是你得够格。"
+        "description": "重装纪元森林里的神秘原木，能做出强力的弓，前提是你得够格。"
     },
     "zoncillogs": {
         "type": "object",
         "name": "宗西尔原木",
         "price": 350,
-        "description": "凯特拉姆森林里的神秘原木，能做出强力的弓，前提是你得够格。"
+        "description": "重装纪元森林里的神秘原木，能做出强力的弓，前提是你得够格。"
     },
     "zondullogs": {
         "type": "object",
         "name": "宗杜尔原木",
         "price": 350,
-        "description": "凯特拉姆森林里的神秘原木，能做出强力的弓，前提是你得够格。"
+        "description": "重装纪元森林里的神秘原木，能做出强力的弓，前提是你得够格。"
     },
     "bloodwoodlogs": {
         "type": "object",
@@ -9035,7 +9035,7 @@
     "mustardplant": {
         "type": "object",
         "name": "芥菜",
-        "description": "凯特拉姆各地都能见到的植物，也许是不错的配料。",
+        "description": "重装纪元各地都能见到的植物，也许是不错的配料。",
         "price": 50
     },
     "cuminplant": {

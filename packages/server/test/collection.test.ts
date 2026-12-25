@@ -6,14 +6,14 @@ import { describe, it, mock } from 'node:test';
 import Collection from '../src/game/entity/character/player/collection';
 import Statistics from '../src/game/entity/character/player/statistics';
 
-import Bestiary, { BestiaryStage } from '@kaetram/common/util/bestiary';
-import { Opcodes } from '@kaetram/common/network';
+import Bestiary, { BestiaryStage } from '@cz/common/util/bestiary';
+import { Opcodes } from '@cz/common/network';
 
 import type Mob from '../src/game/entity/character/mob/mob';
 import type Player from '../src/game/entity/character/player/player';
-import type { CollectionPacket } from '@kaetram/common/network/impl';
-import type { CollectionPacketData } from '@kaetram/common/network/impl/collection';
-import type { StatisticsData } from '@kaetram/common/types/statistics';
+import type { CollectionPacket } from '@cz/common/network/impl';
+import type { CollectionPacketData } from '@cz/common/network/impl/collection';
+import type { StatisticsData } from '@cz/common/types/statistics';
 
 const DAY = 24 * 60 * 60 * 1000;
 

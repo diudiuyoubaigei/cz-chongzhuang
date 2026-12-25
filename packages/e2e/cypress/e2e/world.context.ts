@@ -1,5 +1,5 @@
-import { Constants } from '@kaetram/common/network/modules';
-import { buildPlayerInfo } from '@kaetram/e2e/cypress/fixtures/builders/playerinfo.builder';
+import { Constants } from '@cz/common/network/modules';
+import { buildPlayerInfo } from '@cz/e2e/cypress/fixtures/builders/playerinfo.builder';
 
 export default abstract class WorldContext {
     public USERNAME = `fvantom_${Math.floor(Math.random() * 10_000_000) + 1}`;

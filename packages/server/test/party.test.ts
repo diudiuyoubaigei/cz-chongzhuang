@@ -7,10 +7,10 @@ import Parties from '../src/controllers/parties';
 import Mob from '../src/game/entity/character/mob/mob';
 import PlayerClass from '../src/game/entity/character/player/player';
 
-import { Modules, Opcodes } from '@kaetram/common/network';
+import { Modules, Opcodes } from '@cz/common/network';
 
 import type Player from '../src/game/entity/character/player/player';
-import type { PartyPacketData } from '@kaetram/common/network/impl/party';
+import type { PartyPacketData } from '@cz/common/network/impl/party';
 
 const { Personal, FreeForAll, RoundRobin, Random } = Modules.LootMode;
 

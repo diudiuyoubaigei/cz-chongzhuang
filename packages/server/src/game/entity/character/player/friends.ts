@@ -1,10 +1,10 @@
-import config from '@kaetram/common/config';
-import Utils from '@kaetram/common/util/utils';
-import { Modules, Opcodes } from '@kaetram/common/network';
-import { FriendsPacket } from '@kaetram/common/network/impl';
+import config from '@cz/common/config';
+import Utils from '@cz/common/util/utils';
+import { Modules, Opcodes } from '@cz/common/network';
+import { FriendsPacket } from '@cz/common/network/impl';
 
 import type Player from './player';
-import type { Friend } from '@kaetram/common/network/impl/friends';
+import type { Friend } from '@cz/common/network/impl/friends';
 
 type SyncCallback = (username: string, status: boolean, serverId: number) => void;
 

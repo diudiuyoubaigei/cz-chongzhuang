@@ -55,7 +55,7 @@ export const bosses = [
 ];
 
 /**
- * The targets are those of wiki.kaetram.com/mechanics/collection-log. The monsters of the open
+ * The targets are those of the project wiki/mechanics/collection-log. The monsters of the open
  * source version don't have a difficulty, which is why it depends on their level.
  */
 

@@ -1,5 +1,9 @@
 import '../src/game/world';
 
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import { describe, it, mock } from 'node:test';
+
 import Player from '../src/game/entity/character/player/player';
 import Divinity from '../src/game/entity/character/player/divinity';
 import Item from '../src/game/entity/objects/item';
@@ -12,16 +16,12 @@ import mobs from '../data/mobs.json';
 import stores from '../data/stores.json';
 import tables from '../data/tables.json';
 
-import fs from 'node:fs';
-import assert from 'node:assert/strict';
-import { describe, it, mock } from 'node:test';
-
-import { Divinities } from '@kaetram/common/util/divinities';
-import { Modules, Opcodes } from '@kaetram/common/network';
+import { Divinities } from '@cz/common/util/divinities';
+import { Modules, Opcodes } from '@cz/common/network';
 
 import type map from '../data/map/world.json';
 import type Character from '../src/game/entity/character/character';
-import type { DivinityPacketData } from '@kaetram/common/network/impl/divinity';
+import type { DivinityPacketData } from '@cz/common/network/impl/divinity';
 
 interface Slot {
     index: number;

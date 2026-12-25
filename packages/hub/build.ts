@@ -8,7 +8,7 @@ await esbuild.build({
     sourcemap: true,
     format: 'esm',
     platform: 'node',
-    external: ['uws', 'discord.js'],
+    external: ['uws'],
     banner: {
         js: `
             import { createRequire as topLevelCreateRequire } from 'module';

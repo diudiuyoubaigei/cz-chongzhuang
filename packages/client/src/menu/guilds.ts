@@ -2,12 +2,12 @@ import Menu from './menu';
 
 import Util from '../utils/util';
 
-import GuildUtil from '@kaetram/common/util/guild';
-import { Modules, Packets, Opcodes } from '@kaetram/common/network';
+import GuildUtil from '@cz/common/util/guild';
+import { Modules, Packets, Opcodes } from '@cz/common/network';
 
 import type Game from '../game';
-import type { ListInfo, Member } from '@kaetram/common/network/impl/guild';
-import type { GuildPacketData } from '@kaetram/common/types/messages/outgoing';
+import type { ListInfo, Member } from '@cz/common/network/impl/guild';
+import type { GuildPacketData } from '@cz/common/types/messages/outgoing';
 
 const contributions = {
     achievement: '完成了一项成就',
@@ -887,7 +887,7 @@ export default class Guilds extends Menu {
 
             serverElement.className = `server ${isPlayer ? 'text-green' : 'text-red'}`;
 
-            serverElement.innerHTML = isPlayer ? `Kaetram ${this.game.player.serverId}` : '离线';
+            serverElement.innerHTML = isPlayer ? `重装纪元 ${this.game.player.serverId}` : '离线';
 
             element.append(serverElement);
 

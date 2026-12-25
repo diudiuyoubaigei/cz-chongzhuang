@@ -1,4 +1,4 @@
-import type { Modules } from '@kaetram/common/network';
+import type { Modules } from '@cz/common/network';
 
 export default class Ability {
     public active = false;

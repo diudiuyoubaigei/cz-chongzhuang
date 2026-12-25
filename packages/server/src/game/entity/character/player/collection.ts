@@ -1,27 +1,27 @@
 import rawMobs from '../../../../../data/mobs.json';
 import rawItems from '../../../../../data/items.json';
 
-import Bestiary, { BestiaryStage, bosses } from '@kaetram/common/util/bestiary';
-import { Opcodes } from '@kaetram/common/network';
-import { CollectionPacket } from '@kaetram/common/network/impl';
+import Bestiary, { BestiaryStage, bosses } from '@cz/common/util/bestiary';
+import { Opcodes } from '@cz/common/network';
+import { CollectionPacket } from '@cz/common/network/impl';
 
 import type Player from './player';
 import type Mob from '../mob/mob';
-import type { Stats } from '@kaetram/common/types/item';
-import type { MobData, MobDrop, RawMobData } from '@kaetram/common/types/mob';
-import type { CollectionData } from '@kaetram/common/types/statistics';
+import type { Stats } from '@cz/common/types/item';
+import type { MobData, MobDrop, RawMobData } from '@cz/common/types/mob';
+import type { CollectionData } from '@cz/common/types/statistics';
 import type {
     BestiaryRecord,
     CombatStyle,
     Difficulty,
     ResearchTask
-} from '@kaetram/common/util/bestiary';
+} from '@cz/common/util/bestiary';
 import type {
     CollectionDrop,
     CollectionEntry,
     CollectionItem,
     CollectionMonster
-} from '@kaetram/common/network/impl/collection';
+} from '@cz/common/network/impl/collection';
 
 interface Fight {
     start: number; // Time of the first hit.

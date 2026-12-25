@@ -1,9 +1,9 @@
 import zlib from 'node:zlib';
 
-import { Modules } from '@kaetram/common/network';
-import log from '@kaetram/common/util/log';
+import { Modules } from '@cz/common/network';
+import log from '@cz/common/util/log';
 
-import type { ProcessedAnimation, ProcessedMap, ProcessedTileset } from '@kaetram/common/types/map';
+import type { ProcessedAnimation, ProcessedMap, ProcessedTileset } from '@cz/common/types/map';
 import type { Animation, Layer, LayerObject, MapData, Property, Tileset } from './mapdata';
 
 export default class ProcessMap {

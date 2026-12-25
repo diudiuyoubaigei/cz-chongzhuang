@@ -1,19 +1,19 @@
 import { exit } from 'node:process';
 
-import log from '@kaetram/common/util/log';
-import config from '@kaetram/common/config';
-import mobs from '@kaetram/server/data/mobs.json';
-import Database from '@kaetram/common/database/database';
+import log from '@cz/common/util/log';
+import config from '@cz/common/config';
+import mobs from '@cz/server/data/mobs.json';
+import Database from '@cz/common/database/database';
 
-import type MongoDB from '@kaetram/common/database/mongodb/mongodb';
-import type { RawMobData } from '@kaetram/common/types/mob';
-import type { Modules } from '@kaetram/common/network';
+import type MongoDB from '@cz/common/database/mongodb/mongodb';
+import type { RawMobData } from '@cz/common/types/mob';
+import type { Modules } from '@cz/common/network';
 import type {
     MobAggregate,
     PvpAggregate,
     SkillExperience,
     TotalExperience
-} from '@kaetram/common/types/leaderboards';
+} from '@cz/common/types/leaderboards';
 
 export default class Cache {
     /**

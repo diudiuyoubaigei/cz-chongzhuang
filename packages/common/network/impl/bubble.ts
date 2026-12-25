@@ -1,6 +1,6 @@
 import Packet from '../packet';
 
-import { Opcodes, Packets } from '@kaetram/common/network';
+import { Opcodes, Packets } from '@cz/common/network';
 
 export interface BubblePacketData {
     instance: string;

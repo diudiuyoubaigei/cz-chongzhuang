@@ -1,7 +1,7 @@
 import Util from '../utils/util';
 
 import { inflate } from 'pako';
-import { Packets, Opcodes, Modules } from '@kaetram/common/network';
+import { Packets, Opcodes, Modules } from '@cz/common/network';
 
 import type App from '../app';
 import type Game from '../game';
@@ -23,10 +23,10 @@ import type SpritesController from '../controllers/sprites';
 import type Player from '../entity/character/player/player';
 import type PointerController from '../controllers/pointer';
 import type EntitiesController from '../controllers/entities';
-import type { PlayerData } from '@kaetram/common/network/impl/player';
-import type { EntityDisplayInfo } from '@kaetram/common/types/entity';
-import type { SerializedSkills, SkillData } from '@kaetram/common/network/impl/skill';
-import type { SerializedAbility, AbilityData } from '@kaetram/common/network/impl/ability';
+import type { PlayerData } from '@cz/common/network/impl/player';
+import type { EntityDisplayInfo } from '@cz/common/types/entity';
+import type { SerializedSkills, SkillData } from '@cz/common/network/impl/skill';
+import type { SerializedAbility, AbilityData } from '@cz/common/network/impl/ability';
 import type {
     AbilityPacketData,
     AchievementPacketData,
@@ -67,12 +67,12 @@ import type {
     LootBagPacketData,
     CountdownPacketData,
     InterfacePacketData
-} from '@kaetram/common/types/messages/outgoing';
-import type { TradePacketValues } from '@kaetram/common/network/impl/trade';
-import type { EquipmentPacketValues } from '@kaetram/common/network/impl/equipment';
+} from '@cz/common/types/messages/outgoing';
+import type { TradePacketValues } from '@cz/common/network/impl/trade';
+import type { EquipmentPacketValues } from '@cz/common/network/impl/equipment';
 import type Resource from '../entity/objects/resource/resource';
-import type { ResourcePacketData } from '@kaetram/common/network/impl/resource';
-import type { NetworkPacketData } from '@kaetram/common/network/impl/network';
+import type { ResourcePacketData } from '@cz/common/network/impl/resource';
+import type { NetworkPacketData } from '@cz/common/network/impl/network';
 
 export default class Connection {
     /**

@@ -1,7 +1,7 @@
-import Handshake from '@kaetram/common/network/impl/handshake';
+import Handshake from '@cz/common/network/impl/handshake';
 
-import type { Packets } from '@kaetram/common/network';
-import type { SerializedServer } from '@kaetram/common/types/network';
+import type { Packets } from '@cz/common/network';
+import type { SerializedServer } from '@cz/common/types/network';
 
 class Main {
     private ws = new WebSocket(`ws://${globalConfig.hubWsHost}:${globalConfig.hubWsPort}`);

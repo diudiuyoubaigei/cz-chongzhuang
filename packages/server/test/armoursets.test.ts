@@ -10,8 +10,8 @@ import Inventory from '../src/game/entity/character/player/containers/impl/inven
 import Status from '../src/game/entity/character/effect/status';
 import items from '../data/items.json';
 
-import ArmourSets from '@kaetram/common/util/armoursets';
-import { Modules } from '@kaetram/common/network';
+import ArmourSets from '@cz/common/util/armoursets';
+import { Modules } from '@cz/common/network';
 
 import type Character from '../src/game/entity/character/character';
 import type Player from '../src/game/entity/character/player/player';

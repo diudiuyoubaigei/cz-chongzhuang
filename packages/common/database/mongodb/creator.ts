@@ -1,15 +1,15 @@
-import log from '@kaetram/common/util/log';
-import Utils from '@kaetram/common/util/utils';
-import config from '@kaetram/common/config';
+import log from '@cz/common/util/log';
+import Utils from '@cz/common/util/utils';
+import config from '@cz/common/config';
 
-import type Player from '@kaetram/server/src/game/entity/character/player/player';
-import type { SerializedDaily } from '@kaetram/server/src/game/entity/character/player/daily';
+import type Player from '@cz/server/src/game/entity/character/player/player';
+import type { SerializedDaily } from '@cz/server/src/game/entity/character/player/daily';
 import type { Collection, Db } from 'mongodb';
-import type { Modules } from '@kaetram/common/network';
-import type { GuildData } from '@kaetram/common/network/impl/guild';
-import type { GuildProgress } from '@kaetram/common/util/guild';
-import type { AutoLootSettings } from '@kaetram/common/util/autoloot';
-import type { SerializedEffects } from '@kaetram/common/types/status';
+import type { Modules } from '@cz/common/network';
+import type { GuildData } from '@cz/common/network/impl/guild';
+import type { GuildProgress } from '@cz/common/util/guild';
+import type { AutoLootSettings } from '@cz/common/util/autoloot';
+import type { SerializedEffects } from '@cz/common/types/status';
 
 // Used for password reset
 export interface ResetToken {

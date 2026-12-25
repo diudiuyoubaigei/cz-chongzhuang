@@ -1,10 +1,10 @@
 import Container from '../container';
 
-import InventoryEn from '@kaetram/common/text/en/inventory';
-import { Modules } from '@kaetram/common/network';
+import InventoryEn from '@cz/common/text/en/inventory';
+import { Modules } from '@cz/common/network';
 
 import type Item from '../../../../objects/item';
-import type { SlotData } from '@kaetram/common/types/slot';
+import type { SlotData } from '@cz/common/types/slot';
 
 export default class Inventory extends Container {
     public constructor(size: number) {

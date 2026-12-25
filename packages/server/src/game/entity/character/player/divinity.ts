@@ -1,12 +1,12 @@
-import { Divinities } from '@kaetram/common/util/divinities';
-import { Modules, Opcodes } from '@kaetram/common/network';
-import { DivinityPacket } from '@kaetram/common/network/impl';
+import { Divinities } from '@cz/common/util/divinities';
+import { Modules, Opcodes } from '@cz/common/network';
+import { DivinityPacket } from '@cz/common/network/impl';
 
 import type Player from './player';
 import type Slot from './containers/slot';
 import type Character from '../character';
-import type { DivinityOffering } from '@kaetram/common/network/impl/divinity';
-import type { DivinityInfo, DivinityStat } from '@kaetram/common/util/divinities';
+import type { DivinityOffering } from '@cz/common/network/impl/divinity';
+import type { DivinityInfo, DivinityStat } from '@cz/common/util/divinities';
 
 /**
  * The divinity points of a player and the ability that they're being spent on. Points

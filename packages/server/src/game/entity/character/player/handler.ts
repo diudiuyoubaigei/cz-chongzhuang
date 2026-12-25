@@ -1,10 +1,10 @@
 import Item from '../../objects/item';
 
-import log from '@kaetram/common/util/log';
-import Utils from '@kaetram/common/util/utils';
-import { bosses } from '@kaetram/common/util/bestiary';
-import { Spells } from '@kaetram/common/util/spells';
-import { Modules, Opcodes } from '@kaetram/common/network';
+import log from '@cz/common/util/log';
+import Utils from '@cz/common/util/utils';
+import { bosses } from '@cz/common/util/bestiary';
+import { Spells } from '@cz/common/util/spells';
+import { Modules, Opcodes } from '@cz/common/network';
 import {
     AbilityPacket,
     AchievementPacket,
@@ -20,7 +20,7 @@ import {
     QuestPacket,
     SkillPacket,
     TradePacketPacket
-} from '@kaetram/common/network/impl';
+} from '@cz/common/network/impl';
 
 import type Player from './player';
 import type NPC from '../../npc/npc';
@@ -33,8 +33,8 @@ import type Ability from './ability/ability';
 import type Equipment from './equipment/equipment';
 import type Areas from '../../../map/areas/areas';
 import type Light from '../../../globals/impl/light';
-import type { Enchantments } from '@kaetram/common/types/item';
-import type { ProcessedDoor } from '@kaetram/common/types/map';
+import type { Enchantments } from '@cz/common/types/item';
+import type { ProcessedDoor } from '@cz/common/types/map';
 
 export default class Handler {
     private world: World;

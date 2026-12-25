@@ -1,5 +1,8 @@
 import '../src/game/world';
 
+import assert from 'node:assert/strict';
+import { describe, it } from 'node:test';
+
 import Player from '../src/game/entity/character/player/player';
 import Mob from '../src/game/entity/character/mob/mob';
 import Quests from '../src/game/entity/character/player/quests';
@@ -7,10 +10,7 @@ import Trade from '../src/game/entity/character/player/trade';
 import Parties from '../src/controllers/parties';
 import Item from '../src/game/entity/objects/item';
 
-import assert from 'node:assert/strict';
-import { describe, it } from 'node:test';
-
-import { Modules, Packets } from '@kaetram/common/network';
+import { Modules, Packets } from '@cz/common/network';
 
 let { None, Ironman, Ultimate, Pacifist, Hardcore } = Modules.GameModes,
     undecided = Modules.Constants.MODE_UNDECIDED;

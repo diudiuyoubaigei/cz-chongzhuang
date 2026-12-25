@@ -1,19 +1,19 @@
 import '../src/game/world';
 
-import Player from '../src/game/entity/character/player/player';
-import Handler from '../src/game/entity/character/player/handler';
-import Formulas from '../src/info/formulas';
-import sprites from '../../client/data/sprites.json';
-
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { describe, it } from 'node:test';
 
-import { Spells } from '@kaetram/common/util/spells';
-import { Modules } from '@kaetram/common/network';
+import Player from '../src/game/entity/character/player/player';
+import Handler from '../src/game/entity/character/player/handler';
+import Formulas from '../src/info/formulas';
+import sprites from '../../client/data/sprites.json';
 
-import type { SpellPacketData } from '@kaetram/common/network/impl/spell';
+import { Spells } from '@cz/common/util/spells';
+import { Modules } from '@cz/common/network';
+
+import type { SpellPacketData } from '@cz/common/network/impl/spell';
 
 /**
  * Creates a player that only exists as much as spells require them to.

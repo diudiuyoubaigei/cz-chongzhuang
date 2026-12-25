@@ -2,12 +2,12 @@ import Menu from './menu';
 
 import Util from '../utils/util';
 
-import AutoLootRules, { MAX_RULES } from '@kaetram/common/util/autoloot';
-import { Modules, Opcodes, Packets } from '@kaetram/common/network';
+import AutoLootRules, { MAX_RULES } from '@cz/common/util/autoloot';
+import { Modules, Opcodes, Packets } from '@cz/common/network';
 
 import type Game from '../game';
-import type { LootRule } from '@kaetram/common/util/autoloot';
-import type { AutoLootPacketData, LootRecord } from '@kaetram/common/network/impl/autoloot';
+import type { LootRule } from '@cz/common/util/autoloot';
+import type { AutoLootPacketData, LootRecord } from '@cz/common/network/impl/autoloot';
 
 type Field = HTMLInputElement | HTMLSelectElement;
 

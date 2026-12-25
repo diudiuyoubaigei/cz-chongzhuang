@@ -2,12 +2,12 @@ import Default from './default';
 
 import Mobs from '../../mobs.json';
 
-import Utils from '@kaetram/common/util/utils';
-import { Modules } from '@kaetram/common/network';
+import Utils from '@cz/common/util/utils';
+import { Modules } from '@cz/common/network';
 
-import type Character from '@kaetram/server/src/game/entity/character/character';
-import type Mob from '@kaetram/server/src/game/entity/character/mob/mob';
-import type { RawMobData } from '@kaetram/common/types/mob';
+import type Character from '@cz/server/src/game/entity/character/character';
+import type Mob from '@cz/server/src/game/entity/character/mob/mob';
+import type { RawMobData } from '@cz/common/types/mob';
 
 export default class QueenAnt extends Default {
     private positions: Position[];

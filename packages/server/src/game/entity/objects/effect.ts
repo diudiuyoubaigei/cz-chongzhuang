@@ -1,9 +1,9 @@
 import Entity from '../entity';
 import rawData from '../../../../data/effectentities.json';
 
-import Utils from '@kaetram/common/util/utils';
-import { Modules } from '@kaetram/common/network';
-import log from '@kaetram/common/util/log';
+import Utils from '@cz/common/util/utils';
+import { Modules } from '@cz/common/network';
+import log from '@cz/common/util/log';
 
 interface EffectEntityData {
     duration?: number;

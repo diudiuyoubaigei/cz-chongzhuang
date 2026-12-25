@@ -1,6 +1,6 @@
-import { Modules } from '@kaetram/common/network';
+import { Modules } from '@cz/common/network';
 
-import type { ProcessedMap, RegionTileData, Tile } from '@kaetram/common/types/map';
+import type { ProcessedMap, RegionTileData, Tile } from '@cz/common/types/map';
 
 type TileProperties = Omit<RegionTileData, 'x' | 'y' | 'animation'>;
 

@@ -1,7 +1,11 @@
-The `map_template.json` provided gives the bare minimum required to start creating a map. Note that you will have to create a `tilesets` folder, copy the tilesets from the client, and re-define the spawn position in the game Modules. We no longer provide the entire map file due to people blatantly copying Kaetram without any form of creative input. This project was created to help those who want to get into game development, not to be copied for monetary gains.
+本目录下的 `map_template.json` 给出了创建地图所需的最小配置。使用前你需要：
 
-There will be little to no support in map creation from the developers due to time constraints. However, we encourage you to create tutorials and help others if you wish.
+1. 创建一个 `tilesets` 目录，并把客户端中的图块集复制进来；
+2. 在服务端的 `Modules` 中重新定义出生点位置。
 
-Please refer to the following wiki article that outlines how all the objects on the map work. This includes tile properties:
+本项目随仓库附带了一整套可直接运行的地图数据，也保留了完整的图块集，方便你在此基础上继续创作。
 
-https://github.com/Kaetram/Kaetram-Open/wiki/Game-Map
+关于地图上各类对象的工作方式（包括图块属性），请参考项目内的相关文档：
+`packages/tools/map/data/` 中的模板与 `packages/tools/zh/` 中的说明。
+
+欢迎你制作教程、分享你的地图设计。

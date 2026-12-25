@@ -1,5 +1,5 @@
 {
-    "name": "@kaetram/tools",
+    "name": "@cz/tools",
     "type": "module",
     "scripts": {
         "exportmap": "tsx --preserve-symlinks map/parser/exporter",
@@ -8,8 +8,8 @@
         "zh": "node ./zh/apply.mjs"
     },
     "dependencies": {
-        "@kaetram/common": "workspace:*",
-        "@kaetram/server": "workspace:*",
+        "@cz/common": "workspace:*",
+        "@cz/server": "workspace:*",
         "tsx": "^3.12.10",
         "websocket": "^1.0.34"
     },

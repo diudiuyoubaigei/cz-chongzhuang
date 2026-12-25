@@ -21,13 +21,13 @@ import Character from '../character';
 import Item from '../../objects/item';
 import Formulas from '../../../../info/formulas';
 
-import Utils from '@kaetram/common/util/utils';
-import log from '@kaetram/common/util/log';
-import config from '@kaetram/common/config';
-import { Spells } from '@kaetram/common/util/spells';
-import { PacketType } from '@kaetram/common/network/modules';
-import { Opcodes, Modules } from '@kaetram/common/network';
-import { Team } from '@kaetram/common/api/minigame';
+import Utils from '@cz/common/util/utils';
+import log from '@cz/common/util/log';
+import config from '@cz/common/config';
+import { Spells } from '@cz/common/util/spells';
+import { PacketType } from '@cz/common/network/modules';
+import { Opcodes, Modules } from '@cz/common/network';
+import { Team } from '@cz/common/api/minigame';
 import {
     CameraPacket,
     ChatPacket,
@@ -50,7 +50,7 @@ import {
     SyncPacket,
     TeleportPacket,
     WelcomePacket
-} from '@kaetram/common/network/impl';
+} from '@cz/common/network/impl';
 
 import type LootBag from '../../objects/lootbag';
 import type Pet from '../pet/pet';
@@ -64,15 +64,15 @@ import type Connection from '../../../../network/connection';
 import type Minigame from '../../../minigames/minigame';
 import type Party from '../../../party';
 import type Entities from '../../../../controllers/entities';
-import type Packet from '@kaetram/common/network/packet';
-import type MongoDB from '@kaetram/common/database/mongodb/mongodb';
-import type { SpellInfo } from '@kaetram/common/util/spells';
-import type { EntityDisplayInfo } from '@kaetram/common/types/entity';
-import type { Bonuses, Stats } from '@kaetram/common/types/item';
-import type { ProcessedDoor } from '@kaetram/common/types/map';
-import type { PlayerData } from '@kaetram/common/network/impl/player';
-import type { PointerData } from '@kaetram/common/network/impl/pointer';
-import type { PlayerInfo } from '@kaetram/common/database/mongodb/creator';
+import type Packet from '@cz/common/network/packet';
+import type MongoDB from '@cz/common/database/mongodb/mongodb';
+import type { SpellInfo } from '@cz/common/util/spells';
+import type { EntityDisplayInfo } from '@cz/common/types/entity';
+import type { Bonuses, Stats } from '@cz/common/types/item';
+import type { ProcessedDoor } from '@cz/common/types/map';
+import type { PlayerData } from '@cz/common/network/impl/player';
+import type { PointerData } from '@cz/common/network/impl/pointer';
+import type { PlayerInfo } from '@cz/common/database/mongodb/creator';
 
 type KillCallback = (character: Character) => void;
 type NPCTalkCallback = (npc: NPC) => void;
@@ -408,17 +408,14 @@ export default class Player extends Character {
         // Stops intervals in handler if it has been initialized
         this.handler?.clear();
 
-        // If authenticated send information to the hub and Discord.
-        if (this.authenticated) {
-            this.world.discord.sendMessage(this.username, 'has logged out!');
-
+        // If authenticated send information to the hub.
+        if (this.authenticated)
             this.world.client.send(
                 new PlayerPacket(Opcodes.Player.Logout, {
                     username: this.username,
                     guild: this.guild
                 })
             );
-        }
 
         // Send data to the minigames if present...
         if (this.inMinigame()) this.getMinigame()?.disconnect(this);
@@ -2758,10 +2755,7 @@ export default class Player extends Character {
 
         let source = `${global ? '[世界]' : ''} ${name}`;
 
-        // Relay the message to the discord channel if it is enabled.
-        this.world.discord.sendMessage(source, message, undefined, true);
-
-        // Relay the hub so that it can handle the discord relay.
+        // Relay the message to the hub so that other servers receive it.
         this.world.client.send(new ChatPacket({ source, message }));
 
         if (global) return this.world.globalMessage(name, message, colour, false, this.username);

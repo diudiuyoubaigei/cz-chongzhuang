@@ -651,7 +651,7 @@
         "name": "Iron Ring"
     },
     "ringbronzeberyl/name": {
-        "name": "Beryl Gold Ring"
+        "name": "Beryl Bronze Ring"
     },
     "ringbronzeemerald/name": {
         "name": "Emerald Bronze Ring"
@@ -696,7 +696,7 @@
         "name": "Sapphire Gold Ring"
     },
     "pendantbronzeberyl/name": {
-        "name": "Beryl Gold Pendant"
+        "name": "Beryl Bronze Pendant"
     },
     "pendantbronzeemerald/name": {
         "name": "Emerald Bronze Pendant"
@@ -1305,36 +1305,36 @@
         "name": "Aquasillius Logs"
     },
     "aquasilliuslogs/description": {
-        "en": "Mystical logs found in the forests of Kaetram. Can be used to craft powerful bows, granted that you have the requirements I guess.",
-        "zh": "{Kaetram}森林里的神秘原木，能做出强力的弓，前提是你得够格。"
+        "en": "Mystical logs found in the forests of Chongzhuang. Can be used to craft powerful bows, granted that you have the requirements I guess.",
+        "zh": "{Chongzhuang}森林里的神秘原木，能做出强力的弓，前提是你得够格。"
     },
     "alkythnlogs/name": {
         "name": "Alkythn Logs"
     },
     "alkythnlogs/description": {
-        "en": "Mystical logs found in the forests of Kaetram. Can be used to craft powerful bows, granted that you have the requirements I guess.",
-        "zh": "{Kaetram}森林里的神秘原木，能做出强力的弓，前提是你得够格。"
+        "en": "Mystical logs found in the forests of Chongzhuang. Can be used to craft powerful bows, granted that you have the requirements I guess.",
+        "zh": "{Chongzhuang}森林里的神秘原木，能做出强力的弓，前提是你得够格。"
     },
     "heliphatitlogs/name": {
         "name": "Heliphatit Logs"
     },
     "heliphatitlogs/description": {
-        "en": "Mystical logs found in the forests of Kaetram. Can be used to craft powerful bows, granted that you have the requirements I guess.",
-        "zh": "{Kaetram}森林里的神秘原木，能做出强力的弓，前提是你得够格。"
+        "en": "Mystical logs found in the forests of Chongzhuang. Can be used to craft powerful bows, granted that you have the requirements I guess.",
+        "zh": "{Chongzhuang}森林里的神秘原木，能做出强力的弓，前提是你得够格。"
     },
     "zoncillogs/name": {
         "name": "Zoncil Logs"
     },
     "zoncillogs/description": {
-        "en": "Mystical logs found in the forests of Kaetram. Can be used to craft powerful bows, granted that you have the requirements I guess.",
-        "zh": "{Kaetram}森林里的神秘原木，能做出强力的弓，前提是你得够格。"
+        "en": "Mystical logs found in the forests of Chongzhuang. Can be used to craft powerful bows, granted that you have the requirements I guess.",
+        "zh": "{Chongzhuang}森林里的神秘原木，能做出强力的弓，前提是你得够格。"
     },
     "zondullogs/name": {
         "name": "Zondul Logs"
     },
     "zondullogs/description": {
-        "en": "Mystical logs found in the forests of Kaetram. Can be used to craft powerful bows, granted that you have the requirements I guess.",
-        "zh": "{Kaetram}森林里的神秘原木，能做出强力的弓，前提是你得够格。"
+        "en": "Mystical logs found in the forests of Chongzhuang. Can be used to craft powerful bows, granted that you have the requirements I guess.",
+        "zh": "{Chongzhuang}森林里的神秘原木，能做出强力的弓，前提是你得够格。"
     },
     "bloodwoodlogs/name": {
         "name": "Bloodwood Logs"
@@ -1809,8 +1809,8 @@
         "name": "Mustard"
     },
     "mustardplant/description": {
-        "en": "A plant found throughout the kingdom of Kaetram. Might be good for some ingredients.",
-        "zh": "{Kaetram}各地都能见到的植物，也许是不错的配料。"
+        "en": "A plant found throughout the kingdom of Chongzhuang. Might be good for some ingredients.",
+        "zh": "{Chongzhuang}各地都能见到的植物，也许是不错的配料。"
     },
     "cuminplant/name": {
         "name": "Cumin"

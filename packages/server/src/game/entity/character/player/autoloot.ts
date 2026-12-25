@@ -1,15 +1,15 @@
 import Item from '../../objects/item';
 
-import AutoLootRules from '@kaetram/common/util/autoloot';
-import { bosses } from '@kaetram/common/util/bestiary';
-import { Modules, Opcodes } from '@kaetram/common/network';
-import { AutoLootPacket } from '@kaetram/common/network/impl';
+import AutoLootRules from '@cz/common/util/autoloot';
+import { bosses } from '@cz/common/util/bestiary';
+import { Modules, Opcodes } from '@cz/common/network';
+import { AutoLootPacket } from '@cz/common/network/impl';
 
 import type Player from './player';
 import type Mob from '../mob/mob';
-import type { ItemDrop } from '@kaetram/common/types/mob';
-import type { LootRecord } from '@kaetram/common/network/impl/autoloot';
-import type { AutoLootSettings, LootInfo, LootKind } from '@kaetram/common/util/autoloot';
+import type { ItemDrop } from '@cz/common/types/mob';
+import type { LootRecord } from '@cz/common/network/impl/autoloot';
+import type { AutoLootSettings, LootInfo, LootKind } from '@cz/common/util/autoloot';
 
 /**
  * Puts the drops of monsters straight into the inventory, going by the rules of the player.

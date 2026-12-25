@@ -1,6 +1,6 @@
 import Util from '../utils/util';
 
-import { Modules, Packets } from '@kaetram/common/network';
+import { Modules, Packets } from '@cz/common/network';
 
 import type Game from '../game';
 

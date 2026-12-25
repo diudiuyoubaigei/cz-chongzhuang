@@ -14,16 +14,16 @@ import Tool from './equipment/impl/tool';
 
 import Item from '../../objects/item';
 
-import Utils from '@kaetram/common/util/utils';
-import log from '@kaetram/common/util/log';
-import ArmourSets from '@kaetram/common/util/armoursets';
-import { Modules } from '@kaetram/common/network';
+import Utils from '@cz/common/util/utils';
+import log from '@cz/common/util/log';
+import ArmourSets from '@cz/common/util/armoursets';
+import { Modules } from '@cz/common/network';
 
 import type Player from './player';
 import type Equipment from './equipment/equipment';
-import type { ArmourSet } from '@kaetram/common/util/armoursets';
-import type { Bonuses, Stats } from '@kaetram/common/types/item';
-import type { EquipmentData, SerializedEquipment } from '@kaetram/common/network/impl/equipment';
+import type { ArmourSet } from '@cz/common/util/armoursets';
+import type { Bonuses, Stats } from '@cz/common/types/item';
+import type { EquipmentData, SerializedEquipment } from '@cz/common/network/impl/equipment';
 
 export default class Equipments {
     private helmet: Helmet = new Helmet();

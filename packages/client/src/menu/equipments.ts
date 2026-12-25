@@ -3,10 +3,10 @@ import Menu from './menu';
 import log from '../lib/log';
 import Util from '../utils/util';
 
-import ArmourSets from '@kaetram/common/util/armoursets';
-import { Modules } from '@kaetram/common/network';
+import ArmourSets from '@cz/common/util/armoursets';
+import { Modules } from '@cz/common/network';
 
-import type { Bonuses, Stats } from '@kaetram/common/types/item';
+import type { Bonuses, Stats } from '@cz/common/types/item';
 import type SpritesController from '../controllers/sprites';
 import type Player from '../entity/character/player/player';
 import type Equipment from '../entity/character/player/equipment';

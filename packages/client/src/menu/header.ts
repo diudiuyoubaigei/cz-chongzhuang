@@ -1,5 +1,5 @@
-import { Spells } from '@kaetram/common/util/spells';
-import { Divinities } from '@kaetram/common/util/divinities';
+import { Spells } from '@cz/common/util/spells';
+import { Divinities } from '@cz/common/util/divinities';
 
 import type Player from '../entity/character/player/player';
 

@@ -1,14 +1,14 @@
 ---
-name: 📃 Documentation Issue
-about: Report missing or malformed information
-title: '[Documentation]'
+name: 📃 文档问题
+about: 报告文档缺失或格式错误的问题
+title: '[Docs]'
 labels: docs
 ---
 
-Please, provide as much information as possible, Don't worry if some sections remind empty. Thank you for your support :-)
+请尽可能多地提供信息。某些小节留空也没关系，感谢你的支持 :-)
 
-## About
+## 问题描述
 
-A clear and concise description of what the documentation is missing or what information is malformed.
+清晰、简洁地描述文档缺失了哪些内容，或哪些信息存在格式错误。
 
-[link to the documentation page]
+[相关文档页面链接]

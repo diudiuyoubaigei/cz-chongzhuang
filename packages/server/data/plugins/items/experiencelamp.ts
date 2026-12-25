@@ -1,8 +1,8 @@
-import { LampPacket } from '@kaetram/common/network/impl';
+import { LampPacket } from '@cz/common/network/impl';
 
 import type { Plugin } from '.';
-import type { ItemData } from '@kaetram/common/types/item';
-import type Player from '@kaetram/server/src/game/entity/character/player/player';
+import type { ItemData } from '@cz/common/types/item';
+import type Player from '@cz/server/src/game/entity/character/player/player';
 
 /**
  * Lamps grant experience in a skill of the player's choice. Using one only asks for

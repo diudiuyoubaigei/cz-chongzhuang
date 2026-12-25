@@ -1,9 +1,9 @@
 import Packet from '../packet';
 
-import { Packets } from '@kaetram/common/network';
+import { Packets } from '@cz/common/network';
 
-import type { Opcodes } from '@kaetram/common/network';
-import type { AutoLootSettings } from '@kaetram/common/util/autoloot';
+import type { Opcodes } from '@cz/common/network';
+import type { AutoLootSettings } from '@cz/common/util/autoloot';
 
 /**
  * What happened to an item since the player has logged in.

@@ -1,5 +1,5 @@
 /**
- * What a guild gets experience for. The values are those of wiki.kaetram.com/mechanics/guilds.
+ * What a guild gets experience for. The values are those of the project wiki/mechanics/guilds.
  */
 
 export type ContributionType = 'achievement' | 'quest' | 'skill' | 'boss';

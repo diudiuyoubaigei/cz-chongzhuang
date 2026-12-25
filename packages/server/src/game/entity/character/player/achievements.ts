@@ -3,16 +3,16 @@ import Achievement from './achievement/achievement';
 import achievements from '../../../../../data/achievements.json';
 import Item from '../../objects/item';
 
-import { Opcodes } from '@kaetram/common/network';
-import { AchievementPacket } from '@kaetram/common/network/impl';
+import { Opcodes } from '@cz/common/network';
+import { AchievementPacket } from '@cz/common/network/impl';
 
-import type { Modules } from '@kaetram/common/network';
+import type { Modules } from '@cz/common/network';
 import type {
     AchievementData,
     RawAchievement,
     SerializedAchievement
-} from '@kaetram/common/network/impl/achievement';
-import type { PopupData } from '@kaetram/common/types/popup';
+} from '@cz/common/network/impl/achievement';
+import type { PopupData } from '@cz/common/types/popup';
 import type NPC from '../../npc/npc';
 import type Mob from '../mob/mob';
 import type Player from './player';

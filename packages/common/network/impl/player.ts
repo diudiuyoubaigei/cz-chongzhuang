@@ -1,10 +1,10 @@
 import Packet from '../packet';
 
-import { Packets } from '@kaetram/common/network';
+import { Packets } from '@cz/common/network';
 
-import type { Opcodes, Modules } from '@kaetram/common/network';
-import type { EntityData } from '@kaetram/common/types/entity';
-import type { EquipmentData } from '@kaetram/common/network/impl/equipment';
+import type { Opcodes, Modules } from '@cz/common/network';
+import type { EntityData } from '@cz/common/types/entity';
+import type { EquipmentData } from '@cz/common/network/impl/equipment';
 
 export interface PlayerPacketData {
     username: string;

@@ -445,7 +445,7 @@
         "zh": "在地狱里跟这位居民聊聊，经验直接拉满。"
     },
     "getmaxlevel/region": {
-        "name": "Kingdom of Kaetram"
+        "name": "Kingdom of Chongzhuang"
     },
     "roadtohell/name": {
         "name": "Road to Hell"
@@ -455,7 +455,7 @@
         "zh": "打败把守{Hellhound}入口的{Dark Wolf}。"
     },
     "roadtohell/region": {
-        "name": "Kingdom of Kaetram"
+        "name": "Kingdom of Chongzhuang"
     },
     "hellhound/name": {
         "name": "Hellhound"
@@ -465,7 +465,7 @@
         "zh": "打败地狱地牢里的{Hellhound}！"
     },
     "hellhound/region": {
-        "name": "Kingdom of Kaetram"
+        "name": "Kingdom of Chongzhuang"
     },
     "miniemperor/name": {
         "name": "Mini Emperor"
@@ -624,12 +624,12 @@
         "en": "Discovered a cryptic set of gravestones.",
         "zh": "发现了一组神秘的墓碑。"
     },
-    "kaetramdungeon/name": {
-        "name": "Kaetram's Dungeon"
+    "chongzhuangdungeon/name": {
+        "name": "Chongzhuang's Dungeon"
     },
-    "kaetramdungeon/description": {
-        "en": "Discovered the secret ladder to enter Kaetram's dungeon!",
-        "zh": "发现了通往{Kaetram's Dungeon}的秘密梯子！"
+    "chongzhuangdungeon/description": {
+        "en": "Discovered the secret ladder to enter Chongzhuang's dungeon!",
+        "zh": "发现了通往{Chongzhuang's Dungeon}的秘密梯子！"
     },
     "masterofcrafts/name": {
         "name": "Master of Crafts"
@@ -766,8 +766,8 @@
         "name": "Quest Master"
     },
     "questmaster/description": {
-        "en": "Complete all quests in Kaetram.",
-        "zh": "完成{Kaetram}的所有任务。"
+        "en": "Complete all quests in Chongzhuang.",
+        "zh": "完成{Chongzhuang}的所有任务。"
     },
     "dungeoncrawler/name": {
         "name": "Dungeon Crawler"

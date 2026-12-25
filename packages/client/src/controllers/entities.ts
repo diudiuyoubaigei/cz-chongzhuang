@@ -12,17 +12,17 @@ import Rock from '../entity/objects/resource/impl/rock';
 import FishSpot from '../entity/objects/resource/impl/fishspot';
 import Foraging from '../entity/objects/resource/impl/foraging';
 
-import { Modules } from '@kaetram/common/network';
+import { Modules } from '@cz/common/network';
 
 import type Grids from '../map/grids';
 import type Game from '../game';
 import type Entity from '../entity/entity';
 import type SpritesController from './sprites';
 import type Character from '../entity/character/character';
-import type { PetData } from '@kaetram/common/types/pet';
-import type { PlayerData } from '@kaetram/common/network/impl/player';
-import type { EntityData, EntityDisplayInfo } from '@kaetram/common/types/entity';
-import type { ResourceEntityData } from '@kaetram/common/types/resource';
+import type { PetData } from '@cz/common/types/pet';
+import type { PlayerData } from '@cz/common/network/impl/player';
+import type { EntityData, EntityDisplayInfo } from '@cz/common/types/entity';
+import type { ResourceEntityData } from '@cz/common/types/resource';
 
 interface EntitiesCollection {
     [instance: string]: Entity;

@@ -1,15 +1,15 @@
 import rawData from '../../../../data/items.json';
 import Entity from '../entity';
 
-import log from '@kaetram/common/util/log';
-import Utils from '@kaetram/common/util/utils';
-import PluginIndex from '@kaetram/server/data/plugins/items';
-import { Modules } from '@kaetram/common/network';
+import log from '@cz/common/util/log';
+import Utils from '@cz/common/util/utils';
+import PluginIndex from '@cz/server/data/plugins/items';
+import { Modules } from '@cz/common/network';
 
 import type Player from '../character/player/player';
-import type { EntityData } from '@kaetram/common/types/entity';
-import type { Plugin } from '@kaetram/server/data/plugins/items';
-import type { Bonuses, Enchantments, ItemData, Light, Stats } from '@kaetram/common/types/item';
+import type { EntityData } from '@cz/common/types/entity';
+import type { Plugin } from '@cz/server/data/plugins/items';
+import type { Bonuses, Enchantments, ItemData, Light, Stats } from '@cz/common/types/item';
 
 interface RawData {
     [key: string]: ItemData;

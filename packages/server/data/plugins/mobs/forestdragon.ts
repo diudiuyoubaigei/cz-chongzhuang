@@ -1,9 +1,9 @@
 import Default from './default';
 
-import Utils from '@kaetram/common/util/utils';
-import { Modules } from '@kaetram/common/network';
+import Utils from '@cz/common/util/utils';
+import { Modules } from '@cz/common/network';
 
-import type Mob from '@kaetram/server/src/game/entity/character/mob/mob';
+import type Mob from '@cz/server/src/game/entity/character/mob/mob';
 
 export default class ForestDragon extends Default {
     private specialAttack = false;

@@ -1,6 +1,6 @@
 import Packet from '../packet';
 
-import { Packets } from '@kaetram/common/network';
+import { Packets } from '@cz/common/network';
 
 export interface LampPacketData {
     experience: number; // What the lamp is worth for every level of the skill that the player picks.

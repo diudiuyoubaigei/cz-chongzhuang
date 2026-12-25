@@ -1,7 +1,7 @@
-import log from '@kaetram/common/util/log';
-import Utils from '@kaetram/common/util/utils';
-import { Modules } from '@kaetram/common/network';
-import { BubblePacket } from '@kaetram/common/network/impl';
+import log from '@cz/common/util/log';
+import Utils from '@cz/common/util/utils';
+import { Modules } from '@cz/common/network';
+import { BubblePacket } from '@cz/common/network/impl';
 
 import type Mob from './mob';
 import type Map from '../../../map/map';

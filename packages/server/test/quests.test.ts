@@ -21,11 +21,11 @@ import npcs from '../data/npcs.json';
 import stores from '../data/stores.json';
 import sprites from '../../client/data/sprites.json';
 
-import { Modules } from '@kaetram/common/network';
+import { Modules } from '@cz/common/network';
 
 import type World from '../src/game/world';
-import type { MobData } from '@kaetram/common/types/mob';
-import type { QuestItem, RawQuest } from '@kaetram/common/network/impl/quest';
+import type { MobData } from '@cz/common/types/mob';
+import type { QuestItem, RawQuest } from '@cz/common/network/impl/quest';
 
 // The tests run from the directory of the server.
 const directory = path.resolve('data/quests'),

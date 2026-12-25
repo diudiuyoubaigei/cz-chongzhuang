@@ -2,12 +2,12 @@ import Item from '../../objects/item';
 import data from '../../../../../data/dailies.json';
 import mobData from '../../../../../data/mobs.json';
 
-import Utils from '@kaetram/common/util/utils';
-import { Modules, Opcodes } from '@kaetram/common/network';
-import { DailyPacket } from '@kaetram/common/network/impl';
+import Utils from '@cz/common/util/utils';
+import { Modules, Opcodes } from '@cz/common/network';
+import { DailyPacket } from '@cz/common/network/impl';
 
 import type Player from './player';
-import type { DailyPacketData, DailyReward } from '@kaetram/common/network/impl/daily';
+import type { DailyPacketData, DailyReward } from '@cz/common/network/impl/daily';
 
 export type Tier = keyof typeof data.tiers;
 
@@ -87,9 +87,8 @@ export default class Daily {
     public claim(): void {
         if (!this.task || !this.isFinished()) return;
 
-        let { rewards } = this.getTier(this.task.tier);
-
-        let useBank = this.player.canUseBank(),
+        let { rewards } = this.getTier(this.task.tier),
+            useBank = this.player.canUseBank(),
             container = useBank ? this.player.bank : this.player.inventory;
 
         // Without a bank there's no room for resources, they'd need a slot for every single piece.

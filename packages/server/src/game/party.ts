@@ -1,10 +1,10 @@
-import log from '@kaetram/common/util/log';
-import Utils from '@kaetram/common/util/utils';
-import { Modules, Opcodes } from '@kaetram/common/network';
-import { PartyPacket } from '@kaetram/common/network/impl';
+import log from '@cz/common/util/log';
+import Utils from '@cz/common/util/utils';
+import { Modules, Opcodes } from '@cz/common/network';
+import { PartyPacket } from '@cz/common/network/impl';
 
 import type Player from './entity/character/player/player';
-import type { PartyPacketData } from '@kaetram/common/network/impl/party';
+import type { PartyPacketData } from '@cz/common/network/impl/party';
 
 /**
  * A group of players that fight together. Depending on the rules set by the leader the members

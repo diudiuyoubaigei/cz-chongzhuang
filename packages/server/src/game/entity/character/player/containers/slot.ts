@@ -1,10 +1,10 @@
-import Utils from '@kaetram/common/util/utils';
-import { Modules } from '@kaetram/common/network';
-import log from '@kaetram/common/util/log';
+import Utils from '@cz/common/util/utils';
+import { Modules } from '@cz/common/network';
+import log from '@cz/common/util/log';
 
 import type Item from '../../../objects/item';
-import type { SlotData } from '@kaetram/common/types/slot';
-import type { Bonuses, Enchantments, Stats } from '@kaetram/common/types/item';
+import type { SlotData } from '@cz/common/types/slot';
+import type { Bonuses, Enchantments, Stats } from '@cz/common/types/item';
 
 /**
  * Every player has hundreds of slots (mostly for the bank) and nearly all of them are empty, so

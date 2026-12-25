@@ -11,14 +11,14 @@ import Formulas from '../src/info/formulas';
 import Loader from '../src/info/loader';
 import mobs from '../data/mobs.json';
 
-import GuildUtil from '@kaetram/common/util/guild';
-import { bosses } from '@kaetram/common/util/bestiary';
-import { Modules, Opcodes } from '@kaetram/common/network';
+import GuildUtil from '@cz/common/util/guild';
+import { bosses } from '@cz/common/util/bestiary';
+import { Modules, Opcodes } from '@cz/common/network';
 
 import type World from '../src/game/world';
 import type Player from '../src/game/entity/character/player/player';
-import type { GuildData, GuildPacketData } from '@kaetram/common/network/impl/guild';
-import type { GuildProgress } from '@kaetram/common/util/guild';
+import type { GuildData, GuildPacketData } from '@cz/common/network/impl/guild';
+import type { GuildProgress } from '@cz/common/util/guild';
 
 const NOON = Date.UTC(2026, 11, 25, 12),
     HOUR = 60 * 60 * 1000;

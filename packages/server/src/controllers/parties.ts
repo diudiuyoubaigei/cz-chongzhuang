@@ -1,9 +1,9 @@
 import Party from '../game/party';
 
-import Utils from '@kaetram/common/util/utils';
-import Filter from '@kaetram/common/util/filter';
-import { Modules, Opcodes } from '@kaetram/common/network';
-import { PartyPacket } from '@kaetram/common/network/impl';
+import Utils from '@cz/common/util/utils';
+import Filter from '@cz/common/util/filter';
+import { Modules, Opcodes } from '@cz/common/network';
+import { PartyPacket } from '@cz/common/network/impl';
 
 import type Player from '../game/entity/character/player/player';
 

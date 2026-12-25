@@ -2,15 +2,15 @@ import Skill from './skill';
 
 import Item from '../../../objects/item';
 
-import log from '@kaetram/common/util/log';
-import Utils from '@kaetram/common/util/utils';
-import ResourceText from '@kaetram/common/text/en/resource';
-import { Modules } from '@kaetram/common/network';
-import { AnimationPacket } from '@kaetram/common/network/impl';
+import log from '@cz/common/util/log';
+import Utils from '@cz/common/util/utils';
+import ResourceText from '@cz/common/text/en/resource';
+import { Modules } from '@cz/common/network';
+import { AnimationPacket } from '@cz/common/network/impl';
 
 import type Player from '../player';
 import type Resource from '../../../objects/resource/resource';
-import type { ResourceInfo } from '@kaetram/common/types/resource';
+import type { ResourceInfo } from '@cz/common/types/resource';
 
 type ExhaustCallback = (player: Player, resource?: Resource) => void;
 

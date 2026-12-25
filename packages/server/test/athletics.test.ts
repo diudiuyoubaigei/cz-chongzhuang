@@ -1,13 +1,15 @@
 import '../src/game/world';
 
+import assert from 'node:assert/strict';
+import { describe, it, mock } from 'node:test';
+
 import Player from '../src/game/entity/character/player/player';
 import Stamina from '../src/game/entity/character/points/stamina';
 import Formulas from '../src/info/formulas';
 
-import assert from 'node:assert/strict';
-import { describe, it, mock } from 'node:test';
+import { Modules, Opcodes } from '@cz/common/network';
 
-import { Modules, Opcodes, Packets } from '@kaetram/common/network';
+import type { Packets } from '@cz/common/network';
 
 interface Sent {
     id: Packets;

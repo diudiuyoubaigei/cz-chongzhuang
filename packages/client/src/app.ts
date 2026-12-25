@@ -4,7 +4,7 @@ import Util from './utils/util';
 import { isMobile } from './utils/detect';
 import { onSecondaryPress } from './utils/press';
 
-import type { SerializedServer } from '@kaetram/common/types/network';
+import type { SerializedServer } from '@cz/common/types/network';
 
 type EmptyCallback = () => void;
 type KeyDownCallback = (e: KeyboardEvent) => void;
@@ -93,14 +93,6 @@ export default class App {
      */
 
     private load(): void {
-        if (!this.config.acceptLicense) {
-            this.sendError(
-                '请先阅读并同意 MPL2.0 和 OPL 两份许可协议，然后在环境变量里打开 ACCEPT_LICENSE。'
-            );
-
-            return;
-        }
-
         this.loginForm.addEventListener('submit', this.login.bind(this));
         this.registerForm.addEventListener('submit', this.login.bind(this));
 
@@ -199,8 +191,6 @@ export default class App {
      */
 
     public ready(): void {
-        if (!this.config.acceptLicense) return;
-
         this.sendStatus();
 
         this.loginButton.disabled = false;

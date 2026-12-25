@@ -1,6 +1,6 @@
-import config from '@kaetram/common/config';
-import log from '@kaetram/common/util/log';
-import Utils from '@kaetram/common/util/utils';
+import config from '@cz/common/config';
+import log from '@cz/common/util/log';
+import Utils from '@cz/common/util/utils';
 
 import type { Integration } from '@sentry/types';
 import type { Router, Express } from 'express';
@@ -31,9 +31,8 @@ export default class API {
     private async load(): Promise<void> {
         let apiEnabled = config.apiEnabled || config.hubEnabled,
             app: Express | undefined,
-            router: Router | undefined;
-
-        let Sentry = config.sentryDsn ? await import('@sentry/node') : undefined;
+            router: Router | undefined,
+            Sentry = config.sentryDsn ? await import('@sentry/node') : undefined;
 
         // API must be initialized if the hub is enabled.
         if (apiEnabled) {

@@ -1,4 +1,4 @@
-import { Packets } from '@kaetram/common/network';
+import { Packets } from '@cz/common/network';
 
 import type App from '../app';
 import type {
@@ -59,8 +59,8 @@ import type {
     TradePacketCallback,
     UpdatePacketCallback,
     WelcomePacketCallback
-} from '@kaetram/common/types/messages/outgoing';
-import type { ConnectedPacketCallback } from '@kaetram/common/network/impl/connected';
+} from '@cz/common/types/messages/outgoing';
+import type { ConnectedPacketCallback } from '@cz/common/network/impl/connected';
 
 export default class Messages {
     private messages: (() => ((...data: never[]) => void) | undefined)[] = [];

@@ -1,13 +1,13 @@
 {
-    "name": "kaetram",
+    "name": "chongzhuang",
     "version": "0.5.5",
     "private": true,
     "type": "module",
     "packageManager": "yarn@4.0.0-rc.40",
-    "author": "OmniaDev",
-    "description": "Kaetram is an open-source game-engine created to aid those interested in entering the game development realm. The original idea is based on Little Workshop's demo game - BrowserQuest. The assets have remained the same, but the code itself has been completely wiped and redone from the ground up.",
-    "homepage": "https://kaetram.com/",
-    "license": "MPL-2.0",
+    "author": "Chongzhuang Contributors",
+    "description": "重装纪元是一款开源的 2D 网页多人在线角色扮演游戏，打开浏览器就能玩，无需安装。",
+    "homepage": "https://github.com/diudiuyoubaigei/cz-chongzhuang#readme",
+    "license": "MIT",
     "scripts": {
         "postinstall": "husky install",
         "packages": "FORCE_COLOR=true yarn workspaces foreach --no-private -j 4 -piv run",
@@ -71,9 +71,9 @@
     "engines": {
         "node": "^18.14.1 || ^20.0.0"
     },
-    "repository": "git+https://github.com/Kaetram/Kaetram-Open.git",
+    "repository": "git+https://github.com/diudiuyoubaigei/cz-chongzhuang.git",
     "bugs": {
-        "url": "https://github.com/Kaetram/Kaetram-Open/issues"
+        "url": "https://github.com/diudiuyoubaigei/cz-chongzhuang/issues"
     },
     "keywords": [
         "2d",

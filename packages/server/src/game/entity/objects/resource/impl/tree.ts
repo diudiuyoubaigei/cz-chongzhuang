@@ -1,8 +1,8 @@
 import Resource from '../resource';
 import trees from '../../../../../../data/trees.json';
 
-import Utils from '@kaetram/common/util/utils';
-import { Modules } from '@kaetram/common/network';
+import Utils from '@cz/common/util/utils';
+import { Modules } from '@cz/common/network';
 
 export default class Tree extends Resource {
     public constructor(key: string, x: number, y: number) {

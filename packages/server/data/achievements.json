@@ -257,13 +257,13 @@
     "getmaxlevel": {
         "name": "直接满级！",
         "description": "在地狱里跟这位居民聊聊，经验直接拉满。",
-        "region": "凯特拉姆王国",
+        "region": "重装纪元王国",
         "npc": "rick"
     },
     "roadtohell": {
         "name": "地狱之路",
         "description": "打败把守地狱犬入口的黑狼。",
-        "region": "凯特拉姆王国",
+        "region": "重装纪元王国",
         "hidden": true,
         "rewardSkill": "health",
         "rewardExperience": 4000
@@ -271,7 +271,7 @@
     "hellhound": {
         "name": "地狱犬",
         "description": "打败地狱地牢里的地狱犬！",
-        "region": "凯特拉姆王国",
+        "region": "重装纪元王国",
         "hidden": true,
         "rewardSkill": "strength",
         "rewardExperience": 25600
@@ -389,9 +389,9 @@
         "description": "发现了一组神秘的墓碑。",
         "secret": true
     },
-    "kaetramdungeon": {
-        "name": "凯特拉姆地牢",
-        "description": "发现了通往凯特拉姆地牢的秘密梯子！",
+    "chongzhuangdungeon": {
+        "name": "重装纪元地牢",
+        "description": "发现了通往重装纪元地牢的秘密梯子！",
         "secret": true
     },
 
@@ -483,7 +483,7 @@
     },
     "questmaster": {
         "name": "任务大师",
-        "description": "完成凯特拉姆的所有任务。",
+        "description": "完成重装纪元的所有任务。",
         "secret": true
     },
     "dungeoncrawler": {

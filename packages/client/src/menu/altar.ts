@@ -2,10 +2,10 @@ import Menu from './menu';
 
 import Util from '../utils/util';
 
-import { Modules, Opcodes, Packets } from '@kaetram/common/network';
+import { Modules, Opcodes, Packets } from '@cz/common/network';
 
 import type Game from '../game';
-import type { DivinityOffering } from '@kaetram/common/network/impl/divinity';
+import type { DivinityOffering } from '@cz/common/network/impl/divinity';
 
 /**
  * The menu of an altar, players offer the souls in their inventory for divinity experience.

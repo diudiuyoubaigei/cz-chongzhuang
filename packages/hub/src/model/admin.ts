@@ -1,9 +1,9 @@
 import Model from '.';
 
-import log from '@kaetram/common/util/log';
+import log from '@cz/common/util/log';
 
-import type { Packets } from '@kaetram/common/network';
-import type Packet from '@kaetram/common/network/packet';
+import type { Packets } from '@cz/common/network';
+import type Packet from '@cz/common/network/packet';
 
 export default class Admin extends Model {
     /**

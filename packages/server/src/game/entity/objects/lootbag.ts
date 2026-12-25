@@ -1,13 +1,13 @@
 import Entity from '../entity';
 
-import log from '@kaetram/common/util/log';
-import Utils from '@kaetram/common/util/utils';
-import { Modules, Opcodes } from '@kaetram/common/network';
-import { LootBagPacket } from '@kaetram/common/network/impl';
+import log from '@cz/common/util/log';
+import Utils from '@cz/common/util/utils';
+import { Modules, Opcodes } from '@cz/common/network';
+import { LootBagPacket } from '@cz/common/network/impl';
 
 import type Item from './item';
 import type Player from '../character/player/player';
-import type { SlotData } from '@kaetram/common/types/slot';
+import type { SlotData } from '@cz/common/types/slot';
 import type World from '../../world';
 
 /**

@@ -2,9 +2,9 @@ import Hit from './hit';
 
 import Formulas from '../../../../info/formulas';
 
-import log from '@kaetram/common/util/log';
-import { Modules, Opcodes } from '@kaetram/common/network';
-import { CombatPacket, SpawnPacket } from '@kaetram/common/network/impl';
+import log from '@cz/common/util/log';
+import { Modules, Opcodes } from '@cz/common/network';
+import { CombatPacket, SpawnPacket } from '@cz/common/network/impl';
 
 import type Character from '../character';
 

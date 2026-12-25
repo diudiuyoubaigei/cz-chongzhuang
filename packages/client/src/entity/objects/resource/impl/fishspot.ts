@@ -1,6 +1,6 @@
 import Resource from '../resource';
 
-import { Modules } from '@kaetram/common/network';
+import { Modules } from '@cz/common/network';
 
 export default class FishSpot extends Resource {
     public constructor(instance: string) {

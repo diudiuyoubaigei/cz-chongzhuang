@@ -9,15 +9,15 @@ import AutoLoot from '../src/game/entity/character/player/autoloot';
 import Collection from '../src/game/entity/character/player/collection';
 import Inventory from '../src/game/entity/character/player/containers/impl/inventory';
 
-import AutoLootRules, { MAX_RULES } from '@kaetram/common/util/autoloot';
-import { Modules } from '@kaetram/common/network';
+import AutoLootRules, { MAX_RULES } from '@cz/common/util/autoloot';
+import { Modules } from '@cz/common/network';
 
 import type Mob from '../src/game/entity/character/mob/mob';
 import type Player from '../src/game/entity/character/player/player';
-import type { ItemDrop } from '@kaetram/common/types/mob';
-import type { AutoLootPacket } from '@kaetram/common/network/impl';
-import type { AutoLootPacketData } from '@kaetram/common/network/impl/autoloot';
-import type { AutoLootSettings, LootInfo, LootRule } from '@kaetram/common/util/autoloot';
+import type { ItemDrop } from '@cz/common/types/mob';
+import type { AutoLootPacket } from '@cz/common/network/impl';
+import type { AutoLootPacketData } from '@cz/common/network/impl/autoloot';
+import type { AutoLootSettings, LootInfo, LootRule } from '@cz/common/util/autoloot';
 
 function create(settings: Partial<AutoLootSettings> = {}, size = 25) {
     let messages: string[] = [],

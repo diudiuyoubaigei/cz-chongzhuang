@@ -1,11 +1,11 @@
 import Entity from '../entity';
 
-import Utils from '@kaetram/common/util/utils';
-import { Modules } from '@kaetram/common/network';
+import Utils from '@cz/common/util/utils';
+import { Modules } from '@cz/common/network';
 
 import type Hit from '../character/combat/hit';
 import type Character from '../character/character';
-import type { EntityData } from '@kaetram/common/types/entity';
+import type { EntityData } from '@cz/common/types/entity';
 
 export default class Projectile extends Entity {
     private impactCallback?: () => void;

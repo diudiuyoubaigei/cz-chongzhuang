@@ -1,6 +1,6 @@
 import Equipment from '../equipment';
 
-import Utils from '@kaetram/common/util/utils';
+import Utils from '@cz/common/util/utils';
 
 import type Item from '../../../../objects/item';
 

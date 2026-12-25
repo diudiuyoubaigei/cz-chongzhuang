@@ -1,4 +1,4 @@
-import type { Packets } from '@kaetram/common/network';
+import type { Packets } from '@cz/common/network';
 
 export interface ConnectionInfo {
     instance: string;

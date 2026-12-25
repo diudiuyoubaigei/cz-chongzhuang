@@ -3,8 +3,8 @@
         "name": "King"
     },
     "king/text/0": {
-        "en": "Welcome to the kingdom of Kaetram!",
-        "zh": "欢迎来到{Kingdom of Kaetram}！"
+        "en": "Welcome to the kingdom of Chongzhuang!",
+        "zh": "欢迎来到{Kingdom of Chongzhuang}！"
     },
     "king/text/1": {
         "en": "You have travelled long and far, and for that you have my respect.",
@@ -624,12 +624,12 @@
         "zh": "可是老熟人了。"
     },
     "octocat/text/3": {
-        "en": "In case you did not know, Kaetram is completely open-source.",
-        "zh": "也许你还不知道，Kaetram 是完全开源的。"
+        "en": "In case you did not know, Chongzhuang is completely open-source.",
+        "zh": "也许你还不知道，重装纪元是完全开源的。"
     },
     "octocat/text/4": {
-        "en": "You can <a target=\"_blank\" href=\"https://github.com/Kaetram/Kaetram-Open\">check out the source on GitHub!</a>",
-        "zh": "你可以<a target=\"_blank\" href=\"https://github.com/Kaetram/Kaetram-Open\">到 GitHub 上看源代码！</a>"
+        "en": "You can <a target=\"_blank\" href=\"https://github.com/diudiuyoubaigei/cz-chongzhuang\">check out the source on GitHub!</a>",
+        "zh": "你可以<a target=\"_blank\" href=\"https://github.com/diudiuyoubaigei/cz-chongzhuang\">到 GitHub 上看源代码！</a>"
     },
     "soldier/name": {
         "name": "Soldier"

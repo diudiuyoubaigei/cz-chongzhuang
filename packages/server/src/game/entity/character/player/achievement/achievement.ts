@@ -1,9 +1,9 @@
-import log from '@kaetram/common/util/log';
-import Utils from '@kaetram/common/util/utils';
+import log from '@cz/common/util/log';
+import Utils from '@cz/common/util/utils';
+import { Modules } from '@cz/common/network';
 
-import { Modules } from '@kaetram/common/network';
-import type { AchievementData, RawAchievement } from '@kaetram/common/network/impl/achievement';
-import type { PopupData } from '@kaetram/common/types/popup';
+import type { AchievementData, RawAchievement } from '@cz/common/network/impl/achievement';
+import type { PopupData } from '@cz/common/types/popup';
 import type NPC from '../../../npc/npc';
 import type Mob from '../../mob/mob';
 import type Player from '../player';

@@ -1,15 +1,15 @@
-import log from '@kaetram/common/util/log';
-import config from '@kaetram/common/config';
-import GuildUtil from '@kaetram/common/util/guild';
-import { Modules, Opcodes } from '@kaetram/common/network';
-import { GuildPacket } from '@kaetram/common/network/impl';
+import log from '@cz/common/util/log';
+import config from '@cz/common/config';
+import GuildUtil from '@cz/common/util/guild';
+import { Modules, Opcodes } from '@cz/common/network';
+import { GuildPacket } from '@cz/common/network/impl';
 
 import type World from '../game/world';
 import type Player from '../game/entity/character/player/player';
-import type MongoDB from '@kaetram/common/database/mongodb/mongodb';
-import type { ContributionType } from '@kaetram/common/util/guild';
-import type { GuildData, ListInfo, Member } from '@kaetram/common/network/impl/guild';
-import type { GuildPacketData } from '@kaetram/common/types/messages/outgoing';
+import type MongoDB from '@cz/common/database/mongodb/mongodb';
+import type { ContributionType } from '@cz/common/util/guild';
+import type { GuildData, ListInfo, Member } from '@cz/common/network/impl/guild';
+import type { GuildPacketData } from '@cz/common/types/messages/outgoing';
 
 export default class Guilds {
     private database: MongoDB;

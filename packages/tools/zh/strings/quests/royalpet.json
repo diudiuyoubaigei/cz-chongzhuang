@@ -3,8 +3,8 @@
         "name": "Royal Pet"
     },
     "description": {
-        "en": "The king needs your help with distributing the good news to the people of Kaetram.|The king has asked you personally, yes, you, to run a couple errands for him. You must deliver some stuff and whatnot. Actually why don't you go talk to him instead of reading this description and spoiling the surprise. By surprise I mean you have to run around the place doing stupid stuff, but whatever, who cares, that's why you signed up on this game didn't you. Or was it because you wanted to grind but your addiction to being a completionist leads you to complete these useless quests. Oh well, this description is long enough.",
-        "zh": "国王需要你帮忙把好消息带给{Kaetram}的人民。|国王亲自点名，对，就是你，去替他跑几趟腿，送点东西什么的。其实你不如直接去跟他聊，别看这段说明了，免得破坏惊喜。所谓惊喜，就是你得到处跑来跑去做些傻事，不过管他呢，你注册这游戏不就是为了这个吗？还是说你本来只想练级，结果全收集强迫症发作，非要把这些没用的任务也做完？算了，这段说明已经够长了。"
+        "en": "The king needs your help with distributing the good news to the people of Chongzhuang.|The king has asked you personally, yes, you, to run a couple errands for him. You must deliver some stuff and whatnot. Actually why don't you go talk to him instead of reading this description and spoiling the surprise. By surprise I mean you have to run around the place doing stupid stuff, but whatever, who cares, that's why you signed up on this game didn't you. Or was it because you wanted to grind but your addiction to being a completionist leads you to complete these useless quests. Oh well, this description is long enough.",
+        "zh": "国王需要你帮忙把好消息带给{Chongzhuang}的人民。|国王亲自点名，对，就是你，去替他跑几趟腿，送点东西什么的。其实你不如直接去跟他聊，别看这段说明了，免得破坏惊喜。所谓惊喜，就是你得到处跑来跑去做些傻事，不过管他呢，你注册这游戏不就是为了这个吗？还是说你本来只想练级，结果全收集强迫症发作，非要把这些没用的任务也做完？算了，这段说明已经够长了。"
     },
     "rewards/0": {
         "en": "A cute little pet kitty",
@@ -15,24 +15,24 @@
         "zh": "你好呀，傻瓜同胞，我是说，冒险者。"
     },
     "stages/0/text/1": {
-        "en": "I must distribute the good news to the residents of Kaetram",
-        "zh": "我得把好消息带给{Kaetram}的居民。"
+        "en": "I must distribute the good news to the residents of Chongzhuang",
+        "zh": "我得把好消息带给{Chongzhuang}的居民。"
     },
     "stages/0/text/2": {
         "en": "I have all these books that I must hand out. Would you be so kind",
         "zh": "我手上有这么多书要发出去。你能不能好心"
     },
     "stages/0/text/3": {
-        "en": "as to deliver these to some of Kaetram's residents.",
-        "zh": "帮我送给{Kaetram}的几位居民？"
+        "en": "as to deliver these to some of Chongzhuang's residents.",
+        "zh": "帮我送给{Chongzhuang}的几位居民？"
     },
     "stages/0/text/4": {
         "en": "There should be a couple located throughout the city and in the swamp.",
         "zh": "城里和沼泽里应该都有几位。"
     },
     "stages/0/completedText/0": {
-        "en": "Please deliver the books to residents of Kaetram. They're located",
-        "zh": "请把书送给{Kaetram}的居民，他们"
+        "en": "Please deliver the books to residents of Chongzhuang. They're located",
+        "zh": "请把书送给{Chongzhuang}的居民，他们"
     },
     "stages/0/completedText/1": {
         "en": "throughout the city and in the swamp.",

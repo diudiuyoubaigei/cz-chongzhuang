@@ -20,13 +20,13 @@ import Alchemy from './skill/impl/alchemy';
 
 import Formulas from '../../../../info/formulas';
 
-import GuildUtil from '@kaetram/common/util/guild';
-import { Modules, Opcodes } from '@kaetram/common/network';
-import { ExperiencePacket, PointsPacket, SkillPacket } from '@kaetram/common/network/impl';
+import GuildUtil from '@cz/common/util/guild';
+import { Modules, Opcodes } from '@cz/common/network';
+import { ExperiencePacket, PointsPacket, SkillPacket } from '@cz/common/network/impl';
 
 import type Player from './player';
 import type Skill from './skill/skill';
-import type { SerializedSkills, SkillData } from '@kaetram/common/network/impl/skill';
+import type { SerializedSkills, SkillData } from '@cz/common/network/impl/skill';
 
 export default class Skills {
     private loaded = false;

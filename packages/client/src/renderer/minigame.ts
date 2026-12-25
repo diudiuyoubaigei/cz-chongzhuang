@@ -4,10 +4,10 @@
  * to the minigame the player is in.
  */
 
-import { Opcodes } from '@kaetram/common/network';
+import { Opcodes } from '@cz/common/network';
 
-import type { Status } from '@kaetram/common/api/minigame';
-import type { MinigamePacketData } from '@kaetram/common/types/messages/outgoing';
+import type { Status } from '@cz/common/api/minigame';
+import type { MinigamePacketData } from '@cz/common/types/messages/outgoing';
 
 export default class Minigame {
     // Coursing score variables.

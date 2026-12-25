@@ -9,7 +9,7 @@ import chisel from './chisel';
 import effectpotion from './effectpotion';
 import experiencelamp from './experiencelamp';
 
-import type Player from '@kaetram/server/src/game/entity/character/player/player';
+import type Player from '@cz/server/src/game/entity/character/player/player';
 
 export interface Plugin {
     onUse(player: Player): boolean;

@@ -30,6 +30,7 @@ export { default as RespawnPacket } from './respawn';
 export { default as TradePacketPacket } from './trade';
 export { default as EnchantPacket } from './enchant';
 export { default as GuildPacket } from './guild';
+export { default as PartyPacket } from './party';
 export { default as PointerPacket } from './pointer';
 export { default as PVPPacket } from './pvp';
 export { default as PoisonPacket } from './poison';

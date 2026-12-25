@@ -21,6 +21,7 @@ import type Map from '../map/map';
 import type Trade from '../menu/trade';
 import type Leaderboards from '../menu/leaderboards';
 import type Guilds from '../menu/guilds';
+import type Party from '../menu/party';
 import type Tree from '../entity/objects/resource/impl/tree';
 import type Rock from '../entity/objects/resource/impl/rock';
 import type FishSpot from '../entity/objects/resource/impl/fishspot';
@@ -50,6 +51,7 @@ export default class InputController {
     private trade: Trade;
     private leaderboards: Leaderboards;
     private guilds: Guilds;
+    private party: Party;
     private store: Store;
 
     public selectedCellVisible = false;
@@ -92,6 +94,7 @@ export default class InputController {
         this.trade = game.menu.getTrade();
         this.leaderboards = game.menu.getLeaderboards();
         this.guilds = game.menu.getGuilds();
+        this.party = game.menu.getParty();
         this.store = game.menu.getStore();
 
         this.chatHandler = new Chat(game);
@@ -217,6 +220,9 @@ export default class InputController {
 
         // Redirect input to the friends handler if the friends input is visible.
         if (this.friends.isPopupActive()) return this.friends.keyDown(event.key);
+
+        // Redirect input to the party handler if the player is typing there.
+        if (this.party.isInputActive()) return this.party.keyDown(event.key);
 
         // Redirect input to the chat handler if the chat input is visible.
         if (this.chatHandler.inputVisible()) return this.chatHandler.keyDown(event.key);
@@ -396,6 +402,14 @@ export default class InputController {
                 this.game.socket.send(Packets.Friends, {
                     opcode: Opcodes.Friends.Add,
                     username: this.interactEntity.name
+                });
+                break;
+            }
+
+            case Modules.MenuActions.Party: {
+                this.game.socket.send(Packets.Party, {
+                    opcode: Opcodes.Party.Invite,
+                    instance: this.interactEntity.instance
                 });
                 break;
             }

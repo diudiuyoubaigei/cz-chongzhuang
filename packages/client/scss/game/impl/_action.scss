@@ -83,3 +83,15 @@
         '.action-addfriend'
     )
 );
+
+// There is no icon for parties, so we put a character on top of the plain button.
+.action-party::after {
+    content: '队';
+
+    display: block;
+
+    font-size: 1.25em;
+    line-height: 1.55em;
+    color: #931b1b;
+    text-align: center;
+}

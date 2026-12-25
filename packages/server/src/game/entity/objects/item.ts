@@ -97,7 +97,8 @@ export default class Item extends Entity {
         public dropped = false,
         public count = -1,
         public enchantments: Enchantments = {},
-        public owner = ''
+        public owner = '',
+        public sharedWith: string[] = []
     ) {
         super(Utils.createInstance(Modules.EntityType.Item), key, x, y);
 
@@ -179,7 +180,8 @@ export default class Item extends Entity {
             this.dropped,
             Utils.sanitizeNumber(this.count),
             this.copyEnchantments(),
-            this.owner
+            this.owner,
+            this.sharedWith
         ) as this;
     }
 
@@ -559,7 +561,7 @@ export default class Item extends Entity {
     public isOwner(username: string): boolean {
         if (!this.owner) return true;
 
-        return this.owner === username;
+        return this.owner === username || this.sharedWith.includes(username);
     }
 
     /**

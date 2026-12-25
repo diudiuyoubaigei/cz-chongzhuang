@@ -253,7 +253,8 @@ export default class Mob extends Character {
     }
 
     /**
-     * Handles the dropping of items from the mob.
+     * Handles the dropping of items from the mob. If the player that has killed the
+     * mob is in a party then the rules of that party determine who the items are for.
      * @param player The leading player who dealt the most damage.
      */
 
@@ -263,33 +264,81 @@ export default class Mob extends Character {
         // No drops were calculated, so we stop here.
         if (drops.length === 0) return;
 
+        if (!player.party) return this.spawnDrops(drops, player.username);
+
+        let receiver = player.party.getReceiver(player);
+
+        // The drops are for one member only.
+        if (player.party.lootMode !== Modules.LootMode.FreeForAll)
+            return this.spawnDrops(drops, receiver.username);
+
+        // Items that cannot be traded aren't shared, so they are placed next to the rest.
+        let shared = drops.filter((drop) => !new Item(drop.key, -1, -1).undroppable),
+            personal = drops.filter((drop) => !shared.includes(drop));
+
+        this.spawnDrops(
+            shared,
+            receiver.username,
+            player.party.members.map((member) => member.username)
+        );
+
+        if (personal.length === 0) return;
+
+        let position = this.getAdjacentPosition();
+
+        this.spawnDrops(personal, receiver.username, [], position.x, position.y);
+    }
+
+    /**
+     * Places items on the ground, they are put into a loot bag if there's more than one.
+     * @param drops The items that we want to place on the ground.
+     * @param owner The username of the player that the items belong to.
+     * @param sharedWith The usernames of other players that are allowed to take the items.
+     * @param x The x grid coordinate, defaults to where the mob is.
+     * @param y The y grid coordinate, defaults to where the mob is.
+     */
+
+    private spawnDrops(
+        drops: ItemDrop[],
+        owner: string,
+        sharedWith: string[] = [],
+        x = this.x,
+        y = this.y
+    ): void {
         // If it's a single drop, drop only the item.
-        if (drops.length === 1) {
-            this.world.entities.spawnItem(
+        if (drops.length === 1)
+            return this.world.entities.spawnItem(
                 drops[0].key,
-                this.x,
-                this.y,
+                x,
+                y,
                 true,
                 drops[0].count,
                 {},
-                player.username
+                owner,
+                sharedWith
             );
-            return;
-        }
-
-        /**
-         * If we have more than two items in our drops list, then we must
-         * create a lootbag. First we turn all the ItemDrop types into actual
-         * item objects, we add those items to the lootbag alongside with spawning it.
-         */
-
-        let items: Item[] = [];
 
         // Create the item objects from the ItemDrop types.
-        for (let drop of drops) items.push(new Item(drop.key, -1, -1, false, drop.count));
+        let items = drops.map((drop) => new Item(drop.key, -1, -1, false, drop.count));
 
-        // Spawn the loot bag.
-        this.world.entities.spawnLootBag(this.x, this.y, player.username, items);
+        // Spawn the loot bag, there won't be any if it has no items.
+        this.world.entities.spawnLootBag(x, y, owner, items, sharedWith);
+    }
+
+    /**
+     * Finds a tile next to the mob that players can walk on.
+     * @returns The position of the tile, or the one of the mob if there's none.
+     */
+
+    private getAdjacentPosition(): Position {
+        let positions = [
+            { x: this.x + 1, y: this.y },
+            { x: this.x - 1, y: this.y },
+            { x: this.x, y: this.y + 1 },
+            { x: this.x, y: this.y - 1 }
+        ];
+
+        return positions.find(({ x, y }) => !this.world.map.isColliding(x, y)) || this;
     }
 
     /**

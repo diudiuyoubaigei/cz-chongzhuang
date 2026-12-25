@@ -9,6 +9,7 @@ import Entities from '../controllers/entities';
 import Stores from '../controllers/stores';
 import Warps from '../controllers/warps';
 import Guilds from '../controllers/guilds';
+import Parties from '../controllers/parties';
 import Crafting from '../controllers/crafting';
 import API from '../network/api';
 import Network from '../network/network';
@@ -53,6 +54,7 @@ export default class World {
     public enchanter: Enchanter = new Enchanter();
     public crafting: Crafting = new Crafting();
     public guilds: Guilds;
+    public parties: Parties = new Parties();
     public client: Client;
     public events: Events;
 

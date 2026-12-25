@@ -53,6 +53,7 @@ import type Area from '../../../map/areas/area';
 import type Regions from '../../../map/regions';
 import type Connection from '../../../../network/connection';
 import type Minigame from '../../../minigames/minigame';
+import type Party from '../../../party';
 import type Entities from '../../../../controllers/entities';
 import type Packet from '@kaetram/common/network/packet';
 import type MongoDB from '@kaetram/common/database/mongodb/mongodb';
@@ -174,6 +175,11 @@ export default class Player extends Character {
 
     // Minigame status of the player.
     public minigame?: Opcodes.Minigame;
+
+    // Party information
+    public party?: Party;
+    public partyInvites = true; // Whether other players can invite us to their party.
+    public lastCombatActivity = 0; // When we last attacked, or got attacked.
     public team?: Team;
 
     // Currently open store of the player.
@@ -381,6 +387,9 @@ export default class Player extends Character {
 
         // Send data to the minigames if present...
         if (this.inMinigame()) this.getMinigame()?.disconnect(this);
+
+        // Leave the party so that the others don't have to wait for us.
+        this.world.parties.leave(this);
 
         // Stop all trading.
         this.trade?.close();
@@ -1002,15 +1011,32 @@ export default class Player extends Character {
         // Ignore invalid damage values.
         if (damage < 1) return;
 
-        let experience = damage * this.world.getExperiencePerHit(),
-            weapon = this.equipment.getWeapon();
+        let experience = damage * this.world.getExperiencePerHit();
+
+        if (!this.party) return this.addHitExperience(experience, this);
+
+        // Members of the party that take part in the fight receive a share.
+        let { members, share } = this.party.splitExperience(this, experience);
+
+        for (let member of members) member.addHitExperience(share, this);
+    }
+
+    /**
+     * Adds the experience of a hit to the skills that it trains. The hit may've
+     * been dealt by another member of our party, in which case we get to learn from them.
+     * @param experience The amount of experience we are receiving.
+     * @param attacker The player that dealt the damage.
+     */
+
+    private addHitExperience(experience: number, attacker: Player): void {
+        let weapon = attacker.equipment.getWeapon();
 
         /**
          * If the player doesn't have enough mana then we halve the experience gain.
          * We make the experience half of what it would normally be.
          */
 
-        if (!this.hasManaForAttack()) experience = Math.floor(experience / 2);
+        if (attacker === this && !this.hasManaForAttack()) experience = Math.floor(experience / 2);
 
         /**
          * Since there are four combat skills, we evenly distribute the experience between them.
@@ -1020,13 +1046,13 @@ export default class Player extends Character {
         this.skills.get(Modules.Skills.Health).addExperience(Math.ceil(experience / 4), false);
 
         // Archery directs experience to the archery skill.
-        if (this.isArcher())
+        if (attacker.isArcher())
             return this.skills
                 .get(Modules.Skills.Archery)
                 .addExperience(Math.ceil(experience * 0.75), false);
 
         // Magic directs experience to the magic skill.
-        if (this.isMagic())
+        if (attacker.isMagic())
             return this.skills
                 .get(Modules.Skills.Magic)
                 .addExperience(Math.ceil(experience * 0.75), false);
@@ -1304,8 +1330,8 @@ export default class Player extends Character {
                     `misc:CANNOT_PICK_UP_ITEM;username=${Utils.formatName(entity.owner)}`
                 );
 
-            // If the item's owner is existent and the player is the owner we add it to the statistics.
-            if (entity.owner === this.username) this.statistics.addDrop(entity.key, entity.count);
+            // Items that still have an owner are drops that belong to us (or our party).
+            if (entity.owner) this.statistics.addDrop(entity.key, entity.count);
 
             this.inventory.add(entity);
         }

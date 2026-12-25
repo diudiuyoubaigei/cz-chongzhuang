@@ -22,7 +22,6 @@ import {
 
 import type Player from './player';
 import type NPC from '../../npc/npc';
-import type Entity from '../../entity';
 import type Mob from '../mob/mob';
 import type Map from '../../../map/map';
 import type World from '../../../world';
@@ -193,6 +192,7 @@ export default class Handler {
     private handleHit(damage: number, attacker?: Character, isThorns = false): void {
         if (!attacker || this.player.isDead()) return;
 
+        this.player.lastCombatActivity = Date.now();
         this.player.addAttacker(attacker);
 
         // Prevent endless loops of thorn damage.
@@ -218,6 +218,8 @@ export default class Handler {
      */
 
     private handleAttack(): void {
+        this.player.lastCombatActivity = Date.now();
+
         if (this.player.isMagic()) {
             let { manaCost } = this.player.equipment.getWeapon();
 

@@ -16,6 +16,7 @@ import Trade from '../menu/trade';
 import Interact from '../menu/interact';
 import Leaderboards from '../menu/leaderboards';
 import Guilds from '../menu/guilds';
+import Party from '../menu/party';
 import Crafting from '../menu/crafting';
 import LootBag from '../menu/lootbag';
 import Welcome from '../menu/welcome';
@@ -46,6 +47,7 @@ export default class MenuController {
     private interact: Interact;
     private leaderboards: Leaderboards;
     private guilds: Guilds;
+    private party: Party;
     private lootBag: LootBag;
     private welcome: Welcome;
     private quest: Quest;
@@ -72,6 +74,7 @@ export default class MenuController {
         this.interact = new Interact(game.player);
         this.leaderboards = new Leaderboards(game.app);
         this.guilds = new Guilds(game);
+        this.party = new Party(game);
         this.lootBag = new LootBag(this.inventory);
         this.welcome = new Welcome(game);
         this.quest = new Quest(game.player);
@@ -294,6 +297,14 @@ export default class MenuController {
 
     public getGuilds(): Guilds {
         return this.guilds;
+    }
+
+    /**
+     * @returns The party page of the social menu.
+     */
+
+    public getParty(): Party {
+        return this.party;
     }
 
     /**

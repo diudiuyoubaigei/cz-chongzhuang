@@ -23,6 +23,7 @@ import type {
     ExperiencePacketCallback,
     FriendsPacketCallback,
     GuildPacketCallback,
+    PartyPacketCallback,
     HandshakePacketCallback,
     HealPacketCallback,
     InterfacePacketCallback,
@@ -89,6 +90,7 @@ export default class Messages {
     private tradeCallback?: TradePacketCallback;
     private enchantCallback?: EnchantPacketCallback;
     private guildCallback?: GuildPacketCallback;
+    private partyCallback?: PartyPacketCallback;
     private pointerCallback?: PointerPacketCallback;
     private pvpCallback?: PVPPacketCallback;
     private poisonCallback?: PoisonPacketCallback;
@@ -150,6 +152,7 @@ export default class Messages {
         this.messages[Packets.Trade] = () => this.tradeCallback;
         this.messages[Packets.Enchant] = () => this.enchantCallback;
         this.messages[Packets.Guild] = () => this.guildCallback;
+        this.messages[Packets.Party] = () => this.partyCallback;
         this.messages[Packets.Pointer] = () => this.pointerCallback;
         this.messages[Packets.PVP] = () => this.pvpCallback;
         this.messages[Packets.Poison] = () => this.poisonCallback;
@@ -442,6 +445,10 @@ export default class Messages {
 
     public onGuild(callback: GuildPacketCallback): void {
         this.guildCallback = callback;
+    }
+
+    public onParty(callback: PartyPacketCallback): void {
+        this.partyCallback = callback;
     }
 
     public onPointer(callback: PointerPacketCallback): void {

@@ -33,6 +33,7 @@ import type {
     TradePacket,
     EnchantPacket,
     GuildPacket,
+    PartyPacket,
     CraftingPacket,
     PetPacket,
     LootBagPacket
@@ -121,6 +122,9 @@ export default class Incoming {
                     }
                     case Packets.Guild: {
                         return this.handleGuild(message);
+                    }
+                    case Packets.Party: {
+                        return this.handleParty(message);
                     }
                     case Packets.Warp: {
                         return this.handleWarp(message);
@@ -461,6 +465,18 @@ export default class Incoming {
     }
 
     /**
+     * Removes everything from a chat message that could be harmful to other players.
+     * @param message Raw string input from the client.
+     * @returns The sanitized message, or an empty string if there's nothing worth sending.
+     */
+
+    private sanitize(message = ''): string {
+        let text = sanitizer.escape(sanitizer.sanitize(`${message}`.slice(0, 256)));
+
+        return /\S/.test(text) ? text : '';
+    }
+
+    /**
      * Receives a raw chat input from the client, sanitizes it, and parses
      * whether it is just a message or a command.
      * @param message Raw string input from the client.
@@ -468,9 +484,9 @@ export default class Incoming {
 
     private handleChat(message: [string]): void {
         // Message sanitization.
-        let text = sanitizer.escape(sanitizer.sanitize(message[0]));
+        let text = this.sanitize(message[0]);
 
-        if (!text || text.length === 0 || !/\S/.test(text)) return;
+        if (!text) return;
 
         // Handle commands if the prefix is / or ;
         if (text.startsWith('/') || text.startsWith(';')) return this.commands.parse(text);
@@ -693,6 +709,73 @@ export default class Incoming {
             case Opcodes.Guild.Kick: {
                 this.world.guilds.kick(this.player, packet.username!);
 
+                break;
+            }
+        }
+    }
+
+    /**
+     * Handles everything the player does regarding parties. Whether they're
+     * allowed to do so is checked by the controller.
+     * @param packet Contains the type of action and the information necessary for it.
+     */
+
+    private handleParty(packet: PartyPacket): void {
+        let { parties } = this.world,
+            { opcode, username, instance, sharedExperience, lootMode, ready, message, invites } =
+                packet;
+
+        switch (opcode) {
+            case Opcodes.Party.Create: {
+                return parties.create(this.player);
+            }
+
+            case Opcodes.Party.Invite: {
+                let target = instance
+                    ? this.entities.get(instance)
+                    : this.world.getPlayerByName(`${username}`.toLowerCase());
+
+                return parties.invite(this.player, target?.isPlayer() ? target : undefined);
+            }
+
+            case Opcodes.Party.Accept: {
+                return parties.accept(this.player, username);
+            }
+
+            case Opcodes.Party.Decline: {
+                return parties.decline(this.player, username);
+            }
+
+            case Opcodes.Party.Leave: {
+                return parties.leave(this.player);
+            }
+
+            case Opcodes.Party.Kick: {
+                return parties.kick(this.player, username);
+            }
+
+            case Opcodes.Party.Promote: {
+                return parties.promote(this.player, username);
+            }
+
+            case Opcodes.Party.Rules: {
+                return parties.setRules(this.player, sharedExperience, lootMode);
+            }
+
+            case Opcodes.Party.Ready: {
+                return parties.startReadyCheck(this.player);
+            }
+
+            case Opcodes.Party.Answer: {
+                return this.player.party?.respond(this.player, !!ready);
+            }
+
+            case Opcodes.Party.Chat: {
+                return parties.chat(this.player, this.sanitize(message));
+            }
+
+            case Opcodes.Party.Settings: {
+                this.player.partyInvites = !!invites;
                 break;
             }
         }

@@ -391,6 +391,74 @@
         </div>
 
         <div id="friends-container" class="slice-page">
+            <div class="social-tabs stroke">
+                <div id="friends-tab" class="slice-tab active">好友</div>
+                <div id="party-tab" class="slice-tab">队伍</div>
+            </div>
+
+            <div id="party-page" hidden>
+                <div id="party-empty">
+                    <p>你还没有队伍。创建一个，或者直接邀请附近的玩家。</p>
+                    <button id="party-create" class="slice-button">创建队伍</button>
+                </div>
+
+                <div id="party-info" hidden>
+                    <ul id="party-members" class="slice-list stroke"></ul>
+
+                    <div class="party-row">
+                        <label>
+                            <input type="checkbox" id="party-experience" />
+                            平分经验
+                        </label>
+                        <label>
+                            掉落
+                            <select id="party-loot">
+                                <option value="0">归击杀者</option>
+                                <option value="1">谁都能捡</option>
+                                <option value="2">轮流分配</option>
+                                <option value="3">随机分配</option>
+                            </select>
+                        </label>
+                    </div>
+
+                    <div id="party-chat-log"></div>
+                    <input
+                        id="party-chat-input"
+                        class="stroke slice-input"
+                        type="text"
+                        maxlength="256"
+                        autocomplete="off"
+                        data-lpignore="true"
+                        placeholder="在队伍里说……"
+                    />
+
+                    <div class="party-row">
+                        <button id="party-ready" class="slice-button">问大家准备好没</button>
+                        <button id="party-leave" class="slice-button">离开队伍</button>
+                    </div>
+                </div>
+
+                <div id="party-invite" class="party-row">
+                    <input
+                        id="party-invite-input"
+                        class="stroke slice-input"
+                        type="text"
+                        maxlength="32"
+                        autocomplete="off"
+                        data-lpignore="true"
+                        placeholder="附近玩家的名字"
+                    />
+                    <button id="party-invite-button" class="slice-button">邀请</button>
+                </div>
+
+                <div class="party-row">
+                    <label>
+                        <input type="checkbox" id="party-invites" />
+                        接受别人的组队邀请
+                    </label>
+                </div>
+            </div>
+
             <div id="friends-page">
                 <ul id="friends-list" class="slice-list stroke"></ul>
 
@@ -415,6 +483,15 @@
                     <div id="popup-friend-cancel" class="cancel"></div>
                 </div>
             </dialog>
+        </div>
+
+        <div id="party-prompt" class="slice-dialog stroke">
+            <p id="party-prompt-text"></p>
+
+            <div class="party-row">
+                <button id="party-prompt-accept" class="slice-button-green"></button>
+                <button id="party-prompt-decline" class="slice-button"></button>
+            </div>
         </div>
 
         <div id="attack-info" class="slice-dialog">

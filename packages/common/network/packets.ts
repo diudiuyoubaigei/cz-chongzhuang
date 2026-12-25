@@ -61,7 +61,9 @@ enum Packets {
     Resource,
 
     // Hub <-> Admin
-    AdminSync
+    AdminSync,
+
+    Party
 }
 
 export default Packets;

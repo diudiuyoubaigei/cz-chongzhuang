@@ -81,6 +81,11 @@ export default class Commands {
                 );
             }
 
+            case 'p':
+            case 'party': {
+                return this.player.world.parties.chat(this.player, blocks.join(' '));
+            }
+
             case 'pm':
             case 'msg': {
                 let asterikBlocks = blocks.join(' ').split('*'),

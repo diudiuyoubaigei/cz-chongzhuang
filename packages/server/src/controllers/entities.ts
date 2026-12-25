@@ -151,6 +151,8 @@ export default class Entities {
      * @param dropped If the item is permanent or it will disappear.
      * @param count The amount of the item dropped.
      * @param enchantments The enchantments applied to the item.
+     * @param owner The username of the player that has priority over the item.
+     * @param sharedWith The usernames of other players that have priority as well.
      */
 
     public spawnItem(
@@ -160,9 +162,10 @@ export default class Entities {
         dropped = false,
         count = 1,
         enchantments: Enchantments = {},
-        owner = ''
+        owner = '',
+        sharedWith: string[] = []
     ): void {
-        this.addItem(new Item(key, x, y, dropped, count, enchantments, owner));
+        this.addItem(new Item(key, x, y, dropped, count, enchantments, owner, sharedWith));
     }
 
     /**
@@ -171,13 +174,20 @@ export default class Entities {
      * @param y The y grid coordinate of the loot bag spawn.
      * @param owner The instance of the player that has priority over the loot bag.
      * @param items The list of item entities that the loot bag will contain.
+     * @param sharedWith The usernames of other players that have priority as well.
      */
 
-    public spawnLootBag(x: number, y: number, owner: string, items: Item[]): void {
+    public spawnLootBag(
+        x: number,
+        y: number,
+        owner: string,
+        items: Item[],
+        sharedWith: string[] = []
+    ): void {
         // Do not spawn a loot bag if it is empty.
         if (items.length === 0) return;
 
-        this.addLootBag(new LootBag(this.world, x, y, owner, items));
+        this.addLootBag(new LootBag(this.world, x, y, owner, items, sharedWith));
     }
 
     /**

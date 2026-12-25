@@ -136,6 +136,22 @@ export enum Guild {
     Kick
 }
 
+export enum Party {
+    Create,
+    Invite,
+    Accept,
+    Decline,
+    Leave,
+    Kick,
+    Promote,
+    Rules,
+    Ready,
+    Answer,
+    Chat,
+    Update,
+    Settings
+}
+
 export enum Pointer {
     Location, // Pointer on the map
     Entity, // Pointer following an entity

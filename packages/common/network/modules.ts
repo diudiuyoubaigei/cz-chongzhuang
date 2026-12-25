@@ -108,7 +108,16 @@ export enum MenuActions {
     Potion = 'potion',
     Follow = 'follow',
     Examine = 'examine',
-    AddFriend = 'addfriend'
+    AddFriend = 'addfriend',
+    Party = 'party'
+}
+
+// Determines who gets the items that are dropped when a party kills a mob.
+export enum LootMode {
+    Personal,
+    FreeForAll,
+    RoundRobin,
+    Random
 }
 
 export enum InteractActions {}
@@ -714,6 +723,15 @@ export const Constants = {
     ATTACKER_TIMEOUT: 20_000, // 20 seconds
     TELEPORT_TIMEOUT: 5000, // 5 seconds before we assume that the client missed a teleport
     MAX_GUILD_MEMBERS: 50, // Maximum number of members in a guild
+    MAX_PARTY_MEMBERS: 10, // Maximum number of members in a party
+    PARTY_INVITE_DISTANCE: 16, // How close a player has to be in order to be invited
+    PARTY_INVITE_COOLDOWN: 30_000, // 30 seconds between inviting the same player
+    PARTY_INVITE_DURATION: 60_000, // 1 minute until an invite expires
+    PARTY_RULES_COOLDOWN: 2000, // 2 seconds between changing the rules
+    PARTY_READY_DURATION: 30_000, // 30 seconds to respond to a ready check
+    PARTY_SHARE_DISTANCE: 32, // How close members have to be in order to share a kill
+    PARTY_SHARE_ACTIVITY: 120_000, // 2 minutes without combat until a member is inactive
+    PARTY_EXPERIENCE_BONUS: [1, 1, 1.15, 1.3, 1.4], // Multiplier for 1, 2, 3, 4 and 5+ members
     EVENTS_CHECK_INTERVAL: 3_600_000 // Every 1 hour
 };
 

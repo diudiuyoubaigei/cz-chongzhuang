@@ -112,7 +112,12 @@ export default class Skills {
         this.player.mana.setMaxMana(Formulas.getMaxMana(magic.level));
 
         // Update the player's level.
+        let previousLevel = this.player.level;
+
         this.player.level = this.getCombatLevel();
+
+        // The party displays the level of its members.
+        if (this.player.level !== previousLevel) this.player.party?.update();
 
         // Synchronize the player's level packet.
         this.player.send(

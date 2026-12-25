@@ -204,6 +204,8 @@ export default class Game {
             userAgent: agent
         });
 
+        this.menu.getParty().load();
+
         if (this.storage.isNew()) this.menu.getWelcome().show();
 
         if (this.storage.data.new) {

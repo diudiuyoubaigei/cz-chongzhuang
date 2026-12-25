@@ -84,6 +84,17 @@ export interface GuildPacket {
     username?: string;
 }
 
+export interface PartyPacket {
+    opcode: Opcodes.Party;
+    username?: string; // Player that we are inviting, kicking, or promoting.
+    instance?: string; // Player that we are inviting from the interact menu.
+    sharedExperience?: boolean;
+    lootMode?: Modules.LootMode;
+    ready?: boolean;
+    message?: string;
+    invites?: boolean; // Whether the player wants to receive party invites.
+}
+
 export interface WarpPacket {
     id: number;
 }

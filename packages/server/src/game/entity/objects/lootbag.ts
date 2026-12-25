@@ -33,7 +33,8 @@ export default class LootBag extends Entity {
         x: number,
         y: number,
         public owner: string,
-        items: Item[]
+        items: Item[],
+        private sharedWith: string[] = []
     ) {
         super(Utils.createInstance(Modules.EntityType.LootBag), 'lootbag', x, y);
 
@@ -139,8 +140,7 @@ export default class LootBag extends Entity {
          * loot bag menu before we even get to this point. This is a failsafe.
          */
 
-        if (this.owner && this.owner !== player.username)
-            return player.notify(`item:CANNOT_ACCESS_LOOTBAG`);
+        if (!this.isOwner(player.username)) return player.notify(`item:CANNOT_ACCESS_LOOTBAG`);
 
         // Ensure the player has enough space in their inventory.
         if (!player.inventory.hasSpace()) return player.notify(`misc:NO_SPACE`);
@@ -192,7 +192,7 @@ export default class LootBag extends Entity {
     public isOwner(username: string): boolean {
         if (!this.owner) return true;
 
-        return this.owner === username;
+        return this.owner === username || this.sharedWith.includes(username);
     }
 
     /**
